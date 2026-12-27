@@ -1,0 +1,65 @@
+source("tests/oracle.R")
+ctx<-rd("baseline","m07-contexts")[1,];b<-rd("baseline","m07-bundles");rec<-rd("baseline","m07-recovery");liq<-rd("baseline","m05-liquidity");tv<-rd("baseline","m04-terminal");gamma<-rd("baseline","m04-general")$discount
+outside<-rd("config","outside");info<-rd("config","information");tab<-rd("expected","signals");Q<-signal_check(tab,info);e<-read_events();e<-e[e$context==ctx$context,]
+g<-tree8(ctx,8,"free",e,b,rec,liq,tv,gamma,outside,Q)
+sel<-function(d)d[d$context=="matched"&d$cash==8&d$set=="truthful"&d$stop=="off"&d$information=="free",]
+cols<-sel(rd("expected","columns"));rules<-sel(rd("expected","rules"))
+pick<-function(d,ambiguity="point",phase=NULL){
+  d<-sel(d);d<-d[d$ambiguity==ambiguity&d$mandate=="balanced_entry",]
+  if(!is.null(phase))d<-d[d$phase==phase,];d
+}
+s<-pick(rd("expected","solutions"));c<-pick(rd("expected","certificates"),phase=2);d<-pick(rd("expected","dual"),phase=2);p<-pick(rd("expected","support"),phase=2)
+pri<-rd("baseline","m07-priors");pr<-pri[pri$ambiguity=="point",];P<-as.matrix(pr[W]);rownames(P)<-pr$vertex;m<-rd("baseline","m07-mandates");m<-m[m$mandate=="balanced_entry",]
+check<-function(s0=s,c0=c,d0=d,p0=p,cols0=cols,P0=P,m0=m)phase_check(s0,c0,d0,p0,cols0,g,P0,m0,0)
+invisible(check());r<-rules[rules$column==p$column[1],];invisible(refpolicy(g,r,"truthful","off",0))
+hit<-0L
+reject<-function(expr,msg){z<-tryCatch({force(expr);""},error=function(e)conditionMessage(e));assert(identical(z,msg),paste("MUTANT_EXPECTED",msg,"GOT",z));hit<<-hit+1L}
+z<-tab;z$signal[1]<-"wrong";reject(signal_check(z,info),"SIGNAL_LABEL")
+z<-tab;z$hex_base_L[1]<-"0x1p-1";reject(signal_check(z,info),"SIGNAL_ENCODING")
+z<-tab;z$hex_base_L[1]<-"0x1p-1";z$base_L[1]<-.5;reject(signal_check(z,info),"SIGNAL_CHANNEL")
+z<-info;z$market_accuracy<-.5;reject(signal_check(tab,z),"SIGNAL_CHANNEL")
+z<-d;z$row[2]<-"wrong";reject(check(d0=z),"CERT_ROW")
+z<-d;z$rhs[2]<-0;reject(check(d0=z),"CERT_ROW")
+z<-d;z$multiplier[2]<- -.01;reject(check(d0=z),"CERT_SIGN")
+z<-d;z$multiplier[grepl("^U:",z$row)]<-0;reject(check(d0=z),"CERT_AUX_DUAL")
+z<-p;z$lambda[1]<-0;reject(check(p0=z),"CERT_SUPPORT")
+z<-p;z$lambda[1]<-z$lambda[1]+.01;reject(check(p0=z),"CERT_SUPPORT")
+z<-p;z$column[1]<-"unknown";reject(check(p0=z),"CERT_SUPPORT")
+reject(check(p0=p[-1,]),"CERT_SUPPORT")
+z<-c;z$columns<-0;reject(check(c0=z),"CERT_DIAGNOSTIC")
+z<-c;z$price<-z$price+.01;reject(check(c0=z),"CERT_PRICE")
+z<-d;z$multiplier[1]<-z$multiplier[1]-.01;reject(check(d0=z),"CERT_PRICE")
+z<-c;z$upper<-z$upper+.01;reject(check(c0=z),"CERT_BOUND")
+z<-c;z$gap<-z$gap+.01;reject(check(c0=z),"CERT_BOUND")
+z<-c;z$primal<-z$primal+.01;reject(check(c0=z),"CERT_PHASE2")
+z<-cols;z$D_base_L[match(p$column[1],z$column)]<-10;reject(check(cols0=z),"CERT_PHASE2")
+z<-m;z$min_employment<-.99;reject(check(m0=z),"CERT_ROW")
+z<-r;z$action[1]<-"nonsense";reject(refpolicy(g,z,"truthful","off",0),"POLICY_ACTION")
+z<-r;z$action[1]<-"inaccurate_search";reject(refpolicy(g,z,"truthful","off",0),"POLICY_TRUTHFUL")
+z<-r;z$action[1]<-"stop";reject(refpolicy(g,z,"truthful","off",0),"POLICY_STOP")
+z<-r;z$action[1]<-"recover";reject(refpolicy(g,z,"truthful","off",0),"POLICY_RECOVERY")
+z<-r;z$action[1]<-"probe";reject(refpolicy(g,z,"truthful","off",0),"POLICY_PROBE")
+reject(refpolicy(g,r[-1,],"truthful","off",0),"POLICY_REACHABILITY")
+reject(refpolicy(g,rbind(r,r[1,]),"truthful","off",0),"POLICY_KEYS")
+z<-r;z$node_cash[1]<-999;reject(refpolicy(g,z,"truthful","off",0),"POLICY_REACHABILITY")
+z<-r;z$belief[1]<-"0.25,0.25,0.25,0.25";reject(refpolicy(g,z,"truthful","off",0),"POLICY_REACHABILITY")
+# Phase I under structural uncertainty, genuinely infeasible.
+s<-pick(rd("expected","solutions"),"structural");c<-pick(rd("expected","certificates"),"structural",1)
+d<-pick(rd("expected","dual"),"structural",1);p<-pick(rd("expected","support"),"structural",1)
+pr<-pri[pri$ambiguity=="structural",];P<-as.matrix(pr[W]);rownames(P)<-pr$vertex
+invisible(check());z<-c;z$aux<-0;z$primal<-0;reject(check(c0=z),"CERT_PHASE1")
+z<-d;z$multiplier[2]<-2;reject(check(d0=z),"CERT_AUX_DUAL")
+# Actual outside trajectory: tamper with absorbing outside-state action.
+allr<-rd("expected","rules")
+rr<-allr[allr$context=="matched"&allr$cash==1&allr$set=="truthful"&allr$stop=="on"&allr$information=="none",]
+id<-rr$column[which(rr$state=="O")[1]];assert(!is.na(id),"MISSING_EXIT_CONTROL")
+rr<-rr[rr$column==id,];g1<-tree8(ctx,1,"none",e,b,rec,liq,tv,gamma,outside,Q)
+invisible(refpolicy(g1,rr,"truthful","on",0))
+z<-rr;z$action[which(z$state=="O")[1]]<-"search";reject(refpolicy(g1,z,"truthful","on",0),"POLICY_EXIT")
+# A second diagnostic action cannot be smuggled into a previously probed node.
+rr<-allr[allr$context=="matched"&allr$cash==8&allr$set=="truthful"&allr$stop=="on"&allr$information=="probe",]
+id<-rr$column[which(rr$action=="probe")[1]];assert(!is.na(id),"MISSING_PROBE_CONTROL")
+rr<-rr[rr$column==id,];g2<-tree8(ctx,8,"probe",e,b,rec,liq,tv,gamma,outside,Q)
+invisible(refpolicy(g2,rr,"truthful","on",0))
+z<-rr;z$probed[which(z$action=="probe")[1]]<-1;reject(refpolicy(g2,z,"truthful","on",0),"POLICY_PROBE")
+cat("MUTANTS PASS:",hit,"specific output-level diagnostic witnesses; not production source mutation coverage\n")

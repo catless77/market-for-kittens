@@ -1,0 +1,26 @@
+args<-commandArgs(TRUE);out<-if(length(args))args[1] else "preview/II-M08-information.png"
+dir.create(dirname(out),recursive=TRUE,showWarnings=FALSE)
+s<-read.csv("expected/solutions.csv");c<-read.csv("expected/comparison.csv")
+modes<-c("none","probe_fee","probe","free","perfect")
+pick<-function(stop,amb,mand){z<-s[s$context=="matched"&s$cash==8&s$set=="truthful"&s$stop==stop&s$ambiguity==amb&s$mandate==mand,];z<-z[match(modes,z$information),];z$lower-z$lower[1]}
+A<-pick("off","point","balanced_entry");B<-pick("on","structural","safe_entry")
+mand<-c("safety_only","safe_entry","balanced_entry","employment_push")
+rescue<-sapply(mand,function(m)sum(c$axis=="stop"&c$mandate==m&c$rescued))
+png(out,width=1680,height=860,res=144,type=if(capabilities("cairo"))"cairo" else getOption("bitmapType"))
+par(mfrow=c(1,2),oma=c(3,0,4,0),family="sans",bg="white",las=1)
+cl<-c("#137F77","#66758A")
+par(mar=c(6.7,4.6,4.5,1.3))
+x<-1:5
+plot(x,A,type="b",lwd=2.5,pch=16,col=cl[1],ylim=c(0,.067),xlim=c(.8,5.55),xlab="",ylab="Gain in robust model utility",xaxt="n",main="Information value vs. no signal")
+lines(x,B,type="b",lwd=2.5,pch=17,col=cl[2])
+axis(1,at=x,labels=c("None","Probe + fee","Probe","Free initial","Perfect"),las=2,cex.axis=.82)
+legend("topleft",legend=c("Balanced, point prior, no stop","Safe, structural hull, stop on"),col=cl,lwd=2,pch=c(16,17),bty="n",cex=.79)
+text(5,A[5],sprintf("%.4f",A[5]),pos=3,cex=.82,col=cl[1]);text(5,B[5],sprintf("%.4f",B[5]),pos=3,cex=.82,col=cl[2])
+mtext("Both cases: matched U0, 8 cash tokens, truthful",side=1,line=5.1,cex=.8)
+par(mar=c(5,7.4,4.5,1.4))
+bp<-barplot(rev(rescue),horiz=TRUE,las=1,xlim=c(0,137),names.arg=rev(c("Safety only","Safe entry","Balanced entry","Employment push")),col=cl[1],border=NA,xlab="Formerly infeasible paired problems",main="Feasibility rescued by stopping (182)",cex.names=.88)
+text(rev(rescue)+3,bp,rev(rescue),pos=4,cex=.92)
+
+mtext("II-M08 | Information, exploration and adaptive stopping",side=3,outer=TRUE,line=2,font=2,cex=1.25)
+mtext("Constructed assumptions, four periods; exit is not target-career employment.",side=1,outer=TRUE,line=1,cex=.84)
+dev.off()

@@ -1,0 +1,12 @@
+ambiguity,vertex,base_L,base_R,adverse_L,adverse_R
+point,b50,0.5,0.5,0,0
+market,b25,0.25,0.75,0,0
+market,b75,0.75,0.25,0,0
+structural,b25,0.25,0.75,0,0
+structural,b75,0.75,0.25,0,0
+structural,a25,0,0,0.25,0.75
+structural,a75,0,0,0.75,0.25
+full,bL,1,0,0,0
+full,bR,0,1,0,0
+full,aL,0,0,1,0
+full,aR,0,0,0,1
