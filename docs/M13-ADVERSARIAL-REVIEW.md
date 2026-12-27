@@ -1,0 +1,32 @@
+# M13 — adversarial findings (private research memorandum)
+
+2026-12-27. Scope: full M12 claim ledger, actual M11–M12 result sets and inherited receipts. This is a review by the same AI-assisted research process, intentionally adversarial, with a separately implemented output checker. It is not independent external peer review or a new estimate of marketplace behavior.
+
+## Major objections and their resolution
+
+| Objection | Executable response | Remaining limitation |
+|---|---|---|
+| A frame-level prevalence bound is not a target-population bound | 2,646 joint coverage/selection/report-error cases; 14 opposite-majority probability witnesses | Actual frame overlap, participation and ground truth unknown |
+| Employer encounter rate is not unique-applicant prevalence; iid reports are strong | 144 equal-exposure dependence/error scenarios; sharp equal-marginal bounds with constructive forward witnesses | Actual exposure intensity, size mix, repeat candidates, correlated errors and frame unknown |
+| Observed selected successes cannot establish value added | 64 finite joint potential-outcome tables, preserving each pair's observed treated results and capture | No representative cohort, untreated counterfactual, unique cases, aligned success event or verified capture |
+| Earlier report wording could travel from the private claim register | Harmless in-memory sentinel reaches the M12 renderer; M13 independently curated public wording locks and noninterference test | Not an observed secret disclosure; human review of all allowed text and contextual disclosure remains necessary |
+| Multiple sources do not necessarily triangulate the same empirical quantity | All 50 claims challenged, matched across 168 M12 designs and three draft scope policies | Manual evidence classification and source availability can still change; no external audit |
+| Universal conduct cannot be established from a public advocate's statement | Keep speaker/article content distinct from all-mentor behavior and both relational honesty axes | No individual classification or population share |
+
+The published survey source reports 2,822 and 66.2%; the statistics page reports 2,602 selected successes and a gross median offer of RUB 290,000. The latter uses both offer and employment language. Neither is an independently authenticated cohort. HH's 65% organization encounter rate (secondary CNews account, 200 employers) and the Habr Career report's 64% regularly encountering an experience-inflation problem refer to different definitions. Do not average them. A public platform article advocates experience inflation in CVs, but the assertion of universality is not identified. Belman's historical rebuttal could not be directly re-inspected in this phase; no carried text is promoted. The public menu example D09 is removed from the candidate even though its page was inspected: a specific personal commercial example is unnecessary for the inference. X08 survives only as a generic cash-realization limitation.
+
+## Sensitivity — what the numbers mean
+
+Conditional same-item exact rounding implies denominator 4,260–4,266, not an observed sampling denominator. For perfect reporting and equal response risk, full-frame coverage would imply 66.15–66.24%; 75% coverage instead allows 49.61–74.68%, losing the robust majority. At gamma=2 and full coverage, 49.42–79.70% is admissible; with coverage 75%, 37.07–84.77%. The full unrestricted closure is [0,1]. For one conditional denominator, 4,263, two hypothetical populations with true 25% or 75% prevalence and identical 25% response rates yield the same respondent affirmative fraction, using distinct response propensities. No actual 25% response rate is claimed.
+
+For a hypothetical 100 equal exposures per firm, exact 65% encounter incidence and perfect report classification, iid yields 1.04% marginal reports; arbitrary dependence (common report marginals) permits 0.65–65.00%. Conditional on an encounter, exactly one uniformly placed flag and all flagged attain the extremes. This is a bound on hypothetical exposure-level reporting, not unique-applicant or platform prevalence. Classification errors and incompatible scenarios are exposed. For 5,000 hypothetical treated entrants with 2,602 unique successes and complete capture, observed treated success=52.04%; the same data admit ATT=-47.96 or +52.04 percentage points using all-success or all-failure untreated worlds. These are mathematical extremes, not effect-size forecasts or likelihood judgments.
+
+## Claim review and sensitivity
+
+The strict baseline (current public evidence, conservative producer clusters, two-cluster threshold, full search, full method appendix) produces 16 main text candidates, 10 conditional appendix candidates, 12 unresolved hypothesis gaps and 12 hold/rewrite. Each challenge and residual is in the private review ledger. No target is promoted; all 15 estimands still have NOT_IDENTIFIED status. Of 8,400 paired prior decisions, removing the synthetic appendix changes 1,344; the cautious source-only policy changes 1,440 relative to full, and 96 relative to the no-appendix policy. These are finite-grid counts, not uncertainty probabilities or votes. The draft explicitly states that a failed finite counterexample search proves no universal proposition.
+
+The independent checker reads emitted files and recomputes survey corners by logit inversion, firm forward distributions, causal endpoints by integer enumeration, exact scope and claim decisions, and actual predecessor correspondence. The reviewed public wording and public locators are byte-locked. Source archiving and authenticity, accurate translation and source semantics are not established by hashes. AAPOR reporting/disclosure expectations, STROBE cross-sectional reporting prompts and COPE reviewer competence/conflicts guide the reviewer packet; no compliance certification is claimed.
+
+## Boundaries for release
+
+M13 output is not an authorized public report. Share the standalone candidate privately with qualified reviewers only after considering disclosure. Do not share the private repository; it includes restricted older source references and unverified attributed accounts. No individual moral/black/grey classification, no causal hiring recommendation, no contact, no legal finding, no actual prevalence estimates. The study distinguishes commercial transparency toward learners from employer-facing experience accuracy. Lack of evidence is not evidence that the challenged practices are absent or harmless.

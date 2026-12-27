@@ -1,0 +1,5 @@
+level,main,relation,g_lo,g_hi,b_lo,b_hi,origin,meaning
+parity,yes,coupled,1,1,1,1,synthetic,Identical delivery cost for all practices including flexible truthful reference
+overlap,yes,independent,0.25,1.5,0.25,1.5,synthetic,Alternative delivery cost multipliers overlap and may be lower or higher than reference
+ordered_savings,yes,independent,0.65,1,0.25,0.65,synthetic,Directional cost saving hypothesis not part of practice definition
+reverse_order,no,independent,0.85,1.25,1.25,1.75,synthetic,Reverse cost ordering including more costly deliberate deception

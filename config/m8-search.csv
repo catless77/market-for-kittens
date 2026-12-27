@@ -1,0 +1,11 @@
+parameter,value,meaning
+halton_scan,6,Reference scan includes Halton indices 1 through 6 plus all four M7 joint points
+halton_base,2,Systematic policy factorial includes center plus Halton indices 1 and 2
+halton_challenge_first,7,Prespecified challenge points not used for choosing local-search starts
+halton_challenge_second,8,Second prespecified challenge point
+base_seed,270501,Fixed seed for full factorial policy comparison; reference search uses all six
+challenge_seed,270506,Fixed seed for challenge; new joint points not independent empirical data
+step_first,0.5,First projected coordinate sweep increment
+step_second,0.25,Second projected coordinate sweep increment
+chunk,8000,Maximum simultaneous rows in common bank evaluations
+tolerance,0.00000001,Strict improvement and counterexample tolerance

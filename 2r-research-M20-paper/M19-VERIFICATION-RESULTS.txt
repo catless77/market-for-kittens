@@ -1,0 +1,102 @@
+M19 qualification — 2026-12-27 — controlled review
+M18 input manifest: 108/108 verified prior to revision.
+
+Full regression and byte-identical fresh CSV/TeX checks:
+PASS: 20 public files and exact package inventory
+PASS: 59901 independent public output checks
+PASS: M15 frontier outputs generated
+PASS: 268 independent M15 frontier and model checks
+PASS: M16 review-extension outputs generated
+PASS: 2551 independent M16 review checks
+PASS: generated M17 conditional examples
+PASS: M17 independent integer/witness checks and manuscript bindings
+PASS: generated M18 fixed-promotion, bridge and reference-point scenarios
+PASS: M18 independent branch, count-enumeration, capacity and binding checks
+PASS: generated M19 joint display, finite-frame, cap-subgroup and monotonicity examples
+PASS: M19 3000 finite frame keys, 8 category keys, 14 paired display rows; independent strict-threshold and witness checks
+PUBLIC_CANDIDATE_HELD: reproduced 9 tables and report
+PASS: 59901 independent public output checks
+PASS: 10 reproduced output files byte-identical
+PASS: 15 qualified result bindings, 10420 scenario rows, and three vector figures
+PASS: M15 frontier outputs generated
+PASS: 268 independent M15 frontier and model checks
+PASS: independently checked fresh M15 outputs byte-identical (CSV/TeX)
+REJECTED: selection_reversed 
+REJECTED: exposure_off_by_one 
+REJECTED: capture_ceil 
+REJECTED: screening_rejection_swapped 
+REJECTED: false_positive_cost_erased 
+REJECTED: joint_visibility_erased 
+PASS: 6 executable semantic mutants rejected
+PASS: M16 review-extension outputs generated
+PASS: 2551 independent M16 review checks
+PASS: fresh M16 outputs byte-identical (CSV/TeX)
+REJECTED: truncation_as_nearest 
+REJECTED: response_floor_ignored 
+REJECTED: upper_missingness_erased 
+REJECTED: training_gain_erased 
+REJECTED: capacity_ignored 
+REJECTED: outside_retention_erased 
+PASS: 6 executable M16 semantic mutants rejected
+PASS: generated M17 conditional examples
+PASS: M17 independent integer/witness checks and manuscript bindings
+PASS: fresh M17 outputs byte-identical (CSV/TeX)
+REJECTED: ignored_eligibility 
+REJECTED: contamination_upper 
+REJECTED: false_category_consistency 
+REJECTED: common_gamma_no_sqrt 
+REJECTED: subgroup_wrong_upper 
+REJECTED: audited_failures_ignored 
+REJECTED: regularity_wrong_upper 
+PASS: seven M17 semantic output mutants rejected
+PASS: generated M18 fixed-promotion, bridge and reference-point scenarios
+PASS: M18 independent branch, count-enumeration, capacity and binding checks
+PASS: fresh M18 outputs byte-identical (CSV/TeX)
+PASS: M18 independent branch, count-enumeration, capacity and binding checks
+REJECTED: promotion_confounded 
+REJECTED: joint_complementarity_erased 
+REJECTED: baseline_transported_without_allowance 
+REJECTED: capture_inverted 
+REJECTED: allocation_capacity_erased 
+PASS: five M18 semantic output mutants rejected
+PASS: generated M19 joint display, finite-frame, cap-subgroup and monotonicity examples
+PASS: M19 3000 finite frame keys, 8 category keys, 14 paired display rows; independent strict-threshold and witness checks
+PASS: fresh M19 outputs byte-identical (CSV/TeX)
+REJECTED: Astra_duplicate_198 [ M17_CATEGORY_KEYS ]
+REJECTED: unknown_rounding_rule [ M17_CATEGORY_KEYS ]
+REJECTED: independent_truncation_claimed [ M19_DISPLAY_KEYS ]
+REJECTED: missing_tie_case [ M19_TIE_KEYS ]
+REJECTED: wrong_tie_solution_count [ M19_TIE_VALUES ]
+REJECTED: finite_majority_boundary [ M19_FRAME_MAJORITY ]
+REJECTED: missing_frame [ M19_FRAME_KEYS ]
+REJECTED: subgroup_cap_pooled [ M19_CAP_CLAIMS ]
+REJECTED: Astra_valid_macro_wrong_abstract_position [ M19_ABSTRACT_RESPONSE_ROLE ]
+REJECTED: valid_macro_wrong_ATT_cell [ M19_ATT_TABLE_ROLE ]
+PASS: M19 clean controls and diagnostic-specific mutants rejected
+
+Final source/PDF correspondence:
+PASS: named abstract and six ordered ATT source row bindings
+PASS: named abstract and six ordered ATT source row bindings
+PASS: final PDF text correspondence for named abstract and six ordered ATT rows
+
+Final M19 mutation replay (includes simulated extracted-PDF-text drift):
+REJECTED: Astra_duplicate_198 [ M17_CATEGORY_KEYS ]
+REJECTED: unknown_rounding_rule [ M17_CATEGORY_KEYS ]
+REJECTED: independent_truncation_claimed [ M19_DISPLAY_KEYS ]
+REJECTED: missing_tie_case [ M19_TIE_KEYS ]
+REJECTED: wrong_tie_solution_count [ M19_TIE_VALUES ]
+REJECTED: finite_majority_boundary [ M19_FRAME_MAJORITY ]
+REJECTED: missing_frame [ M19_FRAME_KEYS ]
+REJECTED: subgroup_cap_pooled [ M19_CAP_CLAIMS ]
+REJECTED: Astra_valid_macro_wrong_abstract_position [ M19_ABSTRACT_RESPONSE_ROLE ]
+REJECTED: valid_macro_wrong_ATT_cell [ M19_ATT_TABLE_ROLE ]
+REJECTED: rendered_abstract_drift [ M19_PDF_RESPONSE_ROLE ]
+PASS: M19 clean controls and diagnostic-specific mutants rejected
+
+Historical confidential M17 replay: reconstructed from Library text, not original bytes.
+Small capped markets 1506 
+M17 output spot checks passed. Reference counts alone cannot test placement.
+Independent M17 checks passed.
+
+Layout: final 14-page main PDF and 15-page supplement rendered and inspected; no final main TeX warning/box diagnostic.
+Render caveat: fontconfig cache warnings; output generated, inspected, and correspondence checks passed.

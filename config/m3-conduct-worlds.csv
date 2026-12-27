@@ -1,0 +1,4 @@
+conduct_world,intensive_risk,light_risk,origin,description
+equal,0.05,0.05,SYNTHETIC,Equal conduct propensity independent of delivery intensity
+light_high,0.05,0.25,SYNTHETIC,Hypothetical higher light provider propensity
+intensive_high,0.25,0.05,SYNTHETIC,Hypothetical higher intensive provider propensity

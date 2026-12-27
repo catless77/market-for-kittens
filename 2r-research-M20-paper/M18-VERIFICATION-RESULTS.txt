@@ -1,0 +1,55 @@
+PASS: 20 public files and exact package inventory
+PASS: 59901 independent public output checks
+PASS: M15 frontier outputs generated
+PASS: 268 independent M15 frontier and model checks
+PASS: M16 review-extension outputs generated
+PASS: 2551 independent M16 review checks
+PASS: generated M17 conditional examples
+PASS: M17 independent integer/witness checks and manuscript bindings
+PASS: generated M18 fixed-promotion, bridge and reference-point scenarios
+PASS: M18 independent branch, count-enumeration, capacity and binding checks
+PUBLIC_CANDIDATE_HELD: reproduced 9 tables and report
+PASS: 59901 independent public output checks
+PASS: 10 reproduced output files byte-identical
+PASS: 15 qualified result bindings, 10420 scenario rows, and three vector figures
+PASS: M15 frontier outputs generated
+PASS: 268 independent M15 frontier and model checks
+PASS: independently checked fresh M15 outputs byte-identical (CSV/TeX)
+REJECTED: selection_reversed 
+REJECTED: exposure_off_by_one 
+REJECTED: capture_ceil 
+REJECTED: screening_rejection_swapped 
+REJECTED: false_positive_cost_erased 
+REJECTED: joint_visibility_erased 
+PASS: 6 executable semantic mutants rejected
+PASS: M16 review-extension outputs generated
+PASS: 2551 independent M16 review checks
+PASS: fresh M16 outputs byte-identical (CSV/TeX)
+REJECTED: truncation_as_nearest 
+REJECTED: response_floor_ignored 
+REJECTED: upper_missingness_erased 
+REJECTED: training_gain_erased 
+REJECTED: capacity_ignored 
+REJECTED: outside_retention_erased 
+PASS: 6 executable M16 semantic mutants rejected
+PASS: generated M17 conditional examples
+PASS: M17 independent integer/witness checks and manuscript bindings
+PASS: fresh M17 outputs byte-identical (CSV/TeX)
+REJECTED: ignored_eligibility 
+REJECTED: contamination_upper 
+REJECTED: false_category_consistency 
+REJECTED: common_gamma_no_sqrt 
+REJECTED: subgroup_wrong_upper 
+REJECTED: audited_failures_ignored 
+REJECTED: regularity_wrong_upper 
+PASS: seven M17 semantic output mutants rejected
+PASS: generated M18 fixed-promotion, bridge and reference-point scenarios
+PASS: M18 independent branch, count-enumeration, capacity and binding checks
+PASS: fresh M18 outputs byte-identical (CSV/TeX)
+PASS: M18 independent branch, count-enumeration, capacity and binding checks
+REJECTED: promotion_confounded 
+REJECTED: joint_complementarity_erased 
+REJECTED: baseline_transported_without_allowance 
+REJECTED: capture_inverted 
+REJECTED: allocation_capacity_erased 
+PASS: five M18 semantic output mutants rejected

@@ -1,0 +1,24 @@
+parameter_id,evidence_class,source_or_config,permitted_use,uncertainty
+reported_cases,STAKEHOLDER_SELF_REPORT,T_ANTON:ANTON_OFFER_2026,conditional case equation,Outcome definition cohort and multiplicity not verified
+catalogue_stock,PLATFORM_REPORTED,P_CATALOG:CAT_COUNT,stationarity scenario scale only,Current stock not average active mentor years
+advertised_throughput,PLATFORM_REPORTED,P_MENTOR:MENTOR_THROUGHPUT_LOW/HIGH,scenario label only,Typical range not a cap or observed average
+reported_negative_share,STAKEHOLDER_SELF_REPORT,T_ANTON:ANTON_NEG_SHARE,publication model anchor,Denominator and authenticity uncertain
+operator_placement_opinion,STAKEHOLDER_OPINION,T_ANTON:ANTON_P_LOW/HIGH,opinion compatibility test,Not a measured placement rate or prior
+critic_tariffs,STAKEHOLDER_EXAMPLE,T_CRIT:CRIT_TARIFF_UP/POST,pure tariff counterfactual,Terms and services unverified
+competition,EXTERNAL_BENCHMARK,data/industry-benchmarks.csv:competition_context,context only,Stocks not probability of hire
+salary,EXTERNAL_BENCHMARK,data/industry-benchmarks.csv:nominal_fee_scenario,nominal hypothetical fee scale,No gross net or cohort harmonization
+comparator_success,EXTERNAL_PROVIDER_REPORTED,data/industry-benchmarks.csv:YP_EMP_6M,within comparator conditional bounds only,Selection and definitions unverified; no transfer
+active_factor,SCENARIO,config/m2-axes.csv,conditional enrollment scale,No observed annual mentor years
+throughput,SCENARIO,config/m2-axes.csv,conditional hypothetical average,No actual throughput estimate
+cohort_alignment,SCENARIO,docs/M2-MODEL.md,assume same cohort for compatibility grid,Not established for 2026 review publications
+review_coverage_authenticity_multiplicity,SCENARIO,config/axes.csv,conditional case/review model,Not audited coverage authenticity or duplication
+complaint_settlement_verification_positive,SCENARIO,config/axes.csv,review selection model,Unobserved publication processes
+collection_discount_fee_delta_cost_reputation,SCENARIO,config/axes.csv,margin and tariff scenarios,No estimated effect or contract terms
+royalty_paid_weight,SCENARIO,config/m2-axes.csv,market policy contrast,Not actual platform rules or rates
+provider_inputs,SCENARIO,config/providers.csv,synthetic providers only,Not mapped to individuals or W/G/B labels
+comparator_selected_share,SCENARIO,config/m2-axes.csv,conditional comparator bounds,Unknown selection share
+true_deception_prevalence,UNIDENTIFIED,no compatible public denominator,no numerical estimate,Individual audit required
+actual_educational_effect,UNIDENTIFIED,no comparable cohort or causal data,no causal estimate,Independent outcomes and comparison required
+actual_placement,UNIDENTIFIED,no cohort denominator,no numerical estimate,Conditional calculations only
+actual_moderation_bias,UNIDENTIFIED,no record level decisions,no numerical estimate,Independent reviewed cases required
+provider_world,SCENARIO,config/m2-provider-worlds.csv,contrast delivery economics,No fitted provider characteristics or practice labels

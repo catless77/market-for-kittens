@@ -1,0 +1,6 @@
+parameter,value,meaning
+trust_initial,0.8,Initial trust in high declared experience signal; synthetic
+late_adoption,0.5,Adoption multiplier if support not known before enrollment
+post_sep_given_detect,0.5,Separation conditional on discovery and otherwise surviving
+epsilon,1e-09,Flow numerical tolerance
+chunk,1200,Maximum vector rows per execution chunk

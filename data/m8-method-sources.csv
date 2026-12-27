@@ -1,0 +1,4 @@
+id,published,url,permitted_use
+HALTON,1960,https://doi.org/10.1007/BF01386213,Deterministic low-discrepancy exploration; not probabilities or mathematical coverage certificate
+LEMPERT,2006,https://doi.org/10.1287/mnsc.1050.0472,Robust decision making and scenario vulnerability discovery; not empirical calibration
+MANSKI,2004,https://doi.org/10.1111/j.1468-0262.2004.00530.x,Minimax regret motivation; synthetic metric comparisons not welfare or investment advice

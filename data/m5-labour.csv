@@ -1,0 +1,11 @@
+market,reference_rub,p10_rub,p90_rub,alternative_rub,population,period,source_url,locator,qualification
+GO,325000,,,240000,Go language respondents,2026-H1,https://habr.com/ru/specials/1060148/,Programming languages median; alternative backend median,Language not exclusively backend; all represented grades
+ML,220000,,,232500,Data Scientist middle respondents,2025-2026,https://career.habr.com/professions/data-scientist,Middle median; alternative ML engineer vacancy midpoint median https://agi-iri.ru/blog/zarplaty-ml-data-science-2026/,Alternative n=8 adverts; neither is an entrant salary
+DA,160000,70000,317000,230000,Data analysts,2026-H1,https://habr.com/ru/specials/1060148/,Analyst chart; alternative product analyst median,Combined category has different roles
+SA,200000,90000,364000,,Systems analysts,2026-H1,https://habr.com/ru/specials/1060148/,Analyst chart,Survey respondents all represented grades
+BA,168000,75000,307000,,Business analysts,2026-H1,https://habr.com/ru/specials/1060148/,Analyst chart,Survey respondents all represented grades
+QA,190000,86000,334000,,Quality assurance engineers,2026-H1,https://habr.com/ru/specials/1060148/,Quality chart,QA engineer proxy for QA category
+AQA,220000,100000,379000,,Test automation engineers,2026-H1,https://habr.com/ru/specials/1060148/,Quality chart,Survey respondents all represented grades
+DEV,230000,90000,430000,300000,DevOps engineers,2026-H1,https://habr.com/ru/specials/1060148/,Operations chart; alternative SRE median,Combined category has different roles
+1C,200000,,,174000,1C developers,2026-H1,https://habr.com/ru/specials/1060148/,Developer chart; alternative regions median,All represented grades; alternative geography
+DE,240000,100000,413000,,Data engineers,2026-H1,https://habr.com/ru/specials/1060148/,Analyst chart,No specialty-matched complete tariff

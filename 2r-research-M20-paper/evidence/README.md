@@ -1,0 +1,3 @@
+# Private current rendering evidence
+
+P05-first-item-rendered.png is the exact PNG representation returned by the web retrieval service when following the P05 article's first-chart link on 2026-12-27. The image was visually inspected; it is 1000×563 RGBA PNG. Its SHA-256 is in the M18 manifest and source note. It is not the publisher's authenticated original byte stream, a historical capture, independent human translation, a primary questionnaire or a comprehensive article copy. Controlled author use only. No public deposit or redistribution of the graphic without permissions. The reviewer supplement reports the item wording and locator rather than embedding this third-party graphic.

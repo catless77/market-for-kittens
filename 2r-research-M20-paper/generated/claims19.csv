@@ -1,0 +1,15 @@
+"id","value"
+"outsider_cutoff_perfect",0.0973589623378652
+"outsider_cutoff_sp95",0.0498515393030159
+"finite_nonmajority_min",4792
+"finite_nonmajority_max",4812
+"finite_min",0.499166666666667
+"finite_frame5000",0.5112
+"cap_flags",917
+"aggregate_cap",0.04585
+"group_lower",0
+"group_upper",0.917
+"mtr_s",2602
+"mtr_b",2600
+"mtr_harmed",100
+"mtr_att",4e-04

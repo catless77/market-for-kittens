@@ -1,0 +1,17 @@
+stress_id,key,value,origin,description
+reference,job_slots,12,SCENARIO,Reference
+jobs_tight,job_slots,3,SCENARIO,M3 tight employer opportunity supply
+low_dropout,dropout_hazard,0.04,SCENARIO,M3 lower disengagement hazard
+short_training,training_months,2,SCENARIO,Earlier training completion
+long_training,training_months,6,SCENARIO,Later training completion
+low_start,start_probability,0.6,SCENARIO,Fewer synthetic offers convert to salaried employment
+low_retention,salary_survival,0.6,SCENARIO,More salary schedules cancel before final salary
+full_retention,salary_survival,1,SCENARIO,All starters receive all scheduled salaries
+low_salary,salary_scale,0.7,SCENARIO,Salary band scaled below advertising
+high_salary,salary_scale,1.2,SCENARIO,Salary band scaled above advertising
+no_royalty,royalty,0,SCENARIO,M2 no transaction royalty
+high_royalty,royalty,0.25,SCENARIO,M2 high royalty scenario
+high_bid_cap,bid_cap,1200000,SCENARIO,Reported one-time maximum scale not recurring spend
+entry_hurdle,entry_threshold,100000,SCENARIO,Higher lagged monthly cash entry hurdle
+low_demand,leads,50,SCENARIO,Reduced arrival pool
+high_demand,leads,150,SCENARIO,Expanded arrival pool

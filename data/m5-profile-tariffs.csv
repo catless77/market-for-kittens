@@ -1,0 +1,17 @@
+tariff_id,source_id,market,segment,upfront,multiple,source_url,retrieved,locator
+P10-01,C10,ML,beginner,50000,2,https://2r.ru/mentors/ced13b251cab4623d4322ed4f345d71d,2026-12-27,Services without experience
+P10-02,C10,ML,beginner,80000,1.5,https://2r.ru/mentors/ced13b251cab4623d4322ed4f345d71d,2026-12-27,Services without experience
+P10-03,C10,ML,experienced,50000,1.7,https://2r.ru/mentors/ced13b251cab4623d4322ed4f345d71d,2026-12-27,Services with experience
+P10-04,C10,ML,experienced,80000,1.2,https://2r.ru/mentors/ced13b251cab4623d4322ed4f345d71d,2026-12-27,Services with experience
+P10-05,C10,ML,switch,50000,1.8,https://2r.ru/mentors/ced13b251cab4623d4322ed4f345d71d,2026-12-27,Services career switch
+P10-06,C10,ML,switch,80000,1.3,https://2r.ru/mentors/ced13b251cab4623d4322ed4f345d71d,2026-12-27,Services career switch
+P14-01,C14,SA,beginner,59990,1.49,https://2r.ru/specialties/system_analyst/eefbf83fb4bc5d9233e7141a816524d1,2026-12-27,Services without experience
+P14-02,C14,SA,beginner,99990,1,https://2r.ru/specialties/system_analyst/eefbf83fb4bc5d9233e7141a816524d1,2026-12-27,Services without experience
+P14-03,C14,SA,beginner,39990,1.8,https://2r.ru/specialties/system_analyst/eefbf83fb4bc5d9233e7141a816524d1,2026-12-27,Services without experience
+P14-04,C14,SA,experienced,69990,1,https://2r.ru/specialties/system_analyst/eefbf83fb4bc5d9233e7141a816524d1,2026-12-27,Services with experience
+P14-05,C14,SA,experienced,59990,1.2,https://2r.ru/specialties/system_analyst/eefbf83fb4bc5d9233e7141a816524d1,2026-12-27,Services with experience
+P14-06,C14,SA,experienced,39990,1.5,https://2r.ru/specialties/system_analyst/eefbf83fb4bc5d9233e7141a816524d1,2026-12-27,Services with experience
+P01-01,P01,BA,beginner,40000,1.5,https://2r.ru/specialties/business_analyst/bc3758b7a68cf229ff7df5486e45f6f8,2026-12-27,Services without experience
+P01-02,P01,BA,beginner,59000,1,https://2r.ru/specialties/business_analyst/bc3758b7a68cf229ff7df5486e45f6f8,2026-12-27,Services without experience
+P01-03,P01,BA,experienced,40000,2.5,https://2r.ru/specialties/business_analyst/bc3758b7a68cf229ff7df5486e45f6f8,2026-12-27,Services with experience
+P01-04,P01,BA,experienced,59000,2,https://2r.ru/specialties/business_analyst/bc3758b7a68cf229ff7df5486e45f6f8,2026-12-27,Services with experience

@@ -1,0 +1,36 @@
+market,source_id,match,locator,source_url
+GO,B,domain_and_identity,belman.cc linked from public card; same named provider as gomafia.co,https://2r.ru/specialties/go/6d4fc65c4b2a9aa071aab7f0ea81e9a8
+GO,C13,domain,socium.fun,https://2r.ru/specialties/go
+GO,C15,domain,mentormax.ru,https://2r.ru/specialties/go
+GO,C16,domain,mentor-niyaz.ru,https://2r.ru/specialties/go
+ML,C03,domain,nizovai.tech,https://2r.ru/specialties/data_science
+ML,C04,domain,self-attention.space,https://2r.ru/specialties/data_science
+ML,C05,domain,mentor-shamil.ru,https://2r.ru/specialties/data_science
+ML,C08,domain,lokismentorship.com,https://2r.ru/specialties/data_science
+ML,C09,domain,datamentor.tech,https://2r.ru/specialties/data_science
+ML,C10,domain,tihnik.ru,https://2r.ru/specialties/data_science
+ML,C02,cross_label,same display card in ML and DA category; DA linked dementoranalytics.ru,https://2r.ru/specialties/analytic_data
+DA,C01,domain,analyst-mentor.tech,https://2r.ru/specialties/analytic_data
+DA,C02,domain,dementoranalytics.ru,https://2r.ru/specialties/analytic_data
+DA,C10,cross_label,same ML card also appears in data analytics; ML tariffs only,https://2r.ru/specialties/analytic_data
+SA,C06,domain,boost-zp-analitika.notion.site,https://2r.ru/specialties/system_analyst
+SA,C14,domain,emilioblack.ru,https://2r.ru/specialties/system_analyst
+SA,C20,domain,analyst-academy.ru,https://2r.ru/specialties/system_analyst
+SA,C22,domain,fullstack-analyst.ru,https://2r.ru/specialties/system_analyst
+BA,C06,cross_label,SA card explicitly includes business analysis,https://2r.ru/specialties/system_analyst
+BA,C14,cross_label,SA card explicitly includes business analysis; SA tariffs only,https://2r.ru/specialties/system_analyst
+BA,C20,cross_label,SA card explicitly includes business analysis,https://2r.ru/specialties/system_analyst
+BA,C22,cross_label,SA card explicitly includes business analysis,https://2r.ru/specialties/system_analyst
+BA,P01,profile_no_external_link,Top business analysis card and direct profile no external domain displayed,https://2r.ru/specialties/business_analyst/bc3758b7a68cf229ff7df5486e45f6f8
+QA,C11,domain,upqa.ru,https://2r.ru/specialties/qa
+QA,C12,domain,nomanual-mentor.ru; AQA menu only,https://2r.ru/specialties/qa
+AQA,C11,domain,upqa.ru,https://2r.ru/specialties/aqa
+AQA,C12,domain,nomanual-mentor.ru,https://2r.ru/specialties/aqa
+DEV,C18,domain,spartops.com,https://2r.ru/specialties/devops
+DEV,C19,domain,kekops.lol,https://2r.ru/specialties/devops
+1C,C07,domain,egor1c.com,https://2r.ru/specialties/1c
+1C,C21,domain,adam-mentor.ru,https://2r.ru/specialties/1c
+1C,C23,domain,mentor1c.com,https://2r.ru/specialties/1c
+DE,C18,cross_label,DEV profile lists data engineer; DevOps tariff not admitted as DE tariff,https://2r.ru/specialties/devops
+REMOTE,C13,cross_label,Go card explicitly lists international remote,https://2r.ru/specialties/go
+REMOTE,C15,cross_label,Go card explicitly lists international remote,https://2r.ru/specialties/go

@@ -1,0 +1,7 @@
+policy_id,origin,paid_weight,bid_scale,royalty_upfront,royalty_success,lead_pool
+organic_subscription,SYNTHETIC,0,0,0,0,100
+auction_mix_25,SYNTHETIC,0.25,1,0,0,100
+auction_mix_50,SYNTHETIC,0.5,1,0,0,100
+auction_mix_75,SYNTHETIC,0.75,1,0,0,100
+auction_only,SYNTHETIC,1,1,0,0,100
+organic_hybrid_transaction_fee,SYNTHETIC,0,0,0.1,0.1,100

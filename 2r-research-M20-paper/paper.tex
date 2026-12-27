@@ -1,0 +1,335 @@
+% !TeX program = lualatex
+% Public-source M20 editorial review candidate. Build with the included Makefile.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=25mm,bottom=25mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{LibertinusSerif-Regular.otf}[
+  BoldFont=LibertinusSerif-Bold.otf,
+  ItalicFont=LibertinusSerif-Italic.otf,
+  BoldItalicFont=LibertinusSerif-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+  BoldFont=LibertinusSans-Bold.otf,ItalicFont=LibertinusSans-Italic.otf]
+\usepackage{amsmath,amsthm}
+\usepackage{unicode-math}
+\setmathfont{LibertinusMath-Regular.otf}
+\usepackage{microtype,graphicx,booktabs,tabularx,array,xcolor}
+\usepackage[font=small,labelfont=bf,skip=5pt]{caption}
+\usepackage{enumitem,titlesec,fancyhdr,needspace,float}
+\usepackage[backend=biber,style=numeric,sorting=none,maxbibnames=10,
+  doi=true,url=true,isbn=false,giveninits=true,date=iso,urldate=iso,seconds=true]{biblatex}
+\addbibresource{references.bib}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{172F43}
+\definecolor{link}{HTML}{245C7A}
+\definecolor{muted}{HTML}{4C5C69}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={What can public claims tell us about IT career mentoring? A case study of reporting units and selection on 2R},
+  pdfauthor={Anonymous working authorship},
+  pdfsubject={Exploratory partial-identification study; technical manuscript under review},
+  pdfkeywords={career mentoring, partial identification, selection, employer encounters, institutional incentives}}
+\urlstyle{same}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{13pt plus 3pt minus 3pt}
+\setlength{\intextsep}{11pt plus 3pt minus 3pt}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.85}
+\setlength{\bibitemsep}{1pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\titleformat{\section}{\Large\bfseries\sffamily\color{ink}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily\color{ink}}{\thesubsection}{.65em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\sffamily\color{ink}}{\thesubsubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{19pt plus 3pt minus 2pt}{7pt}
+\titlespacing*{\subsection}{0pt}{13pt plus 2pt minus 2pt}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted} Public claims about IT career mentoring}
+\fancyhead[R]{\small\sffamily\color{muted} Controlled review}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted} Controlled review candidate}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0pt}
+\input{generated/values.tex}
+\input{generated/frontier-values.tex}
+\newcommand{\pct}[1]{#1\%}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prb}{\mathbb P}
+
+\input{generated/review16-values.tex}
+\input{generated/review17-values.tex}
+\input{generated/review18-values.tex}
+\input{generated/review19-values.tex}
+\input{generated/review20-values.tex}
+\begin{document}
+\thispagestyle{fancy}
+\noindent{\small\sffamily\bfseries\color{link} METHODOLOGICAL CASE STUDY \hfill 2026-12-27 \;|\; v0.20.0-review\par}
+\vspace{11pt}
+\noindent{\fontsize{24}{28}\selectfont\bfseries\color{ink}
+What can public claims tell us\\
+about IT career mentoring?\par}
+\vspace{8pt}
+\noindent{\large A case study of reporting units and selection on 2R\par}
+\vspace{9pt}
+\noindent{\sffamily Anonymous working authorship\par}
+\vspace{3pt}
+\noindent{\small\color{muted} Manuscript for controlled review; not authorized for public release.\par}
+\vspace{13pt}
+\noindent{\large\sffamily\bfseries\color{ink} Abstract}\par
+\vspace{4pt}
+\noindent\textbf{Background.} A published headline about experience inflation among IT workers accompanies a reported statistic about employers encountering the practice. This unit substitution motivates a methodological case study of public claims about the Russian IT mentoring platform 2R and its wider labor-market context.\par\smallskip
+\noindent\textbf{Methods.} We examine purposively selected public sources and derive exact-moment sensitivity boundaries for survey eligibility, misclassification, response and coverage; organization-level encounters; subgroup attribution; and selected employment outcomes.\par\smallskip
+\noindent\textbf{Results.} The reported 66.2\% share of affirmative answers to an ever-inflated-experience item does not establish a target majority; the symmetric restrictions considered also cannot establish a strict minority. Under the two compatible display procedures studied, with perfect reporting, full eligible-frame coverage and at least 80\% eligible item response, allowing up to 10\% ineligible response records reduces the continuous lower bound from \SurveyResponseLo{} to \EligibleResponseLo{}. An employer encounter share cannot establish an applicant-level prevalence or a platform subgroup rate. An IT-specific frequency breakdown is conditionally incompatible with 200 exhaustive, unweighted answers under nearest rounding with ties upward, but compatible under truncation or downward tie-breaking. For a hypothetical aligned cohort of 5,000 entrants, 2,602 confirmed starts and 1,898 confirmed non-starts bound treated success at \AuditedLower{}--\AuditedUpper{}; the causal sign remains dependent on the untreated counterfactual.\par\smallskip
+\noindent\textbf{Conclusion.} The contribution is an applied diagnostic: track reporting units and specify what new evidence could identify the direction of a disputed claim. The examples neither establish that the stipulated restrictions hold nor identify actual market-wide effects.
+
+\vspace{8pt}
+\noindent\textbf{Keywords:} career mentoring; labor-market signaling; partial identification; survey nonresponse; evidence provenance; marketplace incentives.
+
+\section{Introduction}
+
+The indexed headline of Cossa's 2025-12-01 article translates to “Two thirds of IT workers inflate their experience.” Its lead instead attributes a 64\% regular-encounter share to surveyed employers in the Cyberprotect--Habr Career--APKIT HR Club study \cite{c05,p07}. A proportion of employers encountering a practice is not a proportion of workers engaging in it. The lead supplies no such worker estimate; this observation does not establish that the headline's numerical proposition is false or that the study itself made the substitution. It is a concrete example of why claims must be followed across reporting units.
+
+Mentoring combines a learner-facing service transaction with an employer-facing assessment of competence and experience. A platform may offer useful instruction, search support and transparent contracts while an applicant's claims require separate verification. Conversely, an unsuccessful placement or high fee is not proof of deception. Information asymmetry and signaling motivate this distinction \cite{akerlof1970,spence1973}; they do not establish conduct at a named platform.
+
+Our research question is practical: \emph{Which substantive claims follow from the published aggregates, what assumptions are sufficient to determine their direction, and which measurements would change the conclusion?} We treat 2R as an applied case, not a population survey or a novel general econometric theorem. We compute deterministic boundaries at imposed moments, not a new statistical inference procedure. The approach draws on partial identification, contaminated data, monotone response and selection \cite{manski2003,horowitz1995,manski1997,manskipepper2000,molinari2008,horowitz1998,masten2020}, and nonprobability survey sensitivity \cite{andridge2019,rosenbaum2005}. Our response-risk ratio is not Rosenbaum's treatment-assignment odds ratio.
+
+Experiments on skills and credentials establish plausible hiring mechanisms in other populations \cite{deming2016,piopiunik2020}; the résumé and interview research separates intentional misrepresentation, embellishment and measurement \cite{henle2019,guillory2012,donovan2003,melchers2020}. A randomized coding-bootcamp study in Argentina and Colombia reports gains in coding skills and technology employment but a decrease in any employment in the short run \cite{aramburu2021}. Randomized admission to oversubscribed mentoring and skill-signaling programs for women in Poland offers a closer design comparison with twelve-month technology employment \cite{athey2026}. Marketplace research on review credibility and enforcement recognizes both reputation incentives and erroneous sanctions \cite{luca2016,polinsky2000}. These are substantive motivations for competing pathways, not quantitative calibration or an untreated Russian placement benchmark.
+
+\section{Evidence and study design}
+\label{sec:evidence}
+
+The public arguments rely on a purposive set originally assembled after exploration, not a prospectively selected review or a representative sample. Earlier exploratory work informed the questions. This analysis consumes only the listed public numerical anchors and explicitly stipulated scenario inputs; stakeholder transcripts, individual accounts, private review counts and participant identifiers are not used in numerical generation or inference. No private transcript content or identifier is reported. We retained sources that provide a locatable published aggregate or institutional description and added relevant institutional descriptions under the same standard; these are not independent validation. The accompanying retrospective selection log records additional considered sources and the reasons for withholding them from numerical use. It does not reconstruct an exhaustive historical exclusion log.
+
+The five original platform pages and two employer accounts, institutional descriptions and secondary corroboration were re-inspected on 2026-12-27; the Cossa indexed text (C05) and a distinct 2024 worker survey (C06) add targeted context. The accompanying reviewer supplement consolidates the retrospective selection and source audit, source-specific locators, reporting-readiness map, evidence provenance and release gates. The source manifest records SHA-256 digests of author-created observation notes. Those digests bind the notes, \emph{not the underlying web pages}; a dated historical capture, raw origin bytes, independent Russian-language verification and independent primary records remain unavailable. Wayback availability and read-only archive.today/archive.ph lookups were unsuccessful; targeted Perma.cc indexed searches did not locate snapshots. A current rendering of P05's first chart was inspected and preserved privately, but is not a historical archive or authenticated origin file. No archive entry was publicly created. These outcomes do not establish that no archives exist.
+
+Kommersant corroborates the wording and reported 65\% in P06 \cite{p06corroboration}, not an independent sample. CNews attributes the figures to HH representatives and dates fieldwork 2025-09-02 through 2025-09-15. Sector composition of employer respondents and the corresponding primary questionnaire were not disclosed in the account inspected; the article's list of candidate specialties must not be interpreted as the employer sample composition. A different 2019 HH survey cannot substitute \cite{hh2019}.
+
+\begin{table}[H]
+\caption{Case sources and units. P01--P07 are the initial source set; P08--P09 are additional same-publisher institutional descriptions. C05--C06 are discussed in text. All content is attributed; none of the underlying records was authenticated.}
+\label{tab:sources}
+\small
+\begin{tabularx}{\linewidth}{@{}p{.12\linewidth}YY@{}}
+\toprule
+Source & Reported or published content & Does not establish \\
+\midrule
+P01 \cite{p01} & Mentor subscriptions, promotion, auction feature, payment calculator, review checks. & Realized income, booking response or enforcement.\\
+P02 \cite{p02} & Mentor code describes learning duties, honest communication and no misleading learner claims. & Adherence or employer-facing accuracy; later text gated.\\
+P03 \cite{p03} & 2,602 selected cases; gross median offer RUB 290,000 overall, RUB 265,000 separately for first-job offers. & Unique mature entrants, starts, realized pay or effect.\\
+P04 \cite{p04} & Published article advocates experience inflation in response to hiring barriers; separately describes outcome-paid mentoring. & Policy of every mentor, prevalence or efficacy.\\
+P05 \cite{p05} & First item: ever inflated CV experience (yes/no); 2,822 yes and 66.2\%; over 4,200 participants reported. & Administered instrument, actual invitation frame, respondent selection, item response or verified prevalence.\\
+P06 \cite{p06} & HH survey via CNews: 200 Russian employers, 65\% prior-year contact with broadly inaccurate CV information. & IT- or 2R-specific measure, unique applicants or costs.\\
+P07 \cite{p07} & Separate employer survey: 64\% regular encounters with inflated experience. & Comparable definition/denominator to P06 or P05.\\
+P08 \cite{p08} & Directory and learner FAQ advertise training, contracts, pricing and review verification. & Representative fulfillment, outcomes or accuracy.\\
+P09 \cite{p09} & Published rules check reported results; offer-bearing positive reviews require actual job start, with duration measured to offer. & Actual error rates or enforcement.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+P05 is a platform-published self-report of ever having inflated experience on a résumé. We inspected its first chart: the Russian question translates as “Have you ever inflated your experience on your résumé?” with yes/no answers, displayed as 66.2\%/33.8\% \cite{p05chart}. It asks about past behavior, not approval or future intent. The report states that further analysis selects first-item affirmative respondents; subsequent published summaries discuss motives, career level, advice, screening, disclosure, probation and job-search practices. Item routing, multiple-response rules, actual field dates, later item bases, response and full administered instrument remain unestablished. A public recruitment announcement advertises an anonymous 13-item survey, describes experience inflation as driven by hiring pressures, requests forwarding to IT contacts and offers qualifying channel owners access to results in return for reposting. Another channel shares the same form link; a later public summary matches P05's first-item count, share and multiple follow-up results \cite{c08invite,c08repost,c08results}. This supports public network circulation and a plausible selection mechanism, without proving the exact mapping to analytic records, invitation denominator, platform membership or respondent selection. We do not analyze their percentages. Neither platform client status, post-enrollment onset, material falsity under an adjudication rule nor mentor involvement follows from the first item's answer. C06, a Habr Career--Digital Ninja survey published 2024-12-03, displays 18\% yes, 11\% formerly yes and 71\% no; 29\% is their combined ever measure. It involved 1,399 workers/job seekers and 194 hiring-side respondents overall \cite{c06,c06chart}. Its definition includes overstated duration, skills, tasks or results. The exact item base and comparability with P05 are not established. C05 and P07 describe the same employer study; C06 is a different study. These sources do not constitute independent measurements of a single parameter. Seven of the nine P-series pages (P01--P05, P08--P09) are published by 2R. P06/C01 and a further CNews account (C10, discussed in the supplement) \cite{c10} are secondary reporting of the HH study; P07/C05 likewise share one underlying study. C06 is a distinct survey, not an independent replication of P05. C08 recruitment and results documents add context, not independent samples or numerical inputs. Publisher, data producer, underlying sample and statistical unit must all be distinguished. P02's public duties also specify contracts for new students from 2026-01-01. The signed P04 article (2025-03-16) is an attributed view about screening, not an observed mentor instruction or a platform-wide rule. P06 concerns broad inaccuracies and P07 regular encounters, not the same event. They are separate examples, not mutually validating evidence or estimates of 2R-associated conduct.
+
+For each calculation we separate units (respondent, encounter, exposure, unique applicant, listed case, enrollment, offer, employment start), define the assumptions, retain attainable conditional endpoints, and distinguish mathematical witnesses from real observations. The ranges are identification envelopes, \textbf{not confidence intervals}. Proportions in probability models are exact population moments by assumption, not finite random-sample estimators. Alternatively the survey moment identities can use realized fractions of finite populations, subject to integer feasibility; the continuous envelopes then remain outer bounds. Grid settings are constructions or sensitivity targets, not calibrated distributions. The source archive contains the historical M15--M19 technical TeX manuscripts for earlier derivations; the reader-facing supplement summarizes the numerical extensions and links them to the reproducible companion, which runs without private records. The study is exploratory and was not prospectively preregistered.
+
+\Needspace{8\baselineskip}
+\section{Identification frontiers}
+
+\subsection{Survey: eligibility, classification, response, reach}
+
+Under the premise of an exhaustive, unweighted binary item with 2,822 affirmative records, let \(r=2822/m\). Independently rounding the affirmative and negative shares half-up to one decimal percentage point yields 4,260--4,266 as the compatible denominators: both \(0.6615\le r<0.6625\) and \(0.3375\le 1-r<0.3385\) must hold. There is no exact-half integer tie. Truncating the affirmative share (\(0.662\le r<0.663\)) and displaying its complement as the negative share yields \RoundTrunc{}. Independently truncating \emph{both} shares yields no integer denominator: for complementary truncated labels to sum to 100\%, both must be exact, so \(r=331/500\), but 331 does not divide 2,822. The union of the first two display procedures remains \RoundUnion{}, compatible with the reported total-participant lower bound of over 4,200. The chart does not identify which procedure generated it. The supplement separately tests truncating the negative share first; that additional procedure is not part of the main two-procedure envelope.
+
+Define an illustrative target as unique first-time entrants to a specified mentoring service in a specified enrollment year, enrolled by the survey reference date. The event is experience inflation by that date, not necessarily onset after enrollment or mentor-induced conduct. Neither the target membership nor timing of the P05 responses relative to enrollment is established. The published first-item wording is verified above, but the original questionnaire as administered and its full routing are unavailable. To study onset, require a separate baseline and follow-up event definition.
+
+For fixed \(m\), let \(r=2822/m\). Assume a fraction at most \(\epsilon<1\) of all item-response records belongs outside the eligible target or is otherwise ineligible (including duplicate records relative to a unique-person target). The remaining records represent distinct eligible item respondents from a nested reachable frame. If \(r_E\) is the report fraction among these eligible respondents, the mixture identity gives sharp extrema
+\begin{equation}
+ r_{E,-}=\max\{0,(r-\epsilon)/(1-\epsilon)\},\qquad
+ r_{E,+}=\min\{1,r/(1-\epsilon)\}.
+ \label{eq:eligible}
+\end{equation}
+The same bound covers arbitrary binary reports among the excluded records; both endpoints have mixture witnesses. This is overcoverage of respondent records, distinct from undercoverage of the eligible target by the frame. Without a positive eligibility fraction restriction, the data permit the vacuous interval. For eligible respondents let \(z\) be the true fraction for the stipulated event (distinct from a verified intentional falsehood). With sensitivity and specificity floors \(s>0,d>0\),
+\begin{equation}
+ z_- = \max\{0,(r_{E,-}+d-1)/d\},\qquad
+ z_+ = \min\{1,r_{E,+}/s\}.
+\end{equation}
+These follow because true-positive and false-positive response contributions can vary independently within their given bounds. No such validation is presently available.
+
+Let \(p\) be the prevalence in the nested reachable eligible frame, \(u_1,u_0\) the participation risks given occurrence/nonoccurrence, and \(a=pu_1+(1-p)u_0\) the \emph{item response fraction among eligible frame members}, including recruitment and item missingness. Then \(z=pu_1/a\). If both risks are positive and their ratio lies in \([1/\Gamma,\Gamma]\) with \(\Gamma\geq1\), the inverse odds relation constrains \(p\). If separately \(a\geq\alpha\), both response risks must be at most one, so \(p\geq\alpha z\), \(p\leq1-\alpha(1-z)\). Combining the restrictions yields
+\begin{align}
+ p_-&=\max\left\{\frac{z_-}{z_-+\Gamma(1-z_-)},\ \alpha z_-\right\},\\
+ p_+&=\min\left\{\frac{z_+}{z_++(1-z_+)/\Gamma},\ 1-\alpha(1-z_+)\right\}.
+ \label{eq:joint-response}
+\end{align}
+Across candidate denominators use the minimum lower and maximum upper endpoints, respectively. The response bounds are sharp for exact moments under the stated symmetric risk restriction: for interior \(p,z\) satisfying both inequalities construct \(u_1=az/p\), \(u_0=a(1-z)/(1-p)\) with \(a=\alpha>0\). For \(\alpha=0\), choose positive feasible \(a\) or use closure; degenerate cases and unrestricted selection are interpreted by limits. The lower and upper functions are monotone in \(z\); the endpoint constructions extend by continuity. If the reachable frame covers fraction \(c>0\) of the target and the remainder is unrestricted,
+\begin{equation}
+ [P_-,P_+]=[c p_-,\ 1-c(1-p_+)].
+ \label{eq:target}
+\end{equation}
+At zero coverage the unrestricted interval is a limiting case, not a compatible frame with positive eligible responses. A strict majority is established iff \(P_->1/2\); a strict minority iff \(P_+<1/2\). Equality cannot establish strictness. With symmetric ratio bounds and reporting-error floors allowing perfect reporting, the observed share above one half always permits a majority (equal response, perfect reporting). Thus these restrictions cannot establish a strict minority, even if they fail to establish a majority. Strong direction-specific selection/error evidence would be required for the former.
+
+With no response floor and zero ineligible records, using \(z_*\in(0,1)\) as the weakest compatible respondent proportion, the strict majority threshold is
+\begin{equation}
+ c>\frac{z_*+\Gamma(1-z_*)}{2z_*}
+ \quad\Longleftrightarrow\quad
+ \Gamma<(2c-1)\frac{z_*}{1-z_*}.
+ \label{eq:frontier}
+\end{equation}
+With no ineligible records, perfect reporting and full coverage require \(\Gamma<\) approximately \SurveyGammaFull{}; equal response requires \(c>\) approximately \SurveyCoverageFull{}. At 90\% coverage the ratio limit drops to \SurveyGammaNinety{}. A specificity floor of .95 drops the full-coverage limit to \SurveyGammaSp{}. These are thresholds to validate, not assertions about response behavior.
+
+\begin{figure}[!htbp]
+ \centering
+ \includegraphics[width=.90\linewidth]{generated/majority-frontier19.pdf}
+ \caption{Strict majority frontier absent a response-rate restriction. With zero ineligible records, coverage must lie strictly above a curve at its given reporting-specificity floor. The boundary itself is excluded; coverage above 100\% is infeasible. Conditional threshold geometry, not a confidence interval.}
+ \label{fig:frontier}
+\end{figure}
+
+Absolute response information creates a separate path. Even with unrestricted selection, a response-rate floor alone establishes a strict majority if \(\alpha>1/(2cz_*)\) (when the threshold is feasible). With zero ineligible records, perfect reporting, full coverage and \(\alpha=.8\), the lower bound is \SurveyResponseLo{} (the accompanying envelope at \(\Gamma=10\) is \SurveyResponseLo{}--\SurveyResponseHi{}; the response floor binds both ends). At 90\% coverage, response alone requires \(\alpha>\) approximately \ResponseNinety{}. Under 75\% coverage, \(\Gamma=10\) and no rate floor, the envelope is \SurveyStressLo{}--\SurveyStressHi{}. All examples use the union of independent nearest and affirmative-truncation-with-complement display. For finite \(\Gamma\), the joint strict-majority rule for \(c>1/2\) and \(0<z_*<1\) is the disjunction \(\Gamma<(2c-1)z_* /(1-z_*)\) or \(\alpha>1/(2cz_*)\). When eligibility is also uncertain, these conditions must use the reduced \(z_*\) from (\ref{eq:eligible}) and classification. With perfect reporting, full coverage and equal response, \(\epsilon=.10\) yields \EligibleEqualLo{}--\EligibleEqualHi{}. With full coverage and \(\alpha=.8\) but unrestricted selection, the lower endpoint becomes \EligibleResponseLo{}, below one half. For the response-floor-only path with \(c\alpha>1/2\), the exact strict condition is \((1-\epsilon)d>(1-r_{\min})/(1-1/(2c\alpha))\). With full coverage, \(\alpha=.8,d=1\), it reduces to \(\epsilon<(.8r_{\min}-.5)/(.8-.5)\), approximately \EligibleResponseCutoff{}; at \(d=.95\) the cutoff is about \OutsiderSpCut{}. For equal response and perfect reporting at full coverage it is \(\epsilon<2r_{\min}-1\), approximately \EligibleEqualCutoff{}. Use the exact inequalities for strict decisions, not rounded thresholds. The denominator for \(\alpha\) is eligible frame members, not all invites or all respondents. These thresholds use both display conventions; they do not estimate the outsider fraction.
+
+The realized-count version adds a decision-relevant frame measurement. Stipulate perfect reporting, full reach, \(\epsilon=.10\), \(\alpha=.80\) and unrestricted differential participation. With \(F\) eligible people and \(D\) distinct eligible respondents, feasibility requires \(\max(\lceil.9m\rceil,\lceil.8F\rceil)\le D\le\min(m,F)\). Assign excluded records to yes and eligible nonrespondents to no: the smallest eligible positive count for fixed \(m,D\) is \(2822-m+D\). Over the union of compatible displays, for \(3840\le F\le5332\) the sharp minimum is
+\[
+ L(F)=\max\{2396,\lceil.8F\rceil-1444\}.
+\]
+The largest compatible \(m=4266\) is feasible throughout that interval and minimizes the requirement. Smaller feasible frames have at least 2,396 positives and necessarily a majority. Exact enumeration shows that only \FrameAmbigLo{}--\FrameAmbigHi{} inclusive (21 possible integer frame sizes) allow a share at or below half, under either nearest-only or broader display. At \(F=4800\), 426 excluded yes, 2,396 eligible yes, 1,444 eligible no and 960 eligible nonrespondents (all no) attain \FrameFiniteMin{}. At \(F=5000\) the lower bound is \FrameFiveThousand{}. This finite minimum differs from the continuous-moment endpoint; no actual \(F\) is known, and these restrictions are not validated.
+
+A useful contrast is C06's displayed .29 versus P05's .662. Under the deliberately restrictive common-eligible-frame, perfect-reporting, exact-displayed-moment premise, the smallest shared symmetric risk-ratio limit allowing both moments is
+\[
+ \Gamma_{\min}=\sqrt{\frac{.662/(1-.662)}{.29/(1-.29)}}\approx\WorkerGamma,
+\]
+where opposite extreme response ratios meet at prevalence \WorkerMeet{}. This follows by overlapping the two inverse-odds intervals. The value .662 is an idealized displayed moment, not the exact observed fraction with numerator 2,822. Neither survey is established to meet these premises; the exercise measures the size of one conditional selection explanation, not reconciliation or estimation.
+
+Neither invitation denominator, item response fraction, eligibility, frame size, reach nor validated reporting accuracy is established by P05. No numerical assumption here is defended as a credible field bound. The original instrument, membership, recruitment and item-response records would directly determine which thresholds apply.
+
+\subsection{Employer encounters: what workload would make them informative?}
+
+P06's 65\% is a broad prior-year Russian employer encounter share (not 2R- or IT-specific). A distinct IT-specific frequency item reports 45\% never, 24\% sometimes, 17\% rarely and 13\% often. If these were exclusive exhaustive categories with 200 unweighted answers, half-up nearest rounding allows counts of 89--90, 47--48, 33--34 and 25--26: even their maxima sum to 198, not 200. At 198 answers, counts 90/48/34/26 are a witness; at 200 answers, either truncation or nearest with ties downward admits 91/49/34/26 (45.5/24.5/17/13 percent). Ties to even allow a maximum total of 199. Exact enumeration gives zero, zero, six and six allocations, respectively, for upward, even, downward and truncation at 200. Neither premise about the actual item base or display rule is established, so this is a consistency diagnostic, not a discovered error or a denominator reconstruction.
+
+P07 reports 64\% regular encounters and separately 35\% several times weekly and 31\% monthly. If the frequency categories are disjoint on the same base and their union means regular, any nearest tie convention implies a union contained in [65,67] percentage points, disjoint from [63.5,64.5] for 64\%. The publication does not establish those premises. If a share \(v\) of equal-volume firms meets an exact integer threshold of at least \(j\) flags in \(n\) exposures (the rest have at most \(j-1\)), the exposure-flag share lies in
+\[
+ [vj/n,\ v+(1-v)(j-1)/n].
+\]
+For illustration, \(v=.64,j=2,n=100\) yields \RegularLower{}--\RegularUpper{}. The threshold is not inferred from P07. P06 and P07 cannot be pooled.
+
+ Under the same-item premise for P06, \(64.5\le 100k/200<65.5\) for nearest half-up, while \(65\le 100k/200<66\) for truncation. Nearest whole-percent half-up rounding allows \(k=129,130\) positive firms out of 200; truncation allows \FirmTrunc{}. A report of an encounter is not a verified discrepancy. The following calculations additionally require each firm's answer to equal the indicator of at least one defined flag among its aligned exposures in the stated time window; neither organizational recall nor detection/classification accuracy is established. If \(e_f=.65\) were a common encounter probability with \(n\) exposures per firm, independence with a common marginal risk would imply flag probability \(1-(1-e_f)^{1/n}\), while arbitrary dependence with equal marginals permits \([e_f/n,e_f]\). At \(n=100\) these are \FirmIID{} and \FirmDependent{}, respectively. The dependence endpoints are attainable by flagging one uniformly chosen exposure or every exposure conditional on encounter. Independence alone does not identify a common risk: one independent exposure with risk .65 and 99 with risk zero has encounter probability .65 and mean risk .0065. In a separate equal-volume model with conditional IID exposures and heterogeneous firm risks \(\theta_j\), the firm encounter mean satisfies \(e_f=\mathbb E[1-(1-\theta_j)^n]\). Concavity and \(1-(1-\theta)^n\geq\theta\) imply the sharp interval \([1-(1-e_f)^{1/n},e_f]\) for the mean exposure risk: constant risk and a mixture of risks zero and one attain the endpoints.
+
+For a finite set of \(N_F\) firms let their exposure volumes be integer \([a,b]\), \(1\leq a\leq b\); positive firms have at least one flag. Let \(F,T\) be total flags and exposures. With unknown \(T\), the sharp envelopes are
+\[
+ \frac{k}{N_F b}\leq\frac FT\leq\frac{kb}{kb+(N_F-k)a}.
+\]
+At known feasible \(T\), with additionally known integer per-positive-firm cap \(h\) on flags, the sharper bounds are
+\[
+ \frac{k}{T}\leq\frac FT\leq\frac{\min(kh,T-(N_F-k)a)}{T},\qquad 1\leq h\leq b .
+\]
+The lower endpoint assigns one flag to each positive firm; the upper allocates exposure to positives subject to capacity limits and flags as many as permitted. Without \(h\), use \(h=b\). For \(k=130,N_F=200,T=20{,}000\), equal volumes of 100 yield 0.65--65\%; allowing volumes from 5 to 500 while holding \(T\) fixed widens the upper endpoint to \FixedVolumeUpper{}. This isolates volume heterogeneity rather than comparing scenarios with different mean workloads. These constructions apply to flags and arbitrary clustering, not unique applicants or adjudicated claims.
+
+To ensure a lower flag share strictly above \(\theta\) without known \(T\), the worst compatible \(k\) requires \(b<k/(N_F\theta)\). Under either rounding convention, this entails caps of at most \FirmCapOne{} exposures per firm for a 1\% lower threshold and \FirmCapFive{} for 5\%. Conversely, if independent audit established \(T=20{,}000\), \(a=5,b=500,h=7\), the largest compatible \(k=131\) would give an upper flag share at most \FirmCapUpperBoth{}, below 5\%; at \(h=8\), that guarantee fails. These illustrative quantities are not estimates of actual workloads or plausible caps. The decision-relevant missing information is the aligned exposure count, clustering/flag limits, unique-applicant deduplication and validated classification. Mere organization-level contact cannot characterize individual prevalence. Even if a common overall application flag rate \(r_A\) and the share \(w>0\) of applications from a defined 2R subgroup were known, the mixture identity \(r_A=w r_2+(1-w)r_{\rm other}\) allows
+\begin{equation}
+ \max(0,(r_A-1+w)/w)\leq r_2\leq\min(1,r_A/w).
+\end{equation}
+At the hypothetical IID rate \(r_A=1-.35^{1/100}\), subgroup share .01 permits the entire [0,1] interval (remaining-group rates approximately .01055 and .00045 at the endpoints). At share .05 the upper endpoint is \SubgroupFiveUpper{}. This is a second identification gap, independent of the encounter-to-exposure gap. A separate finite-cap illustration uses the previous \(T=20{,}000,k\le131,h=7\): at most 917 exposures are flagged. If exactly 1,000 applications belong to the defined subgroup and group labels are otherwise unrestricted, its rate still ranges from 0 to \CapGroupUpper{}. With 200 firms of 100 exposures each and 131 positive firms each reporting seven flags, place all 917 flags outside or inside that subgroup to attain both endpoints. Thus even a relatively tight aggregate cap need not tightly bound a subgroup. Neither subgroup membership nor \(w\) is known, and even a measured subgroup difference would not establish causation.
+
+\subsection{Selected cases: treatment and comparison cohorts}
+
+P03's selected count may span years. The statistics page distinguishes a gross RUB 290,000 overall median from its gross RUB 265,000 first-job offer median. P09, effective 2026-10-21, specifies in sections 4.1 and 5.3 that a positive offer-bearing review requires a documented actual work start and at least 30 days since training began; the recorded training duration nevertheless ends at offer date. Sections 7.1--7.2 ordinarily limit reviews to one per engagement, with a separate-service exception. Sections 13--15 distinguish internal records from publication status, allow status changes following subscription lapses, and provide for verification of older reviews and their entry into mentor metrics. These are substantive safeguards in the policy, not proof that the displayed P03 records were admitted under that version or comprise distinct first-time entrants. P03 defines duration to first offer, whereas P09 section 7.1 selects the offer leading to work; sections 6.1 and 6.3 include guaranteed monthly additions in gross and permit reduced public amounts for privacy. The date and amount fields actually populating P03's aggregates are unknown; this does not establish a bias. They cannot resolve cohort selection, historical policy, duplicates or outcome horizon. P03's displayed count is not an aligned six-month employment-start numerator.
+
+Define the hypothetical treatment as enrollment at time zero in a specified first-time mentoring service; define the comparator as a specified alternative pathway, and the outcome as a paid first IT job start by day 180. Define \(Y(1),Y(0)\in\{0,1\}\) as binary indicators of that same event and horizon under respective pathways. Assume consistency and hold others' participation fixed for the individual potential-outcome contrast; interference would require a separate policy-level estimand. Suppose instead a verified \emph{hypothetical} aligned cohort has \(N\geq K=2602\) unique treated entrants, of whom \(K\) are captured successes, and an audited realized capture floor \(\lambda\in[0,1]\) on the fraction of true successes captured (successes only, not a stochastic capture probability or a capture floor for failures). The total treated successes \(S\) lie in \([K,S_{\max}]\) where \(S_{\max}=\min(N,\lfloor K/\lambda\rfloor)\) for \(\lambda>0\), or \(N\) for \(\lambda=0\). Here \(N\) is a number of entrants, \(K\) counts captured successes, and \(\lambda=0\) means no lower restriction on capture.
+
+If the untreated counterfactual success count \(B\) among the same treated entrants lies in the nonempty integer interval \([B_-,B_+]\), under separate restrictions on \(S,B\) with no further joint constraint their finite average treatment effect \(\tau_T=(S-B)/N\) has sharp envelope
+\begin{equation}
+ \left[\frac{K-B_+}{N},\frac{S_{\max}-B_-}{N}\right].
+ \label{eq:att}
+\end{equation}
+For each feasible pair of counts \(S,B\), an intersection of the two binary success sets exists by taking their overlap between \(\max(0,S+B-N)\) and \(\min(S,B)\). A guarantee of strict benefit over all admitted worlds requires \(B_+<K\); a guarantee of strict harm requires \(B_->S_{\max}\). Failure to guarantee a sign does not imply the true effect has the opposite sign. Without untreated information, the familiar width-one interval at fixed \(S\) is an identity of the binary outcome, not a 2R result.
+
+A comparison cohort with success rate \(b_C\) and defensible transfer allowance \(\Delta\) would imply bounds from \([b_C-\Delta,b_C+\Delta]\) clipped to \([0,1]\) and rounded inward to compatible counts. An empty integer interval rejects that stipulated comparison premise. For \(N=5000\), \(K=2602\), a baseline upper bound below \ATTPositive{} ensures positive sign. With capture at least 80\%, a baseline lower bound above \ATTNegativeIncomplete{} guarantees adverse sign under the separate count restrictions. At \(b_C=.40\), a transfer allowance below .1204 is sufficient for benefit; at \(b_C=.60\) complete capture and allowance below .0796 suffice for harm (both before count rounding). Table~\ref{tab:att} shows how the direction changes.
+
+\begin{table}[H]
+ \caption{Conditional ATT envelopes (percentage points), not observed baseline or effect estimates. Hypothetical \(N=5000,K=2602\).}
+ \label{tab:att}
+ \small
+ \begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+ \toprule
+ Untreated restriction & Capture floor & Lower & Upper\\
+ \midrule
+ Unrestricted & 100\% & $\AttNoRestrictionLo$ & $\AttNoRestrictionHi$\\
+ Baseline 35--45\% & 100\% & $\AttBaselineFortyLo$ & $\AttBaselineFortyHi$\\
+ Baseline 55--65\% & 100\% & $\AttBaselineSixtyLo$ & $\AttBaselineSixtyHi$\\
+ Baseline 55--65\% & 80\% & $\AttIncompleteLo$ & $\AttIncompleteHi$\\
+ Monotone response only & 100\% & $\AttMonotoneLo$ & $\AttMonotoneHi$\\
+ Positive selection; comparison rate 60\% & 100\% & $\AttSelectionLo$ & $\AttSelectionHi$\\
+ \bottomrule
+ \end{tabularx}
+\end{table}
+
+Confirmed failures are separately useful. If an aligned, hypothetical census of 5,000 entrants confirms 2,602 starts and 1,898 non-starts, leaving 500 unknown, the treated fraction is bounded by \AuditedLower{}--\AuditedUpper{}. Under separate count restrictions, guaranteeing strict benefit for every compatible completion requires an untreated upper bound below \AuditedLower{}; guaranteeing strict harm requires an untreated lower bound above \AuditedUpper{}. A compatible world with 3,000 treated starts and 2,900 untreated potential starts instead has a positive effect of 2 percentage points, without any guarantee of that sign. Even with complete capture at 2,602 successes, two compatible potential-outcome tables \((n_{11},n_{10},n_{01},n_{00})=(2500,102,0,2398)\) and \((2602,0,148,2250)\) give respectively +2.04 and -2.96 percentage points. Here \(n_{ij}\) counts entrants with treated outcome \(i\) and untreated outcome \(j\). Neither counterfactual is observed.
+
+\Needspace{4\baselineskip}
+Individual monotone treatment response means \(Y_i(1)\ge Y_i(0)\) for every entrant, equivalently \(n_{01}=0\), which implies \(B\le S\) but not conversely. For example \((2500,102,100,2298)\) gives \(S=2602,B=2600\), yet 100 individuals are harmed. The restriction cannot itself establish strict benefit. Positive monotone treatment selection supplies a \emph{lower} bound on the treated untreated potential-outcome rate if a comparable untreated group is observed; negative monotone selection would supply an upper bound. Neither direction is justified in this self-selected market. The Russian Yandex Practicum--HH study of junior recruitment and interview invitations \cite{practicumhh2025} and the bootcamp and mentoring randomized studies \cite{aramburu2021,athey2026} motivate credible designs, but none supplies an aligned untreated six-month employment-start rate for 2R entrants. The Yandex Education 2024/25 annual report separately states that 73\% of Practicum graduates find work within six months when using its employment program \cite{practicumreport2025}. That is a provider-reported selected post-training outcome, not a comparable untreated, first-entry, day-180 IT-start rate. It does give a transparent reference point for stress-testing transport: \emph{if} an untreated rate were within \(\Delta\) of .73, an adverse-sign guarantee spanning the comparison interval is sufficient with complete capture if the transfer allowance is below \BenchExactFullPP{} percentage points, and at 80\% capture if below \BenchExactPartialPP{} percentage points. For example, an assumed allowance of 10 percentage points gives [\BenchWideCompleteLo{}, \BenchWideCompleteHi{}] percentage points at complete capture, and [\BenchWideIncompleteLo{}, \BenchWideIncompleteHi{}] at 80\% capture. The thresholds are before integer rounding; equality does not establish a strict sign. At 5 percentage points and 80\% capture the interval is [\BenchNarrowIncompleteLo{}, \BenchNarrowIncompleteHi{}]. These are counterfactual stress scenarios, not defensible transport restrictions or evidence of harm. Our search established no aligned untreated rate or credible transfer allowance. An independent mature cohort and credible comparison design, with common event and horizon, are consequently required.
+
+\section{Competing incentive and benefit mechanisms}
+
+A risk-neutral remedy strictly deters a delivery shortcut of pre-remedy net advantage \(G_0\) when the expected remedy loss for a true violation exceeds that for compliance by more than \(G_0\). With common loss \(L_R\) and violation/compliance remedy probabilities \(q_\ell,f_\ell\), the strict boundary is \((q_\ell-f_\ell)L_R>G_0\). Erroneous sanctions matter \cite{polinsky2000}. This marginal test holds other choices fixed; the joint comparison below addresses simultaneous package choices and does not add a second remedy.
+
+For package indicators \(x\) (reduced promised delivery) and \(y\) (materially inaccurate employer-facing assistance), let \(\phi_{xy}\) denote the probability of a screenable placement opportunity, \(e_y=f_E\) for accurate and \(q_E\) for inaccurate representations, and \(p_{xy}=\phi_{xy}(1-e_y)\). These are hypothetical choices, not attributed conduct. For visibility multiplier \(v_{xy}>0\), promotion spend \(m_{xy}\), fixed fee \(F_0\), accepted-placement fee \(F_1\), and delivery cost \(C_x\), compare
+\begin{equation}
+ U_{xy}=v_{xy}\big[F_0+F_1 p_{xy}-C_x-L_R((1-x)f_\ell+xq_\ell)\big]-m_{xy}.
+\end{equation}
+At fixed visibility and spend, a joint deviation can outperform compliance while each unilateral deviation loses. The constructed witness holds both visibility and promotion fixed for every package so the sign comparison cannot be driven by preferential promotion.
+
+\begin{table}[H]
+\caption{Constructed fixed-promotion witness. Every package has \(v_{xy}=1,m_{xy}=0\); \(F_0=.6,F_1=.8,C_0=.4,C_1=.10,L_R=.5,q_\ell=.6,f_\ell=.05,q_E=.30,f_E=.05\). Dimensionless fee units, not estimated parameters.}
+\small
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Package & Opportunity \(\phi_{xy}\) & \(U_{xy}-U_{00}\)\\
+\midrule
+Compliance (0,0) & .65 & 0\\
+Claim deviation (0,1) & .75 & \(\FixedClaim\)\\
+Delivery deviation (1,0) & .45 & \(\FixedDelivery\)\\
+Joint deviation (1,1) & .90 & \(\FixedJoint\)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\Needspace{4\baselineskip}
+Compliance payoff is \FixedBase{}; the strict joint threshold in these other fixed inputs is \(\phi_{11}>.8375\) (\FixedThreshold{}). The additive opportunity prediction is .55; thus the opportunity interaction must exceed \OpportunityInteractionPP{} percentage points to beat compliance (35 points is imposed). If reduced delivery never improves opportunity at fixed assistance, this particular joint gain disappears. The cross-package payoff difference is \FixedInteraction{}. The comparison is invariant to a common positive multiplier and common spend. It proves logical possibility under imposed opportunity complementarity, not that any platform exhibits it. With promotion as a choice, compare optimized payoffs over the same feasible promotion menu for every package; in general the fixed-menu witness is not an equilibrium claim.
+
+The truthful learning channel can be linked to the opportunity term without attributing falsehood. With distinct prospective groups of sizes \(n_M,n_O\), qualification probabilities \(\sigma_M,\sigma_O\), qualified mass \(Q=n_M\sigma_M+n_O\sigma_O>0\), and preliminary placement capacity \(V\), uniform fluid rationing gives
+\[
+ \phi_{00}=\sigma_M\min(1,V/Q),\qquad
+ \phi_O=\sigma_O\min(1,V/Q).
+\]
+Set both to zero when \(Q=0\). This is a \emph{pre-adjudication} opportunity model: if truthful applicants face no erroneous rejection it reduces to the truthful hiring model; otherwise a no-refill screen multiplies opportunity by \(1-f_E\). Retention conditional on hiring is a separate outcome. With slack capacity, genuine skill gains can increase total employment and retention without reducing outside hiring; with binding capacity, learning can change allocation even when all claims are accurate. This bridge does not determine \(\phi_{xy}\) for noncompliant packages, demand, entry, beliefs, adjusted capacity or an equilibrium. Employer screen choice additionally trades off missed inaccuracies, erroneous rejections and screening costs. Real observations on delivery, qualification, opportunity, adjudication, prices, capacity and retention are needed to distinguish these mechanisms. See the supplement section ``Verification scope and historical example disposition'' (p.~3) for the earlier example and the section ``Optional editorial sensitivity checks'' for the opportunity comparison.
+
+\section{What would change the conclusion?}
+
+\begin{table}[!htbp]
+\caption{Decision-oriented evidence requirements. Withdrawal of an anchor withholds the corresponding numerical example, not its logical converse. Institutional descriptions neither validate nor calibrate the hypothetical models.}
+\small
+\begin{tabularx}{\linewidth}{@{}YY@{}}
+\toprule
+Question and numerical anchor & Measurement that would support or reject a substantive inference\\
+\midrule
+Survey majority (P05) & Actual item count/share and display rule; original wording and onset; unique eligible membership, recruitment, counts of eligible frame members and distinct eligible item respondents, nested frame reach and reporting validation.\\
+Exposure flags (P06) & Primary item and counts, matched exposures per firm, flag cap and clustering; aligned subgroup tags/share, deduplicated applicants and validated discrepancies. P07 cannot substitute.\\
+Placement effect (P03) & Dated unique first enrollment and starts/non-starts/unknowns by common horizon; policy-to-data mapping; defensible untreated comparator; external design context \cite{practicumhh2025,aramburu2021,athey2026}, not benchmark transport.\\
+Learner protection and joint compliance (P01,P02,P04,P08,P09) & Audited delivery, settled fees, visibility and sanction/verification error processes; distinct claim adjudication.\\
+Legitimate learning and market effects & Comparable skills and retention measurements, enrollment and candidate flow, demand/capacity, credible intervention and independent comparison.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The separate base-R package contains a frozen public numerical baseline, independently implemented checkers, continuous frontier examples, two-market incentive witnesses and the added eligibility, category-rounding, subgroup, audit, response-rate, fixed-promotion, reference-point, finite-frame, paired-display, subgroup-cap and truthful-training calculations. Fresh outputs are checked against independent numerical expectations, exact scenario keys where specified and generated bindings. The current build checks the ordered survey premises and result roles in the abstract and the causal-envelope table, then checks corresponding text and values in the extracted PDF. These are bounded correspondence checks for named locations, not a proof of all typeset statements or empirical validity. The full source-deletion enumeration is kept for historical reproducibility only; it is not evidence against omitted-source bias or a substantive count of independent observations.
+
+The source and release supplements provide a retrospective selection record, dated reinspection notes, candid archiving limits, exact unresolved empirical questions and a proposed request for affected parties to correct factual characterizations. The recommended empirical priorities are aligned aggregate measurement, independent verification, reproducible source preservation, and a defensible causal design. Randomizing offers of an available training slot would first identify an invitation effect under the design, not automatically the effect of enrollment among takers. Screening and remedies should be assessed against both missed violations and false positives; outcomes must separately measure actual skill formation and applicant opportunities. Neither proof of broad misconduct nor evidence of market-wide benefit follows from the present inputs.
+
+\section{Limitations and declarations}
+
+The bounded source search, retrospective mechanism selection, unknown frames/response processes, missing primary survey documentation, asynchronous sources and selected outcomes limit empirical inference. A permanent historical archive and independent human translation/verification have not been established. The first-item graphic is a current observed rendering, not evidence of its historical state. External studies are mechanism context, not transportable effect estimates. The training allocation uses expected masses; other examples use exact moments or finite counts. All scenarios specify conditional assumptions; no statement about a real person, general equilibrium, actual platform enforcement or legal responsibility is made.
+
+No new participants were recruited, no individuals contacted and no individual records presented. No ethics-review exemption or approval is asserted. Anonymous working authorship is retained for controlled review; author identity, funding and competing-interest disclosures must be established truthfully before release. Generative AI assisted drafting, computational implementation and preliminary critique. Accountable authors must review and approve the final content; independent human statistical and industry review remains outstanding. The reporting-readiness supplement assesses missing survey disclosures against AAPOR resources \cite{aapor} and explains why formal STROBE compliance is not claimed for this methodological case study. Rights-holder permission, venue-specific requirements, human statistical/industry review, factual-response opportunity and explicit release authorization remain outstanding. A DOI or permanent public repository has not been deposited.
+
+\section{Conclusion}
+
+The published numerical claims are attributes of different reporting units, not a shared measure of prevalence or causal effect. Checking the claim unit, eligibility, selection and subgroup attribution before drawing conclusions gives concrete targets for independent evidence. The linked incentive and truthful-training mechanisms clarify why neither learner education nor employer accuracy can substitute for the other. The 2R case supports a methodological lesson about evidence quality; it cannot yet support a directional market-wide verdict.
+
+\printbibliography[heading=bibintoc,title={References}]
+\end{document}

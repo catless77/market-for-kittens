@@ -1,0 +1,25 @@
+---
+title: "Public claims about IT career mentoring — supplementary materials"
+subtitle: "Source audit, selection, observation notes and release readiness"
+author: "Anonymous working authorship"
+date: "2026-12-27 | v0.20.0-review"
+papersize: a4
+geometry: margin=23mm
+fontsize: 10pt
+mainfont: Libertinus Serif
+sansfont: Libertinus Sans
+colorlinks: true
+linkcolor: blue
+urlcolor: blue
+toc: true
+toc-depth: 2
+header-includes:
+- \setlength{\emergencystretch}{3em}
+- \usepackage{fancyhdr}
+- \pagestyle{fancy}
+- \fancyhf{}
+- \fancyhead[L]{\small M20 supplementary materials}
+- \fancyhead[R]{\small Controlled review}
+- \fancyfoot[R]{\thepage}
+- \setlength{\headheight}{15pt}
+---

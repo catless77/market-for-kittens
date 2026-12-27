@@ -1,0 +1,6 @@
+tariff_id,source_url,retrieved,locator,target,upfront_rub,rate_each_salary,number_salaries,advertised_salary_low_rub,advertised_salary_high_rub,evidence_class,qualification
+B_GO_EXP_1,https://gomafia.co/,2026-12-27,Cost section Go backend,prior experience,50000,0.5,3,300000,450000,ADVERTISED_TERMS,Not actual contract or collections; income basis not clarified in tariff section
+B_GO_EXP_2,https://gomafia.co/,2026-12-27,Cost section Go backend,prior experience,70000,0.5,2,300000,450000,ADVERTISED_TERMS,Not actual contract or collections; income basis not clarified in tariff section
+B_GO_EXP_3,https://gomafia.co/,2026-12-27,Cost section Go backend,prior experience,150000,0.1,3,300000,450000,ADVERTISED_TERMS,Not actual contract or collections; income basis not clarified in tariff section
+B_GO_NEW_1,https://gomafia.co/,2026-12-27,Cost section Go backend,no experience,100000,0.5,4,250000,330000,ADVERTISED_TERMS,Not actual contract or collections; income basis not clarified in tariff section
+B_GO_NEW_2,https://gomafia.co/,2026-12-27,Cost section Go backend,no experience,150000,0.5,2,250000,330000,ADVERTISED_TERMS,Not actual contract or collections; income basis not clarified in tariff section

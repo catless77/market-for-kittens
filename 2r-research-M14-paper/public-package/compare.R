@@ -1,0 +1,5 @@
+args<-commandArgs(TRUE);stopifnot(length(args)==2)
+files<-c("survey.csv","survey_worlds.csv","firm_equal.csv","firm_heterogeneous.csv","causal.csv","incentives.csv","incentive_hulls.csv","source_loss.csv","report_values.csv","REPORT.md")
+stopifnot(all(vapply(args,function(x)setequal(list.files(x,all.files=TRUE,no..=TRUE),files),logical(1))))
+a<-unname(tools::md5sum(file.path(args[1],files)));b<-unname(tools::md5sum(file.path(args[2],files)))
+stopifnot(!anyNA(a),identical(a,b));cat("PASS:",length(files),"reproduced output files byte-identical\n")

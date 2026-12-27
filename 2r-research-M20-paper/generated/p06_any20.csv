@@ -1,0 +1,9 @@
+"rule","n","solutions"
+"half_up",198,0
+"half_even",198,0
+"half_down",198,0
+"truncation",198,1
+"half_up",200,0
+"half_even",200,0
+"half_down",200,3
+"truncation",200,3

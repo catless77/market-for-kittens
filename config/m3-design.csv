@@ -1,0 +1,22 @@
+key,value,origin,description
+intake_months,12,SCENARIO,Months admitting new leads; then allow all cohorts to resolve
+leads,100,SCENARIO,M1/M2 illustrative monthly lead pool
+training_months,4,SCENARIO,Fixed delay from admission to matching attempt
+low_budget_share,0.25,SCENARIO,Share with upfront budget below standard fee
+low_budget,50000,SCENARIO,RUB available upfront
+high_budget,150000,SCENARIO,RUB available upfront
+ability_spread,0.25,SCENARIO,Multiplicative placement reference dispersion around M2 p
+satisfaction_success,0.95,SCENARIO,Probability non-dissatisfied after placement
+satisfaction_failure,0.4,SCENARIO,Probability non-dissatisfied after no placement
+satisfaction_dropout,0.25,SCENARIO,Probability non-dissatisfied after dropout
+complaint,0.3,SCENARIO,M1 complaint rate scenario
+settlement,0.8,SCENARIO,M1 settlement scenario
+verification,1,SCENARIO,M1 verification scenario
+positive_publish,0.7,SCENARIO,M1 positive publication scenario
+reputation_prior,10,SCENARIO,Symmetric pseudo-count total for published sentiment
+suspension_months,2,SCENARIO,New admissions blocked after simulated detected practice
+replicates,6,SCENARIO,Common seeds per cell; MCSE reported
+seed_start,270301,SCENARIO,First deterministic replication seed
+bid_scale,1,SCENARIO,Multiplier on both M2 fixed bid amounts
+upfront_scale,1,SCENARIO,Multiplier on both M2 upfront price amounts
+success_fee_scale,1,SCENARIO,Multiplier on both M2 contingent fee amounts

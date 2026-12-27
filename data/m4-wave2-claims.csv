@@ -1,0 +1,26 @@
+claim_id,source_id,metric,value,unit,period,population,locator,qualification
+W2-O01,C09,employed_count,70,persons,unspecified,provider-reported employed students,Student results,Self-report; exposure denominator and verification not established
+W2-O02,C09,mean_time_to_employment,6.5,months,unspecified,provider-reported employed students,Student results,Self-report; right-censoring and denominator unknown
+W2-O03,C09,mean_offer_gross,405000,RUB/month,unspecified,provider-reported employed students,Student results,Self-report; gross not net salary or earned income
+W2-O04,C09,probation_pass_fraction,1,fraction,unspecified,provider-described students,Student results,Self-report; follow-up horizon and denominator unverified
+W2-O05,C10,employed_count,31,persons,2025-2026,platform profile reported,2R data science listing,Platform claim not independent records; not price evidence
+W2-O06,C10,review_count,58,reviews,2026-12-27,platform profile reviews,2R data science listing,Count not unique students or enrollment denominator
+W2-O07,C12,mean_offer_unspecified,380000,RUB/month,unspecified,advertised metric,Homepage figures,Self-report; currency basis and selected population unknown
+W2-O08,C12,student_count_lower_bound,130,persons,unspecified,advertised students,Homepage figures,130+; not necessarily enrolled or successfully employed cohort
+W2-O09,C12,probation_pass_fraction,1,fraction,unspecified,provider-described students,FAQ,Self-report; follow-up horizon and denominator unverified
+W2-O10,C13,median_offer_net,350000,RUB/month,unspecified,provider-reported Go outcomes,Homepage figures,Self-report; not representative industry wage
+W2-O11,C13,employed_count_lower_bound,90,persons,unspecified,provider-reported Go placements,Homepage figures,90+; no cohort denominator
+W2-O12,C13,mean_time_to_offer,132,days,unspecified,provider-reported Go outcomes,Homepage figures,Self-report; no censoring adjustment
+W2-O13,C15,employed_count_lower_bound,20,persons,2025-2026,provider-reported placements,Homepage figures,20+; no denominator
+W2-O14,C15,mean_offer_unspecified,330000,RUB/month,unspecified,provider-reported offers,Homepage figures,Self-report; tax basis unspecified
+W2-O15,C16,employed_count_lower_bound,100,persons,unspecified,provider-reported placements,Homepage figures,100+; no denominator
+W2-O16,C16,mean_offer_net,320000,RUB/month,unspecified,provider-reported outcomes,Homepage figures,Self-report; no salary distribution inference
+W2-O17,C16,advertised_intake_capacity,30,persons/month,unspecified,advertised monthly intake,Price section,Advertising statement; not observed throughput
+W2-O18,C17,mean_offer_unspecified,6440,USD/month,unspecified,provider-reported international offers,Homepage figures,Self-report; tax basis and denominator unknown
+W2-O19,C18,employed_count,60,persons,2026,provider-reported DevOps placements,Homepage bio,Self-report; full cohort denominator unknown
+W2-O20,C18,probation_pass_fraction,1,fraction,unspecified,provider-described students,Homepage bio,Self-report; denominator and observation horizon unknown
+W2-O21,C19,placed_count_lower_bound,11,persons,2026-11,provider-reported placements,Results section,More than 11; no independent denominator
+W2-O22,C19,community_count,300,persons,unspecified,advertised community membership,Training section,Community members not enrollment or employment count
+W2-O23,C20,employed_count_lower_bound,135,persons,unspecified,academy-reported placement count,Homepage bio,135+; no enrollment denominator
+W2-O24,C20,mean_time_to_offer,153,days,unspecified,academy-reported outcomes,Homepage bio,Self-report; right censoring unknown
+W2-O25,C20,mean_offer_unspecified,287000,RUB/month,2026-10-01,academy-reported employed students,Systems and business course pages,Self-reported; same academy figure repeated; not pooled

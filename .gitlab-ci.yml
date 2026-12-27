@@ -1,0 +1,92 @@
+# Version tag follows Rocker versioned image convention. Resolve available
+# image/digest and runner architecture during first pipeline admission.
+image: rocker/r-ver:4.6.2
+
+stages: [qualify]
+model-qualification:
+  stage: qualify
+  script:
+    - Rscript --version
+    - Rscript --vanilla tests/test.R
+    - Rscript --vanilla run.R
+    - Rscript --vanilla tests/test-m2.R
+    - Rscript --vanilla run-m2.R
+    - Rscript --vanilla tests/test-m3.R
+    - Rscript --vanilla run-m3.R
+    - Rscript --vanilla tests/test-m4.R
+    - Rscript --vanilla run-m4.R
+    - Rscript --vanilla run-m4-comparators.R
+    - Rscript --vanilla tests/test-m4-wave2.R
+    - Rscript --vanilla run-m4-wave2.R
+    - Rscript --vanilla tests/test-m5.R
+    - Rscript --vanilla tests/mutate-m5.R
+    - Rscript --vanilla run-m5.R
+    - Rscript --vanilla tests/test-m6.R
+    - Rscript --vanilla tests/mutate-m6.R
+    - Rscript --vanilla tests/test-m6-admission.R results-m5
+    - Rscript --vanilla run-m6.R
+    - Rscript --vanilla tests/test-m7.R
+    - Rscript --vanilla tests/mutate-m7.R
+    - Rscript --vanilla tests/test-m7-admission.R results-m5 results-m6
+    - Rscript --vanilla run-m7.R
+    - Rscript --vanilla tests/verify-m7-output.R results-m7 results-m6
+    - Rscript --vanilla tests/test-m8.R
+    - Rscript --vanilla tests/mutate-m8.R
+    - Rscript --vanilla tests/test-m8-admission.R results-m5 results-m6 results-m7
+    - Rscript --vanilla run-m8.R
+    - Rscript --vanilla tests/verify-m8-output.R results-m8 results-m5 results-m6 results-m7
+    - command -v ruby || (apt-get update && apt-get install -y --no-install-recommends ruby)
+    - ruby tests/verify-m8-traces.rb results-m8 results-m6 results-m5 results-m7
+    - Rscript --vanilla tests/test-m9.R
+    - Rscript --vanilla tests/mutate-m9.R
+    - Rscript --vanilla tests/test-m9-admission.R results-m5
+    - Rscript --vanilla run-m9.R
+    - Rscript --vanilla tests/verify-m9-output.R results-m9 results-m5
+    - ruby tests/verify-m9-traces.rb results-m9 results-m5
+    - Rscript --vanilla tests/test-m10.R
+    - Rscript --vanilla tests/mutate-m10.R
+    - Rscript --vanilla tests/test-m10-admission.R results-m5
+    - Rscript --vanilla run-m10.R
+    - Rscript --vanilla tests/verify-m10-output.R results-m10 results-m5
+    - ruby tests/verify-m10-traces.rb results-m10
+    - Rscript --vanilla tests/test-m11.R
+    - Rscript --vanilla tests/mutate-m11.R
+    - Rscript --vanilla tests/test-m11-admission.R .
+    - Rscript --vanilla run-m11.R . results-m11
+    - Rscript --vanilla tests/verify-m11-output.R results-m11 .
+    - Rscript --vanilla tests/test-m12.R
+    - Rscript --vanilla tests/mutate-m12.R
+    - Rscript --vanilla tests/test-m12-admission.R .
+    - Rscript --vanilla run-m12.R . results-m12
+    - Rscript --vanilla tests/verify-m12-output.R results-m12 .
+    - Rscript --vanilla tests/test-m13.R
+    - Rscript --vanilla tests/mutate-m13.R
+    - Rscript --vanilla tests/test-m13-admission.R .
+    - Rscript --vanilla tests/test-m13-firewall.R .
+    - Rscript --vanilla run-m13.R . results-m13
+    - Rscript --vanilla tests/verify-m13-output.R results-m13 .
+    - Rscript --vanilla tests/test-m14.R
+    - Rscript --vanilla tests/mutate-m14.R
+    - Rscript --vanilla run-m14.R . results-m14
+    - Rscript --vanilla tests/test-m14-export.R . results-m14
+    - (cd results-m14/public-package && Rscript --vanilla verify-package.R && Rscript --vanilla verify.R expected)
+  artifacts:
+    when: on_success
+    paths:
+      - results/
+      - results-m2/
+      - results-m3/
+      - results-m4/
+      - results-m4-comparators/
+      - results-m4-wave2/
+      - results-m5/
+      - results-m6/
+      - results-m7/
+      - results-m8/
+      - results-m9/
+      - results-m10/
+      - results-m11/
+      - results-m12/
+      - results-m13/
+      - results-m14/
+    expire_in: 30 days

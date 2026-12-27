@@ -1,0 +1,11 @@
+id,source,value,unit,meaning
+p06_never,P06,45,percentage_points,IT-specific encounter frequency category
+p06_sometimes,P06,24,percentage_points,IT-specific encounter frequency category
+p06_rarely,P06,17,percentage_points,IT-specific encounter frequency category
+p06_often,P06,13,percentage_points,IT-specific encounter frequency category
+p07_weekly,P07,35,percentage_points,Several times weekly
+p07_monthly,P07,31,percentage_points,Monthly
+worker_share,C06,0.29,fraction,Reported ever inflated experience in distinct 2024 survey
+worker_n,C06,1399,respondents,Worker and job seeker participants overall
+worker_employer_n,C06,194,respondents,Employer respondents overall
+first_offer_median,P03,265000,RUB_gross,Displayed separate first-job offer median

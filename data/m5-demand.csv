@@ -1,0 +1,9 @@
+market,vacancies_oct,vacancies_nov,no_experience_oct,no_experience_nov,reply_sample_n,median_replies,vacancy_median_rub,source_url,period,qualification
+DA,889,762,63,52,51,358,,https://proprogrammer.ru/karera/rynok-truda-it,2026-10-10 and 2026-11-09,Third-party HH search snapshots; BI/data analyst proxy; replies not qualified candidates
+SA,884,739,35,28,21,1277,,https://proprogrammer.ru/karera/rynok-truda-it,2026-10-10 and 2026-11-09,Third-party HH search snapshots; small reply sample
+DEV,690,684,27,17,12,555,,https://proprogrammer.ru/karera/rynok-truda-it,2026-10-10 and 2026-11-09,Third-party HH search snapshots; DevOps proxy small reply sample
+QA,966,761,76,54,48,554,,https://proprogrammer.ru/karera/rynok-truda-it,2026-10-10 and 2026-11-09,Third-party HH search snapshots; tester occupation not manual-only
+AQA,966,761,76,54,48,554,,https://proprogrammer.ru/karera/rynok-truda-it,2026-10-10 and 2026-11-09,Shared QA proxy not AQA-specific; never sum with QA
+DA,,,,,,,119100,https://special.kommersant.ru/hh-research/,2026-autumn,HH and Kommersant vacancy median for data/BI; not payroll or confirmed placement
+SA,,,,,,,169000,https://special.kommersant.ru/hh-research/,2026-autumn,HH and Kommersant vacancy median for systems analysts
+BA,,,,,,,126200,https://special.kommersant.ru/hh-research/,2026-autumn,HH and Kommersant vacancy median for business analysts

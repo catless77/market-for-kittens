@@ -1,0 +1,13 @@
+hypothesis_id,status,conditional_model_support,evidence_needed
+H01,NOT_IDENTIFIED,M1 and M4 receipt timing; M5 scenario contributions,Actual fixed versus contingent net collections by mature cohort
+H02,NOT_IDENTIFIED,M1 and M2 case capture; M11 aligned numerator sensitivity,Unique enrollment and offer registry with matched horizon
+H03,MECHANISM_REPORTED_EFFECT_UNKNOWN,M2 to M8 conditional paid visibility and falsification,Rank bids impressions conversion and matched outcome variation
+H04,SELECTION_PLAUSIBLE_MAGNITUDE_UNKNOWN,M1 and M11 selection bounds,All cohort outcomes and publication counts by outcome
+H05,DISPUTED_NOT_IDENTIFIED,No model independently validates reviews,Representative verification of underlying engagements and outcomes
+H06,DISPUTED_NOT_IDENTIFIED,M6 to M8 hypothetical governance,Blind audit decisions conditional on evidence severity and spending
+H07,NOT_IDENTIFIED,M2 and M9 cohort eligibility and commercial disclosure mechanisms,Versioned terms and complete eligibility and outcome records
+H08,NOT_IDENTIFIED,M1 to M10 distinct delivery and competence assumptions,Contract obligations and verified completion delivery workload and learning
+H09,SETTLEMENT_RULE_REPORTED_MAGNITUDE_UNKNOWN,M1 and M11 negative feedback selection,Complete complaint and settlement publication ledger
+H10,NOT_IDENTIFIED,M9 and M10 relational taxonomy plus stakeholder and employer survey reports,Enrollment-weighted exposure; disclosed support does not establish actual fabricated claims
+H11,NOT_IDENTIFIED,M9 to M10 employer-side effects and third-party reports,Comparable employer data on claims skill costs retention and counterpart outcomes
+H12,NOT_IDENTIFIED,M10 conditional near-stationary multiplicity,Longitudinal observed applicant and employer adaptation and credible exogenous variation

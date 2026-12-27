@@ -1,0 +1,3 @@
+level,main,w_lo,w_hi,g_lo,g_hi,b_lo,b_hi,origin,meaning
+matched,yes,1,1,1,1,1,1,synthetic,Same fixed-receipt exposure and full modeled fixed receipts
+variable,yes,1,1,0.75,1.25,0.75,1.25,synthetic,Counterfactual fixed receipts vary independently within 25 percent of common reference

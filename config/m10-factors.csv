@@ -1,0 +1,17 @@
+factor,level,parameter,value
+peer,zero,peer,0
+peer,strong,peer,24
+pressure,zero,pressure,0
+pressure,strong,pressure,6
+participation,fixed,entry_rate,0
+participation,adaptive,entry_rate,0.3
+facilitation,partial,fac,0.5
+facilitation,universal,fac,1
+integrity,high,c1,0.75
+integrity,low,c1,0.25
+quality,equal,qC1,0.45
+quality,equal,qC0,0.45
+quality,divergent,qC1,0.65
+quality,divergent,qC0,0.2
+outside,moderate,out_ratio,2
+outside,large,out_ratio,6

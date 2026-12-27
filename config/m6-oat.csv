@@ -1,0 +1,4 @@
+label,fixed,post,cost,loss,reference,meaning
+local_post,matched,local,overlap,zero_floor,flex,Bounded perturbation rather than entire collection fraction range
+reverse_cost,matched,unrestricted,reverse_order,zero_floor,flex,Reverse directional cost hypothesis
+local_reverse,matched,local,reverse_order,zero_floor,flex,Joint local collection and reverse cost stress

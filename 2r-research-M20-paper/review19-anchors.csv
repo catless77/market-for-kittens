@@ -1,0 +1,5 @@
+id,source,value,unit,meaning
+p05_no,P05 chart,0.338,fraction,Displayed negative response share
+c06_current,C06 chart,0.18,fraction,Displayed yes
+c06_former,C06 chart,0.11,fraction,Displayed formerly yes now no
+c06_never,C06 chart,0.71,fraction,Displayed no

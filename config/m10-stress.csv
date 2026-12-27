@@ -1,0 +1,22 @@
+context,parameter,value,meaning
+base,none,0,Matched high feedback adaptive baseline
+no_support,fac,0,No facilitation negative control
+no_adoption_response,a_rate,0,Frozen propensity
+no_peer,peer,0,Remove social reinforcement
+no_pressure,pressure,0,Remove labor pressure response
+no_exit,entry_rate,0,Fixed outside participation
+low_knowledge,kB,0.5,Partial prior disclosure among B
+low_delivery,lC0,0.65,Commercial shortfall
+reverse_quality,qC1,0.2,Integrity not mechanically quality
+reverse_quality,qC0,0.65,Integrity not mechanically quality
+small_outside,out_ratio,0.5,Smaller outside comparator cohort
+strong_verification,verify_sens,1,Perfect detection on audited false claims
+strong_verification,verify_fp,0,No false-positive flags
+weak_verification,verify_sens,0.5,Weak detection on audited false claims
+weak_verification,verify_fp,0.15,High false positive rate
+no_reopening,reopen,0,No replacement vacancies
+no_discovery,post_detect,0,No posthire discovery
+costly_screening,verify_c,0.04,Higher verification cost
+costly_screening,test_c,0.08,Higher assessment cost
+slow_adaptation,a_rate,0.08,Slow candidate adjustment
+slow_adaptation,policy_rate,0.08,Slow institutional adjustment

@@ -1,0 +1,13 @@
+claim_id,source_url,retrieved,locator,value,unit,population,evidence_class,qualification
+B_ENROL,https://belman-otvet.up.railway.app/,2026-12-27,Section How many students reach an offer,1200,approx_count,one mentor over roughly two years,STAKEHOLDER_SELF_REPORT,Approximate cumulative arrivals; no audited cohort roster
+B_OFFER,https://belman-otvet.up.railway.app/,2026-12-27,Section How many students reach an offer,300,approx_count,one mentor cumulative learner snapshot,STAKEHOLDER_SELF_REPORT,Offers or employment wording varies; cannot equate accepted offer and actual start
+B_ONGOING,https://belman-otvet.up.railway.app/,2026-12-27,Section How many students reach an offer,370,approx_count,one mentor cumulative learner snapshot,STAKEHOLDER_SELF_REPORT,Still studying; right censoring and enrollment dates unknown
+B_NO_OFFER,https://belman-otvet.up.railway.app/,2026-12-27,Section How many students reach an offer,90,approx_count,one mentor cumulative learner snapshot,STAKEHOLDER_SELF_REPORT,Reached end without offer yet; includes active jobseekers and those who quit search
+B_DROPOUT,https://belman-otvet.up.railway.app/,2026-12-27,Section How many students reach an offer,440,approx_count,one mentor cumulative learner snapshot,STAKEHOLDER_SELF_REPORT,Approximate disengagement definition; duration and reentry unknown
+B_SEARCH,https://belman-otvet.up.railway.app/,2026-12-27,Section How many students reach an offer,390,approx_count,selected training completers entering interview stage,STAKEHOLDER_SELF_REPORT,Subset of enrollment; no cohort horizon
+B_BID,https://belman-otvet.up.railway.app/,2026-12-27,Section 1 average monthly advertising,300000,RUB_month_reported,one mentor reported auction spending,STAKEHOLDER_SELF_REPORT,No audited invoices and not representative
+B_BID_MAX,https://belman-otvet.up.railway.app/,2026-12-27,Section 1 one time maximum,1200000,RUB_month_reported,one mentor one reported month,STAKEHOLDER_SELF_REPORT,Not a typical recurrent expense
+B_TIME_N,https://belman-otvet.up.railway.app/,2026-12-27,Section 9 selected review cards,78,count,selected offers with timings,STAKEHOLDER_SELF_REPORT,Not all enrollees; selection and right censoring
+B_RECENT_TIME,https://belman-otvet.up.railway.app/,2026-12-27,Section 9 recent 54 reviews,158,days,selected recent offer reviews,STAKEHOLDER_SELF_REPORT,Mean among recorded successes only; not a time-to-event estimate
+B_REFUND,https://belman-otvet.up.railway.app/,2026-12-27,Section 5 disputed case,40000,RUB,one reported refund,STAKEHOLDER_SELF_REPORT,One case not refund rate; private proof not audited
+B_REFUND_UP,https://belman-otvet.up.railway.app/,2026-12-27,Section 5 disputed case,50000,RUB,one reported initial fee,STAKEHOLDER_SELF_REPORT,One case not average fee

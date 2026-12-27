@@ -1,0 +1,42 @@
+axis,value,meaning
+gamma,1,Equal response probabilities
+gamma,1.5,Bounded symmetric response ratio
+gamma,2,Bounded symmetric response ratio
+gamma,3,Bounded symmetric response ratio
+gamma,5,Bounded symmetric response ratio
+gamma,10,Bounded symmetric response ratio
+gamma,0,Unrestricted response ratio closure
+se_min,1,Perfect sensitivity
+se_min,0.95,Sensitivity at least 0.95
+se_min,0.8,Sensitivity at least 0.8
+sp_min,1,Perfect specificity
+sp_min,0.95,Specificity at least 0.95
+sp_min,0.8,Specificity at least 0.8
+coverage,0,No known observed fraction
+coverage,0.25,Assumed known fraction
+coverage,0.5,Assumed known fraction
+coverage,0.75,Assumed known fraction
+coverage,1,Complete coverage
+reviews_per_firm,5,Hypothetical independent exposures per employer
+reviews_per_firm,20,Hypothetical independent exposures per employer
+reviews_per_firm,100,Hypothetical independent exposures per employer
+reviews_per_firm,500,Hypothetical independent exposures per employer
+incident_sensitivity,0.25,Hypothetical report sensitivity per exposure
+incident_sensitivity,0.5,Hypothetical report sensitivity per exposure
+incident_sensitivity,1,Hypothetical report sensitivity per exposure
+incident_fp,0,No false incident report
+incident_fp,0.002,Hypothetical false incident report rate
+incident_fp,0.01,Hypothetical false incident report rate
+enrollments,2000,Hypothetical aligned unique enrollment count
+enrollments,3000,Hypothetical aligned unique enrollment count
+enrollments,5000,Hypothetical aligned unique enrollment count
+enrollments,10000,Hypothetical aligned unique enrollment count
+enrollments,20000,Hypothetical aligned unique enrollment count
+valid_fraction,0,No displayed cases established as unique aligned placements
+valid_fraction,0.5,Half displayed cases assumed unique aligned placements
+valid_fraction,1,All displayed cases assumed unique aligned placements
+capture_min,0,No minimum case ascertainment
+capture_min,0.25,Minimum case ascertainment
+capture_min,0.5,Minimum case ascertainment
+capture_min,0.8,Minimum case ascertainment
+capture_min,1,Complete case ascertainment

@@ -1,0 +1,12 @@
+source_id,source_type,locator,accessed,description,scope
+T_CRIT,stakeholder_transcript,library:libfile_5cad024c7ee081918ceb4d3fa71b1134,2026-12-26,Pasted text.txt; supplied critical video transcript,https://www.youtube.com/watch?v=SmgEkb733BI; edited video auto-caption transcript; 735 lines; original visual evidence not inspected
+T_ANTON,stakeholder_transcript,library:libfile_a084f353949c8191a593531c008cae37,2026-12-26,Pasted text(1).txt; supplied 2026-12-25 stream transcript,1805 lines; auto-caption speaker labels absent; stakeholder self-report and dialogue
+P_CATALOG,platform_public,https://2r.ru/mentors,2026-12-26,Public mentor directory landing page,Dynamic counts and claims; no independent audit
+P_MENTOR,platform_public,https://2r.ru/become-mentor,2026-12-26,Public mentor recruitment page,Dynamic advertised throughput and promotional features
+P_STATS,platform_public,https://2r.ru/statistics,2026-12-26,Public successful-case statistics,Reported snapshot updated 2026-12-26; selected documented outcomes not enrollment census
+P_RULES,platform_public,https://wiki.2r.ru/s/85e8f1c3-24be-4dc3-b7bd-2bb8ae5e79bd/doc/verifikaciya-otzyvov-ThmSS8QQOz,2026-12-26,Review verification regulation effective 2026-10-21,Retrieved via link on P_MENTOR in preceding research; rules not independently audited implementation
+P_CODE,platform_public,https://2r.ru/knowledge/articles/kodeks-mentora,2026-12-26,Code of conduct,Published rules not enforcement receipts
+P_HISTORY,platform_public,https://t.me/s/m0rtymerr_channel?before=3616,2026-12-26,Historical operator FAQ,Historical account of off-platform payments and incomplete placement denominator
+HABR,industry_public,https://career.habr.com/salaries,2026-12-26,Habr Career salary dashboard,Voluntary salary questionnaire display; descriptors and tax basis must be aligned before comparison
+HH_API,industry_public,https://api.hh.ru/openapi/redoc,2026-12-26,HeadHunter vacancy API documentation,Planned data source; no vacancy queries executed in this version
+HH_STATS,industry_public,https://stats.hh.ru/,2026-12-26,HeadHunter aggregate dashboard,Planned benchmark; no reliable specialty snapshot admitted to M0

@@ -1,0 +1,3 @@
+world_id,origin,intensive_placement,intensive_delivery_cost,light_placement,light_delivery_cost,description
+incumbent,SYNTHETIC,0.5,100000,0.1,20000,M1 reference provider economics
+strong_training_return,SYNTHETIC,0.8,60000,0.1,20000,Hypothetical higher intensive placement and lower intensive cost premium; all other provider inputs held fixed

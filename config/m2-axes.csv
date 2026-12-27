@@ -1,0 +1,45 @@
+key,value,unit,origin,description
+active_factor,0.5,multiple,SCENARIO,Annual active mentor years relative to current directory count
+active_factor,0.75,multiple,SCENARIO,Annual active mentor years relative to current directory count
+active_factor,1,multiple,SCENARIO,Hypothetical stationarity not measured
+active_factor,1.25,multiple,SCENARIO,Annual active mentor years relative to current directory count
+active_factor,1.5,multiple,SCENARIO,Annual active mentor years relative to current directory count
+active_factor,2,multiple,SCENARIO,Annual active mentor years relative to current directory count
+throughput,20,students_per_mentor_year,SCENARIO,Outside advertised typical range stress
+throughput,40,students_per_mentor_year,SCENARIO,Reported typical low anchor not a hard bound
+throughput,65,students_per_mentor_year,SCENARIO,Midpoint illustrative
+throughput,90,students_per_mentor_year,SCENARIO,Reported typical high anchor not a hard bound
+throughput,120,students_per_mentor_year,SCENARIO,Outside advertised typical range stress
+comparator_selected_share,0,fraction,SCENARIO,Share of all comparator enrollees in selected programme graduate group
+comparator_selected_share,0.25,fraction,SCENARIO,Share of all comparator enrollees in selected programme graduate group
+comparator_selected_share,0.5,fraction,SCENARIO,Share of all comparator enrollees in selected programme graduate group
+comparator_selected_share,0.75,fraction,SCENARIO,Share of all comparator enrollees in selected programme graduate group
+comparator_selected_share,1,fraction,SCENARIO,Share of all comparator enrollees in selected programme graduate group
+target_dissatisfaction,0.05,fraction,SCENARIO,Target underlying dissatisfaction for publication ratio tipping
+target_dissatisfaction,0.1,fraction,SCENARIO,Target underlying dissatisfaction for publication ratio tipping
+target_dissatisfaction,0.2,fraction,SCENARIO,Target underlying dissatisfaction for publication ratio tipping
+target_dissatisfaction,0.5,fraction,SCENARIO,Target underlying dissatisfaction for publication ratio tipping
+royalty,0,fraction,SCENARIO,Hypothetical transaction royalty
+royalty,0.1,fraction,SCENARIO,Hypothetical transaction royalty
+royalty,0.25,fraction,SCENARIO,Hypothetical transaction royalty
+paid_weight,0,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.05,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.1,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.15,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.2,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.25,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.3,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.35,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.4,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.45,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.5,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.55,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.6,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.65,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.7,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.75,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.8,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.85,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.9,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,0.95,fraction,SCENARIO,Weight of normalized bids in visibility
+paid_weight,1,fraction,SCENARIO,Weight of normalized bids in visibility

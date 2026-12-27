@@ -1,0 +1,3 @@
+provider_id,origin,upfront_rub,success_fee_rub,placement,collection,discount,refund_probability,refund_fraction,delivery_cost_rub,other_variable_rub,admission,purchase,capacity,organic_score,bid_rub,subscription_rub
+intensive_delivery,SYNTHETIC,70000,200000,0.5,0.8,1,0.02,1,100000,0,0.6,0.4,50,2,20000,10000
+light_delivery,SYNTHETIC,70000,200000,0.1,0.8,1,0.08,1,20000,0,1,0.4,50,1,40000,10000

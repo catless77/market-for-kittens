@@ -1,0 +1,4 @@
+policy,months,w_initial,g_initial,b_initial,meaning
+long_horizon,24,0.3333333333333333,0.3333333333333333,0.3333333333333333,Longer intake with same per-engagement M5 exposure
+w_initial_high,12,0.8,0.1,0.1,High initial truthful capacity hypothesis
+w_initial_low,12,0.1,0.45,0.45,Low initial truthful capacity hypothesis

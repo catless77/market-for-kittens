@@ -1,0 +1,7 @@
+claim_id,source_url,retrieved,locator,statement,qualification
+B_CONDUCT,https://belman-otvet.up.railway.app/,2026-12-27,Section Resume experience inflation,Author acknowledges inflating resume experience for some students and says others do not need it,Direct admission of a practice in self report; no prevalence or determination of individual conduct
+B_POSTPAY,https://belman-otvet.up.railway.app/,2026-12-27,Section 2,Author says more than half of his income arises from contingent payments,Contradicts prepaid-only characterization of this mentor if true; no audited accounts
+B_VERIFY,https://belman-otvet.up.railway.app/,2026-12-27,Section 4,Author describes extensive verification and says burdens deter reviews,Competing explanation for missing reviews; not an audit of implementation or fairness
+B_STRUCTURE,https://belman-otvet.up.railway.app/,2026-12-27,Section 4,Author says he supplies review structure and denies fabricating reviews,Templating alone cannot identify fabricated experience
+B_DURATION,https://belman-otvet.up.railway.app/,2026-12-27,Section 9,Author acknowledges older advertised times did not match some recent outcomes,Selected success durations cannot measure full cohort survival
+B_RETENTION,https://belman-otvet.up.railway.app/,2026-12-27,Section Resume experience inflation,Author claims fewer than ten probation dismissals among over 250 hired,No ascertainment or follow-up horizon; not a retention estimate

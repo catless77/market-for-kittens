@@ -1,0 +1,4 @@
+policy,cred_weight,audit_floor,audit_cap,test_floor,test_cap,response,meaning
+legacy,3,0.05,0.05,0,0,0,Credential weighted static low audit and weak assessment
+adaptive,3,0.05,0.8,0.2,0.8,1.5,Adaptive audit and assessment intensity
+skills,0,0.2,0.7,0.9,1,1.5,Credential-neutral skills assessment and adaptive audit

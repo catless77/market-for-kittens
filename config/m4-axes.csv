@@ -1,0 +1,13 @@
+key,value,origin,description
+paid_weight,0,SCENARIO,Organic-only access no auction charge unlike M2/M3 fixed cost counterfactual
+paid_weight,1,SCENARIO,Paid-only access if total eligible bids positive; organic fallback otherwise
+adaptive,0,SCENARIO,Fixed requested base bids subject to liquidity
+adaptive,1,SCENARIO,Backward-looking bounded bid rule
+capital,300000,SCENARIO,Low initial RUB cash per provider or entrant
+capital,1500000,SCENARIO,Higher initial RUB cash per provider or entrant
+start_lag,1,SCENARIO,Months from matched offer to first salary due
+start_lag,3,SCENARIO,Longer delay to first salary due
+collection,0.55,SCENARIO,Lower independent per earned salary collection probability
+collection,0.8,SCENARIO,M2 reference collection probability applied per installment
+entry_open,0,SCENARIO,No new provider identities; exit still possible
+entry_open,1,SCENARIO,Entry conditional on lagged positive observed operating contribution

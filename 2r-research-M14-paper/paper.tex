@@ -1,0 +1,407 @@
+% !TeX program = lualatex
+% Public-source M14 paper candidate. Build with the included Makefile.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=25mm,bottom=25mm,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{LibertinusSerif-Regular.otf}[
+  BoldFont=LibertinusSerif-Bold.otf,
+  ItalicFont=LibertinusSerif-Italic.otf,
+  BoldItalicFont=LibertinusSerif-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+  BoldFont=LibertinusSans-Bold.otf,ItalicFont=LibertinusSans-Italic.otf]
+\usepackage{amsmath,amsthm}
+\usepackage{unicode-math}
+\setmathfont{LibertinusMath-Regular.otf}
+\usepackage{microtype,graphicx,booktabs,tabularx,array,xcolor}
+\usepackage[font=small,labelfont=bf,skip=5pt]{caption}
+\usepackage{enumitem,titlesec,fancyhdr,needspace}
+\usepackage[backend=biber,style=numeric,sorting=none,maxbibnames=10,
+  doi=true,url=true,isbn=false,giveninits=true,date=iso,urldate=iso,seconds=true]{biblatex}
+\addbibresource{references.bib}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{172F43}
+\definecolor{link}{HTML}{245C7A}
+\definecolor{muted}{HTML}{4C5C69}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={The market for IT career mentoring: transparency, incentives and the limits of public evidence},
+  pdfauthor={Anonymous working authorship},
+  pdfsubject={Exploratory partial-identification study; technical manuscript under review},
+  pdfkeywords={career mentoring, partial identification, selection, employer encounters, institutional incentives}}
+\urlstyle{same}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{13pt plus 3pt minus 3pt}
+\setlength{\intextsep}{11pt plus 3pt minus 3pt}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.85}
+\setlength{\bibitemsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\titleformat{\section}{\Large\bfseries\sffamily\color{ink}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily\color{ink}}{\thesubsection}{.65em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\sffamily\color{ink}}{\thesubsubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{19pt plus 3pt minus 2pt}{7pt}
+\titlespacing*{\subsection}{0pt}{13pt plus 2pt minus 2pt}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted} The market for IT career mentoring}
+\fancyhead[R]{\small\sffamily\color{muted} M14 research manuscript}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted} Technical draft -- not authorized for release}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0pt}
+\input{generated/values.tex}
+\newcommand{\pct}[1]{#1\%}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prb}{\mathbb P}
+
+\begin{document}
+\thispagestyle{fancy}
+\noindent{\small\sffamily\bfseries\color{link} EXPLORATORY CASE STUDY \hfill 2026-12-27 \;|\; v0.14.0\par}
+\vspace{11pt}
+\noindent{\fontsize{24}{28}\selectfont\bfseries\color{ink}
+The market for IT career mentoring:\\
+transparency, incentives and the limits of public evidence\par}
+\vspace{8pt}
+\noindent{\large An exploratory partial-identification study of the Russian platform 2R\par}
+\vspace{9pt}
+\noindent{\sffamily Anonymous working authorship\par}
+\vspace{3pt}
+\noindent{\small\color{muted} Final computational synthesis. Independent human review, disclosures and release authorization outstanding.\par}
+\vspace{15pt}
+\noindent{\large\sffamily\bfseries\color{ink} Abstract}\par
+\vspace{4pt}
+\noindent\textbf{Background.} Career-mentoring marketplaces combine training, employment intermediation, commercial incentives and the information employers use to assess applicants. A controversy concerning the Russian platform 2R illustrates the difficulty of separating learner-facing delivery from employer-facing credential accuracy.\par\smallskip
+\noindent\textbf{Methods.} We examined seven published content sources, distinguished reported statements from observable target quantities, and derived conditional identification bounds for selection, reporting error, firm-level encounters and selected success cases. A dimensionless incentive model and exhaustive source-deletion stress test assessed sensitivity. All calculations are reproducible using public aggregates and base R.\par\smallskip
+\noindent\textbf{Results.} The platform's reported \pct{66.2} affirmative survey share admits a target envelope of \SurveyPart{} even with equal response risk and 75\% frame coverage. A reported 65\% employer encounter rate is compatible with a hypothetical exposure-level rate of \FirmIID{} under independence and \FirmDependent{} under arbitrary dependence with 100 equal exposures; unequal exposure volumes widen the envelope to \FirmHeterogeneous{}. In a constructed cohort of 5,000 entrants and 2,602 captured successes, the same observed outcome admits a treated causal contrast of \CausalATT{} percentage points. Only \RobustCount{} of \PolicyRows{} specified incentive-policy cells discourage a shortcut in all retained economic settings. None of these calculations estimates actual market prevalence or causal effect.\par\smallskip
+\noindent\textbf{Conclusions.} Published evidence warrants scrutiny of transparency and credential accuracy, but does not identify their market-wide magnitude, causal consequences or the best institutional intervention. Better denominators, comparable outcomes, independently validated reporting and fair verification are essential.
+\vspace{8pt}
+
+\noindent\textbf{Keywords:} career mentoring; labor-market signaling; information asymmetry; partial identification; sensitivity analysis; reproducibility.
+
+\vspace{8pt}
+\noindent{\small\bfseries\color{muted} Disclosure-review candidate -- NOT AUTHORIZED FOR RELEASE. This is not a legal determination, an independently peer-reviewed publication, or an assessment of named individuals.}
+
+\section{Introduction}
+
+Buying coaching for entry into an occupation involves two linked but distinct exchanges. A learner purchases advice, instruction or support from a mentor; an employer assesses the learner as a potential worker. A platform can mediate the first exchange through visibility, matching, pricing and review mechanisms, while the second determines whether job-related claims and competence are credible. A student's service may be useful even when an experience claim is inaccurate, and honest pre-contract disclosure does not itself verify an applicant's statements to an employer. Conversely, an unsuccessful placement or an expensive service is insufficient evidence of deception.
+
+These features motivate an information-asymmetry analysis. Quality uncertainty can affect selection in a market, and hiring depends in part on signals under uncertainty \cite{akerlof1970,spence1973}. Such theoretical mechanisms are not empirical findings about a particular marketplace. In this application, paid visibility, outcome-related fees, service quality, truthful experience claims and screening can change participant incentives in principle. Without aligned records of costs, outcomes and behavior, even the direction of their realized effects may be ambiguous.
+
+The Russian IT career-mentoring platform 2R provides a case study. Published recruitment and service descriptions, a public mentor code, selected outcomes, a platform survey and employer survey reports allow several conditional calculations. They do not constitute a representative sample of mentors, mentees or applicants. The research question is therefore not whether a predetermined narrative is correct, but rather: \emph{Which claims follow from the observed public aggregates, under what assumptions, and which measurements would change the conclusion?}
+
+We use partial identification rather than choosing an unobserved mechanism and treating its fitted output as a market estimate. This follows the broad approach of retaining all values compatible with stated restrictions \cite{manski2003}. Three contributions are made. First, we specify the unit and evidentiary scope of each public statement. Second, we construct distinct observationally compatible worlds for survey participation, employer encounters and placement outcomes. Third, we show how a simple institutional incentive comparison changes when correct remedies and erroneous penalties are jointly varied. The public companion permits complete computational reproduction of these examples.
+
+\section{Study design and evidence}
+
+\subsection{Case scope and source selection}
+
+This exploratory, public-source case study uses a purposive set of seven content sources re-inspected on 2026-12-27 (Table~\ref{tab:sources}). The set is neither an exhaustive literature review nor a probability sample. No new participants were recruited, no survey microdata or individual commercial contracts were collected for the public study, and no experimental or observational causal design was conducted. The figures displayed by the source producers are treated as reported aggregates, not independently authenticated events or independently estimated target parameters. Where a title is translated or supplied descriptively in English, the source URL and locator are retained.
+
+The public model uses seven numerical anchors: 2,822 affirmative survey answers; a displayed 66.2\% share; 200 employers and a reported 65\% encounter share; a selected count of 2,602 and median gross offer of RUB 290,000; and 64\% reported regular encounters in a separate employer report. The median offer and separate 64\% report are descriptive only. No survey rates are pooled. AAPOR disclosure standards and the STROBE reporting checklist motivate attention to denominators, recruitment and measurement \cite{aapor,strobe}; compliance with either framework is not asserted.
+
+\begin{table}[!htbp]
+\caption{Public content and scope of inference. The tags P01--P07 identify the corresponding rows in the companion source register. Each statement is an attribution to a published source, not verification of the underlying records.}
+\label{tab:sources}
+\small
+\begin{tabularx}{\linewidth}{@{}p{.12\linewidth}YY@{}}
+\toprule
+Source & Published content & Quantity not established \\
+\midrule
+P01 \cite{p01} & Subscription, profile promotion and auction features, postpayment calculator, review verification and dispute handling. & Realized receipts, visibility effects, enforcement and service quality.\\
+P02 \cite{p02} & Public mentor responsibilities describe agreed formats, learning and communication duties. & Adherence by every mentor; employer-facing claims.\\
+P03 \cite{p03} & 2,602 cases; gross median offer RUB 290,000. Text uses offer and employment language. & Unique mature entrants, employment starts, pay received, retention or causal impact.\\
+P04 \cite{p04} & An article published on the platform advocates experience inflation in CVs as a response to hiring barriers. & Universality of instruction, individual behavior, intent or efficacy.\\
+P05 \cite{p05} & A platform survey reports 2,822 affirmative answers and 66.2\% on experience inflation. & Recruitment frame, item denominator and population prevalence.\\
+P06 \cite{p06} & CNews attributes to HH a survey of 200 Russian employers, 65\% reporting encounters with broadly inaccurate CV information in the previous year. & IT- or 2R-specific attribution; unique-applicant prevalence or incurred cost.\\
+P07 \cite{p07} & Habr Career and collaborators report 64\% regularly encounter experience inflation, alongside screening changes. & Comparable definition or denominator to P06, causal attribution or verification cost.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Units, definitions and targets}
+
+We separate three constructs: (i) learner-facing delivery of promised services and accurate commercial disclosure; (ii) employer-facing accuracy of material experience claims; and (iii) the institutional incentives that constrain both. In particular, a mentor may provide substantial training while facilitating inaccurate employer-facing representations. We do not classify people into moral categories or equate discrepancies with deliberate fabrication without adjudication.
+
+A published assertion, a survey respondent, an organization reporting any encounter, an exposure to an application, a unique applicant, a listed case, an enrolled student and an employed person are different units. Even identical-looking percentages derived from these units cannot be compared directly. A framework for the fifteen unresolved empirical targets is summarized in Table~\ref{tab:targets}. Their current status is not identified from the admitted public evidence; no simulated frequency is substituted for a target estimate.
+
+\subsection{Analytical design}
+
+Each submodel below specifies assumptions, derives bounds within the resulting conditional model and constructs witnesses where relevant. Reported shares are used in accordance with the source units. We examine ordinary half-up rounding conditional on the displayed count and share describing a common item. Rounding-compatible integer denominators or counts are carried through the grid. Incompatible combinations are retained as undefined where applicable. Reported ranges across discrete sets are \emph{envelopes} (minimum and maximum), not an assertion that every intervening value is attainable. We use \emph{identification} to refer to the values compatible with the assumptions, not statistical precision or a sampling confidence level.
+
+All parameter axes are in Table~\ref{tab:grid}. They are investigator-chosen stress settings, not prior distributions, posterior probabilities, fitted parameters or observed empirical frequencies. Earlier private development models informed which mechanisms to examine but their numerical results are excluded because their full input materials are not in the public package. No retrospective claim of preregistration is made.
+
+\section{Conditional analytical results}
+
+\subsection{Survey participation, reporting error and coverage}
+\label{sec:survey}
+
+The platform reports 2,822 affirmative answers and a displayed 66.2\% \cite{p05}. Under the same-item assumption, a candidate denominator \(m\) must satisfy
+\begin{equation}
+  0.6615 \leq \frac{2822}{m} < 0.6625.
+  \label{eq:round}
+\end{equation}
+The allowed integers are 4,260--4,266. The broader reported participation count does not establish which of these, if any, is the actual item denominator. If the count and share do not align, even this conditional result cannot be applied.
+
+For a fixed \(m\), let \(r=2822/m\) denote the reported affirmative proportion and \(z\) the true proportion among respondents for the stipulated binary event. Suppose reporting sensitivity and specificity are at least \(s_{\min}>0\) and \(d_{\min}>0\). Since the true-positive contribution can range from \(s_{\min}z\) to \(z\), and the false-positive contribution from zero to \((1-d_{\min})(1-z)\), the feasible respondent fractions satisfy
+\begin{equation}
+  z_-=\max\left(0,\frac{r-(1-d_{\min})}{d_{\min}}\right),
+  \qquad
+  z_+=\min\left(1,\frac{r}{s_{\min}}\right).
+  \label{eq:classification}
+\end{equation}
+These limits are conditional on classification as defined; no such validation is available.
+
+Let \(p\) denote the true prevalence in the reachable frame. If affirmative cases participate at risk \(u_1\) and negative cases at risk \(u_0\), then for positive participation in both groups
+\begin{align}
+  z &= \frac{p u_1}{p u_1+(1-p)u_0},\\
+  \frac{z}{1-z} &= \rho\,\frac{p}{1-p},\qquad \rho=\frac{u_1}{u_0}.
+\end{align}
+For \(1/\Gamma\leq\rho\leq\Gamma\), \(\Gamma\geq1\), invert the odds relation to obtain
+\begin{equation}
+  p_-=\frac{z_-}{z_-+\Gamma(1-z_-)},
+  \qquad
+  p_+=\frac{z_+}{z_++(1-z_+)/\Gamma}.
+  \label{eq:selection}
+\end{equation}
+With unrestricted selection, use the closure \([0,1]\). If the reachable frame is fraction \(c\) of the target population, the remainder has unrestricted prevalence. In particular the target \(P\) lies in
+\begin{equation}
+  P \in [c p_-,\ c p_++(1-c)].
+  \label{eq:coverage}
+\end{equation}
+A robust conditional majority requires \(cp_->1/2\), not merely \(r>1/2\). The response rate and coverage are not measured by the source.
+
+Figure~\ref{fig:survey} displays envelopes across the rounding-compatible denominators with perfect reporting. Equal response risk and full coverage would imply \SurveyFull{}, but 75\% coverage alone admits \SurveyPart{}. A response-risk ratio bound of two with full coverage admits \SurveySelection{}; combining the ratio bound with 75\% coverage admits \SurveyBoth{}. The unrestricted envelope is \SurveyUnrestricted{}. Therefore the displayed majority does not establish a majority among platform entrants or Russian IT applicants. This is a sensitivity statement, not an estimate of actual participation bias.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{generated/survey.pdf}
+  \caption{Conditional survey-prevalence envelopes with perfect reporting. Each bar spans the minimum and maximum across compatible denominators; the dashed line is the majority threshold. A ratio bound of two permits an affirmative-to-negative response-risk ratio in \([1/2,2]\). No interval is a confidence interval.}
+  \label{fig:survey}
+\end{figure}
+
+The package additionally constructs \SurveyWitnesses{} observationally equivalent probability witnesses. For a hypothetical response rate \(a=0.25\), set \(u_1=ar/p\) and \(u_0=a(1-r)/(1-p)\) for \(p=0.25\) or \(0.75\), assuming accurate reporting. The required probabilities lie in \([0,1]\) for every candidate denominator; substitution reproduces \(r\) and \(a\). Opposite frame-majority conclusions therefore coexist with the same reported statistic and assumed overall response rate. The chosen underlying prevalences and response rate are mathematical witnesses, not factual estimates.
+
+\subsection{Employer encounters, exposure count and dependence}
+\label{sec:firm}
+
+The CNews account of HH's survey reports 65\% prior-year encounters with broadly inaccurate CV information and a sample of 200 employers \cite{p06}. Under the same-item, whole-percent rounding assumption, compatible encounter counts are \(k=129,130\). This is an organization-level measure, not an individual applicant percentage. It is not necessarily restricted to IT or attributable to 2R. The separate Habr Career report uses a regular-encounter measure of 64\% \cite{p07}; it cannot validate an equal-prevalence interpretation of the first survey.
+
+\subsubsection{Equal exposures: probability model}
+
+For a hypothetical employer experiencing \(n\) exposures, let \(B_i\) be the indicator of a reported discrepancy at exposure \(i\), with a common marginal probability \(r_f\). Let \(e=\Prb(\sum_i B_i\geq1)\) be the encounter probability. When flags are independent and identically distributed (IID),
+\begin{equation}
+  r_f=1-(1-e)^{1/n}.
+  \label{eq:iid}
+\end{equation}
+Without independence, \(\E[\sum_i B_i]=nr_f\), while conditional on encounter the count lies in \([1,n]\). Thus
+\begin{equation}
+  \frac{e}{n}\leq r_f\leq e.
+  \label{eq:arbitrary}
+\end{equation}
+The lower endpoint is attained by placing exactly one flag uniformly among exposures whenever an encounter occurs; the upper endpoint is attained by flagging every exposure whenever an encounter occurs. These constructions have equal marginal probabilities and the specified encounter probability. Mixtures attain intermediate probabilities. This hypothetical probability model treats the compatible encounter share as \(e\); it does not estimate an encounter probability from a validated sampling design.
+
+If a latent exposure-level discrepancy has prevalence \(p_f\), sensitivity \(s_f\) and false-positive probability \(a_f<s_f\), then the report rate is \(a_f+(s_f-a_f)p_f\). Intersect the interval for \(r_f\) with \([a_f,s_f]\) and invert the map. A nonintersecting combination is incompatible, not evidence of a zero prevalence. Across \FirmRows{} cases the grid varies \(n\), rounded \(k\), reporting sensitivity, false positives and dependence (Table~\ref{tab:grid}).
+
+For \(e=0.65\), \(n=100\) and perfect classification, the IID construction has flag probability \FirmIID{}; arbitrary dependence permits \FirmDependent{}. Neither exposure volume, dependence, nor classification accuracy is observed.
+
+\subsubsection{Unequal exposures: finite allocation model}
+
+Consider instead a hypothetical finite set of \(N=200\) employers, \(k\) positive firms and \(N-k\) negative firms. Each employer has an integer number of exposures in \([a,b]\), \(1\leq a\leq b\). Each positive firm has at least one reported flag, each negative firm none. Let \(F\) be total flags and \(T\) total exposures. Without knowledge of \(T\),
+\begin{equation}
+  \frac{k}{Nb}\leq\frac{F}{T}\leq\frac{kb}{kb+(N-k)a}.
+  \label{eq:het-un}
+\end{equation}
+The lower bound follows from \(F\geq k\) and \(T\leq Nb\). It is attained at one flag per positive firm and \(b\) exposures per firm. For the upper bound, flags cannot exceed positive-group exposures \(T_+\leq kb\), while the negative group needs \(T_-\geq(N-k)a\). The ratio \(T_+/(T_++T_-)\) increases in \(T_+\) and decreases in \(T_-\); all exposures in positive firms can be flagged at the upper endpoint.
+
+With a known feasible total \(Na\leq T\leq Nb\), the analogous bounds are
+\begin{equation}
+  \frac{k}{T}\leq\frac{F}{T}\leq
+  \frac{\min(kb,T-(N-k)a)}{T}.
+  \label{eq:het-known}
+\end{equation}
+Every feasible group total between its integer endpoints can be allocated by starting with \(a\) exposures per firm and distributing the residual, at most \(b-a\) per firm. The endpoints have attainable finite witnesses, irrespective of how flags cluster within or across groups. The range is an envelope of a discrete set.
+
+At \(k=130\), \(a=5\), \(b=500\), unknown total volume admits \FirmHeterogeneous{}. Constraining the total to mean volume 252 (the hypothetical integer midpoint, so \(T=50{,}400\)) still admits \FirmMean{}. These deliberately broad assumptions are not a claim about actual workload. Figure~\ref{fig:firm} contrasts the four designs. The \HeteroRows{} heterogeneous cases include \HeteroWitnesses{} endpoint witnesses. This analysis counts reported flags rather than verified inaccuracies; repeated applications may correspond to the same person. No applicant-level target is identified within an exposure-level construction. The probability model and the finite allocation model answer distinct hypothetical questions, so a wider finite envelope is not a sampling interval for the earlier model.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{generated/employer.pdf}
+  \caption{Conditional flag-rate envelopes from the same assumed 65\% encounter share. Upper two rows: common-marginal probability models with \(n=100\) and perfect classification. Lower rows: finite allocation models with \(k=130\) of 200 firms, 5--500 exposures per firm and arbitrary clustering. The dashed line marks the encounter statistic, not a comparable exposure rate.}
+  \label{fig:firm}
+\end{figure}
+
+\subsection{Selected successes and causal attribution}
+\label{sec:causal}
+
+The statistics page reports 2,602 selected cases and a gross median offer of RUB 290,000 \cite{p03}. The report describes both verified offers and employment; no complete entrant denominator or comparable follow-up cohort is supplied. Offers, starts and retained employment must be distinguished. To demonstrate why even an aligned success count would not identify causal effectiveness, suppose \(K=2602\) is a unique, verified count of captured successes from a treated cohort of \(N\geq K\). Let \(S\) be the total number of treated successes; if the capture fraction is at least \(\lambda\), then
+\begin{equation}
+ S \in
+ \begin{cases}
+  \{K,\ldots,N\}, & \lambda=0,\\
+  \{K,\ldots,\min(N,\lfloor K/\lambda\rfloor)\}, & 0<\lambda\leq1 .
+ \end{cases}
+ \label{eq:capture}
+\end{equation}
+A zero lower restriction does not mean zero successes are captured. Neither the hypotheses of alignment and unique cases nor \(\lambda\) nor \(N\) are established here.
+
+For treated entrants define binary potential outcomes \(Y(1)\) and \(Y(0)\) under mentoring and its absence. The finite average treatment effect on the treated is
+\begin{equation}
+  \tau_T=\E[Y(1)-Y(0)\mid \text{treated}]
+   =\frac{S}{N}-\frac{1}{N}\sum_{j=1}^N Y_j(0).
+  \label{eq:att}
+\end{equation}
+At fixed \(S\), because the unobserved untreated potential outcomes are binary and unrestricted, \(\tau_T\) has envelope \([S/N-1,S/N]\). A lower endpoint assigns all untreated outcomes to one, an upper endpoint all to zero. This demonstrates nonidentification of the causal contrast even if treated outcomes were known, rather than estimating either endpoint as realistic.
+
+For the conditional example \(N=5000\), \(S=K=2602\), \(\lambda=1\), both constructed worlds share the same treated success rate of \CausalRate{}. Table~\ref{tab:potential} gives the two joint count matrices explicitly. The endpoints are \CausalATT{} percentage points. The \CausalRows{} tables in the full grid use four hypothetical entrant counts, four lower capture restrictions, the two treated success endpoints and the two untreated extremes. The actual marketplace treatment effect, placement rate and realized pay are not established.
+
+\begin{table}[!htbp]
+ \caption{Explicit potential-outcome witnesses for a hypothetical cohort of 5,000 treated entrants with 2,602 successes, all captured. The same observed count is consistent with opposite causal effects.}
+ \label{tab:potential}
+ \small
+ \begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+ \toprule
+ Untreated world & \(n_{11}\) & \(n_{10}\) & \(n_{01}\) & \(n_{00}\) & \(\tau_T\) (pp)\\
+ \midrule
+ All succeed & 2,602 & 0 & 2,398 & 0 & \(-47.96\)\\
+ None succeeds & 0 & 2,602 & 0 & 2,398 & \(+52.04\)\\
+ \bottomrule
+ \end{tabularx}
+ \par\smallskip\footnotesize
+ Notation: \(n_{ij}\) counts potential outcomes \(Y(1)=i,\,Y(0)=j\). Values are hypothetical, not observed employment outcomes.
+\end{table}
+
+\subsection{An illustrative institutional incentive comparison}
+\label{sec:incentives}
+
+The previous sections explain why stronger assumptions would be necessary to estimate market quantities. We next ask a different question: how can a transparent, hypothetical design influence a learner-facing compliance incentive? The following deliberately dimensionless model is not calibrated to the platform's advertised prices, cash flow, actual remedies, actual conduct or the earlier private simulations.
+
+Consider the incremental contribution of reducing a promised service relative to delivering it. Normalize a fee unit to one. Let \(s\) denote upfront resource savings, \(\delta\) the difference in realized net receipts (excluding the remedy) received at \(t\) months, and \(i\) a monthly discount rate. Let \(q\) denote the probability a genuine violation incurs a remedy of loss \(L>0\), and \(f\) the probability a compliant delivery erroneously incurs the same loss. Loss represents net disutility, not necessarily a monetary fine. The expected incremental gain from the shortcut is
+\begin{equation}
+  G=s+\frac{\delta}{(1+i)^t}-(q-f)L.
+  \label{eq:gain}
+\end{equation}
+The expression assumes additive contributions, one delayed payment increment, and no other demand or welfare changes; remedy costs are not double-counted. The shortcut is strictly discouraged in this specified comparison if \(G<0\), equivalently
+\begin{equation}
+  q> f+\frac{s+\delta/(1+i)^t}{L}.
+  \label{eq:threshold}
+\end{equation}
+A threshold above one is infeasible; a threshold below zero can be satisfied even at \(q=0\). The discount effect disappears when the payment increment or the discounting is zero. Increasing genuine remedies reduces \(G\); increasing erroneous penalties for compliant delivery increases it. These are comparative statements about the model, not claims about individual mentors.
+
+The grid crosses \IncentiveRows{} synthetic settings in \PolicyRows{} cells indexed by \(q,f,L\), with 81 economic settings in each. The retained economic axes give \(s+\delta/(1+i)^t\in[-0.25,0.70]\), attained with zero discount effect at the selected extremes. Thus for each policy cell the enclosure is exactly this range shifted by \(-(q-f)L\). Figure~\ref{fig:policy} illustrates \(L=1\) for three cells. With \(q=0.50,f=0\), gain ranges from \PolicyFifty{}; with \(q=0.75,f=0\), it ranges from \PolicySeventyFive{} and is negative in every retained economic setting. Holding \(q=0.75\) and introducing \(f=0.15\) shifts the range to \PolicyError{}, allowing positive gain in some settings. This is a counterexample to treating enforcement strength alone as sufficient.
+
+\begin{figure}[!htbp]
+ \centering
+ \includegraphics[width=\linewidth]{generated/incentives.pdf}
+ \caption{Conditional range of the shortcut advantage at \(L=1\) for selected policies. The dashed line marks zero gain; negative values discourage the shortcut in this comparison. Both genuine remedy and erroneous penalty probabilities are chosen assumptions.}
+ \label{fig:policy}
+\end{figure}
+
+Only \RobustCount{} of \PolicyRows{} policy cells have strictly negative gain throughout their 81 economic settings (numerical tie tolerance \(10^{-12}\)). Grid counts are not probabilities, prevalence, expected social welfare, optimal sanction sizes or evidence any learner was mistreated. Nor is the effect of this mechanism on employer-facing accuracy established. A defensible institutional comparison would require measured availability and quality of remedies, false-positive rates, realized payments and service delivery costs; any applicable proportionality and fairness considerations are outside the simplified objective.
+
+\section{Sensitivity synthesis and verification}
+
+\begin{table}[!htbp]
+ \caption{Complete public computational design. Each axis is a stipulated sensitivity restriction, not a calibrated distribution. The counts are generated from the verified CSV outputs.}
+ \label{tab:grid}
+ \small
+ \begin{tabularx}{\linewidth}{@{}p{.22\linewidth}Yr@{}}
+ \toprule
+ Analysis & Enumerated axes & Rows\\
+ \midrule
+ Survey selection and coverage & Denominator 4,260--4,266; \(\Gamma=1,1.5,2,3,5,10\), or unrestricted; sensitivity and specificity floors each \(0.8,0.95,1\); \(c=0,0.25,0.5,0.75,0.9,1\). & \SurveyRows\\
+ Survey equivalence & Seven denominators; frame prevalence \(0.25,0.75\); hypothetical response share \(0.25\). & \SurveyWitnesses\\
+ Equal firm exposure & \(k=129,130\); \(n=5,20,100,500\); sensitivity \(0.25,0.5,1\); false positives \(0,0.002,0.01\); IID or arbitrary dependence. & \FirmRows\\
+ Unequal exposure & \(k=129,130\); \((a,b)=(5,5),(100,100),(5,20),(5,100),(5,500),(20,100),(100,500)\); mean unknown or fixed to minimum, integer midpoint or maximum. Two endpoints each. & \HeteroRows\\
+ Treatment worlds & \(N=3000,5000,10000,20000\); \(\lambda=0,0.5,0.8,1\); two success endpoints; two untreated extremes. & \CausalRows\\
+ Incentive grid & \(s=0.05,0.20,0.40\); \(\delta=-0.3,0,0.3\); \(t=0,3,6\); \(i=0,0.02,0.05\); \(q=0,0.125,0.25,0.5,0.75,1\); \(f=0,0.05,0.15\); \(L=0.1,0.5,1,2\). & \IncentiveRows\\
+ Source availability & All \(2^7\) subsets of seven content sources; 13 propositions per subset. & \SourceRows\\
+ \midrule
+ Total enumerated rows & Not unique observations or a probability sample. Additional summaries: \PolicyRows{} policy cells and \HeteroWitnesses{} finite endpoint witnesses. & \ScenarioTotal\\
+ \bottomrule
+ \end{tabularx}
+\end{table}
+
+In addition to parameter sensitivity, M14 evaluates source loss through all 128 subsets of the seven content sources. Thirteen propositions are checked for each subset: seven source-specific descriptions, a limited cross-report pattern, three source-dependent calculations, the hypothetical incentive mechanism, and identification of actual market targets (\SourceRows{} dispositions). Removing a source withholds the corresponding scoped assertion; it does not prove that the assertion is false or authorize replacing it with a different source. The cross-report description requires the platform survey P05 and at least one employer account (P06 or P07). This holds in 48 of the enumerated subsets. Each single-source calculation is admitted in 64 subsets. The incentive mechanism persists only as conditional mathematics. No subset identifies an actual market target or authorizes release.
+
+The public R implementation reproduces nine CSV tables and the technical report from declared aggregates and explicit assumptions. Its separate verifier does not import the production model: it uses independent calculations, enumeration, endpoint allocations and report-binding checks. The package inventory is locked by a manifest (content hashes and sizes), which demonstrates correspondence of the distributed bytes, not source authenticity. On the qualified M14 package, the public independent checker passed 59,901 checks, and 24 designated semantic mutants were rejected in the private qualification campaign; the latter is not reproduced by the public package. Reproduction was demonstrated offline from a fresh extraction. These checks support mathematical and executable correspondence, not truth of reported events or external peer review.
+
+The headline result bindings, sensitivity row counts and vector figures are generated directly from the independently checked public outputs; the explicit witness and source tables are authored and cross-checked against the companion. Build instructions and the unchanged M14 public-only package accompany the \LaTeX{} sources. The public calculations do not rerun or depend on earlier private model phases.
+
+\section{Discussion: what the market evidence supports}
+
+The analysis distinguishes economic possibilities from empirical conclusions. Outcome-linked payment and delayed cash receipts can change financial incentives; paid visibility can change exposure; information uncertainty can change search and assessment. The source material indicates that these mechanisms are worth investigating at 2R. However, nominal terms do not identify net contribution or delivery effort, the existence of paid promotion does not imply a harmful ranking effect, and the published code's duties do not verify adherence. Published advocacy of experience inflation does not establish universal mentor instruction. Employer reports describe their own reported encounters and adaptation, not the causal contribution of this specific marketplace.
+
+The numerical examples challenge overconfident interpretations on both sides. A highly selective survey can produce the same respondent majority in two frames with opposite majorities. An organization-level encounter statistic is compatible with very different exposure-level rates. A selected positive-case count is compatible with an adverse or beneficial treatment effect. The institutional comparison shows that quality of verification can affect incentives even in a simple model. Nothing here proves the allegations false, demonstrates that the marketplace is harmless, estimates misconduct rates, or establishes a general equilibrium. It establishes how little of the disputed quantity follows from the reported aggregate without additional assumptions.
+
+\subsection{Measurement and institutional priorities}
+
+Several improvements would be valuable independent of the unknown magnitudes, as testable priorities rather than policy-effect estimates:
+
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=2em,itemsep=3pt,topsep=5pt]
+ \item \textbf{Platform and mentors.} Publish clear pre-contract service obligations, fee schedules, payment events and refund conditions. Report aligned mature enrollment cohorts with unique entrants, offers, accepted offers, employment starts, retention, withdrawals and missing follow-up. Separate paid promotion from quality indicators. Record aggregate realized receipts, complaint and refund denominators, and verification errors; subject these to independent audit.
+ \item \textbf{Employers.} Assess job-relevant skills and validate material claims consistently where appropriate, distinguishing unconfirmed discrepancies from verified facts. Measure unique candidates, exposures, applications, hires, retention, screening time and verification errors separately. Provide fair opportunities to correct errors rather than presuming individual conduct from mentor affiliation.
+ \item \textbf{Researchers.} Seek aligned and responsibly aggregated cohort and outcome evidence, recruitment and question wording, response and missingness records, comparison units and independently audited verification. Establish a defensible comparison design before estimating causal effects. Preserve contrary cases and disagreements rather than pooling noncomparable surveys or assuming the platform's selected outcomes are a cohort measure.
+\end{enumerate}
+
+These proposals do not establish which interventions produce net benefits. In the absence of observed allocations, verification errors, costs and hiring outcomes, policy optimization would be unsupported. Table~\ref{tab:targets} summarizes the empirical questions and the kinds of data that could enable identification.
+
+\Needspace{6\baselineskip}
+\section{Limitations and declarations}
+
+\subsection{Study limitations}
+
+The set of sources is bounded and purposively selected. Source pages were inspected but historical versions, underlying counts, translation and attribution have not been independently authenticated. The precise target universe, coverage and selection process of the platform survey are unknown. Employer units, exposure volumes and event definitions are not aligned, repeated candidates are possible, and classification error is not measured. Selected cases cannot determine a placement probability, salary actually received, retention or treatment effect without aligned denominators and counterfactual data. The conditional bounds depend on explicitly stipulated restrictions. No claim is made that the stress levels are plausible bounds on real populations, that finite grid frequencies are probabilities, or that the studied mechanisms exhaust all possible processes.
+
+This exploratory study followed a longer internal development program. It is not an externally preregistered confirmatory study. Numerical results from earlier private agent-based simulations, individual tariffs and stakeholder transcripts are intentionally absent; their inputs are not in the public companion. The present analysis neither adjudicates stakeholder accounts nor provides a basis for diagnosing an individual's intentions. The absence of identification should not be mistaken for absence of a problem.
+
+\subsection{Data and code availability}
+
+The accompanying public reproducibility candidate contains the original M14 base-R program, independent checker, seven aggregate inputs and public-source register, exact assumptions, generated report and tables, and byte manifest. This manuscript's LuaLaTeX source, bibliography and R figure generator are included in the manuscript-source package. No participant-level, private transcript or earlier non-public simulation input is needed for these results. The package is provided for controlled review: there is no public repository, DOI, permanent source archive or release approval asserted here. Proposed reuse terms remain subject to rights-holder authorization.
+
+\subsection{Ethics, funding, competing interests and authorship}
+
+No new human participants were recruited or interviewed, and no individual participant records are presented. This is not a representation that a formal ethics committee reviewed or exempted the work. Anonymous working authorship is retained; the author identities, funding and competing-interest declarations are not yet established. Anonymity is not proof of absence of funding or conflicts. Generative AI assisted drafting, code development and computational checking; this is not independent human peer review. No stakeholder was contacted or given an opportunity to correct factual assertions during preparation of this version. No legal finding, public dissemination or individual hiring recommendation is made.
+
+Before dissemination, archive and verify sources and translations, obtain independent statistical and industry review, disclose relevant funding and interests truthfully, offer affected parties a factual-response opportunity, assess disclosure and reuse rights, and approve the precise version for release. No claim of completed external review or publisher approval is made.
+
+\Needspace{14\baselineskip}
+\section{Conclusion}
+
+A mentoring marketplace can raise real questions about commercial transparency and the information employers receive while available public aggregates leave the magnitude and consequences of those questions unresolved. The 2R case illustrates the need to distinguish the unit of observation, the event definition, selection and dependence, and the difference between observed and counterfactual outcomes. Under explicit conditional assumptions, partial-identification bounds and constructed counterexamples refute overly certain universal interpretations. A pedagogical incentive model illustrates why credible, accurate remedies matter. The central result is epistemic rather than accusatory: neither a confident market-wide allegation nor a confident market-wide claim of beneficial causal impact is warranted by these aggregates.
+
+\appendix
+\section{Unresolved empirical targets}
+
+\begin{table}[!htbp]
+ \caption{Scope of the unresolved empirical targets retained from the research program. All fifteen are not identified by the public inputs. The examples of required evidence are not requests for identifiable individual records; appropriately aggregated independent audits could be used.}
+ \label{tab:targets}
+ \small
+ \begin{tabularx}{\linewidth}{@{}rYY@{}}
+ \toprule
+ & Target & Illustrative evidence needed\\
+ \midrule
+ 1 & Enrollment-weighted facilitation of material false claims & Defined enrollment-weighted disclosure/verification coverage\\
+ 2 & Enrollment-weighted learner prior awareness & Dated pre-contract disclosures and exposure counts\\
+ 3 & Actual fabrication among platform learners & Aligned cohort and independent claim adjudication\\
+ 4 & Commercial deception toward learners & Matched promises, delivery, fees and evidence of intent\\
+ 5 & Unique entrant placement by six months & Mature dated unique enrollment and outcome census/capture\\
+ 6 & Cohort dissatisfaction & Full comparable cohort and complaint-resolution denominator\\
+ 7 & Materially fabricated review prevalence & Representative reviews with independently verified engagement/outcome\\
+ 8 & Actual net mentor contribution & Settled receipts, refunds, costs, royalties and time\\
+ 9 & Comparative causal placement effect & Comparable baseline, follow-up and credible causal design\\
+ 10 & Applicant fabrication prevalence in Russian IT & Defined applicant frame and independently adjudicated material claims\\
+ 11 & True-positive detection of inaccurate claims & Truth-labeled audit linked to screening and detection\\
+ 12 & Probation retention among placed learners & Complete aligned placement follow-up and separations\\
+ 13 & Causal retention change for truthful novices & Comparable market and skills measurements with credible intervention\\
+ 14 & Causal employer resource costs & Comparable workload and cost records, hiring outcomes and design\\
+ 15 & Actual market equilibrium or credential-inflation dynamics & Repeated comparable panels with observed state transitions\\
+ \bottomrule
+ \end{tabularx}
+\end{table}
+
+\clearpage
+\printbibliography[heading=bibintoc,title={References}]
+\end{document}

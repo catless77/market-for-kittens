@@ -1,0 +1,8 @@
+id,source,value,unit,meaning
+survey_yes,P05,2822,respondents,Affirmative count for first experience-inflation question as reported
+survey_rate,P05,0.662,fraction,Displayed affirmative percentage expressed as fraction
+firm_n,P06,200,employers,Reported survey participants
+firm_rate,P06,0.65,fraction,Reported encountering broadly inaccurate CV information past year
+case_n,P03,2602,cases,Displayed selected case count; event and uniqueness not independently verified
+case_median,P03,290000,RUB_gross,Displayed median offer; not realized wage
+habr_rate,P07,0.64,fraction,Reported regularly encountering experience inflation; not pooled

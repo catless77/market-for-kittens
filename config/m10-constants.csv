@@ -1,0 +1,22 @@
+parameter,value,meaning
+horizon,80,Standard finite horizon in recruitment waves
+stress_horizon,120,Extended stress and pulse horizon
+window,10,Terminal observation window
+tol,0.00001,Normalized late drift threshold
+gap,0.10,Substantive absolute propensity gap threshold
+a_low,0.02,Low initial propensity
+a_high,0.98,High initial propensity
+o_init,0.9,Initial participation of inexperienced truthful outside candidates
+trust_init,0.8,Initial employer trust index
+bias,-1.5,Latent adoption logit intercept
+a_rate,0.35,Propensity adjustment fraction per wave
+entry_bias,1,Participation logit intercept
+entry_beta,12,Participation response to retained-hire opportunity
+opp_ref,0.25,Reference opportunity for adoption pressure and participation
+deterrence,4,Public aggregate audit flag disincentive per observed fraction
+trust_rate,0.35,Employer trust update rate
+policy_rate,0.3,Employer intensity adjustment rate
+test_multiplier,1,Incremental fractional assessment resource cost at maximal intensity
+pulse_first,21,First wave temporary skills policy
+pulse_last,40,Final wave temporary skills policy
+chunk,480,Maximum vector batch size

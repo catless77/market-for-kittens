@@ -1,0 +1,38 @@
+# M14 final synthesis (private research record)
+
+2026-12-27. The research program has reached a final technical synthesis and a separately reproducible public candidate. This is not a conclusion that the platform is safe or harmful, nor formal external peer review or permission to publish. The private repo and public package have different audiences and evidence boundaries.
+
+## What the long model sequence actually established
+
+| Phases | Qualified private result or limitation | Public treatment |
+|---|---|---|
+| M0–M2 evidence, structural economics, stress | The 9 original disputed hypotheses remained separate; scenario outcomes can change sign under different costs, quality and ranking assumptions (M2 quality margin 1,832 negative / 2,056 positive of 3,888; ranking difference negative in 45 / positive in 81 of 126). | Not measured market margins or prevalence. Publish only mechanism and unresolved evidence needs. |
+| M3 dynamic ABM | Paid-weight change raises light-provider enrollment in all 192 matched cell means; placement lower in 162. | Fixed provider types, not actual mentor taxonomy or universal market effect. |
+| M4 adaptive bidding, delayed fees, entry/exit | Funding gap grows in 26 of 192 matched delay cell means and unchanged in 166. | Delay/liquidity is a conditional economic channel, not actual cash flow. |
+| M5 tariff/roster sensitivity | 61 of 1,920 expensive-minus-cheap contributions negative under matched missing-menu sensitivity; 117 distinct tariff IDs in nominal design (not contracts). | No roster or individual advertised terms in public package. |
+| M6 partial identification | No strict positive lower hull of any of the three pairwise legacy type differences across 990 main or stress cells in retained design. | No global dominance claim, no actual mentor-type mixture. |
+| M7 dynamic feedback | Explored feasible joint type mixture and feedback assumptions; legacy categories not relational labels. | Mechanism only. |
+| M8 adversarial institutional design | Weak dominance displacement: 5 adaptive and 46 stress counterexamples; strict: 5 and 44. None reference or systematic bank. | Falsifies specified finite-model universals only; search failure cannot prove a theorem. |
+| M9 revised relational taxonomy | Employer nonwage cost positive in 6,216 of 6,360 p01 records; outside hires increase in 1,092 contrary to universal outsider-loss proposition. | Fixed outside cohort and hypothetical behavioral parameters, no actual cost or displacement. |
+| M10 adaptation and endogenous entrants | Cost excess negative in 34 of 6,216 active baseline-adaptive cases; 32 distinct finite endpoint witnesses; zero persistent pulse witnesses out of 59 active cases. | Different estimand from M9, conditional finite criterion; no actual equilibrium or impossibility proof. |
+| M11 empirical synthesis | Reported aggregate units and rounding restricted; all 15 real-market quantities NOT_IDENTIFIED. | Public report reproduces conditional math, source semantics and uncertainty. |
+| M12 adjudication / M13 red-team | 50 individually challenged claims; strict M13 16 main, 10 conditional appendix, 12 gaps, 12 holds; public wording firewall tested. | M14 intentionally leaves the 10 private-model appendix claims out of the public reproducibility scope. |
+| M14 final | Independently reproduce four M13 numeric grids from public aggregate inputs, new heterogeneous exposure and fair-remediation stresses and full source deletion. | Standalone report and code, no history-dependent private input. |
+
+Private witnesses refer to actual stored M11/M13 output checks and the inherited source lineage. They describe finite chosen designs, not random samples, empirical sign probabilities, robust continuous mathematical theorems or realized treatment effects. No new empirical quantity is promoted. The source reinspection found the broad HH unit and source limitations remain as stated; 2R public article and recruitment page support scoped documentary statements. We did not reauthenticate earlier inaccessible accounts or private transcripts.
+
+## New conditional findings
+
+- M13 equal-exposure example: 65% encounters with 100 equal exposures yields 1.04% iid marginal report rate, or 0.65–65.00% under arbitrary equal marginals. M14 additionally allows 5–500 integer exposures and dependence between size and positive status, with 130/200 positive: 0.13–99.46% if total volume unknown; 0.26–99.31% if mean fixed at 252. These are sharp flag-share bounds in the stated hypothetical finite model, not actual firm exposure volumes or prevalence.
+- New pedagogical incentive stress: (G=s+\delta/(1+i)^t-(q-f)L) in normalized fee units. The pre-remedy incremental contribution spans -0.25 to +0.70 on the chosen grid. For L=1 and q=.75, f=0, G is -1.00 to -0.05 (all negative); f=.15 changes this to -0.85 to +0.10 (sign variation). 12 of 72 policy cells are negative in all 81 chosen economic settings. Not empirical policy optimization, not a sanction-size recommendation. It shows why verified delivery and accurate, proportionate remedies both matter. Delay only matters with nonzero deferred increment and discount.
+- Full 128 subsets of seven public content sources × 13 scoped propositions: 1,664 dispositions, no actual-market promotion or authority. Cross-source pattern needs P05 plus either P06 or P07 (48/128); source-specific numeric conclusions require their own source (64/128). Purely synthetic mechanism always conditional. Missing evidence is not counterevidence.
+
+## Public reproducibility architecture
+
+The private runner admits 19 actual M13 files and verifies the 143 inherited receipts using M13 admission and the independently authored M13 verifier. For each of four public reconstructed grids, every field except the descriptive interpretation string matches M13 by exact keys and numeric tolerance: 45,870 matched cells. The public package itself contains no predecessor, evidence chain, names of individual mentors, personal tariffs, private review register or raw stakeholder material. Its 10 static files are separately byte-locked; the 10 output files are generated using base R and independently verified; exact manifest records hashes and sizes for all 20 files, excluding itself. The manifest is not a digital signature or external evidence archive. Public source locators, not source snapshots, are shipped. No hidden or extra files are allowed in the archive; no symlinks.
+
+The public report includes the negative identification results, public source scope, two relational honesty axes, a dimensionless hypothetical incentive example, measurement proposals and publication limitations. The private model witness appendix is intentionally omitted: attaching simulation counts without their private input data would defeat the public reproducibility objective. Publication-ready here means technically composed and reproducible, not fact-checked by independent humans or cleared for public transmission. Proposed MIT/CC BY terms require rights-holder approval.
+
+## Release path
+
+A private independent reviewer packet already exists (M13). Reviewers should receive the exact public package and a separately controlled source snapshot/translation record. Reproduce independently, verify each source and reported quantity, challenge assumptions, review negative findings and privacy. Obtain truthful conflict and funding disclosures, source archive, a factual-response opportunity (not sent), appropriate disclosure/attribution review, rights and explicit approval of exact report/package version. Do not share the private git repository or intermediate results publicly. No publication or contact was conducted. The release marker remains HELD in both package and private output.

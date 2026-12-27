@@ -1,0 +1,4 @@
+policy_id,intensive_policy,light_policy,origin,description
+both_menu,menu,menu,SYNTHETIC,Both providers offer all advertised tariffs for the experience segment
+intensive_contingent,contingent,upfront,SYNTHETIC,Intensive offers low upfront tariff and light offers high upfront tariff
+light_contingent,upfront,contingent,SYNTHETIC,Reverse assignment; no inherent relationship between quality and tariff

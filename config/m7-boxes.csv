@@ -1,0 +1,4 @@
+regime,fixed,post,cost,loss,reference,reason
+3,matched,no_advantage,parity,none,point,Weak static truthful dominance with possible ties
+66,variable,unrestricted,overlap,zero_floor,flex,Broad uncertainty with no positive loss floor
+83,matched,no_advantage,ordered_savings,material_floor,flex,Directional delivery-cost stress with material loss floor

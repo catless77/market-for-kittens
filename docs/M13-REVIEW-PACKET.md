@@ -1,0 +1,30 @@
+# Independent review and publication preparation packet (private)
+
+2026-12-27 — status: REVIEWERS NOT RECRUITED; PUBLICATION HELD.
+
+## Reviewer selection and procedure
+
+Recruit at least two people independent of the platform, critic and research authors: one with survey/selection/causal-inference competence and one with Russian IT recruitment/mentoring and source-language competence. A single reviewer covering both domains may assess both but should not substitute for the two-person independence goal. Invite each to state conflicts, funding and relationships; do not claim no conflict without affirmative disclosure. Keep identities confidential as appropriate, while retaining verifiable reviewer credentials and dated signoffs privately. These are recommended reviewer criteria, not completed actions.
+
+1. Provide candidate report, protocol and relevant safely redacted source snapshots with exact locators; privately provide reproducible output and code as appropriate without distributing unnecessary private transcript material. Do not expose identifying data to HR contacts or suggest individual hiring decisions.
+2. Review blind to the author's desired conclusion. Independently validate the source language, speaker, date, exact question and universe, denominators, event definitions, missingness and selection. Check both critic and rebuttal arguments under the same evidence standard. Where inaccessible, mark inaccessible; where opposed accounts exist, distinguish claims from substantiation.
+3. Re-run the regression, M13 gates, full model and independently implemented output checks on a fixed commit. Inspect the assumed bounds, endpoint attainability and any potential correlations or violations; reject statistical interpretation of finite stress-design frequency. Verify claims against actual output receipts. This checker is independent code, not an independent reviewer.
+4. For each of the 50 claims record: claim ID, evidence alignment, access/translation verified (yes/no/partial), strongest contrary explanation, severity (critical/major/minor), verdict (accept only scoped wording/revise/hold), exact proposed revision, and residual uncertainty. Explicitly review the 26 public sentences and all numerical examples. Critical unresolved attribution, confidentiality, empirical promotion or causal-overclaim concerns block release. Disagreement is retained, not averaged.
+5. Check the report for scope, study design, selection, missing data, bias, limitations, sensitivity, transferability, funding and competing interests using AAPOR and STROBE as applicable prompts. No compliance claim; this is not a probability sample or an observational cohort study. Preserve separate reviewer conclusions and author responses.
+6. Freeze dated source snapshots with hashes, locators, retrieval context and translation notes. Preserve the final exact report digest, code commit and model result receipt. Obtain a factual-response opportunity and document corrections and refusals as such. Conduct appropriate disclosure/jurisdiction review with qualified advice where needed; no legal judgment from model. Obtain explicit authority for exact report revision. No automatic release on tests passing.
+
+## Proposed neutral factual questions (not sent)
+
+**Operator / platform:** Does the 2,822 / 66.2% pair share a denominator? What was recruitment, item wording, time window, target universe and participation? What precisely qualifies as one of the selected 2,602 cases: distinct accepted offer, verified offer, employment start, or another event? How many unique entrants were eligible by calendar cohort, how many withdrew, and how much follow-up is missing? Can aggregate fee settlement, refund and complaint definitions be provided without personal records? How are auction/promotion exposure and review verification defined? Which public descriptions are obsolete or misattributed?
+
+**Mentors / critics / rebuttal authors:** Which claims concern advertised tariffs, realised collections, delivery quality, employment outcomes, employer-facing accuracy, or moderation? What dated aggregate records substantiate the specific claim and comparison? Is the claim about a specific case, a selected subset or a defined population? What contrary evidence or alternative explanation should be acknowledged? Clarify quoted/reported public positions; no request for private student profiles.
+
+**Employer / HR sources:** What is the unit of analysis (organization, respondent, application, unique candidate, or hire)? What are denominators and follow-up windows? Does inaccurate experience refer to deliberate falsification, level/date discrepancy, or other inaccuracies? How were claims assessed? Can aggregate staffing, screening, verification, retention and probation measures be provided with sampling and data protections? No request to identify individual candidates or create a blacklist.
+
+## Final gate record (template)
+
+For each of the eight blocking gates in `release_gates.csv`, record authority, exact subject/digest, dated evidence locator, reviewer identity held confidentially, status and unresolved objections. An independent reviewer should never be represented as approving a report they did not examine. A public report can remain anonymous while truthfully disclosing AI assistance, funding and conflicts. The current author and funder disclosures are unknown, not "none". No gate has been externally satisfied by M13.
+
+## Suggested publication package (only after release approval)
+
+Standalone reviewed report with clear sources and limitations, public-safe methods and scripts with no private input data, a public aggregate table reproducing the conditional examples, plain-language FAQ distinguishing inference limits from claimed facts, versioned correction policy and contact mechanism (not yet set). Private source archive, dispute correspondence and reviewer packet stay private. Any later public data/code export requires separate disclosure audit because the current Git repository is private.

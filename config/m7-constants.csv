@@ -1,0 +1,21 @@
+parameter,value,meaning
+months,12,Fixed intake months; full deterministic settlement drain follows
+initial_capacity,1,Initial normalized collective monthly capacity
+capacity_limit,1.6,Maximum collective capacity after responsive entry
+entry_step,0.10,Maximum new capacity per intake month
+entry_start,4,First possible responsive entry month
+entry_utilization,0.65,Minimum prior utilization for responsive entry
+subscription,4000,Monthly subscription cash per normalized active capacity unit
+bid_initial,10000,Initial requested bid per unit
+bid_min,2000,Minimum adaptive requested bid per unit
+bid_max,30000,Maximum adaptive requested bid per unit
+bid_cash_fraction,0.20,Maximum actual spend fraction of positive treasury after subscriptions
+bid_up,1.25,Raise request following nonnegative prior operating cash and utilization below 0.9
+bid_down,0.8,Reduce request otherwise
+bid_utilization,0.9,Utilization boundary for bid rule
+exit_streak,2,Consecutive negative operating months before soft exit
+exit_reserve,0.25,Soft exit threshold as share of entry capital per remaining capacity
+exit_fraction,0.25,Soft exit capacity fraction; hard exit if subscription unaffordable or cash negative
+signal_weight,0.5,EWMA weight on prior operating cash per capacity unit
+paid_weight,0.5,Actual spend weight in paid visibility; remaining weight organic
+low_share,0.10,Illustrative displacement and coexistence capacity share threshold

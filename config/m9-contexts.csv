@@ -1,0 +1,44 @@
+design,context,overrides,meaning
+sweep,p01,credential=weighted|verification=none|assessment=weak,universal facilitation; common comparison
+sweep,p02,credential=weighted|verification=none|assessment=strong,universal facilitation; common comparison
+sweep,p03,credential=weighted|verification=audit|assessment=weak,universal facilitation; common comparison
+sweep,p04,credential=weighted|verification=audit|assessment=strong,universal facilitation; common comparison
+sweep,p05,credential=neutral|verification=none|assessment=weak,universal facilitation; common comparison
+sweep,p06,credential=neutral|verification=none|assessment=strong,universal facilitation; common comparison
+sweep,p07,credential=neutral|verification=audit|assessment=weak,universal facilitation; common comparison
+sweep,p08,credential=neutral|verification=audit|assessment=strong,universal facilitation; common comparison
+sweep,near,facilitation=near,near-universal facilitation
+sweep,zero,facilitation=none,zero facilitation negative control
+stress,facilitation_half,facilitation=half,predeclared structural change
+stress,integrity_association,integrity=association,predeclared structural change
+stress,integrity_reverse_association,integrity=reverse_association,predeclared structural change
+stress,knowledge_partial,knowledge=partial,predeclared structural change
+stress,adoption_zero,adoption=zero,predeclared structural change
+stress,quality_high_all,quality=high_all,predeclared structural change
+stress,fulfillment_reverse,fulfillment=reverse,predeclared structural change
+stress,outside_scarce,outside=scarce,predeclared structural change
+stress,verification_universal,verification=universal,predeclared structural change
+stress,assessment_uninformative,assessment=uninformative,predeclared structural change
+stress,commercial_no_surcharge,commercial=no_surcharge,predeclared structural change
+stress,post_collection_independent,post_collection=independent,predeclared structural change
+stress,post_collection_retained_only,post_collection=retained_only,predeclared structural change
+stress,discovery_none,discovery=none,predeclared structural change
+stress,discovery_high,discovery=high,predeclared structural change
+stress,reopening_closed,reopening=closed,predeclared structural change
+stress,reopening_full,reopening=full,predeclared structural change
+stress,pool_outside_low,pool=outside_low,predeclared structural change
+stress,pool_outside_high,pool=outside_high,predeclared structural change
+stress,interviews_tight,interviews=tight,predeclared structural change
+stress,interviews_ample,interviews=ample,predeclared structural change
+stress,vacancy_tight,vacancy=tight,predeclared structural change
+stress,vacancy_ample,vacancy=ample,predeclared structural change
+stress,quality_cost_flat,quality_cost=flat,predeclared structural change
+stress,productivity_compressed,productivity=compressed,predeclared structural change
+stress,productivity_wide,productivity=wide,predeclared structural change
+stress,horizon_long,horizon=long,predeclared structural change
+stress,observation_long,observation=long,predeclared structural change
+stress,stress_base,,same baseline in stress domain
+stress,verification_weak,verification=audit|verification_accuracy=weak,imperfect verification stress
+stress,verification_perfect,verification=audit|verification_accuracy=perfect,idealized verification boundary
+stress,joint_low_integrity,integrity=low|fulfillment=shortfall|quality=reverse|commercial=strong_recovery|cost=high|verification=audit|verification_accuracy=weak|outside=large|vacancy=tight,joint nonmonotone stress
+stress,joint_skill_signal,quality=high_all|credential=neutral|assessment=strong|pool=outside_high|verification=audit|retention=steep|discovery=high|reopening=full,joint skill-sensitive stress

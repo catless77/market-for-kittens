@@ -1,0 +1,15 @@
+stress_id,key,value,origin,description
+reference,settlement,0.8,SCENARIO,Reference
+settlement_low,settlement,0,SCENARIO,No settlement exclusion
+settlement_high,settlement,0.95,SCENARIO,High settlement exclusion
+budget_all,low_budget_share,0,SCENARIO,All leads afford upfront
+budget_half,low_budget_share,0.5,SCENARIO,Half leads below upfront threshold
+duration_short,training_months,2,SCENARIO,Shorter time to matching attempt
+duration_long,training_months,6,SCENARIO,Longer time to matching attempt
+ability_equal,ability_spread,0,SCENARIO,No ability heterogeneity
+leads_low,leads,50,SCENARIO,Fewer leads
+leads_high,leads,150,SCENARIO,More leads
+bid_300k_scale,bid_scale,7.5,SCENARIO,Light synthetic bid equals mentor reported typical amount; not his actual provider model
+bid_1200k_scale,bid_scale,30,SCENARIO,Light synthetic bid equals one time reported maximum; stress applied each intake month not a claim
+upfront_half,upfront_scale,0.5,SCENARIO,Lower upfront price; no change in success fee
+success_double,success_fee_scale,2,SCENARIO,Higher success fee; not a reported contract

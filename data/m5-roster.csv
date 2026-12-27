@@ -1,0 +1,14 @@
+market,roster_count,visible_cards,source_url,retrieved,scope
+GO,25,20,https://2r.ru/specialties/go,2026-12-27,Go category memberships
+ML,23,20,https://2r.ru/specialties/data_science,2026-12-27,ML and DS category memberships
+DA,17,17,https://2r.ru/specialties/analytic_data,2026-12-27,Data and product analytics category memberships
+SA,21,20,https://2r.ru/specialties/system_analyst,2026-12-27,System analysis category memberships
+BA,14,14,https://2r.ru/specialties/business_analyst,2026-12-27,Business analysis category memberships
+QA,22,20,https://2r.ru/specialties/qa,2026-12-27,QA category memberships
+AQA,17,17,https://2r.ru/specialties/aqa,2026-12-27,AQA category memberships
+DEV,16,16,https://2r.ru/specialties/devops,2026-12-27,DevOps and SRE category memberships
+1C,19,19,https://2r.ru/specialties/1c,2026-12-27,1C category memberships
+DE,8,8,https://2r.ru/specialties/data_engineer,2026-12-27,Data engineer category memberships
+REMOTE,52,20,https://2r.ru/specialties/currency_remotes,2026-12-27,Overlapping international career memberships; nominal scenarios only
+GLOBAL_MENTORS,173,0,https://2r.ru/mentors,2026-12-27,Advertised global count; earlier catalogue retrieval reported 174; not reconciled
+GLOBAL_ALL,173,20,https://2r.ru/all-mentors,2026-12-27,Advertised global count; not reconciled

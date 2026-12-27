@@ -1,0 +1,3 @@
+level,main,q_width,w_cost_lo,w_cost_hi,origin,meaning
+point,yes,0,1,1,synthetic,M5 reference collection and synthetic delivery cost unchanged
+flex,yes,0.1,0.85,1.15,synthetic,Truthful reference uncertain too within 10 percentage points of collection fraction and 15 percent of delivery cost

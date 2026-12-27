@@ -1,0 +1,41 @@
+key,value,origin,description
+intake_months,18,SCENARIO,Months of new intake; then drain both training and salary schedules
+leads,100,SCENARIO,Monthly potential leads inherited M2/M3 reference
+training_months,4,SCENARIO,Training time inherited M3 reference
+experience_share,0.4,SCENARIO,Share of leads with prior experience; independent of initial ability
+low_budget_share,0.25,SCENARIO,M3 low upfront budget share
+low_budget,50000,SCENARIO,RUB upfront liquidity
+high_budget,150000,SCENARIO,RUB upfront liquidity
+ability_spread,0.25,SCENARIO,M3 reference dispersion
+job_slots,12,SCENARIO,M3 loose employer opportunity scenario
+dropout_hazard,0.12,SCENARIO,M3 high disengagement scenario
+start_probability,0.85,SCENARIO,Matched offer results in synthetic employment and first salary
+salary_survival,0.9,SCENARIO,Conditional continuation to next salary; cancellation if stops
+salary_scale,1,SCENARIO,Multiplicative salary band stress; not an observed wage
+royalty,0.1,SCENARIO,M2 common transaction royalty axis
+rep_feedback,1,SCENARIO,M3 reputation response
+risk,0.05,SCENARIO,Equal synthetic conduct propensity independent of type
+audit,0.5,SCENARIO,M3 conditional detection scenario
+suspension_months,2,SCENARIO,Temporary exclusion from intake after detection
+reputation_prior,10,SCENARIO,M3 symmetric publication prior
+complaint,0.3,SCENARIO,M3 negative publication mechanism
+settlement,0.8,SCENARIO,M3 negative publication mechanism
+verification,1,SCENARIO,M3 negative publication mechanism
+positive_publish,0.7,SCENARIO,M3 positive publication mechanism
+satisfaction_success,0.95,SCENARIO,M3 satisfaction after matching
+satisfaction_failure,0.4,SCENARIO,M3 satisfaction after no match
+satisfaction_dropout,0.25,SCENARIO,M3 satisfaction after dropout
+max_providers,8,SCENARIO,Total distinct persistent provider identities including entrants; no reuse
+entry_start,4,SCENARIO,First month possible entry
+entry_window,3,SCENARIO,Trailing active provider months used for entry signal
+entry_threshold,0,SCENARIO,Mean trailing operating cash contribution required for entry
+exit_loss_streak,3,SCENARIO,Consecutive losing intake months before low runway exit
+exit_runway_fraction,0.25,SCENARIO,Low runway fraction of starting cash
+bid_cap,300000,SCENARIO,Reported typical bid amount used only as a stress-scale ceiling
+bid_floor,5000,SCENARIO,Nominal adaptive bid floor before affordability cap
+bid_budget_fraction,0.2,SCENARIO,Maximum fraction of available post-subscription cash spent on bid
+bid_increase,1.25,SCENARIO,Adaptive bid escalation if prior contribution nonnegative and below target
+bid_decrease,0.8,SCENARIO,Adaptive decrease after loss or target attainment
+enrollment_target,10,SCENARIO,Target monthly acquisitions per eligible provider
+replicates,6,SCENARIO,Seed panel per factorial cell; report MCSE
+seed_start,270401,SCENARIO,First deterministic replication seed

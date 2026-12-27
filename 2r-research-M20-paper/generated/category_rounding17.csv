@@ -1,0 +1,5 @@
+"rule","n","min_sum","max_sum","feasible","witness"
+"nearest",198,194,198,TRUE,"90/48/34/26"
+"nearest",200,194,198,FALSE,""
+"truncation",198,198,202,TRUE,"90/48/34/26"
+"truncation",200,198,202,TRUE,"91/49/34/26"

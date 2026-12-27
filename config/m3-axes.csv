@@ -1,0 +1,14 @@
+key,value,origin,description
+paid_weight,0,SCENARIO,M2 organic endpoint
+paid_weight,0.5,SCENARIO,M2 visibility tie reference
+paid_weight,1,SCENARIO,M2 paid endpoint
+royalty,0,SCENARIO,M2 hypothetical no transaction royalty
+royalty,0.25,SCENARIO,M2 hypothetical common royalty
+job_slots,3,SCENARIO,Tight synthetic monthly employer slot supply
+job_slots,12,SCENARIO,Loose synthetic monthly employer slot supply
+dropout_hazard,0.04,SCENARIO,Lower monthly disengagement hazard
+dropout_hazard,0.12,SCENARIO,Higher monthly disengagement hazard
+rep_feedback,0,SCENARIO,No reputation feedback
+rep_feedback,1,SCENARIO,Reputation feedback enabled
+audit,0,SCENARIO,No detection of simulated conduct
+audit,0.5,SCENARIO,Conditional simulated detection probability

@@ -1,0 +1,9 @@
+factor,level,main,meaning
+visibility,organic,yes,Capacity-weighted organic allocation without paid bids
+visibility,paid,yes,Equal blend of capacity and actual spend shares; adaptive requests and cash limits
+entry,closed,yes,No outside capital entry; exit remains allowed
+entry,responsive,yes,Entry capacity allocated by positive trailing operating cash per capacity and prior utilization
+lag,1,yes,One modeled month from intake to all net contingent settlement
+lag,3,yes,Three modeled months from intake to all net contingent settlement
+capital,100000,yes,Initial and entrant capital per normalized monthly-intake capacity unit in RUB
+capital,300000,yes,Alternative capital per normalized monthly-intake capacity unit in RUB

@@ -1,0 +1,14 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+results/
+results-*/
+private/
+data/raw/
+data/confidential/
+*.vtt
+*.srt
+.env
+*.key
+*.pem

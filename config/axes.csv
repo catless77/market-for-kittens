@@ -1,0 +1,51 @@
+key,value,unit,origin,description
+placement,0.05,fraction,SCENARIO,Probability of qualifying employment
+placement,0.10,fraction,SCENARIO,Probability of qualifying employment
+placement,0.15,fraction,SCENARIO,Includes lower operator opinion scenario; not calibrated
+placement,0.20,fraction,SCENARIO,Includes upper operator opinion scenario; not calibrated
+placement,0.30,fraction,SCENARIO,Probability of qualifying employment
+placement,0.50,fraction,SCENARIO,Probability of qualifying employment
+placement,0.75,fraction,SCENARIO,Probability of qualifying employment
+review_coverage,0.25,fraction,SCENARIO,Fraction of successes represented
+review_coverage,0.50,fraction,SCENARIO,Fraction of successes represented
+review_coverage,0.70,fraction,SCENARIO,Fraction of successes represented
+review_coverage,1,fraction,SCENARIO,Fraction of successes represented
+authentic_fraction,0.7,fraction,SCENARIO,Stress axis for fraction of reported cases genuine; not a fabrication estimate
+authentic_fraction,0.9,fraction,SCENARIO,Stress axis for fraction of reported cases genuine
+authentic_fraction,1,fraction,SCENARIO,All reported cases genuine
+case_multiplicity,1,cases_per_represented_success,SCENARIO,One case per represented success
+case_multiplicity,1.25,cases_per_represented_success,SCENARIO,Duplicate/multiple case sensitivity
+case_multiplicity,1.5,cases_per_represented_success,SCENARIO,Duplicate/multiple case sensitivity
+complaint_rate,0.1,fraction,SCENARIO,Fraction of dissatisfied engagements making complaint
+complaint_rate,0.3,fraction,SCENARIO,Fraction of dissatisfied engagements making complaint
+complaint_rate,0.6,fraction,SCENARIO,Fraction of dissatisfied engagements making complaint
+complaint_rate,1,fraction,SCENARIO,Fraction of dissatisfied engagements making complaint
+settlement_rate,0,fraction,SCENARIO,Fraction of complaints not published due to settlement
+settlement_rate,0.5,fraction,SCENARIO,Fraction of complaints not published due to settlement
+settlement_rate,0.8,fraction,SCENARIO,Fraction of complaints not published due to settlement
+settlement_rate,0.95,fraction,SCENARIO,Fraction of complaints not published due to settlement
+positive_publish,0.1,fraction,SCENARIO,Probability of positive publication among non-dissatisfied
+positive_publish,0.3,fraction,SCENARIO,Probability of positive publication among non-dissatisfied
+positive_publish,0.7,fraction,SCENARIO,Probability of positive publication among non-dissatisfied
+positive_publish,1,fraction,SCENARIO,Probability of positive publication among non-dissatisfied
+negative_verification,0.5,fraction,SCENARIO,Publication conditional on unresolved complaint
+negative_verification,1,fraction,SCENARIO,Publication conditional on unresolved complaint
+collection,0.5,fraction,SCENARIO,Conditional success fee collection probability
+collection,0.8,fraction,SCENARIO,Conditional success fee collection probability
+collection,1,fraction,SCENARIO,Conditional success fee collection probability
+discount,0.7,fraction,SCENARIO,Present value factor
+discount,0.9,fraction,SCENARIO,Present value factor
+discount,1,fraction,SCENARIO,Present value factor
+admission,0.3333333333333333,fraction,SCENARIO,Accepted fraction
+admission,0.5,fraction,SCENARIO,Accepted fraction
+admission,1,fraction,SCENARIO,Accepted fraction
+success_salary_multiple,1,multiple,SCENARIO,Contract fee multiplier
+success_salary_multiple,2,multiple,SCENARIO,Contract fee multiplier
+delta_placement,0.1,fraction,SCENARIO,Incremental placement due to quality investment assumed not inferred
+delta_placement,0.2,fraction,SCENARIO,Incremental placement
+delta_placement,0.4,fraction,SCENARIO,Incremental placement
+cost_premium,20000,RUB_per_student,SCENARIO,Incremental delivery cost
+cost_premium,50000,RUB_per_student,SCENARIO,Incremental delivery cost
+cost_premium,80000,RUB_per_student,SCENARIO,Incremental delivery cost
+reputation_value,0,RUB_per_student,SCENARIO,Incremental future reputation contribution assumed
+reputation_value,20000,RUB_per_student,SCENARIO,Incremental future reputation contribution assumed

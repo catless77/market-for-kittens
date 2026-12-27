@@ -1,0 +1,40 @@
+M18 bounded source-input audit — 2026-12-27
+Numerical generator direct reads:
+paper-data.R:7:r <- function(n) read.csv(file.path(input, paste0(n, ".csv")), stringsAsFactors=FALSE)
+frontier.R:5:anchors <- read.csv(args[1], stringsAsFactors=FALSE)
+review16.R:4:a <- read.csv(args[1],stringsAsFactors=FALSE); v <- setNames(a$value,a$id)
+review17.R:5:a <- read.csv("public-package/anchors.csv"); b <- read.csv("review17-anchors.csv")
+review18.R:11:a <- read.csv("review18-anchors.csv")
+public-package/model.R:3:readtab<-function(f)read.csv(f,stringsAsFactors=FALSE,check.names=FALSE,na.strings=c("","NA"))
+public-package/model.R:7: a<-readtab("anchors.csv");s<-readtab("sources.csv")
+public-package/model.R:124: lines<-readLines("REPORT-template.md",warn=FALSE,encoding="UTF-8")
+public-package/run.R:2:source("model.R",encoding="UTF-8");run_public(args[1])
+Current declared public anchors:
+id,source,value,unit,meaning
+survey_yes,P05,2822,respondents,Affirmative count for first experience-inflation question as reported
+survey_rate,P05,0.662,fraction,Displayed affirmative percentage expressed as fraction
+firm_n,P06,200,employers,Reported survey participants
+firm_rate,P06,0.65,fraction,Reported encountering broadly inaccurate CV information past year
+case_n,P03,2602,cases,Displayed selected case count; event and uniqueness not independently verified
+case_median,P03,290000,RUB_gross,Displayed median offer; not realized wage
+habr_rate,P07,0.64,fraction,Reported regularly encountering experience inflation; not pooled
+id,source,value,unit,meaning
+p06_never,P06,45,percentage_points,IT-specific encounter frequency category
+p06_sometimes,P06,24,percentage_points,IT-specific encounter frequency category
+p06_rarely,P06,17,percentage_points,IT-specific encounter frequency category
+p06_often,P06,13,percentage_points,IT-specific encounter frequency category
+p07_weekly,P07,35,percentage_points,Several times weekly
+p07_monthly,P07,31,percentage_points,Monthly
+worker_share,C06,0.29,fraction,Reported ever inflated experience in distinct 2024 survey
+worker_n,C06,1399,respondents,Worker and job seeker participants overall
+worker_employer_n,C06,194,respondents,Employer respondents overall
+first_offer_median,P03,265000,RUB_gross,Displayed separate first-job offer median
+id,source,value,unit,meaning
+practicum_report_share,C07,0.73,fraction,Provider-reported share of graduates finding work within six months when using employment program; not an untreated rate
+No stakeholder corpus/transcript paths in generator inputs. Scope: direct delivered code read edges and anchors, not whole private research history.
+
+M19 delta, 2026-12-27:
+review19.R reads public-package/anchors.csv, review17-anchors.csv, review19-anchors.csv; the latter contains precisely the observed P05 no label and three C06 graphic labels. The rest are conditional constants. Public recruitment channel and Polish mentoring experiment supply context only. No raw stakeholder corpus, private profile or reviewer-supplied code feeds the current generators.
+
+M20 delta, 2026-12-27:
+review20.R reads the five existing public/declared anchor CSVs (public-package/anchors.csv, review17-anchors.csv, review18-anchors.csv, review19-anchors.csv, review20-anchors.csv). The new C10 anchor is 54 percentage points from the secondary HH account; use only for the separate hypothetical same-base aggregate check. Other new numerical values are stipulated scenarios and derived counts. No confidential report, stakeholder material or reviewer script feeds the generators.

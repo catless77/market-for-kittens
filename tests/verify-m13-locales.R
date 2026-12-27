@@ -1,0 +1,6 @@
+args<-commandArgs(TRUE);stopifnot(length(args)==2)
+files<-c("PUBLIC-REPORT.md","SUMMARY.txt","causal_equivalence.csv","claim_sensitivity.csv","draft_sensitivity.csv","estimands.csv","firm_dependence.csv","firm_hulls.csv","hypotheses.csv","input_receipt.csv","policy_pairs.csv","profile.csv","public_claims.csv","public_sources.csv","release_gates.csv","review.csv","survey_coverage.csv","survey_equivalence.csv","survey_hulls.csv")
+stopifnot(all(vapply(args,function(x)setequal(list.files(x),files),logical(1))))
+a<-unname(tools::md5sum(file.path(args[1],files)));b<-unname(tools::md5sum(file.path(args[2],files)))
+stopifnot(!anyNA(a),!anyNA(b),identical(a,b))
+cat("PASS:",length(files),"M13 outputs byte-identical across locale runs\n")

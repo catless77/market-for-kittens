@@ -1,0 +1,4 @@
+level,main,relation,local_width,origin,meaning
+unrestricted,yes,independent,1,synthetic,Alternative realized collection fractions anywhere between zero and one of the common assessed exposure
+no_advantage,yes,ordered,1,synthetic,Neither alternative collects a larger fraction of common assessed exposure than truthful reference
+local,no,independent,0.15,synthetic,Alternative fractions within 15 percentage points of M5 reference collection fraction clipped to unit interval
