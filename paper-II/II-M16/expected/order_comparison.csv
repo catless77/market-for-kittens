@@ -1,0 +1,4 @@
+"scenario","paired_rows","portfolio_different","regime_different","any_different"
+"low_heavy_J1_B20",216,12,12,12
+"high_heavy_J2_B26",432,81,81,150
+"low_heavy_J3_B26",648,108,24,126

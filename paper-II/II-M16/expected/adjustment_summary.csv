@@ -1,0 +1,10 @@
+"feedback_id","scenario","rows","activated","worker_moves","firm_moves","stationary_after","worker_only_residual","firm_only_residual","both_residual"
+"frozen","low_heavy_J1_B20",480,0,0,0,0,0,0,0
+"frozen","high_heavy_J2_B26",960,0,0,0,0,0,0,0
+"frozen","low_heavy_J3_B26",1440,0,0,0,0,0,0,0
+"worker_first","low_heavy_J1_B20",480,216,216,0,24,192,0,0
+"worker_first","high_heavy_J2_B26",960,432,270,96,159,273,0,0
+"worker_first","low_heavy_J3_B26",1440,648,276,120,420,228,0,0
+"firm_first","low_heavy_J1_B20",480,216,216,6,18,198,0,0
+"firm_first","high_heavy_J2_B26",960,432,288,93,153,180,51,48
+"firm_first","low_heavy_J3_B26",1440,648,243,117,444,168,0,36
