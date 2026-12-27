@@ -1,0 +1,7 @@
+objective,strategy,cost_milli,skill_milli,none_milli,rejected_milli,early_exit_milli,sustained_milli
+sustain_only,P,0,0,0,0,0,1000
+sustain_only,V,0,0,0,0,0,1000
+sustain_only,F,0,0,0,0,0,1000
+constructed_net,P,10,0,0,0,100,1000
+constructed_net,V,70,60,0,0,100,1000
+constructed_net,F,20,0,0,-150,-150,1000

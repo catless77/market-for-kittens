@@ -1,0 +1,7 @@
+scenario,focal,P_weight_milli,V_weight_milli,F_weight_milli,V_pool_delta_bp,V_retention_delta_bp
+reference,none,1000,1000,1000,0,0
+V_priority,V,1000,2000,1000,0,0
+F_priority,F,1000,1000,2000,0,0
+V_reach,V,1000,1000,1000,1000,0
+V_retention,V,1000,1000,1000,0,500
+V_reach_retention,V,1000,1000,1000,1000,500
