@@ -1,0 +1,88 @@
+II-M17 EXECUTED QUALIFICATION — 2026-12-28
+Prepared and installed M16 SHA256 manifests matched and both payloads verified.
+Rscript (R) version 4.5.3 (2026-03-11)
+
+make baseline
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M17 M16 manifest correspondence: 123 baseline files + all inherited configs; declared equilibrium design reproduced
+
+make test (Rscript tests/test-core.R)
+II-M17 48 structural and analytic checks PASS
+
+Production Rscript run.R expected (final stage bank and panel solver)
+stage bank low_heavy_J1_B20 closure worlds 132 graphs 8 
+stage bank high_heavy_J2_B26 closure worlds 366 graphs 18 
+stage bank low_heavy_J3_B26 closure worlds 522 graphs 30 
+solved k001 worlds 492 pools 6 masters 48 rounds 102 
+solved k002 worlds 1086 pools 6 masters 81 rounds 163 
+solved k003 worlds 1602 pools 6 masters 129 rounds 285 
+solved k007 worlds 492 pools 6 masters 160 rounds 336 
+solved k008 worlds 1086 pools 6 masters 200 rounds 426 
+solved k009 worlds 1602 pools 6 masters 274 rounds 657 
+II-M17 demand 60; worlds 3180; kernels 50880; trace 8640; closure_trace 4080; reach 9342; reach_states 30008; layers 2880; marginal 82080; panel_selection 2160; stage_graphs 56; stage_states 146720; stage_edges 565350; oracle 6360; pools 36; solutions 180; certificates 150; dual 217482; support 229; path_metrics 750; rule_metrics 275; first_actions 1950; transfers 60; transfer_path_metrics 250; columns 78162; rules 1373 
+
+make verify (Rscript verify.R expected)
+reference stage bank low_heavy_J1_B20 
+reference stage bank high_heavy_J2_B26 
+reference stage bank low_heavy_J3_B26 
+verified k001 
+verified k002 
+verified k003 
+verified k007 
+verified k008 
+verified k009 
+II-M17 independent verification: 6 contexts; 36 pools; 82962 pool history nodes; 150 global pricing certificates; 142 deterministic policy witnesses; 120 M16 endpoint checks; 146720 stage states; 565350 edges
+Rscript verify-report.R expected: 4 derived tables PASS
+Rscript verify-bounds.R expected:
+reference envelope k001 
+reference envelope k002 
+reference envelope k003 
+reference envelope k007 
+reference envelope k008 
+reference envelope k009 
+II-M17 independent full-closure bounds: coupling, marginal-product replay, and 30 intervals PASS
+
+make mutants (Rscript tests/test-mutants.R)
+KILLED forged deviation gain : M17 independently enumerated best-response edges gain 
+KILLED missing best-response edge : M17 independently enumerated best-response edges key coverage 
+KILLED invented loop : M17 independently enumerated best-response edges key coverage 
+KILLED forged employer residual : M17 independently enumerated stage states firm_residual 
+KILLED fake pure equilibrium : M17 independently enumerated stage states pure 
+KILLED false sink designation : M17_REF_SINK_LABEL 
+KILLED incorrect SCC size : M17_REF_COMPONENT_PARTITION 
+KILLED split cyclic SCC : M17_REF_CONDENSATION_CYCLE 
+KILLED merge disconnected SCC : M17_REF_STRONG_CONNECTIVITY 
+KILLED omit full trajectory : M17_MUTANT_LAYER_COUNT 
+KILLED forge prefix count : M17_MUTANT_REACH_COUNTS 
+KILLED omit cyclic endpoint : M17_MUTANT_REACH_ENDPOINTS 
+KILLED inject non-sink endpoint : M17_MUTANT_REACH_ENDPOINTS 
+KILLED mass-preserving false marginal kernel : M17_MUTANT_KERNEL 
+KILLED nonunit mixture : M15_REF_SUPPORT 
+KILLED wrong dual rhs : M15_REF_DUAL_AUX 
+KILLED false global price : M15_REF_GLOBAL_PRICE 
+KILLED false policy employment : M15 policy replay E 
+KILLED inadmissible focal action : M15_REF_RULE_ACTION 
+II-M17 19 semantic mutation kills PASS
+
+make reproduce
+stage bank low_heavy_J1_B20 closure worlds 132 graphs 8 
+stage bank high_heavy_J2_B26 closure worlds 366 graphs 18 
+stage bank low_heavy_J3_B26 closure worlds 522 graphs 30 
+solved k001 worlds 492 pools 6 masters 48 rounds 102 
+solved k002 worlds 1086 pools 6 masters 81 rounds 163 
+solved k003 worlds 1602 pools 6 masters 129 rounds 285 
+solved k007 worlds 492 pools 6 masters 160 rounds 336 
+solved k008 worlds 1086 pools 6 masters 200 rounds 426 
+solved k009 worlds 1602 pools 6 masters 274 rounds 657 
+II-M17 demand 60; worlds 3180; kernels 50880; trace 8640; closure_trace 4080; reach 9342; reach_states 30008; layers 2880; marginal 82080; panel_selection 2160; stage_graphs 56; stage_states 146720; stage_edges 565350; oracle 6360; pools 36; solutions 180; certificates 150; dual 217482; support 229; path_metrics 750; rule_metrics 275; first_actions 1950; transfers 60; transfer_path_metrics 250; columns 78162; rules 1373 
+II-M17 reports: 4 tables
+II-M17 full closure coupling bounds: 30 objective rows
+II-M17 reproduction: all 34 CSV tables byte-identical
+
+make plot: PASS; output inspected visually. Base R and standard shell tools.
+Preflight: naive explicit endpoint-sequence enumeration stopped fail-closed at 12,769 prefixes at J2 early/t3. Replaced with exact layered counting; final full closure support is preserved, and point optimization is explicitly panel-only with separately verified full-support intervals.
+Test-development note: initial synthetic SCC fixture compared integer and double labels using identical(); corrected the fixture to integer labels. Initial independent stage replay exposed zero-row firm-edge construction; corrected it and reran all reference gates. Initial independent bound reduction found a floating-point tie in outside-stop selection; fixed the 1e-10 tie rule and reran bounds. Initial injected endpoint mutation chose an already valid endpoint; fixed the fixture to a non-sink endpoint and reran the semantic suite. Final gates all passed.
+No repository files, index, commit, branches or remote configuration changed by this work.

@@ -1,0 +1,13 @@
+"context_id","panel","scenario","cash","bridge_net","bridge_reward","H","outside_reward","train_tokens"
+"k001","base","low_heavy_J1_B20",2,1,0.12,4,0.18,2
+"k002","base","high_heavy_J2_B26",2,1,0.12,4,0.18,2
+"k003","base","low_heavy_J3_B26",2,1,0.12,4,0.18,2
+"k004","base","low_heavy_J1_B20",4,1,0.12,4,0.18,2
+"k005","base","high_heavy_J2_B26",4,1,0.12,4,0.18,2
+"k006","base","low_heavy_J3_B26",4,1,0.12,4,0.18,2
+"k007","base","low_heavy_J1_B20",6,1,0.12,4,0.18,2
+"k008","base","high_heavy_J2_B26",6,1,0.12,4,0.18,2
+"k009","base","low_heavy_J3_B26",6,1,0.12,4,0.18,2
+"k010","weak_bridge","low_heavy_J1_B20",2,0,0.03,4,0.18,2
+"k011","weak_bridge","high_heavy_J2_B26",2,0,0.03,4,0.18,2
+"k012","weak_bridge","low_heavy_J3_B26",2,0,0.03,4,0.18,2
