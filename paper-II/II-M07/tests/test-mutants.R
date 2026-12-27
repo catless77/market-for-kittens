@@ -1,0 +1,53 @@
+source("tests/oracle.R")
+ctx<-rd("config","contexts")[1,];b<-rd("config","bundles");rec<-rd("config","recovery");liq<-rd("baseline","m05-liquidity");tv<-rd("baseline","m04-terminal");gamma<-rd("baseline","m04-general")$discount
+events<-rd("expected","events");base<-rd("baseline","m05-events");ev<-verify_events(events,base,ctx,b[2,])
+g<-tree(ctx,8,ev,b,rec,liq,tv,gamma)
+sel<-function(d)d[d$context=="matched"&d$cash==8&d$set=="truthful"&d$recovery=="on",]
+cols<-sel(rd("expected","columns"));rules<-sel(rd("expected","rules"))
+pick<-function(d,ambiguity="market",phase=NULL){
+  d<-sel(d);d<-d[d$ambiguity==ambiguity&d$mandate=="balanced_entry",]
+  if(!is.null(phase))d<-d[d$phase==phase,]
+  d
+}
+s<-pick(rd("expected","solutions"));c<-pick(rd("expected","certificates"),phase=2);d<-pick(rd("expected","dual"),phase=2);p<-pick(rd("expected","support"),phase=2)
+pri<-rd("config","priors");pr<-pri[pri$ambiguity=="market",];P<-as.matrix(pr[W]);rownames(P)<-pr$vertex;m<-rd("config","mandates");m<-m[m$mandate=="balanced_entry",]
+check<-function(s0=s,c0=c,d0=d,p0=p,cols0=cols,P0=P,m0=m)phase_check(s0,c0,d0,p0,cols0,g,P0,m0)
+invisible(check())
+r<-rules[rules$column==p$column[1],];invisible(refpolicy(g,r,"truthful","on"))
+hit<-0L
+reject<-function(expr,msg){z<-tryCatch({force(expr);""},error=function(e)conditionMessage(e));assert(identical(z,msg),paste("MUTANT_EXPECTED",msg,"GOT",z));hit<<-hit+1L}
+z<-events;z$reward[1]<-z$reward[1]+.01;reject(verify_events(z,base,ctx,b[2,]),"EVENT_COST")
+z<-events;z$hex_base_L[1]<-"0x1p-1";reject(verify_events(z,base,ctx,b[2,]),"EVENT_ENCODING")
+z<-events;z$hex_base_L[1]<-"0x1p-1";z$base_L[1]<-.5;reject(verify_events(z,base,ctx,b[2,]),"EVENT_BASE")
+z<-events;z$hex_adverse_L[1]<-"0x1p-1";z$adverse_L[1]<-.5;reject(verify_events(z,base,ctx,b[2,]),"EVENT_STRUCTURAL")
+reject(verify_events(events[-1,],base,ctx,b[2,]),"EVENT_COVERAGE")
+z<-d;z$row[2]<-"wrong";reject(check(d0=z),"CERT_ROW")
+z<-d;z$rhs[2]<-0;reject(check(d0=z),"CERT_ROW")
+z<-d;z$multiplier[2]<- -.01;reject(check(d0=z),"CERT_SIGN")
+z<-d;z$multiplier[grepl("^U:",z$row)]<-0;reject(check(d0=z),"CERT_AUX_DUAL")
+z<-p;z$lambda[1]<-0;reject(check(p0=z),"CERT_SUPPORT")
+z<-p;z$lambda[1]<-z$lambda[1]+.01;reject(check(p0=z),"CERT_SUPPORT")
+z<-p;z$column[1]<-"unknown";reject(check(p0=z),"CERT_SUPPORT")
+reject(check(p0=p[-1,]),"CERT_SUPPORT")
+z<-c;z$columns<-0;reject(check(c0=z),"CERT_DIAGNOSTIC")
+z<-c;z$price<-z$price+.01;reject(check(c0=z),"CERT_PRICE")
+z<-d;z$multiplier[1]<-z$multiplier[1]-.01;reject(check(d0=z),"CERT_PRICE")
+z<-c;z$upper<-z$upper+.01;reject(check(c0=z),"CERT_BOUND")
+z<-c;z$gap<-z$gap+.01;reject(check(c0=z),"CERT_BOUND")
+z<-c;z$primal<-z$primal+.01;reject(check(c0=z),"CERT_PHASE2")
+z<-cols;z$D_base_L[match(p$column[1],z$column)]<-10;reject(check(cols0=z),"CERT_PHASE2")
+z<-m;z$min_employment<-.99;reject(check(m0=z),"CERT_ROW")
+z<-r;z$action[1]<-"nonsense";reject(refpolicy(g,z,"truthful","on"),"POLICY_ACTION")
+z<-r;z$action[1]<-"inaccurate_search";reject(refpolicy(g,z,"truthful","on"),"POLICY_TRUTHFUL")
+z<-r;z$action[1]<-"recover";reject(refpolicy(g,z,"truthful","off"),"POLICY_RECOVERY")
+reject(refpolicy(g,z,"truthful","on"),"POLICY_ATTEMPT")
+reject(refpolicy(g,r[-1,],"truthful","on"),"POLICY_REACHABILITY")
+reject(refpolicy(g,rbind(r,r[1,]),"truthful","on"),"POLICY_KEYS")
+z<-r;z$node_cash[1]<-999;reject(refpolicy(g,z,"truthful","on"),"POLICY_REACHABILITY")
+# Phase 1: a genuinely infeasible structural target must not accept false zero.
+s<-pick(rd("expected","solutions"),"structural");c<-pick(rd("expected","certificates"),"structural",1)
+d<-pick(rd("expected","dual"),"structural",1);p<-pick(rd("expected","support"),"structural",1)
+pr<-pri[pri$ambiguity=="structural",];P<-as.matrix(pr[W]);rownames(P)<-pr$vertex
+invisible(check());z<-c;z$aux<-0;z$primal<-0;reject(check(c0=z),"CERT_PHASE1")
+z<-d;z$multiplier[2]<-2;reject(check(d0=z),"CERT_AUX_DUAL")
+cat("MUTANTS PASS:",hit,"specific output-level diagnostic witnesses; not production source mutation coverage\n")

@@ -1,0 +1,98 @@
+II-M07 qualification receipt — 2026-12-27
+Baseline repository HEAD: 41673b432d592e5c928800e264483e95a7865cc3; working tree clean.
+Eight frozen baseline inputs compared byte-for-byte to installed M06.
+R version 4.5.3 (2026-03-11) 
+ aarch64-apple-darwin25.6.0 
+CORE PASS: 1228 checks; all event groups, exact hex, accounting and recovery, action masks, analytical robust mixtures
+history-tree replay/pricing: matched 0 PASS; 253 nodes; 26 unique prices
+history-tree replay/pricing: matched 1 PASS; 29 nodes; 26 unique prices
+history-tree replay/pricing: matched 2 PASS; 983 nodes; 36 unique prices
+history-tree replay/pricing: matched 3 PASS; 1365 nodes; 36 unique prices
+history-tree replay/pricing: matched 4 PASS; 2549 nodes; 32 unique prices
+history-tree replay/pricing: matched 5 PASS; 5549 nodes; 36 unique prices
+history-tree replay/pricing: matched 6 PASS; 7824 nodes; 48 unique prices
+history-tree replay/pricing: matched 7 PASS; 11198 nodes; 56 unique prices
+history-tree replay/pricing: matched 8 PASS; 18621 nodes; 60 unique prices
+history-tree replay/pricing: matched 9 PASS; 29923 nodes; 60 unique prices
+history-tree replay/pricing: matched 10 PASS; 47095 nodes; 44 unique prices
+history-tree replay/pricing: matched 11 PASS; 66535 nodes; 48 unique prices
+history-tree replay/pricing: matched 12 PASS; 76012 nodes; 52 unique prices
+history-tree replay/pricing: expensive 0 PASS; 101 nodes; 26 unique prices
+history-tree replay/pricing: expensive 1 PASS; 29 nodes; 26 unique prices
+history-tree replay/pricing: expensive 2 PASS; 7 nodes; 24 unique prices
+history-tree replay/pricing: expensive 3 PASS; 637 nodes; 36 unique prices
+history-tree replay/pricing: expensive 4 PASS; 1043 nodes; 32 unique prices
+history-tree replay/pricing: expensive 5 PASS; 1089 nodes; 32 unique prices
+history-tree replay/pricing: expensive 6 PASS; 2222 nodes; 40 unique prices
+history-tree replay/pricing: expensive 7 PASS; 4822 nodes; 44 unique prices
+history-tree replay/pricing: expensive 8 PASS; 7047 nodes; 48 unique prices
+history-tree replay/pricing: expensive 9 PASS; 9093 nodes; 40 unique prices
+history-tree replay/pricing: expensive 10 PASS; 13679 nodes; 60 unique prices
+history-tree replay/pricing: expensive 11 PASS; 20935 nodes; 60 unique prices
+history-tree replay/pricing: expensive 12 PASS; 28236 nodes; 44 unique prices
+history-tree replay/pricing: stress 0 PASS; 253 nodes; 26 unique prices
+history-tree replay/pricing: stress 1 PASS; 29 nodes; 26 unique prices
+history-tree replay/pricing: stress 2 PASS; 1067 nodes; 36 unique prices
+history-tree replay/pricing: stress 3 PASS; 1451 nodes; 36 unique prices
+history-tree replay/pricing: stress 4 PASS; 1938 nodes; 32 unique prices
+history-tree replay/pricing: stress 5 PASS; 3298 nodes; 44 unique prices
+history-tree replay/pricing: stress 6 PASS; 4468 nodes; 44 unique prices
+history-tree replay/pricing: stress 7 PASS; 7142 nodes; 48 unique prices
+history-tree replay/pricing: stress 8 PASS; 12991 nodes; 40 unique prices
+history-tree replay/pricing: stress 9 PASS; 22207 nodes; 40 unique prices
+history-tree replay/pricing: stress 10 PASS; 36058 nodes; 32 unique prices
+history-tree replay/pricing: stress 11 PASS; 50638 nodes; 32 unique prices
+history-tree replay/pricing: stress 12 PASS; 57199 nodes; 36 unique prices
+VERIFIED: 732 event rows; 39 graphs; 555615 unmerged history-tree nodes; 1111 policy columns; 30186 rules; 3120 solutions; 4636 certificates; 240 runway summaries; 60 M06 correspondence rows
+MUTANTS PASS: 30 specific output-level diagnostic witnesses; not production source mutation coverage
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m04-general.csv: OK
+m04-terminal.csv: OK
+m05-events.csv: OK
+m05-liquidity.csv: OK
+m05-world-pairs.csv: OK
+m06-cases.csv: OK
+m06-core.R: OK
+m06-solutions.csv: OK
+solved matched 0 nodes 235 
+solved matched 1 nodes 28 
+solved matched 2 nodes 636 
+solved matched 3 nodes 812 
+solved matched 4 nodes 1794 
+solved matched 5 nodes 3368 
+solved matched 6 nodes 4362 
+solved matched 7 nodes 5672 
+solved matched 8 nodes 7961 
+solved matched 9 nodes 11680 
+solved matched 10 nodes 17230 
+solved matched 11 nodes 22209 
+solved matched 12 nodes 24055 
+solved expensive 0 nodes 84 
+solved expensive 1 nodes 28 
+solved expensive 2 nodes 7 
+solved expensive 3 nodes 465 
+solved expensive 4 nodes 595 
+solved expensive 5 nodes 607 
+solved expensive 6 nodes 1500 
+solved expensive 7 nodes 2842 
+solved expensive 8 nodes 3878 
+solved expensive 9 nodes 4996 
+solved expensive 10 nodes 6564 
+solved expensive 11 nodes 8225 
+solved expensive 12 nodes 10573 
+solved stress 0 nodes 234 
+solved stress 1 nodes 28 
+solved stress 2 nodes 990 
+solved stress 3 nodes 1233 
+solved stress 4 nodes 1683 
+solved stress 5 nodes 2881 
+solved stress 6 nodes 3667 
+solved stress 7 nodes 5583 
+solved stress 8 nodes 9571 
+solved stress 9 nodes 15667 
+solved stress 10 nodes 26163 
+solved stress 11 nodes 37917 
+solved stress 12 nodes 42974 
+II-M07: events 732; graphs 39; columns 1111; rules 30186; solutions 3120; certificates 4636; dual 33652; support 5972; runway 240 
+PASS: nine fresh CSVs byte-identical to independently verified frozen expected outputs
+PASS: independently checked phase I/II certificates against unmerged history-tree pricing and direct conditional-world replay; scope numerical, not real-arithmetic formal verification or empirical evidence.

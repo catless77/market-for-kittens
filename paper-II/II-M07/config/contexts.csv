@@ -1,0 +1,4 @@
+context,pair,initial,H,cash_max,search_extra_tokens,search_extra_loss
+matched,matched,U0,4,12,0,0
+expensive,matched,U0,4,12,1,0.02
+stress,stress,U1,4,12,0,0
