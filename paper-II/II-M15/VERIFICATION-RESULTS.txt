@@ -1,0 +1,64 @@
+II-M15 qualification | turn 2026-12-27
+Constructed model; no empirical data or practical recommendation.
+Canonical run:
+II-M15 demand 60; kernels 1632; worlds 720; oracle 2880; pools 180; solutions 900; certificates 755; dual 371483; support 1008; path_metrics 2535; first_actions 9815; columns 108096; rules 7285; transfers 60; transfer_path_metrics 270 
+
+Baseline and analytic core:
+bash tests/check-baseline.sh
+II-M15 M14 manifest correspondence: 99 baseline files + 9 inherited design files PASS
+config/timing.csv: OK
+config/paths.csv: OK
+II-M15 declared timing design reproduction PASS
+Rscript tests/test-core.R
+II-M15 analytic core: 111 assertions PASS
+
+Independent pilot:
+II-M15 independent verification: 1 contexts; 15 pools; 41923 unique-context/mode history nodes; 74 global pricing certificates; 82 deterministic policy replays; 3 M14 endpoint checks; 72 legacy oracle rows
+
+Full independent core and report verification:
+II-M15 independent verification: 12 contexts; 180 pools; 221766 unique-context/mode history nodes; 755 global pricing certificates; 563 deterministic policy replays; 18 M14 endpoint checks; 288 legacy oracle rows
+II-M15 independent report verification: all six derived tables PASS
+
+Executed semantic mutation tests (abridged to dispositions):
+killed support mass => M15_REF_SUPPORT 
+killed negative support => M15_REF_SUPPORT 
+killed unknown column => M15_REF_SUPPORT 
+killed missing dual row => M15_REF_DUAL_ROWS 
+killed duplicate dual row => M15_REF_DUAL_ROWS 
+killed cap RHS => M15_REF_DUAL_AUX 
+killed negative dual => M15_REF_DUAL_DOMAIN 
+killed auxiliary underprice => M15_REF_DUAL_AUX 
+killed global intercept => M15_REF_GLOBAL_PRICE 
+killed pricing claim => M15_REF_GLOBAL_PRICE 
+killed employment => M15_REF_METRICS 
+killed distress => M15_REF_METRICS 
+killed utility => M15_REF_METRICS 
+killed regret => M15_REF_METRICS 
+killed primal value => M15_REF_PRIMAL 
+killed dual value => M15_REF_GAP 
+killed gap => M15_REF_GAP 
+killed oracle corruption => M15_REF_METRICS 
+killed changed first-application indicator => M15 policy replay apply1 
+killed changed path bridge metric => M15 path metrics max_bridge_ever 
+killed first action claim => M15 first actions probability 
+killed missing required problem => M15_REF_OBJECTIVES 
+killed violated root category => M15_REF_RULE_ACTION 
+killed missing root history => M15_REF_RULE_COVERAGE 
+killed wrong public state => M15_REF_RULE_STATE 
+killed unavailable root action => M15_REF_RULE_AVAILABLE 
+killed duplicate rule => M15_REF_RULE_DUP 
+killed hidden-path label in public rule => M15_REF_RULE_COVERAGE 
+killed timing_comparison classification => timing_comparison classification 
+killed best_first_category best_categories => best_first_category best_categories 
+killed information_comparison classification => information_comparison classification 
+killed path_order pulse_minus_middle_lower => path_order pulse_minus_middle_lower 
+killed transfer_comparison classification => transfer_comparison classification 
+killed timing_summary max_bridge_ever => timing_summary max_bridge_ever 
+II-M15 semantic mutations: 34 killed
+
+Clean reproduction:
+II-M15 demand 60; kernels 1632; worlds 720; oracle 2880; pools 180; solutions 900; certificates 755; dual 371483; support 1008; path_metrics 2535; first_actions 9815; columns 108096; rules 7285; transfers 60; transfer_path_metrics 270 
+II-M15 derived reports: timing_comparison 420; best_first_category 60; information_comparison 180; path_order 60; transfer_comparison 60; timing_summary 100 
+II-M15 reproduction: all 21 CSV tables byte-identical
+
+Baseline, test, verify, mutants and reproduce targets executed as separate commands. Plot rendered and visually inspected. Independent reference prices were optimized after pilot by caching reference vectors and factoring terminal metric weights; full final verifier passes. No producer numerical output changed.

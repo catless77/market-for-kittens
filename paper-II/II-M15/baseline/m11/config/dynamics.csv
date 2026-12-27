@@ -1,0 +1,2 @@
+H,discount,wait_reward,train_tokens,train_reward,train_success,build_tokens,build_reward,basic_tokens,evidence_tokens,work_net,stop_tokens,stop_reward,outside_net,outside_reward,default_loss,distress_loss,recovery_grant,recovery_loss,recovery_success,probe_fee,high_threshold,signal_accuracy,terminal_job,terminal_skill,terminal_evidence,terminal_outside,terminal_distress
+4,0.85,0.05,2,-0.15,0.65,1,-0.08,1,2,1,1,0.08,1,0.18,0.55,0.22,2,0.15,0.45,0.03,0.2,0.8,1.15,0.18,0.06,0.1,-0.3
