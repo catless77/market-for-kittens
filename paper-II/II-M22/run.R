@@ -1,0 +1,6 @@
+options(warn=2)
+source("R/design22.R")
+source("R/solve22.R")
+args<-commandArgs(TRUE)
+x<-read20()
+solve22(x,design22(),if(length(args))args[1]else"expected")

@@ -1,0 +1,5 @@
+regime,technology,priority,eval_tokens,eval_cost
+light_neutral,light,1.0,2,0.045
+light_focus,light,1.7,2,0.045
+strict_neutral,strict,1.0,3,0.09
+strict_focus,strict,1.7,3,0.09
