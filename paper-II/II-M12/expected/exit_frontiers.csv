@@ -1,0 +1,5 @@
+"scenario","cash","tested","largest_strict_gain","first_eps_optimal","unresolved","strict_gain_cells","eps_optimal_cells"
+"high_heavy_J2_B26",4,"0.00;0.06;0.12;0.18;0.24;0.30;0.36",0,0.06,0,1,6
+"high_heavy_J2_B26",6,"0.00;0.06;0.12;0.18;0.24;0.30;0.36",0,0.06,0,1,6
+"low_heavy_J3_B26",4,"0.00;0.06;0.12;0.18;0.24;0.30;0.36",0.06,0.12,0,2,5
+"low_heavy_J3_B26",6,"0.00;0.06;0.12;0.18;0.24;0.30;0.36",0.06,0.12,0,2,5
