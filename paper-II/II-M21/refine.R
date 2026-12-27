@@ -1,0 +1,10 @@
+options(warn=2)
+source("baseline/m20/R/design20.R")
+source("baseline/m20/R/solve20.R")
+x<-read20()
+SC20<-"low_heavy_J3_B26"
+RES20<-1e-5;MAXQ20<-24L
+x$design<-x$design[(x$design$context_id=="k003"&x$design$slice%in%c("d00","d10_r025"))|(x$design$context_id=="k009"&x$design$slice=="d10_r025"),]
+stopifnot(nrow(x$design)==3)
+args<-commandArgs(TRUE)
+solve20(x,if(length(args))args[1]else"refinement")

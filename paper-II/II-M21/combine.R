@@ -1,0 +1,19 @@
+options(warn=2)
+args<-commandArgs(TRUE)
+j2<-if(length(args))args[1]else"expected";j3<-if(length(args)>1)args[2]else"refinement";out<-if(length(args)>2)args[3]else"combined"
+read<-function(dir,n)read.csv(file.path(dir,paste0(n,".csv")),stringsAsFactors=FALSE)
+old<-"baseline/m20/expected";key<-function(d)paste(d$context_id,d$slice,sep="|")
+s<-read(old,"slices");s$source<-"M20";r<-read(j3,"slices");j<-match(key(r),key(s));stopifnot(!anyNA(j));s[j,names(r)]<-r;s$source[j]<-"M21_J3_REFINEMENT"
+b<-read(j2,"slices");b$source<-"M21_J2";s<-rbind(s,b)
+E<-read(old,"endpoints");E$source<-"M20";r<-read(j3,"endpoints");j<-match(key(r),key(E));E[j,names(r)]<-r;E$source[j]<-"M21_J3_REFINEMENT"
+b<-read(j2,"endpoints");b$source<-"M21_J2";E<-rbind(E,b)
+cols<-c("context_id","slice","cap","regret_cap","floor_id","floor","status","utility_lower","utility_upper","gap")
+f<-read(old,"floor_frontiers")[cols];f$source<-"M20"
+r<-read(j3,"residuals");j<-match(paste(key(r),r$floor_id),paste(key(f),f$floor_id));stopifnot(!anyNA(j),all(f$status[j]=="BOUNDED"))
+f$utility_lower[j]<-r$new_lower;f$utility_upper[j]<-r$new_upper;f$gap[j]<-r$new_gap;f$status[j]<-r$status;f$source[j]<-"M21_J3_INTERSECTION"
+b<-read(j2,"floor_frontiers")[cols];b$source<-"M21_J2";f<-rbind(f,b)
+dir.create(out,recursive=TRUE,showWarnings=FALSE)
+for(n in c("slices","endpoints","floor_frontiers")){
+ z<-switch(n,slices=s,endpoints=E,floor_frontiers=f)
+ write.csv(z,file.path(out,paste0(n,".csv")),row.names=FALSE,na="NA")
+}

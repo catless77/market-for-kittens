@@ -1,0 +1,53 @@
+Sys.setenv(M12_VERIFY_LIBRARY="1")
+source("verify.R");source("tests/report-reference.R")
+n<-0L
+reject<-function(label,expr,pattern){
+  x<-tryCatch({force(expr);""},error=function(e)conditionMessage(e))
+  if(!nzchar(x)||!grepl(pattern,x,fixed=TRUE))stop(paste("MUTANT_SURVIVED_OR_WRONG_GATE",label,x))
+  n<<-n+1L;cat("killed",label,"=>",x,"\n")
+}
+# Use the fixed factorial case c0088 and full menu, no signal.
+x<-case_ref12(D[D$case_id=="c0088",]);menu<-"full";mode<-"none"
+p<-cbind(x$ca[c("case_id","scenario","cash")],menu=menu,information=mode)
+z<-lapply(x$sub[setdiff(core,c("oracle","graphs"))],function(t)t[t$information==mode&t$menu==menu,,drop=FALSE])
+audit<-function(t)audit_pool11(x$g[[mode]],menu,x$oracle[[menu]],t,d0$mandate,p)
+audit(z)
+mut<-function(label,table,field,row,delta,pattern){t<-z;t[[table]][[field]][row]<-t[[table]][[field]][row]+delta;reject(label,audit(t),pattern)}
+mut("column utility","columns","U",1,.05,"column replay")
+mut("column employment","columns","E",1,.05,"column replay")
+mut("first action mass","columns","first_wait",1,.05,"column replay")
+mut("state cash","rules","node_cash",1,1,"REF_RULE_STATE")
+mut("mixture mass","support","lambda",1,.05,"REF_SUPPORT")
+mut("primal objective","certificates","lower",1,.05,"REF_PRIMAL_OBJECTIVE")
+mut("dual price","certificates","price",1,.05,"REF_GLOBAL_PRICE")
+mut("upper bound","certificates","upper",1,.05,"REF_PRIMAL_DUAL_GAP")
+mut("dual RHS","dual","rhs",1,.05,"REF_DUAL_DOMAIN")
+mut("negative dual multiplier","dual","multiplier",2,-100,"REF_DUAL_DOMAIN")
+mut("aggregate utility","policy_metrics","U",1,.05,"policy_metrics")
+mut("summary","solutions","worst_utility",1,.05,"solutions")
+t<-z;t$rules<-t$rules[-1,];reject("missing rule",audit(t),"REF_RULE_COVERAGE")
+t<-z;t$rules$action[1]<-"inaccurate";reject("illegal action",audit(t),"REF_RULE_ACTION")
+t<-z;t$certificates<-t$certificates[-1,];reject("missing phase",audit(t),"REF_PHASE_COVERAGE")
+t<-z;t$solutions$status[1]<-"INFEASIBLE_CERTIFIED";reject("false status",audit(t),"REF_STATUS")
+t<-T$kernels;t$hire[1]<-t$hire[1]+.01;reject("stressed hire kernel",compare(t,B$kernels,c("pass_scale","scenario","environment","skill","action"),"stressed kernels"),"stressed kernels hire")
+t<-T$kernels;t$flag[1]<-t$flag[1]+.01;reject("stressed flag kernel",compare(t,B$kernels,c("pass_scale","scenario","environment","skill","action"),"stressed kernels"),"stressed kernels flag")
+t<-D[-1,];reject("omitted design case",compare(t,D,"case_id","design"),"design key coverage")
+t<-D;t$H[1]<-5;reject("changed horizon",compare(t,D,"case_id","design"),"design H")
+t<-D;t$pass_scale[1]<-.75;reject("changed shock",compare(t,D,"case_id","design"),"design pass_scale")
+t<-x;t$sub$oracle$known_world_optimum[1]<-99;reject("oracle inflation",audit_case12(t),"oracle")
+t<-x;t$sub$graphs$nodes[1]<-t$sub$graphs$nodes[1]+1;reject("graph shrink",audit_case12(t),"graphs nodes")
+R<-ref_report12(D,T$solutions,T$certificates,d0)
+bad<-function(name,field,value){
+  q<-readt("expected",name)
+  if(name=="factorial_effects")q$factor2[is.na(q$factor2)]<-""
+  q[[field]][1]<-value;reject(paste(name,field),compare(q,R[[name]],report_keys12[[name]],name),name)
+}
+bad("contrasts","gain_class","FEASIBILITY_RESCUE")
+bad("contrasts","slack_reduction_lo",99)
+bad("exit","classification","STRICT_GAIN_OVER_IMMEDIATE_EXIT")
+bad("exit_frontiers","first_eps_optimal",99)
+bad("runway","first_tested",99)
+bad("factorial_metrics","lo",99)
+bad("factorial_effects","positive",99)
+bad("factorial_switches","changed",99)
+cat("II-M12 semantic mutations:",n,"killed\n")

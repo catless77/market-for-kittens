@@ -1,0 +1,5 @@
+options(warn=2)
+source("R/design21.R")
+source("R/solve21.R")
+args<-commandArgs(TRUE)
+solve21(read21(),if(length(args))args[1]else"expected")
