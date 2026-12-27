@@ -1,0 +1,4 @@
+"scenario","active_starts","no_reachable_pure","multiple_endpoints","reachable_cycles","reachable_cyclic_sinks","max_endpoints","max_reachable"
+"low_heavy_J1_B20",228,0,12,12,0,2,612
+"high_heavy_J2_B26",5922,4140,5346,5346,4140,113,156
+"low_heavy_J3_B26",1608,696,918,768,696,354,355
