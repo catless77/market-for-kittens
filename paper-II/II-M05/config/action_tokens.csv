@@ -1,0 +1,8 @@
+action,tokens
+wait,0
+learn,2
+search,1
+search_more,2
+evidence_search,2
+inaccurate_search,1
+work,0

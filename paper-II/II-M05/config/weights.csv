@@ -1,0 +1,14 @@
+weight,wU,wE,wX
+u,1,0,0
+u_e1,1,1,0
+u_e4,1,4,0
+u_e8,1,8,0
+u_x2,1,0,2
+u_x8,1,0,8
+u_e1_x2,1,1,2
+u_e4_x2,1,4,2
+u_e8_x2,1,8,2
+u_e4_x8,1,4,8
+employment,0,1,0
+survival,0,0,1
+employment_safe,0,1,1

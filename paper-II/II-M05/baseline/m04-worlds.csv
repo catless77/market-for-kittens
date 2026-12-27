@@ -1,0 +1,6 @@
+world,F,belief,cost,mode,J_early,J_middle,J_late,early_periods,middle_periods,learn_p,learn_cost_scale,work_learn_p,stay_scale
+stable,100,adaptive,0.12,no_refill,100,100,100,2,2,0.45,1,0.20,1
+contraction,100,adaptive,0.12,no_refill,100,40,20,2,2,0.45,1,0.20,1
+weak_screen,100,stale,0.35,refill,100,40,20,2,2,0.45,1,0.20,1
+distrust,200,adaptive,0.03,no_refill,40,20,20,2,2,0.45,1,0.20,1
+hard_learning,100,adaptive,0.12,no_refill,100,40,20,2,2,0.15,1.6,0.08,0.9
