@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An exploratory methodological case study of public claims about IT career mentoring, reporting units, selection, and partial identification.">
+  <meta name="color-scheme" content="light dark">
+  <title>The Market for Kittens — Research</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f7f5f0;
+      --ink: #203328;
+      --muted: #526258;
+      --line: #c9cfc5;
+      --accent: #244b3a;
+      --button-text: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1.0625rem/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(100% - 3rem, 49rem);
+      margin: clamp(2.5rem, 9vw, 7rem) auto 4rem;
+    }
+    .project {
+      margin: 0 0 2.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--line);
+      font-weight: 650;
+      font-size: .95rem;
+    }
+    h1 {
+      font: 500 clamp(2.05rem, 6vw, 3.65rem)/1.12 Georgia, "Times New Roman", serif;
+      letter-spacing: -.035em;
+      margin: 0 0 .75rem;
+      max-width: 24ch;
+    }
+    .subtitle {
+      font: italic 1.2rem/1.4 Georgia, "Times New Roman", serif;
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+    }
+    p { margin: 0 0 1.1rem; }
+    .publication {
+      margin-top: 2rem;
+      padding: 1.3rem 0 1.15rem;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .details {
+      color: var(--muted);
+      font-size: .9rem;
+      margin: .65rem 0 0;
+    }
+    a.paper {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--button-text);
+      border-radius: .35rem;
+      padding: .8rem 1.15rem;
+      text-decoration: none;
+      font-weight: 650;
+    }
+    a.paper:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+    .limitations { margin-top: 1.3rem; font-size: .93rem; color: var(--muted); }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #14231c;
+        --ink: #e7ece5;
+        --muted: #b6c6b8;
+        --line: #43594b;
+        --accent: #a4d5b9;
+        --button-text: #14231c;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="project">The Market for Kittens</p>
+    <h1>What can public claims tell us about IT career mentoring?</h1>
+    <p class="subtitle">A case study of reporting units and selection on 2R</p>
+    <p>We study what publicly reported figures can—and cannot—establish about the IT career-mentoring marketplace, using the Russian platform 2R as a case study. Our exploratory analysis examines survey selection, employer encounters and reported employment outcomes, deriving conditional bounds under explicit assumptions.</p>
+    <p>The aim is not to determine whether a particular platform or individual has acted improperly, but to distinguish evidence from assumptions and identify what additional information would be needed to evaluate disputed claims.</p>
+    <div class="publication">
+      <a class="paper" href="2r-research-M20-paper.pdf" type="application/pdf">Read the M20 manuscript (PDF)</a>
+      <p class="details">Version 0.20.0-review · 2026-12-27 · 14 pages</p>
+    </div>
+    <p class="limitations">Exploratory review manuscript, not peer-reviewed or independently empirically validated. The calculations do not establish market-wide prevalence, causal effects, or individual wrongdoing. The PDF retains its original controlled-review notice.</p>
+  </main>
+</body>
+</html>
