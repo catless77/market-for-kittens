@@ -1,0 +1,44 @@
+source("tests/oracle.R")
+dir<-"expected";ca<-rd("config","cases")[2,]
+g<-ref_graph(ca,rd("baseline","m05-events"),rd("baseline","m05-liquidity"),rd("baseline","m04-terminal"),rd("baseline","m04-general")$discount)
+pick<-function(d)d[d$case==ca$case&d$set=="all"&d$scope=="global"&d$interval=="interior"&d$mandate=="balanced_entry",]
+s<-pick(rd(dir,"solutions"));c<-pick(rd(dir,"certificates"));c<-c[c$phase==2,]
+d<-pick(rd(dir,"dual"));d<-d[d$phase==2,];p<-pick(rd(dir,"support"));p<-p[p$phase==2,]
+cols<-rd(dir,"columns");cols<-cols[cols$case==ca$case&cols$set=="all",]
+r<-rd(dir,"rules");r<-r[r$case==ca$case&r$set=="all"&r$column==p$column[1],]
+check<-function(s0=s,c0=c,d0=d,p0=p,cols0=cols)verify_phase(s0,c0,d0,p0,cols0,g)
+invisible(check());invisible(ref_policy(g,r,"all"))
+hit<-0L
+reject<-function(expr,code){
+  result<-tryCatch({force(expr);""},error=function(e)conditionMessage(e))
+  assert(identical(result,code),paste("MUTANT_EXPECTED",code,"GOT",result));hit<<-hit+1L
+}
+z<-d;z$row[2]<-"wrong";reject(check(d0=z),"CERT_ROW")
+z<-d;z$rhs[2]<-0;reject(check(d0=z),"CERT_ROW")
+z<-d;z$multiplier[2]<- -.01;reject(check(d0=z),"CERT_DUAL_SIGN")
+z<-d;z$multiplier[6:7]<-0;reject(check(d0=z),"CERT_AUX_DUAL")
+z<-p;z$lambda[1]<-0;reject(check(p0=z),"CERT_SUPPORT")
+z<-p;z$lambda[1]<-z$lambda[1]+.01;reject(check(p0=z),"CERT_SUPPORT")
+z<-p;z$column[1]<-"nonexistent";reject(check(p0=z),"CERT_SUPPORT")
+reject(check(p0=p[-1,]),"CERT_SUPPORT")
+z<-c;z$columns<-1;reject(check(c0=z),"CERT_DIAGNOSTIC_DOMAIN")
+z<-c;z$price<-z$price+.01;reject(check(c0=z),"CERT_PRICE")
+z<-d;z$multiplier[1]<-z$multiplier[1]-.01;reject(check(d0=z),"CERT_PRICE")
+z<-c;z$upper<-z$upper+.01;reject(check(c0=z),"CERT_BOUND")
+z<-c;z$gap<-z$gap+.01;reject(check(c0=z),"CERT_BOUND")
+z<-c;z$primal<-z$primal+.01;reject(check(c0=z),"CERT_PHASE2_PRIMAL")
+z<-s;z$min_employment<-.99;reject(check(s0=z),"CERT_ROW")
+z<-cols;z$UL[match(p$column[1],z$column)]<-99;reject(check(cols0=z),"CERT_PHASE2_PRIMAL")
+z<-r;z$action[1]<-"nonsense";reject(ref_policy(g,z,"all"),"POLICY_ACTION")
+z<-r;z$action[1]<-"inaccurate_search";reject(ref_policy(g,z,"truthful"),"POLICY_TRUTHFUL")
+reject(ref_policy(g,r[-1,],"all"),"POLICY_REACHABILITY")
+reject(ref_policy(g,rbind(r,r[1,]),"all"),"POLICY_KEYS")
+z<-r;z$belief[1]<-"p0";reject(ref_policy(g,z,"all"),"POLICY_REACHABILITY")
+# Phase I negative bound and violated shared slack are indispensable.
+s<-rd(dir,"solutions");s<-s[s$case==ca$case&s$set=="all"&s$scope=="global"&s$interval=="full"&s$mandate=="balanced_entry",]
+select<-function(n){z<-rd(dir,n);z[z$case==ca$case&z$set=="all"&z$scope=="global"&z$interval=="full"&z$mandate=="balanced_entry"&z$phase==1,]}
+c<-select("certificates");d<-select("dual");p<-select("support")
+invisible(check())
+z<-c;z$aux<-0;z$primal<-0;reject(check(c0=z),"CERT_PHASE1_PRIMAL")
+z<-d;z$multiplier[2]<-2;reject(check(d0=z),"CERT_AUX_DUAL")
+cat("MUTANTS PASS:",hit,"specific output-level diagnostic witnesses; not production source mutation coverage\n")

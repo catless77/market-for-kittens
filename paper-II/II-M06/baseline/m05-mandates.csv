@@ -1,0 +1,5 @@
+mandate,min_employment,max_distress
+safety_only,0,0
+safe_entry,0.05,0
+balanced_entry,0.10,0.10
+employment_push,0.20,0.50

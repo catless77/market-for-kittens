@@ -1,0 +1,18 @@
+args<-commandArgs(TRUE);out<-if(length(args))args[1] else "preview/II-M06-robust-mandates.png"
+dir.create(dirname(out),recursive=TRUE,showWarnings=FALSE)
+d<-read.csv("expected/solutions.csv");d<-subset(d,set=="truthful")
+intervals<-c("point","interior","full")
+counts<-sapply(intervals,function(k)c(sum(d$interval==k&d$scope=="menu"&d$status=="OPTIMAL_CERTIFIED"),sum(d$interval==k&d$scope=="global"&d$status=="OPTIMAL_CERTIFIED")))
+b<-subset(d,case=="m4_u0_8"&scope=="global"&mandate=="balanced_entry");b<-b[match(intervals,b$interval),]
+png(out,width=1440,height=800,res=144,type=if(capabilities("cairo"))"cairo" else getOption("bitmapType"))
+par(mfrow=c(1,2),mar=c(5,4.7,4.5,1.3),oma=c(2.8,0,3.8,0),family="sans",bg="white",las=1)
+cl<-c("#65758B","#137F77")
+p<-barplot(counts,beside=TRUE,col=cl,border=NA,ylim=c(0,40),names.arg=c("Point .50","[.25,.75]","[0,1]"),ylab="Feasible mandates (out of 40)",main="Feasibility across prior ranges",cex.names=.88)
+text(p,counts+1,counts,cex=.85)
+legend("topright",legend=c("M05 menu hull","M06 global"),fill=cl,bty="n",cex=.82)
+p<-barplot(b$lower[1:2],xlim=c(.2,3.8),ylim=c(0,.63),col=cl[2],border=NA,names.arg=c("Point .50","[.25,.75]"),ylab="Worst-case model utility",main="Balanced entry example",xpd=FALSE,cex.names=.9)
+text(p,b$lower[1:2]+.025,sprintf("%.3f",b$lower[1:2]),cex=.84)
+text(3.1,.10,"Infeasible",cex=.82,col="#65758B");axis(1,at=3.1,labels="[0,1]",tick=FALSE,line=1.1,cex.axis=.9)
+mtext("II-M06 | Persistent prior ambiguity and constrained policy space",side=3,outer=TRUE,line=2,font=2,cex=1.1)
+mtext("Constructed scenarios; truthful-only scope. Not observed labour-market outcomes.",side=1,outer=TRUE,line=1,cex=.83)
+dev.off()
