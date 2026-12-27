@@ -1,0 +1,15 @@
+"context_id","objective","round","run_id","column","lambda"
+"k003","employment_zero",1,"k003:employment_zero:01","c0002",0.119417705221588
+"k003","employment_zero",1,"k003:employment_zero:01","c0005",0.880582294778412
+"k003","employment_zero",2,"k003:employment_zero:02","c0002",0.404137055726668
+"k003","employment_zero",2,"k003:employment_zero:02","c0005",0.595862944273332
+"k003","employment_ten",1,"k003:employment_ten:01","c0002",0.462626184049233
+"k003","employment_ten",1,"k003:employment_ten:01","c0004",0.11415801980398
+"k003","employment_ten",1,"k003:employment_ten:01","c0005",0.423215796146787
+"k009","employment_zero",1,"k009:employment_zero:01","c0005",1
+"k009","employment_zero",2,"k009:employment_zero:02","c0004",0.87150754085175
+"k009","employment_zero",2,"k009:employment_zero:02","c0005",0.12849245914825
+"k009","employment_zero",3,"k009:employment_zero:03","c0004",1
+"k009","employment_ten",1,"k009:employment_ten:01","c0004",1
+"k009","mandate",1,"k009:mandate:01","c0001",0.299671203688064
+"k009","mandate",1,"k009:mandate:01","c0004",0.700328796311936

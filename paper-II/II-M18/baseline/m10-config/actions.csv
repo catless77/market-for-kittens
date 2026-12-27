@@ -1,0 +1,5 @@
+action,tickets,claim,effort
+out,0,out,0
+basic,1,basic,0.07
+evidence,2,enhanced,0.22
+inaccurate,2,enhanced,0.10

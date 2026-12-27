@@ -1,0 +1,9 @@
+"scenario","vacancies","graphs","states","edges","graphs_without_pure","graphs_with_cycles","graphs_with_cyclic_sink","min_pure","max_pure","pure_states","cyclic_sinks"
+"low_heavy_J1_B20",0,4,11200,36000,0,0,0,4,4,16,0
+"low_heavy_J1_B20",1,4,11200,45060,0,4,0,2,2,8,0
+"high_heavy_J2_B26",0,6,13440,41328,0,0,0,4,4,24,0
+"high_heavy_J2_B26",1,6,13440,52242,2,6,2,0,2,8,2
+"high_heavy_J2_B26",2,6,13440,52290,0,6,0,2,3,17,0
+"low_heavy_J3_B26",1,10,28000,112650,2,10,2,0,2,15,2
+"low_heavy_J3_B26",2,10,28000,112730,1,10,1,0,4,28,1
+"low_heavy_J3_B26",3,10,28000,113050,0,9,0,2,4,26,0

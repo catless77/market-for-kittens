@@ -1,0 +1,20 @@
+options(warn=2)
+a<-commandArgs(TRUE);dir<-if(length(a))a[1]else"expected";out<-if(length(a)>1)a[2]else"preview/II-M18-frontiers.png"
+F<-read.csv(file.path(dir,"full_frontiers.csv"));R<-read.csv(file.path(dir,"rounds.csv"))
+png(out,width=1680,height=1020,res=155)
+par(mfrow=c(1,2),mar=c(5.5,5,4,1.5),oma=c(2,0,3,0),family="sans",cex=.91)
+z<-F[F$objective=="employment_zero",];w<-F[F$objective=="employment_ten",]
+xx<-seq_len(nrow(z));lab<-paste0(rep(c("J1","J2","J3"),2)," / ",z$cash)
+plot(xx,z$lower*100,ylim=c(0,25),xlim=c(.6,6.4),type="n",xaxt="n",xlab="Initial vacancies / cash tokens",ylab="Guaranteed terminal employment (%)",main="Full joint employment frontier")
+grid(nx=NA,ny=NULL,col="#e6e9ee");axis(1,xx,lab,las=2)
+abline(v=3.5,lty=3,col="#9a9a9a");segments(xx-.14,0,xx-.14,z$lower*100,lwd=8,col="#397c9b");segments(xx+.14,0,xx+.14,w$lower*100,lwd=8,col="#d09a42")
+for(i in xx)text(i+.14,w$lower[i]*100+.65,sprintf("%.2f",w$lower[i]*100),cex=.7,col="#75501c")
+legend("topleft",c("Zero distress","10% distress cap"),col=c("#397c9b","#d09a42"),lwd=8,bty="n",cex=.85)
+ref<-read.csv(file.path(dir,"refined.csv"));rr<-ref[ref$objective!="mandate",]
+y<-4:1;plot(NA,xlim=c(0,25),ylim=c(.3,4.7),yaxt="n",xlab="Guaranteed employment (%)",ylab="",main="Closing the J3 employment intervals")
+axis(2,y,c("2 / cap 0","2 / cap .10","6 / cap 0","6 / cap .10"),las=1,cex.axis=.75);grid(nx=NULL,ny=NA,col="#e6e9ee")
+segments(rr$m17_lower*100,y,rr$m17_upper*100,y,lwd=5,col="#aab4bf");points(rr$lower*100,y,pch=21,bg="#257c5c",col="white",cex=1.6);text(rr$lower*100,y+.28,sprintf("%.4f%%",rr$lower*100),cex=.82,col="#1d5e46")
+legend("bottomright",c("M17 certified interval","M18 closed value"),lwd=c(5,NA),pch=c(NA,19),col=c("#aab4bf","#257c5c"),bty="n",cex=.76)
+mtext("The Market for Kittens II | M18",outer=TRUE,side=3,line=.8,font=2,cex=1.35)
+mtext("Constructed model values, not empirical employment probabilities. J1/J2: inherited M17; J3: M18.",outer=TRUE,side=1,line=.1,col="#555555",cex=.86)
+dev.off()

@@ -1,0 +1,9 @@
+options(warn=2)
+args<-commandArgs(TRUE);dir<-if(length(args))args[1]else"expected"
+r<-read.csv(file.path(dir,"refined.csv"),stringsAsFactors=FALSE);w<-read.csv("baseline/m17/expected/full_bounds.csv",stringsAsFactors=FALSE)
+d<-read.csv("config/equilibrium-contexts.csv",stringsAsFactors=FALSE);z<-merge(w,d[c("context_id","scenario","cash")],by="context_id",sort=FALSE)
+z<-z[match(paste(w$context_id,w$objective),paste(z$context_id,z$objective)),]
+j<-match(paste(z$context_id,z$objective),paste(r$context_id,r$objective));i<-which(!is.na(j))
+out<-data.frame(context_id=z$context_id,scenario=z$scenario,cash=z$cash,objective=z$objective,cap=z$cap,floor=z$floor,lower=z$witness_lower,upper=z$panel_upper,gap=z$gap,status=ifelse(z$status=="FULL_INFEASIBLE_CERTIFIED","INFEASIBLE_M17",ifelse(z$gap<=2e-7,"CLOSED_M17","BOUNDED_M17")),source="M17")
+out$lower[i]<-r$lower[j[i]];out$upper[i]<-r$upper[j[i]];out$gap[i]<-r$gap[j[i]];out$status[i]<-r$status[j[i]];out$source[i]<-"M18"
+write.csv(out,file.path(dir,"full_frontiers.csv"),row.names=FALSE,na="NA")
