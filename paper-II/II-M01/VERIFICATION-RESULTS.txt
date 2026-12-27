@@ -1,0 +1,81 @@
+II-M01 v0.1.0 | 2026-12-27 | executable canonical scenario qualification
+Rscript (R) version 4.5.3 (2026-03-11)
+Executed: make qualify, make plot
+Canonical results use base R; no package downloads, randomness or network. All artificial path counts are computational enumerations, not observations. Figure manually inspected; no reproducible PNG byte identity across devices claimed.
+Actual qualification output:
+Rscript --vanilla verify.R expected config
+PASS: 78 frozen input cells; 952 output cells across 7 tables.
+PASS: independent integer enumeration of 10 x 1,000,000 artificial lattice paths (6 funnels + 4 factorial cells).
+PASS: exact scenario keys, numeric roles, NA roles, tie flags, utility and regret.
+               funnel.csv               utility.csv      decision_summary.csv 
+                       78                       108                        42 
+world_weight_frontier.csv             factorial.csv        scale_frontier.csv 
+                       48                        28                       108 
+         common_scale.csv 
+                      540 
+Rscript --vanilla tests/test-core.R
+PASS: 1331 exhaustive parameter triples, 1,331,000 grid paths, probability conservation, payoff and monotonicity.
+PASS: domain rejection, zero/unit boundaries, all ties, affine endpoint/interior/no-tie cases, scale invariance.
+Rscript --vanilla tests/test-mutants.R expected
+[1] 78
+               funnel.csv               utility.csv      decision_summary.csv 
+                       78                       108                        42 
+world_weight_frontier.csv             factorial.csv        scale_frontier.csv 
+                       48                        28                       108 
+         common_scale.csv 
+                      540 
+REJECTED: duplicate_world_strategy [ M01_FUNNEL_KEYS ]
+REJECTED: missing_world_strategy [ M01_FUNNEL_KEYS ]
+REJECTED: unknown_strategy_label [ M01_FUNNEL_KEYS ]
+REJECTED: invalid_conditional_probability [ M01_INPUT_PROB_BP ]
+REJECTED: fractional_basis_point [ M01_INPUT_PROB_BP ]
+REJECTED: nonfinite_probability [ M01_INPUT_PROB_BP ]
+REJECTED: duplicate_valuation [ M01_PAYOFF_KEYS ]
+REJECTED: negative_fixed_cost [ M01_INPUT_PAYOFF_MILLI ]
+REJECTED: mislabelled_employment_objective [ M01_SUSTAIN_OBJECTIVE ]
+REJECTED: factorial_opportunity_confound [ M01_FACTORIAL_COMMON_P ]
+REJECTED: factorial_comparator_drift [ M01_FACTORIAL_COMMON_V ]
+REJECTED: valid_counterfactual_input_claimed_canonical [ M01_CONFIG_FUNNEL_opportunity_bp ]
+REJECTED: duplicate_output_key [ M01_VERIFY_FUNNEL_KEYS ]
+REJECTED: screen_rejection_used_unconditionally [ M01_VERIFY_FUNNEL_rejected ]
+REJECTED: retention_condition_erased [ M01_VERIFY_FUNNEL_sustained ]
+REJECTED: wrong_mass_but_preserved_total [ M01_VERIFY_FUNNEL_none ]
+REJECTED: collapse_two_worlds [ M01_VERIFY_UTILITY_KEYS ]
+REJECTED: fixed_payoff_ignored [ M01_VERIFY_UTILITY_utility ]
+REJECTED: regret_sign_inverted [ M01_VERIFY_UTILITY_regret ]
+REJECTED: conditional_winner_flipped [ M01_VERIFY_UTILITY_best ]
+REJECTED: maximin_conflated_with_minimax_regret [ M01_VERIFY_DECISION_minimax_regret ]
+REJECTED: numeric_tie_weight_drift [ M01_VERIFY_FRONTIER_tie_weight_W1 ]
+REJECTED: no_cross_as_false_root [ M01_VERIFY_FRONTIER_tie_weight_W1 ]
+REJECTED: factorial_noncrossed_cells_removed [ M01_VERIFY_FACTORIAL_KEYS ]
+REJECTED: scale_frontier_erased [ M01_VERIFY_SCALE_FRONTIER_tie_scale ]
+REJECTED: fixed_cost_scaled_to_zero [ M01_VERIFY_SCALE_utility ]
+REJECTED: zero_opportunity_tie_broken [ M01_VERIFY_SCALE_best ]
+REJECTED: missing_output_table [ M01_VERIFY_INVENTORY ]
+PASS: 28 distinct diagnostic-specific mutants rejected; clean controls passed.
+GENERATED II-M01: funnel.csv=6, utility.csv=12, decision_summary.csv=6, world_weight_frontier.csv=6, factorial.csv=4, scale_frontier.csv=12, common_scale.csv=60
+       objective strategy worst_utility best_utility max_regret maximin
+    sustain_only        P     0.1211250    0.1211250  0.1353750   FALSE
+    sustain_only        V     0.2052000    0.2052000  0.0513000    TRUE
+    sustain_only        F     0.1575000    0.2565000  0.0477000   FALSE
+ constructed_net        P     0.1132625    0.1132625  0.1167125   FALSE
+ constructed_net        V     0.1974800    0.1974800  0.0324950    TRUE
+ constructed_net        F     0.1161250    0.2299750  0.0813550   FALSE
+ minimax_regret
+          FALSE
+          FALSE
+           TRUE
+          FALSE
+           TRUE
+          FALSE
+PASS: 78 frozen input cells; 952 output cells across 7 tables.
+PASS: independent integer enumeration of 10 x 1,000,000 artificial lattice paths (6 funnels + 4 factorial cells).
+PASS: exact scenario keys, numeric roles, NA roles, tie flags, utility and regret.
+               funnel.csv               utility.csv      decision_summary.csv 
+                       78                       108                        42 
+world_weight_frontier.csv             factorial.csv        scale_frontier.csv 
+                       48                        28                       108 
+         common_scale.csv 
+                      540 
+PASS: seven clean generated CSVs byte-identical to frozen expected outputs
+II-M01 QUALIFIED: canonical static model and independent executable checks

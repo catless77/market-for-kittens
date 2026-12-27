@@ -1,0 +1,7 @@
+"objective","a","b","diff_W1","diff_W2","slope","tie_weight_W1","status"
+"sustain_only","P","V",-0.084075,-0.084075,0,NA,"NO_TIE"
+"sustain_only","P","F",-0.135375,-0.036375,-0.099,NA,"NO_TIE"
+"sustain_only","V","F",-0.0513,0.0477,-0.099,0.481818181818182,"INTERIOR_TIE"
+"constructed_net","P","V",-0.0842175,-0.0842175,0,NA,"NO_TIE"
+"constructed_net","P","F",-0.1167125,-0.00286249999999998,-0.11385,NA,"NO_TIE"
+"constructed_net","V","F",-0.032495,0.081355,-0.11385,0.714580588493632,"INTERIOR_TIE"
