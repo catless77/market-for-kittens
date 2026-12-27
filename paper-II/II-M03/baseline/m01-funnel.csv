@@ -1,0 +1,7 @@
+world,strategy,opportunity_bp,rejection_bp,retention_bp
+W1,P,1500,500,8500
+W1,V,2400,500,9000
+W1,F,3000,500,9000
+W2,P,1500,500,8500
+W2,V,2400,500,9000
+W2,F,3000,2500,7000

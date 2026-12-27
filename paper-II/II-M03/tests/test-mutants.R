@@ -1,0 +1,35 @@
+source("tests/oracle.R")
+args<-commandArgs(TRUE); out<-if(length(args))args[1] else "expected"
+ref<-oracle(); raw<-lapply(names(ref),function(n)read.csv(file.path(out,paste0(n,".csv")),stringsAsFactors=FALSE));names(raw)<-names(ref)
+count<-0
+reject<-function(n,tag,fn,code) {
+  x<-fn(raw[[n]]);e<-tryCatch({verify_table(n,x,ref[[n]]);NULL},error=identity)
+  stopifnot(inherits(e,"error"),conditionMessage(e)==paste(n,code,sep=":"))
+  count<<-count+1;cat("REJECT",tag,conditionMessage(e),"\n")
+}
+edit<-function(column,i,value)function(d){d[i,column]<-value;d}
+delta<-function(column,i)function(d){d[i,column]<-d[i,column]+.01;d}
+reject("beliefs","ignore reachable-pool Bayes",delta("actual",1),"VALUE_actual")
+reject("beliefs","collapse competence into accuracy",delta("perceived",3),"VALUE_perceived")
+reject("beliefs","stale belief replaced by actual",edit("assumed_F",13,0),"VALUE_assumed_F")
+reject("beliefs","missing state",function(d)d[-1,],"KEY")
+reject("screening","test cost ignored",delta("perceived_net",1),"VALUE_perceived_net")
+reject("screening","invalid value of information",delta("EVSI",1),"VALUE_EVSI")
+reject("screening","wrong no-test policy",edit("policy",1,"reject"),"VALUE_policy")
+reject("screening","false-positive branch flipped",edit("pass_flag",1,"reject"),"VALUE_pass_flag")
+reject("screening","conditional acceptance wrong",delta("alpha01",1),"VALUE_alpha01")
+reject("screening","truth-like priority leaked",delta("weight",1),"VALUE_weight")
+reject("screening","realized/perceived conflation",delta("realized_net",1),"VALUE_realized_net")
+reject("screening","retention not conditional",delta("retention",1),"VALUE_retention")
+reject("allocation","capacity leakage",delta("screened",1),"VALUE_screened")
+reject("allocation","duplicate signal cell",function(d){d[2,]<-d[1,];d},"KEY")
+reject("strata","excluded absent cohort mislabeled",edit("sustain_prob",3,0),"NA_sustain_prob")
+reject("strata","non-screened treated as rejected",delta("rejected",1),"VALUE_rejected")
+reject("strata","candidate cost dropped",delta("net_utility",1),"VALUE_net_utility")
+reject("market","wrongful rejection mislabeled",delta("wrongful_rejected",1),"VALUE_wrongful_rejected")
+reject("market","inaccuracy confused with low competence",delta("inaccurate_started",1),"VALUE_inaccurate_started")
+reject("market","undefined mistake rate treated as zero",edit("inaccurate_acceptance_rate",1,0),"NA_inaccurate_acceptance_rate")
+reject("market","cost of screening omitted",delta("test_cost",1),"VALUE_test_cost")
+reject("market","vacancies ignored",delta("unused_capacity",1),"VALUE_unused_capacity")
+reject("market","column missing",function(d)d[,names(d)!="employer_net"],"SCHEMA")
+cat("PASS",count,"diagnostic-specific output mutations\n")
