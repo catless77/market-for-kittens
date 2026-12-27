@@ -1,0 +1,3 @@
+"context_id","round","run_id","environment","base_environment","path_id","s1","s2","s3","s4","oracle","utility","regret","violation","added"
+"k003",1,"k003:regret:01","closure:flat:p01:w007:1.1.1.1","p01:w007","flat",1,1,1,1,0.627773095806847,0.5797478972538,0.0480251985530468,1.11022302462516e-16,FALSE
+"k009",1,"k009:regret:01","closure:late_deep:p01:w007:1.1.1.1","p01:w007","late_deep",1,1,1,1,0.706168582982381,0.608492509982625,0.0976760729997554,0,FALSE

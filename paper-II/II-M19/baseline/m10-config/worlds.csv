@@ -1,0 +1,8 @@
+world,priority_neutral,exposure_equal,intake_equal,strict_fast,strict_cheap,screen_parity
+baseline,0,0,0,0,0,0
+neutral_priority,1,0,0,0,0,0
+equal_exposure,0,1,0,0,0,0
+equal_intake,0,0,1,0,0,0
+faster_strict,0,0,0,1,0,0
+cheaper_strict,0,0,0,0,1,0
+screen_parity,0,0,0,0,0,1

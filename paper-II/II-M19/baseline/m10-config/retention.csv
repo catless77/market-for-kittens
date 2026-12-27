@@ -1,0 +1,7 @@
+type,action,retention
+L,basic,0.70
+L,evidence,0.70
+L,inaccurate,0.45
+H,basic,0.91
+H,evidence,0.91
+H,inaccurate,0.72
