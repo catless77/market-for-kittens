@@ -1,0 +1,13 @@
+"scenario","population","low","high","N","market","vacancies","budget"
+"low_heavy_J1_B20","low_heavy",5,3,8,"J1_B20",1,20
+"low_heavy_J2_B20","low_heavy",5,3,8,"J2_B20",2,20
+"low_heavy_J3_B20","low_heavy",5,3,8,"J3_B20",3,20
+"low_heavy_J1_B26","low_heavy",5,3,8,"J1_B26",1,26
+"low_heavy_J2_B26","low_heavy",5,3,8,"J2_B26",2,26
+"low_heavy_J3_B26","low_heavy",5,3,8,"J3_B26",3,26
+"high_heavy_J1_B20","high_heavy",3,5,8,"J1_B20",1,20
+"high_heavy_J2_B20","high_heavy",3,5,8,"J2_B20",2,20
+"high_heavy_J3_B20","high_heavy",3,5,8,"J3_B20",3,20
+"high_heavy_J1_B26","high_heavy",3,5,8,"J1_B26",1,26
+"high_heavy_J2_B26","high_heavy",3,5,8,"J2_B26",2,26
+"high_heavy_J3_B26","high_heavy",3,5,8,"J3_B26",3,26
