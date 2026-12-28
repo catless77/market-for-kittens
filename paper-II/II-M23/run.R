@@ -1,0 +1,5 @@
+options(warn=2)
+source("R/design23.R")
+source("R/eval23.R")
+source("R/solve23.R")
+a<-commandArgs(TRUE);solve23(read20(),if(length(a))a[1]else"expected")
