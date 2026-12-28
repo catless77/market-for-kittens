@@ -1,0 +1,21 @@
+M28_CHECKED_PIVOT_RETRY M06_SIMPLEX_PRIMAL 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 7.41957e-19 
+II-M33 d13 173 priced anchors of 184 ; 60 priced cells of 78 ; zero new full replays
+II-M33 d14 163 priced anchors of 184 ; 54 priced cells of 78 ; zero new full replays
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 7.88509e-20 
+M33_PRICE_RETRY d15:ANCHOR:n105 M27_RETRY_NO_STABLE_PIVOT 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 7.88509e-20 
+M33_NUMERIC_BOUND d15:ANCHOR:n105 M27_RETRY_NO_STABLE_PIVOT 
+M28_CHECKED_PIVOT_RETRY Lapack routine dgesv: system is exactly singular: U[20,20] = 0 
+M28_CHECKED_PIVOT_RETRY Lapack routine dgesv: system is exactly singular: U[20,20] = 0 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 1.76954e-18 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 3.74486e-21 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 7.92356e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.72711e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.72711e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 1.19054e-18 
+M28_CHECKED_PIVOT_RETRY Lapack routine dgesv: system is exactly singular: U[34,34] = 0 
+II-M33 d15 162 priced anchors of 184 ; 61 priced cells of 78 ; zero new full replays
+II-M33 d16 162 priced anchors of 184 ; 60 priced cells of 78 ; zero new full replays
+II-M33 d17 163 priced anchors of 184 ; 60 priced cells of 78 ; zero new full replays
+II-M33 d18 154 priced anchors of 184 ; 60 priced cells of 78 ; zero new full replays

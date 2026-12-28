@@ -1,0 +1,12 @@
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 2.50345e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 2.50282e-19 
+II-M33 d07 170 priced anchors of 184 ; 66 priced cells of 78 ; zero new full replays
+M28_CHECKED_PIVOT_RETRY Lapack routine dgesv: system is exactly singular: U[24,24] = 0 
+II-M33 d08 164 priced anchors of 184 ; 66 priced cells of 78 ; zero new full replays
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 7.13711e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 7.13714e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 7.13723e-19 
+II-M33 d09 154 priced anchors of 184 ; 60 priced cells of 78 ; zero new full replays
+II-M33 d10 158 priced anchors of 184 ; 57 priced cells of 78 ; zero new full replays
+II-M33 d11 146 priced anchors of 184 ; 57 priced cells of 78 ; zero new full replays
+II-M33 d12 172 priced anchors of 184 ; 60 priced cells of 78 ; zero new full replays

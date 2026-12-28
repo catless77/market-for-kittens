@@ -1,0 +1,35 @@
+II-M31 v0.31.0-research — verification record — 2026-12-28
+BASELINE: PASS — 392 inherited baseline files plus each inherited
+configuration matched the installed M30 subject manifest, equilibrium
+design rebuilt; installed predecessor verified. No Git mutation.
+CORE: PASS — rational vertex/cell geometry, exhaustive tree design,
+analytic realized-depth cost and thresholds, mixture concavity,
+pair-witness fixture. Two inherited LP degeneracy fixtures PASS.
+PRODUCTION: PASS — full six-panel experiment, 36 contexts, 648 new
+globally priced LPs (all 648 pricing phases CLOSED), 72 new anchors
+(43 numerically closed, 29 bounded); 576 posterior cells (356
+numerically closed, 220 bounded); 575 checked finite hull LPs and
+one independently verified pair fallback. 845 eligible inherited
+full-support candidates; zero new full-world replays.
+REFERENCE: PASS — all 36 contexts, 648 global pricing certificates,
+576 full-support upper witness bounds. Independently reconstructed
+master graphs and checked rule identities, candidate bounds on the
+master, anchors, globally priced duals, finite-hull and selected
+witness support. Full-world source extrema are inherited from
+independently qualified M30, not re-replayed.
+DECISIONS: PASS — 72 preference/context combinations; 1,332 trees,
+4,176 leaf bounds, 17,316 tree values, 2,808 menu values, 936 gain
+rows, 144 threshold rows, 683 continuous frontier segments; all
+independently checked including line intersections. All 936 net
+gain material classifications resolved; 11 second-gain and 65
+adaptive-gain classifications remain bounded and unresolved.
+MUTANTS: PASS — 19/19 targeted semantic dataset corruptions rejected
+by the intended verifier gate (geometry, source, price, hull/witness,
+leaf, menu, threshold, frontier, aggregate).
+REPRODUCTION: PASS — second full six-panel 36-context production
+and report run; all 30 CSV tables byte-identical (diff -qr, exit 0).
+PLOT: generated from verified summary.csv.
+No empirical calibration or new full-world policy-mixture replays;
+no assertion of point identification of bounded cells.
+Repository HEAD b99c6def0330279cb184e404c2066bd39632ae6d at entry;
+no commits, pushes or writes to repository performed.

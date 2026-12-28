@@ -1,0 +1,16 @@
+II-M33 report d15 p01 all imprecision and probability levels
+II-M33 report d15 p02 all imprecision and probability levels
+imprecision_leaf_bounds 
+[1] TRUE
+imprecision_tree_values 
+[1] TRUE
+probability_tree_values 
+[1] TRUE
+menu_values 
+[1] TRUE
+gains 
+[1] TRUE
+adaptive_gain_lower integer double  [1] TRUE
+net_uncertainty_brackets 
+[1] TRUE
+II-M33 actual merged subject shard correspondence d15 PASS

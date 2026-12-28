@@ -1,0 +1,8 @@
+Rscript tests/test-mutants.R
+II-M33 report d15 p01 all imprecision and probability levels
+II-M33 report d15 p02 all imprecision and probability levels
+Error: M33_SHARD_CORRESPONDENCE_gains
+Execution halted
+Error: s == 0 is not TRUE
+Execution halted
+make: *** [mutants] Error 1

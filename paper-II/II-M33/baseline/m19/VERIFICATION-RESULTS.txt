@@ -1,0 +1,52 @@
+II-M19 EXECUTED QUALIFICATION — 2026-12-28
+Prepared and installed M18 manifests match; both payloads SHA-256 verified.
+Rscript (R) version 4.5.3 (2026-03-11)
+
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M19 M18 manifest correspondence: 157 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M19 core: coupled regret, optimistic relaxation direction, actual J2 count/stop witness, missing endpoint rejected
+Rscript verify.R expected
+independent k001 stop sandwich 132 closure worlds; all 492 finite/panel oracles
+independent k007 stop sandwich 132 closure worlds; all 492 finite/panel oracles
+independent k002 stop sandwich 17881830 closure worlds; all 1086 finite/panel oracles
+independent k008 stop sandwich 17881830 closure worlds; all 1086 finite/panel oracles
+independent k003:regret:01 all 306108 exact oracle + candidate replays; finite master and global pricing; admitted FALSE 
+independent k009:regret:01 all 306108 exact oracle + candidate replays; finite master and global pricing; admitted FALSE 
+II-M19 independent verification: all six cells;   exact layered counts, optimistic oracle inequalities, all J3 fixed-trajectory oracles, exact candidate replay and global regret pricing
+Rscript verify-report.R expected
+II-M19 combined 30-cell report: 25 numerically closed, 5 infeasible, zero unresolved; nonregret rows unchanged
+
+Rscript tests/test-mutants.R
+REJECTED coverage REF19 coverage 
+REJECTED rectangle REF19_RECT_UPPER 
+REJECTED finite_oracle REF19 initial oracle 
+REJECTED stop_bound REF19_STOP_BOUNDS 
+REJECTED full_oracle REF19_ORACLE_EXTREMA 
+REJECTED dual M15_REF_GLOBAL_PRICE 
+REJECTED regret REF19 group regret 
+REJECTED adverse_path REF19_SEPARATION_MEMBERSHIP 
+REJECTED false_admission REF19_ROW_ADMISSION 
+REJECTED sign REF19_REPORT_SIGN 
+II-M19 10 independent-verifier output mutations rejected
+
+k001 STOP 132 closure trajectories certified by bound, max optimistic 0.525793125000 finite/panel 0.525793125000 regret upper 1e-09 
+k007 STOP 132 closure trajectories certified by bound, max optimistic 0.525793125000 finite/panel 0.525793125000 regret upper 1e-09 
+k002 STOP 17881830 closure trajectories certified by bound, max optimistic 0.525793125000 finite/panel 0.525793125000 regret upper 1e-09 
+k008 STOP 17881830 closure trajectories certified by bound, max optimistic 0.525793125000 finite/panel 0.525793125000 regret upper 1e-09 
+k003:regret:01 master 1602 restricted regret 0.048025199 full 0.048025199 interval 0.048025197 0.048025200 gap 2.53e-09 added FALSE CLOSED_NUMERIC 
+k009:regret:01 master 1602 restricted regret 0.097676073 full 0.097676073 interval 0.097676071 0.097676074 gap 2.53e-09 added FALSE CLOSED_NUMERIC 
+II-M19 reproduction: all 13 CSV tables byte-identical
+
+Declared scope: six new regret cells; 4 stop sandwiches; 2 exact J3 candidates; 0 admitted additional rows.
+J1 closure 132, J2 closure 17881830, J3 closure 306108 labelled trajectories per context.
+All 1440 base/path oracle groups across contexts checked. Reference exact oracle DP on every J3 fixed trajectory (612216); production exact DP 304280 and stop-sandwich pruned 307936.
+All 6360 finite/panel oracles independently checked. Each J3 candidate replayed on all 306108 closure + 1080 finite worlds.
+Independent optimistic upper DP, weighted relational layer counts, exact reference DP, normalized history replay and global regret pricing.
+No-pure and cyclic sink cases retained; stage-game construction and 24 non-regret cells are inherited, not newly executed here.
+The report has 25 numerically closed cells, 5 inherited infeasibilities, 0 unresolved. Floating-point certificates, not exact rational or outward-rounded interval arithmetic.
+All 13 CSVs byte-identical. Preview generated and visually inspected. Actual repository never modified.

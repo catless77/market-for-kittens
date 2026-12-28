@@ -1,0 +1,4 @@
+"error_id","max_errors","description"
+"E0",0,"perfect"
+"E1",1,"one_possible_error"
+"E2",2,"unrestricted_two_answers"

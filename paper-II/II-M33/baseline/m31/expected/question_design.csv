@@ -1,0 +1,4 @@
+"question_id","description","test","p01","p02"
+"q01","terminal_vs_ever_hired","weight_E>=weight_J",TRUE,TRUE
+"q02","career_occupancy_vs_early_entry","weight_C>=weight_T",TRUE,TRUE
+"q03","career_total_at_least_thirteen_fourteenths","career_weight>=13/14",FALSE,TRUE

@@ -1,0 +1,49 @@
+II-M32 v0.32.0-research — verification record — 2026-12-28
+BASELINE: PASS — 432 inherited baseline files plus each inherited
+configuration matched the installed M31 subject manifest; equilibrium
+design rebuilt; installed predecessor verified. No Git mutation.
+
+CORE: PASS — independent rational union geometry, root-equivalence
+identities, question-specific costs, nonmonotone continuous-region
+analytic fixtures and two inherited LP degeneracy fixtures.
+
+PRODUCTION: PASS — all six panel shards, 36 contexts, 288 globally
+priced LPs (all 288 pricing phases CLOSED), 288 root-equivalent unions.
+560/576 E1 posterior intervals CLOSED_NUMERIC; 16 BOUNDED explicitly.
+All 288 finite-hull LPs checked; 262 hull uppers selected, 26 inherited
+root uppers selected in priced unions. 845 feasible inherited
+full-support candidates, zero new full-world replays.
+
+REFERENCE: PASS — 36/36 contexts, all 288 global pricing certificates
+and 288 root-equivalence identities, all 576 upper witness intervals.
+Independently reconstructed master graphs, reachable rules, source
+witness bounds on the master, inherited anchors, global dual pricing,
+hull duals, support and interval arithmetic. Full-world extrema
+inherited from independently qualified M30, not re-replayed.
+
+REPORT: PASS — 216 context/preference/error combinations, 12,528
+leaf bounds, 363,636 tree values, 58,968 menu values, 19,656 gain
+rows, 12,384 continuous region rows, 546 summaries, 6,552 ambiguity
+penalty rows. Independent region oracle used affine crossing points
+and strict interval tests, including nonempty sets, endpoints and
+grid concordance. All uniform perfect-answer M31 tree/menu/gain
+bounds reproduce. Every net gain classification resolves; 86
+second-query and 469 adaptive E0 comparisons remain unresolved.
+All E1 and E2 gain classifications resolve.
+
+MUTANTS: PASS — 20/20 targeted semantic corruptions rejected at
+the intended gate. Extracted d32 subject shard from actual merged
+results; regenerated local decision rows byte-value-identical to
+full experiment, retaining the exceptional E1 adaptive witness.
+Mutants cover error budget, costs, union geometry, inherited
+anchor, world membership, price, hull/witness, path cost, menu,
+region membership/endpoints, ambiguity penalty and summary.
+
+REPRODUCTION: PASS — second full six-panel experiment and report;
+all 34 expected CSV tables byte-identical (diff -qr exit 0).
+PLOT: generated from checked summary and continuous regions.
+No empirical calibration; no claim that adversarial error budget
+equals an estimated stochastic error rate.
+
+Repository HEAD at entry c6e18583e42fc22b8e1f84a2e49921b57402c555;
+no commits, pushes or writes to repository performed.

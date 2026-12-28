@@ -1,0 +1,22 @@
+II-M33 d25 162 priced anchors of 184 ; 60 priced cells of 78 ; zero new full replays
+II-M33 d26 169 priced anchors of 184 ; 63 priced cells of 78 ; zero new full replays
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 2.05752e-18 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 1.7809e-18 
+II-M33 d27 170 priced anchors of 184 ; 66 priced cells of 78 ; zero new full replays
+M28_CHECKED_PIVOT_RETRY M06_SIMPLEX_PRIMAL 
+M28_CHECKED_PIVOT_RETRY M06_SIMPLEX_PRIMAL 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.07894e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.07894e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.08028e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.08028e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.21714e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.20867e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 6.20867e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 5.94683e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 5.94683e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 5.94806e-19 
+II-M33 d28 160 priced anchors of 184 ; 66 priced cells of 78 ; zero new full replays
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 1.2119e-19 
+M28_CHECKED_PIVOT_RETRY system is computationally singular: reciprocal condition number = 1.2119e-19 
+II-M33 d29 165 priced anchors of 184 ; 68 priced cells of 78 ; zero new full replays
+II-M33 d30 175 priced anchors of 184 ; 58 priced cells of 78 ; zero new full replays

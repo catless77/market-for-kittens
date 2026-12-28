@@ -1,0 +1,26 @@
+Rscript tests/test-mutants.R
+II-M33 report d15 p01 all imprecision and probability levels
+II-M33 report d15 p02 all imprecision and probability levels
+II-M33 actual merged subject shard correspondence d15 PASS
+REJECTED wrong-noise : REF33_UNCERTAINTY_DESIGN 
+REJECTED wrong-probability-cost : REF33_PROB_COST_DESIGN 
+REJECTED wrong-vertex : REF33_VERTEX 
+REJECTED missing-cell-vertex : REF33_CELL_GEOMETRY 
+REJECTED bad-convex-mass : REF33_DECOMPOSITION 
+REJECTED missing-posterior : REF33_POSTERIOR_SCOPE 
+REJECTED wrong-master-world : REF33_MASTER 
+REJECTED false-anchor : REF33_ANCHOR_BOUNDS 
+REJECTED false-price : REF30_GLOBAL_PRICE 
+REJECTED hide-numeric-residual : REF33_ANCHOR_NUMERIC_BOUND 
+REJECTED false-hull : REF33_HULL_VALUE 
+REJECTED false-hull-dual : REF33_HULL_DUAL 
+REJECTED false-nested : REF33_NESTED_LOWER 
+REJECTED false-posterior : REF33_POSTERIOR_INTERVAL 
+REJECTED false-imprecision-leaf : REF33_LEAF 
+REJECTED false-corruption-lower : REF33_PROB_LOWER_COMPONENTS 
+REJECTED invalid-guard : REF33_GUARD_DOMAIN 
+REJECTED false-guard-value : REF33_GUARD_VALUE 
+REJECTED wrong-menu : REF33_MENU 
+REJECTED wrong-bracket : REF33_BRACKET 
+REJECTED wrong-summary : REF33_SUMMARY_GAIN 
+II-M33 21 semantic verifier mutants rejected
