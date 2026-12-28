@@ -1,0 +1,9 @@
+{
+  "note": "Designed hypothetical monitoring/review schedules; no parameter is an estimate or operational recommendation. Baseline inherited unchanged. Alternative schedules are declared before any M07 outcome is evaluated; only the monitor object changes, not compensation or physical production.",
+  "schedules": {
+    "reviewed": {"sensitivity":"7/10","false_signal":"9/50","confirm_true":"17/20","confirm_false":"1/10","monitor_cost":"9/100","review_cost":"1/20","process_cost":"3/100"},
+    "careful_review": {"sensitivity":"7/10","false_signal":"9/50","confirm_true":"17/20","confirm_false":"1/25","monitor_cost":"9/100","review_cost":"3/40","process_cost":"3/100"},
+    "precision_review": {"sensitivity":"7/10","false_signal":"3/50","confirm_true":"17/20","confirm_false":"1/25","monitor_cost":"3/25","review_cost":"3/40","process_cost":"3/100"},
+    "low_burden": {"sensitivity":"2/5","false_signal":"2/25","confirm_true":"17/20","confirm_false":"1/10","monitor_cost":"1/20","review_cost":"1/20","process_cost":"3/100"}
+  }
+}
