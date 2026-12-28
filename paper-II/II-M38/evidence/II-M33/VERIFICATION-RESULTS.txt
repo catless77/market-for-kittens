@@ -1,0 +1,62 @@
+II-M33 v0.33.0-research — 2026-12-28
+Disposition: qualified constructed experiment with bounded numerical/full-world
+and probabilistic optimization residuals, not an empirically validated model.
+
+PASS  Custody: installed M32 manifest checked, baseline correspondence
+      of 470 copied files plus all inherited configs; independently
+      regenerated declared equilibrium design byte-identical.
+PASS  Core tests: independent geometry, convex witness decomposition,
+      guarded convex kink/contamination endpoints.
+PASS  Checked-pivot LP fixtures: both captured M27 degenerate masters.
+PASS  Complete production: six panels, all 36 contexts, 27 base CSVs.
+      7,956 emitted globally priced LPs: 5,785 anchor, 2,171 cell.
+      7,272 anchor intervals, 2,808 new posterior intervals.
+      No new full-world replays; frozen certified full-world witnesses.
+PASS  Independent production verifier (final reference implementation):
+      all six panels, all 36 contexts, every emitted primal/dual/global
+      price and retained feasible witness; certified inherited bounds.
+PASS  Full report production: 34 CSV tables total;
+      20,880 imprecision leaf rows, 173,160 imprecision tree rows,
+      111,888 probability tree rows, 46,224 menu rows,
+      15,408 gain rows, 428 summary rows and 2,736 uncertainty brackets.
+PASS  Independent report verifier: all 72 context/preference combinations,
+      both uncertainty families, all scenario/cost grids; exact coverage,
+      analytic lower, feasible guard/subgradient upper, menu and summary.
+PASS  Complete independent production reproduction: second full execution
+      of all six panels plus reporting; all 34 CSV tables byte-identical.
+PASS  Actual merged-subject d15 shard correspondence: exact numeric values
+      (integer/double CSV inference normalized by type only).
+PASS  21 semantic verifier mutants rejected at their designated gates.
+PASS  Plot rendered and visual layout checked.
+
+The first production attempt was rejected on d15:n105
+M27_RETRY_NO_STABLE_PIVOT. The final production attempts the equivalent
+price with a bounded retry and retains a valid unpriced convex interval
+when the solver still cannot certify a price. The final d15:n105 interval
+is [0.1050279, 0.1118191]; no synthetic LP certificate is emitted.
+All 7,956 prices actually emitted are CLOSED. Price closure refers to
+the relaxed master, not full-world anchor or posterior closure.
+2,007 anchors and 1,521 new posterior intervals have open full-world
+bounds. The contamination guard model has open coupled-optimum bounds.
+
+Initial independent hold5_duration checker rejected d29 restricted-master
+support mass: sum(lambda)-1 approximately 2.760669e-10. The inherited
+solver's raw support mass admission tolerance is 1e-8, whereas the old
+independent checker expected 1e-10. Final reference explicitly admits
+only positive finite raw support with mass error <1e-8, normalizes to sum
+one, and then applies the unchanged independent primal metric, cap,
+dual, and global price checks. Rechecked every panel with final verifier.
+No production value, cap, price or dual threshold changed.
+
+Initial extracted-shard comparison rejected gains.csv only because a
+column with all zero values inferred integer locally and double globally.
+Debug comparison confirmed numerical equality. Final extraction coerces
+both numerical columns to double prior to exact comparison; all rows and
+values are exact, then all 21 mutated actual-subject shards rejected.
+
+Evidence in verification/. Tests were executed on R 4.5.3 (see runtime).
+The computational gates are reproducible through make qualify on compatible
+R/LAPACK systems; byte identity was demonstrated on this runtime, not
+promised across every platform. The installer and packaging are verified
+separately after this content is sealed. Repository HEAD at start:
+38fb2102e78b8becc1e6523fa4aa0978d0c288a3.

@@ -1,0 +1,515 @@
+II-M22 QUALIFICATION — 2026-12-28
+Rscript (R) version 4.5.3 (2026-03-11)
+Installed M21 manifest identical to prepared M21; 280 entries verified.
+=== Inherited baseline and executable core ===
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M22 M21 manifest correspondence: 213 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M22 threshold, support augmentation, zero threshold, and relative outside-reward Lipschitz tests PASS
+=== Independent full support and pricing ===
+independent s001:01:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s001:02:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s001:03:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s001:04:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s001:05:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s001:06:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s002:01:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s002:02:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s002:03:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s002:04:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s002:05:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s002:06:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s003:01:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s003:02:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s003:03:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s003:04:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s003:05:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s003:06:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s004:01:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s004:02:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s004:03:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s004:04:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s004:05:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s004:06:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s005:01:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s005:02:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s005:03:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s005:04:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s005:05:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s005:06:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s006:01:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s006:02:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s006:03:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s006:04:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s006:05:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s006:06:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s007:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s007:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s007:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s007:04:01 J3 full bounds/pricing 186624 expanded 1 admitted
+independent s007:04:02 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s007:05:01 J3 full bounds/pricing 139968 expanded 0 admitted
+independent s007:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s008:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s008:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s008:03:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s008:03:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s008:04:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s008:05:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s008:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s009:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s009:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s009:03:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s009:03:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s009:04:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s009:04:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s009:05:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s009:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s010:01:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s010:02:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s010:03:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s010:04:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s010:05:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s010:06:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s011:01:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s011:02:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s011:03:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s011:04:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s011:05:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s011:06:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s012:01:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s012:02:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s012:03:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s012:04:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s012:05:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s012:06:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s013:01:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s013:02:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s013:03:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s013:04:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s013:05:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s013:06:01 J1 full bounds/pricing 0 expanded 0 admitted
+independent s014:01:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s014:02:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s014:03:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s014:04:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s014:05:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s014:06:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s015:01:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s015:02:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s015:03:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s015:04:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s015:05:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s015:06:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s016:01:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s016:02:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s016:03:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s016:04:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s016:05:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s016:06:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s017:01:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s017:02:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s017:03:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s017:04:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s017:05:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s017:06:01 J2 full bounds/pricing 0 expanded 0 admitted
+independent s018:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s018:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s018:03:01 J3 full bounds/pricing 16632 expanded 2 admitted
+independent s018:03:02 J3 full bounds/pricing 9612 expanded 0 admitted
+independent s018:04:01 J3 full bounds/pricing 19224 expanded 0 admitted
+independent s018:05:01 J3 full bounds/pricing 19224 expanded 0 admitted
+independent s018:06:01 J3 full bounds/pricing 19224 expanded 0 admitted
+independent s019:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s019:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s019:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s019:04:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s019:05:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s019:06:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s020:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s020:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s020:03:01 J3 full bounds/pricing 16632 expanded 1 admitted
+independent s020:03:02 J3 full bounds/pricing 19224 expanded 1 admitted
+independent s020:03:03 J3 full bounds/pricing 19224 expanded 0 admitted
+independent s020:04:01 J3 full bounds/pricing 19224 expanded 0 admitted
+independent s020:05:01 J3 full bounds/pricing 19224 expanded 0 admitted
+independent s020:06:01 J3 full bounds/pricing 19224 expanded 0 admitted
+independent s021:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s021:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s021:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s021:04:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s021:05:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s021:06:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s022:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s022:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s022:03:01 J3 full bounds/pricing 186624 expanded 1 admitted
+independent s022:03:02 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s022:04:01 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s022:05:01 J3 full bounds/pricing 139968 expanded 0 admitted
+independent s022:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s023:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s023:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s023:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s023:04:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s023:05:01 J3 full bounds/pricing 287568 expanded 1 admitted
+independent s023:05:02 J3 full bounds/pricing 289548 expanded 0 admitted
+independent s023:06:01 J3 full bounds/pricing 299160 expanded 0 admitted
+independent s024:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s024:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s024:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s024:04:01 J3 full bounds/pricing 186624 expanded 1 admitted
+independent s024:04:02 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s024:05:01 J3 full bounds/pricing 139968 expanded 0 admitted
+independent s024:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s025:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s025:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s025:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s025:04:01 J3 full bounds/pricing 186624 expanded 1 admitted
+independent s025:04:02 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s025:05:01 J3 full bounds/pricing 139968 expanded 0 admitted
+independent s025:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s026:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s026:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s026:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s026:04:01 J3 full bounds/pricing 6 expanded 0 admitted
+independent s026:05:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s026:05:02 J3 full bounds/pricing 283824 expanded 1 admitted
+independent s026:05:03 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s026:06:01 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s027:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s027:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s027:03:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s027:03:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s027:04:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s027:04:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s027:05:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s027:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s028:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s028:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s028:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s028:04:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s028:04:02 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s028:04:03 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s028:05:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s028:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s029:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s029:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s029:03:01 J3 full bounds/pricing 239760 expanded 1 admitted
+independent s029:03:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s029:04:01 J3 full bounds/pricing 95904 expanded 0 admitted
+independent s029:05:01 J3 full bounds/pricing 95904 expanded 0 admitted
+independent s029:06:01 J3 full bounds/pricing 95904 expanded 0 admitted
+independent s030:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s030:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s030:03:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s030:03:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s030:04:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s030:04:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s030:05:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s030:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s031:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s031:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s031:03:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s031:03:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s031:04:01 J3 full bounds/pricing 287712 expanded 1 admitted
+independent s031:04:02 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s031:05:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s031:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s032:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s032:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s032:03:01 J3 full bounds/pricing 186624 expanded 1 admitted
+independent s032:03:02 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s032:04:01 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s032:05:01 J3 full bounds/pricing 139968 expanded 0 admitted
+independent s032:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s033:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s033:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s033:03:01 J3 full bounds/pricing 186624 expanded 1 admitted
+independent s033:03:02 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s033:04:01 J3 full bounds/pricing 143856 expanded 0 admitted
+independent s033:05:01 J3 full bounds/pricing 139968 expanded 0 admitted
+independent s033:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s034:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s034:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s034:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s034:04:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s034:05:01 J3 full bounds/pricing 287568 expanded 1 admitted
+independent s034:05:02 J3 full bounds/pricing 289548 expanded 0 admitted
+independent s034:06:01 J3 full bounds/pricing 287712 expanded 0 admitted
+independent s035:01:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s035:02:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s035:03:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s035:04:01 J3 full bounds/pricing 0 expanded 0 admitted
+independent s035:05:01 J3 full bounds/pricing 287568 expanded 1 admitted
+independent s035:05:02 J3 full bounds/pricing 289548 expanded 0 admitted
+independent s035:06:01 J3 full bounds/pricing 299160 expanded 0 admitted
+II-M22 independent all 35 cases full support, global dual pricing, group separation and fixed-world replay PASS
+=== Independent report verification ===
+II-M22 all 175 advantages, 35 endpoints/thresholds, inherited and monotone tightening, 32 case contrasts, 10 outside thresholds, 5 interactions and 20 stability counts verified
+=== Independent-verifier mutations ===
+REJECTED design REF22_FIXED_COORDINATES 
+REJECTED coverage REF22 coverage 
+REJECTED support REF20_SUPPORT 
+REJECTED dual REF20_GLOBAL_PRICE 
+REJECTED bound REF22_INTERVAL 
+II-M22 5 independent verifier mutations rejected
+REJECTED prune REF22_PRUNING 
+REJECTED admission REF22_ADMISSION 
+REJECTED anchor REF22_ANCHORS 
+II-M22 3 independent verifier mutations rejected
+REJECTED advantage REF22_ADVANTAGE 
+REJECTED threshold REF22_THRESHOLD 
+REJECTED inherited REF22_INHERITED_QUERY_SCOPE 
+REJECTED order REF22 threshold edges 
+REJECTED outside REF22_OUTSIDE_THRESHOLD 
+REJECTED contrast REF22_CONTRAST_INTERVAL 
+REJECTED interaction REF22_INTERACTION_RESULT 
+REJECTED stability REF22_STABILITY 
+II-M22 8 independent verifier mutations rejected
+=== Reproduction ===
+s001:01:01 J1 base cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s001:02:01 J1 base cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s001:03:01 J1 base cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s001:04:01 J1 base cash 2 lambda 6 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s001:05:01 J1 base cash 2 lambda 12 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+s001:06:01 J1 base cash 2 lambda Inf E D U 0.0088290 0.0000000 0.3778999 expanded 0 gap 1.01e-09 added 0 CLOSED_NUMERIC 
+s002:01:01 J1 base cash 4 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s002:02:01 J1 base cash 4 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s002:03:01 J1 base cash 4 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s002:04:01 J1 base cash 4 lambda 6 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s002:05:01 J1 base cash 4 lambda 12 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+s002:06:01 J1 base cash 4 lambda Inf E D U 0.0088290 0.0000000 0.3778999 expanded 0 gap 1.01e-09 added 0 CLOSED_NUMERIC 
+s003:01:01 J1 base cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s003:02:01 J1 base cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s003:03:01 J1 base cash 6 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s003:04:01 J1 base cash 6 lambda 6 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s003:05:01 J1 base cash 6 lambda 12 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+s003:06:01 J1 base cash 6 lambda Inf E D U 0.0088290 0.0000000 0.3753763 expanded 0 gap 1.01e-09 added 0 CLOSED_NUMERIC 
+s004:01:01 J2 base cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s004:02:01 J2 base cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s004:03:01 J2 base cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s004:04:01 J2 base cash 2 lambda 6 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s004:05:01 J2 base cash 2 lambda 12 E D U 0.0393772 0.0000000 0.1383867 expanded 0 gap 1.05e-09 added 0 CLOSED_NUMERIC 
+s004:06:01 J2 base cash 2 lambda Inf E D U 0.0428664 0.1000000 0.0612336 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+s005:01:01 J2 base cash 4 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s005:02:01 J2 base cash 4 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s005:03:01 J2 base cash 4 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s005:04:01 J2 base cash 4 lambda 6 E D U 0.0836330 0.0000000 0.0297350 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s005:05:01 J2 base cash 4 lambda 12 E D U 0.0836330 0.0000000 0.0297350 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s005:06:01 J2 base cash 4 lambda Inf E D U 0.0851383 0.1000000 -0.0607369 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s006:01:01 J2 base cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s006:02:01 J2 base cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s006:03:01 J2 base cash 6 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s006:04:01 J2 base cash 6 lambda 6 E D U 0.1025124 0.0000000 -0.0542234 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s006:05:01 J2 base cash 6 lambda 12 E D U 0.1117121 0.0000000 -0.1318410 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s006:06:01 J2 base cash 6 lambda Inf E D U 0.1124626 0.0000000 -0.1541517 expanded 0 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s007:01:01 J3 base cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s007:02:01 J3 base cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s007:03:01 J3 base cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s007:04:01 J3 base cash 2 lambda 6 E D U 0.0803802 0.0000000 0.2116003 expanded 186624 gap 0.0148 added 1 CONTINUE 
+s007:04:02 J3 base cash 2 lambda 6 E D U 0.0906221 0.0000000 0.2318737 expanded 143856 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s007:05:01 J3 base cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 139968 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s007:06:01 J3 base cash 2 lambda Inf E D U 0.0986911 0.1000000 0.0750352 expanded 287712 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s008:01:01 J3 base cash 4 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s008:02:01 J3 base cash 4 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s008:03:01 J3 base cash 4 lambda 3 E D U 0.1719383 0.0000000 0.0855045 expanded 287712 gap 0.0179 added 1 CONTINUE 
+s008:03:02 J3 base cash 4 lambda 3 E D U 0.1954548 0.0000000 0.0476794 expanded 287712 gap 1.16e-09 added 0 CLOSED_NUMERIC 
+s008:04:01 J3 base cash 4 lambda 6 E D U 0.1954548 0.0000000 0.0476794 expanded 287712 gap 1.17e-09 added 0 CLOSED_NUMERIC 
+s008:05:01 J3 base cash 4 lambda 12 E D U 0.1954548 0.0000000 0.0476794 expanded 287712 gap 1.18e-09 added 0 CLOSED_NUMERIC 
+s008:06:01 J3 base cash 4 lambda Inf E D U 0.1954548 0.0000000 0.0176794 expanded 287712 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s009:01:01 J3 base cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s009:02:01 J3 base cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s009:03:01 J3 base cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 0.00575 added 1 CONTINUE 
+s009:03:02 J3 base cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.18e-09 added 0 CLOSED_NUMERIC 
+s009:04:01 J3 base cash 6 lambda 6 E D U 0.2122825 0.0000000 0.0439245 expanded 287712 gap 0.00759 added 1 CONTINUE 
+s009:04:02 J3 base cash 6 lambda 6 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.19e-09 added 0 CLOSED_NUMERIC 
+s009:05:01 J3 base cash 6 lambda 12 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s009:06:01 J3 base cash 6 lambda Inf E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s010:01:01 J1 path_support cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s010:02:01 J1 path_support cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s010:03:01 J1 path_support cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s010:04:01 J1 path_support cash 2 lambda 6 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s010:05:01 J1 path_support cash 2 lambda 12 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+s010:06:01 J1 path_support cash 2 lambda Inf E D U 0.0134857 0.1000000 0.0228171 expanded 0 gap 1.01e-09 added 0 CLOSED_NUMERIC 
+s011:01:01 J1 path_support cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s011:02:01 J1 path_support cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s011:03:01 J1 path_support cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s011:04:01 J1 path_support cash 2 lambda 6 E D U 0.0892162 0.0000000 0.1416403 expanded 0 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s011:05:01 J1 path_support cash 2 lambda 12 E D U 0.0892162 0.0000000 0.1416403 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s011:06:01 J1 path_support cash 2 lambda Inf E D U 0.0892162 0.0000000 0.0861403 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s012:01:01 J1 path_support cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s012:02:01 J1 path_support cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s012:03:01 J1 path_support cash 6 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s012:04:01 J1 path_support cash 6 lambda 6 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s012:05:01 J1 path_support cash 6 lambda 12 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+s012:06:01 J1 path_support cash 6 lambda Inf E D U 0.0437159 0.0000000 -0.1701963 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+s013:01:01 J1 path_support cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s013:02:01 J1 path_support cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s013:03:01 J1 path_support cash 6 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s013:04:01 J1 path_support cash 6 lambda 6 E D U 0.1437080 0.0000000 -0.0028282 expanded 0 gap 1.12e-09 added 0 CLOSED_NUMERIC 
+s013:05:01 J1 path_support cash 6 lambda 12 E D U 0.1533106 0.0000000 -0.1156672 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s013:06:01 J1 path_support cash 6 lambda Inf E D U 0.1533106 0.0000000 -0.1156672 expanded 0 gap 1.15e-09 added 0 CLOSED_NUMERIC 
+s014:01:01 J2 path_support cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s014:02:01 J2 path_support cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s014:03:01 J2 path_support cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s014:04:01 J2 path_support cash 2 lambda 6 E D U 0.0708261 0.0000000 0.1306462 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s014:05:01 J2 path_support cash 2 lambda 12 E D U 0.0708261 0.0000000 0.1306462 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s014:06:01 J2 path_support cash 2 lambda Inf E D U 0.0708261 0.0000000 0.0751462 expanded 0 gap 1.07e-09 added 0 CLOSED_NUMERIC 
+s015:01:01 J2 path_support cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s015:02:01 J2 path_support cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s015:03:01 J2 path_support cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s015:04:01 J2 path_support cash 2 lambda 6 E D U 0.1194757 0.0000000 0.1577969 expanded 0 gap 1.12e-09 added 0 CLOSED_NUMERIC 
+s015:05:01 J2 path_support cash 2 lambda 12 E D U 0.1194757 0.0000000 0.1577969 expanded 0 gap 1.12e-09 added 0 CLOSED_NUMERIC 
+s015:06:01 J2 path_support cash 2 lambda Inf E D U 0.1194757 0.0000000 0.1022969 expanded 0 gap 1.12e-09 added 0 CLOSED_NUMERIC 
+s016:01:01 J2 path_support cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s016:02:01 J2 path_support cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s016:03:01 J2 path_support cash 6 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s016:04:01 J2 path_support cash 6 lambda 6 E D U 0.1190695 0.0000000 -0.0266020 expanded 0 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s016:05:01 J2 path_support cash 6 lambda 12 E D U 0.1322558 0.0000000 -0.1304436 expanded 0 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s016:06:01 J2 path_support cash 6 lambda Inf E D U 0.1322558 0.0000000 -0.1304436 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s017:01:01 J2 path_support cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s017:02:01 J2 path_support cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s017:03:01 J2 path_support cash 6 lambda 3 E D U 0.1888343 0.0000000 0.0409607 expanded 0 gap 1.15e-09 added 0 CLOSED_NUMERIC 
+s017:04:01 J2 path_support cash 6 lambda 6 E D U 0.1888343 0.0000000 0.0409607 expanded 0 gap 1.17e-09 added 0 CLOSED_NUMERIC 
+s017:05:01 J2 path_support cash 6 lambda 12 E D U 0.2002119 0.0000000 -0.0626917 expanded 0 gap 1.18e-09 added 0 CLOSED_NUMERIC 
+s017:06:01 J2 path_support cash 6 lambda Inf E D U 0.2002119 0.0000000 -0.0626917 expanded 0 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s018:01:01 J3 path_support cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s018:02:01 J3 path_support cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s018:03:01 J3 path_support cash 2 lambda 3 E D U 0.1117887 0.0000000 0.1994598 expanded 16632 gap 0.0182 added 2 CONTINUE 
+s018:03:02 J3 path_support cash 2 lambda 3 E D U 0.0950294 0.0000000 0.2634178 expanded 9612 gap 1.14e-09 added 0 CLOSED_NUMERIC 
+s018:04:01 J3 path_support cash 2 lambda 6 E D U 0.1240212 0.0000000 0.1603337 expanded 19224 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s018:05:01 J3 path_support cash 2 lambda 12 E D U 0.1240212 0.0000000 0.1603337 expanded 19224 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s018:06:01 J3 path_support cash 2 lambda Inf E D U 0.1240212 0.0000000 0.1048337 expanded 19224 gap 1.12e-09 added 0 CLOSED_NUMERIC 
+s019:01:01 J3 path_support cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s019:02:01 J3 path_support cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s019:03:01 J3 path_support cash 2 lambda 3 E D U 0.2060810 0.0000000 0.2061301 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s019:04:01 J3 path_support cash 2 lambda 6 E D U 0.2060810 0.0000000 0.2061301 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s019:05:01 J3 path_support cash 2 lambda 12 E D U 0.2060810 0.0000000 0.2061301 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s019:06:01 J3 path_support cash 2 lambda Inf E D U 0.2060810 0.0000000 0.1506301 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s020:01:01 J3 path_support cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s020:02:01 J3 path_support cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s020:03:01 J3 path_support cash 6 lambda 3 E D U 0.2345382 0.0000000 0.0449914 expanded 16632 gap 0.0203 added 1 CONTINUE 
+s020:03:02 J3 path_support cash 6 lambda 3 E D U 0.2351888 0.0000000 0.0782343 expanded 19224 gap 0.0107 added 1 CONTINUE 
+s020:03:03 J3 path_support cash 6 lambda 3 E D U 0.2397364 0.0000000 0.0675594 expanded 19224 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s020:04:01 J3 path_support cash 6 lambda 6 E D U 0.2405485 0.0000000 0.0628242 expanded 19224 gap 1.22e-09 added 0 CLOSED_NUMERIC 
+s020:05:01 J3 path_support cash 6 lambda 12 E D U 0.2430341 0.0000000 0.0349035 expanded 19224 gap 1.23e-09 added 0 CLOSED_NUMERIC 
+s020:06:01 J3 path_support cash 6 lambda Inf E D U 0.2430341 0.0000000 0.0349035 expanded 19224 gap 1.24e-09 added 0 CLOSED_NUMERIC 
+s021:01:01 J3 path_support cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s021:02:01 J3 path_support cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s021:03:01 J3 path_support cash 6 lambda 3 E D U 0.3078683 0.0000000 0.1650058 expanded 0 gap 1.27e-09 added 0 CLOSED_NUMERIC 
+s021:04:01 J3 path_support cash 6 lambda 6 E D U 0.3244372 0.0000000 0.0997935 expanded 0 gap 1.29e-09 added 0 CLOSED_NUMERIC 
+s021:05:01 J3 path_support cash 6 lambda 12 E D U 0.3244372 0.0000000 0.0997935 expanded 0 gap 1.31e-09 added 0 CLOSED_NUMERIC 
+s021:06:01 J3 path_support cash 6 lambda Inf E D U 0.3244372 0.0000000 0.0997935 expanded 0 gap 1.32e-09 added 0 CLOSED_NUMERIC 
+s022:01:01 J3 outside cash 2 lambda 0 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.41e-09 added 0 CLOSED_NUMERIC 
+s022:02:01 J3 outside cash 2 lambda 1 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s022:03:01 J3 outside cash 2 lambda 3 E D U 0.0717042 0.0000000 0.2623105 expanded 186624 gap 0.00914 added 1 CONTINUE 
+s022:03:02 J3 outside cash 2 lambda 3 E D U 0.0903505 0.0000000 0.2327024 expanded 143856 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s022:04:01 J3 outside cash 2 lambda 6 E D U 0.0906221 0.0000000 0.2318737 expanded 143856 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s022:05:01 J3 outside cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 139968 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s022:06:01 J3 outside cash 2 lambda Inf E D U 0.0986911 0.1000000 0.0750352 expanded 287712 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s023:01:01 J3 outside cash 2 lambda 0 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.92e-09 added 0 CLOSED_NUMERIC 
+s023:02:01 J3 outside cash 2 lambda 1 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.46e-09 added 0 CLOSED_NUMERIC 
+s023:03:01 J3 outside cash 2 lambda 3 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.23e-09 added 0 CLOSED_NUMERIC 
+s023:04:01 J3 outside cash 2 lambda 6 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s023:05:01 J3 outside cash 2 lambda 12 E D U 0.0802478 0.0000000 0.1884898 expanded 287568 gap 0.0176 added 1 CONTINUE 
+s023:05:02 J3 outside cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 289548 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s023:06:01 J3 outside cash 2 lambda Inf E D U 0.0986911 0.1000000 0.0784599 expanded 299160 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s024:01:01 J3 training cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s024:02:01 J3 training cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s024:03:01 J3 training cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s024:04:01 J3 training cash 2 lambda 6 E D U 0.0803802 0.0000000 0.2116003 expanded 186624 gap 0.0148 added 1 CONTINUE 
+s024:04:02 J3 training cash 2 lambda 6 E D U 0.0906221 0.0000000 0.2318737 expanded 143856 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s024:05:01 J3 training cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 139968 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s024:06:01 J3 training cash 2 lambda Inf E D U 0.1015170 0.1000000 0.0369326 expanded 287712 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s025:01:01 J3 training cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s025:02:01 J3 training cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s025:03:01 J3 training cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s025:04:01 J3 training cash 2 lambda 6 E D U 0.0803802 0.0000000 0.2116003 expanded 186624 gap 0.0148 added 1 CONTINUE 
+s025:04:02 J3 training cash 2 lambda 6 E D U 0.0906221 0.0000000 0.2318737 expanded 143856 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s025:05:01 J3 training cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 139968 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s025:06:01 J3 training cash 2 lambda Inf E D U 0.0986911 0.1000000 0.0750352 expanded 287712 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s026:01:01 J3 bridge cash 2 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s026:02:01 J3 bridge cash 2 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s026:03:01 J3 bridge cash 2 lambda 3 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s026:04:01 J3 bridge cash 2 lambda 6 E D U 0.0250850 0.0000000 0.4319982 expanded 6 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+s026:05:01 J3 bridge cash 2 lambda 12 E D U 0.0586395 0.0000000 0.0809344 expanded 287712 gap 0.0121 added 1 CONTINUE 
+s026:05:02 J3 bridge cash 2 lambda 12 E D U 0.0583044 0.0000000 0.0938601 expanded 283824 gap 0.00813 added 1 CONTINUE 
+s026:05:03 J3 bridge cash 2 lambda 12 E D U 0.0620512 0.0000000 0.1192038 expanded 143856 gap 1.07e-09 added 0 CLOSED_NUMERIC 
+s026:06:01 J3 bridge cash 2 lambda Inf E D U 0.0620512 0.0000000 0.1192038 expanded 143856 gap 1.06e-09 added 0 CLOSED_NUMERIC 
+s027:01:01 J3 outside cash 6 lambda 0 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.41e-09 added 0 CLOSED_NUMERIC 
+s027:02:01 J3 outside cash 6 lambda 1 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s027:03:01 J3 outside cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 0.00575 added 1 CONTINUE 
+s027:03:02 J3 outside cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.18e-09 added 0 CLOSED_NUMERIC 
+s027:04:01 J3 outside cash 6 lambda 6 E D U 0.2122825 0.0000000 0.0439245 expanded 287712 gap 0.00759 added 1 CONTINUE 
+s027:04:02 J3 outside cash 6 lambda 6 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.19e-09 added 0 CLOSED_NUMERIC 
+s027:05:01 J3 outside cash 6 lambda 12 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s027:06:01 J3 outside cash 6 lambda Inf E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s028:01:01 J3 outside cash 6 lambda 0 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.92e-09 added 0 CLOSED_NUMERIC 
+s028:02:01 J3 outside cash 6 lambda 1 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.46e-09 added 0 CLOSED_NUMERIC 
+s028:03:01 J3 outside cash 6 lambda 3 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.23e-09 added 0 CLOSED_NUMERIC 
+s028:04:01 J3 outside cash 6 lambda 6 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 0.00657 added 1 CONTINUE 
+s028:04:02 J3 outside cash 6 lambda 6 E D U 0.2122825 0.0000000 0.0439245 expanded 287712 gap 0.00135 added 1 CONTINUE 
+s028:04:03 J3 outside cash 6 lambda 6 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.19e-09 added 0 CLOSED_NUMERIC 
+s028:05:01 J3 outside cash 6 lambda 12 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s028:06:01 J3 outside cash 6 lambda Inf E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s029:01:01 J3 training cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s029:02:01 J3 training cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s029:03:01 J3 training cash 6 lambda 3 E D U 0.2223978 0.0000000 0.0494312 expanded 239760 gap 0.00805 added 1 CONTINUE 
+s029:03:02 J3 training cash 6 lambda 3 E D U 0.2169540 0.0000000 0.0698509 expanded 287712 gap 1.18e-09 added 0 CLOSED_NUMERIC 
+s029:04:01 J3 training cash 6 lambda 6 E D U 0.2648767 0.0000000 -0.1099099 expanded 95904 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s029:05:01 J3 training cash 6 lambda 12 E D U 0.2648767 0.0000000 -0.1099099 expanded 95904 gap 1.24e-09 added 0 CLOSED_NUMERIC 
+s029:06:01 J3 training cash 6 lambda Inf E D U 0.2648767 0.0000000 -0.1204099 expanded 95904 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s030:01:01 J3 training cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s030:02:01 J3 training cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s030:03:01 J3 training cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 0.00575 added 1 CONTINUE 
+s030:03:02 J3 training cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.18e-09 added 0 CLOSED_NUMERIC 
+s030:04:01 J3 training cash 6 lambda 6 E D U 0.2122825 0.0000000 0.0439245 expanded 287712 gap 0.00759 added 1 CONTINUE 
+s030:04:02 J3 training cash 6 lambda 6 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.19e-09 added 0 CLOSED_NUMERIC 
+s030:05:01 J3 training cash 6 lambda 12 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s030:06:01 J3 training cash 6 lambda Inf E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s031:01:01 J3 bridge cash 6 lambda 0 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+s031:02:01 J3 bridge cash 6 lambda 1 E D U 0.0000000 0.0000000 0.5257931 expanded 0 gap 1.26e-09 added 0 CLOSED_NUMERIC 
+s031:03:01 J3 bridge cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 0.00575 added 1 CONTINUE 
+s031:03:02 J3 bridge cash 6 lambda 3 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.18e-09 added 0 CLOSED_NUMERIC 
+s031:04:01 J3 bridge cash 6 lambda 6 E D U 0.2122825 0.0000000 0.0439245 expanded 287712 gap 0.00759 added 1 CONTINUE 
+s031:04:02 J3 bridge cash 6 lambda 6 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.19e-09 added 0 CLOSED_NUMERIC 
+s031:05:01 J3 bridge cash 6 lambda 12 E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.2e-09 added 0 CLOSED_NUMERIC 
+s031:06:01 J3 bridge cash 6 lambda Inf E D U 0.2141851 0.0000000 0.0761682 expanded 287712 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s032:01:01 J3 outside_training cash 2 lambda 0 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.41e-09 added 0 CLOSED_NUMERIC 
+s032:02:01 J3 outside_training cash 2 lambda 1 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s032:03:01 J3 outside_training cash 2 lambda 3 E D U 0.0717042 0.0000000 0.2623105 expanded 186624 gap 0.00914 added 1 CONTINUE 
+s032:03:02 J3 outside_training cash 2 lambda 3 E D U 0.0903505 0.0000000 0.2327024 expanded 143856 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s032:04:01 J3 outside_training cash 2 lambda 6 E D U 0.0906221 0.0000000 0.2318737 expanded 143856 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s032:05:01 J3 outside_training cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 139968 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s032:06:01 J3 outside_training cash 2 lambda Inf E D U 0.1015170 0.1000000 0.0369326 expanded 287712 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s033:01:01 J3 outside_training cash 2 lambda 0 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.41e-09 added 0 CLOSED_NUMERIC 
+s033:02:01 J3 outside_training cash 2 lambda 1 E D U 0.0000000 0.0000000 0.4100306 expanded 0 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+s033:03:01 J3 outside_training cash 2 lambda 3 E D U 0.0717042 0.0000000 0.2623105 expanded 186624 gap 0.00914 added 1 CONTINUE 
+s033:03:02 J3 outside_training cash 2 lambda 3 E D U 0.0903505 0.0000000 0.2327024 expanded 143856 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s033:04:01 J3 outside_training cash 2 lambda 6 E D U 0.0906221 0.0000000 0.2318737 expanded 143856 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+s033:05:01 J3 outside_training cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 139968 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s033:06:01 J3 outside_training cash 2 lambda Inf E D U 0.0986911 0.1000000 0.0750352 expanded 287712 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+s034:01:01 J3 outside_training cash 2 lambda 0 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.92e-09 added 0 CLOSED_NUMERIC 
+s034:02:01 J3 outside_training cash 2 lambda 1 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.46e-09 added 0 CLOSED_NUMERIC 
+s034:03:01 J3 outside_training cash 2 lambda 3 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.23e-09 added 0 CLOSED_NUMERIC 
+s034:04:01 J3 outside_training cash 2 lambda 6 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s034:05:01 J3 outside_training cash 2 lambda 12 E D U 0.0802478 0.0000000 0.1884898 expanded 287568 gap 0.0176 added 1 CONTINUE 
+s034:05:02 J3 outside_training cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 289548 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s034:06:01 J3 outside_training cash 2 lambda Inf E D U 0.1015170 0.1000000 0.0369326 expanded 287712 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s035:01:01 J3 outside_training cash 2 lambda 0 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.92e-09 added 0 CLOSED_NUMERIC 
+s035:02:01 J3 outside_training cash 2 lambda 1 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.46e-09 added 0 CLOSED_NUMERIC 
+s035:03:01 J3 outside_training cash 2 lambda 3 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.23e-09 added 0 CLOSED_NUMERIC 
+s035:04:01 J3 outside_training cash 2 lambda 6 E D U 0.0000000 0.0000000 0.9193856 expanded 0 gap 1.13e-09 added 0 CLOSED_NUMERIC 
+s035:05:01 J3 outside_training cash 2 lambda 12 E D U 0.0802478 0.0000000 0.1884898 expanded 287568 gap 0.0176 added 1 CONTINUE 
+s035:05:02 J3 outside_training cash 2 lambda 12 E D U 0.0922923 0.0000000 0.2175728 expanded 289548 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+s035:06:01 J3 outside_training cash 2 lambda Inf E D U 0.0986911 0.1000000 0.0784599 expanded 299160 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+II-M22 reproduction: all 22 CSV tables byte-identical
+=== Disposition ===
+35 cases; 210 weighted queries, 236 rounds, 27 real adverse row admissions. All query intervals numerically closed; 175 finite preference decisions, none unresolved.
+367,239,690 covered candidate/closure-trajectory combinations; 19,251,222 explicitly expanded, 347,988,468 pruned by group certificate.
+38 inherited support queries augment six baseline contexts; 10 tightened threshold brackets <=0.05, 25 wider finite brackets.
+M21 designated design unchanged. No altered-context regret cap or full preference frontier asserted. Constructed model only.

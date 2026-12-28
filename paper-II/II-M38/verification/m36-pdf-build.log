@@ -1,0 +1,2 @@
+/Library/TeX/texbin/pdflatex -halt-on-error -interaction=nonstopmode -output-directory=build paper.tex >build/pass1.log
+/Library/TeX/texbin/pdflatex -halt-on-error -interaction=nonstopmode -output-directory=build paper.tex >build/pass2.log

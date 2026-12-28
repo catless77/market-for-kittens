@@ -1,0 +1,50 @@
+rescaled 1 score 0.07149686 0.07149686 D 0 
+half_wait_apply_bridge 1 score 0.07149686 0.07149686 D 0 
+                    case      lower      upper D  adv_lower adv_upper
+1               rescaled 0.07149686 0.07149686 0 0.07601549 0.0760155
+2 half_wait_apply_bridge 0.07149686 0.07149686 0 0.07601549 0.0760155
+  classification
+1       MATERIAL
+2       MATERIAL
+                          case t action gate delta eligible branches
+wait                  rescaled 1   wait    2    -2        1        1
+basic                 rescaled 1  basic    2    -2        1        3
+bridge                rescaled 1 bridge    2     2        1        1
+wait1                 rescaled 2   wait    2    -2        7        7
+basic1                rescaled 2  basic    2    -2        7       21
+bridge1               rescaled 2 bridge    2     2        7        7
+wait2                 rescaled 3   wait    2    -2       29       29
+basic2                rescaled 3  basic    2    -2       29       87
+bridge2               rescaled 3 bridge    2     2       29       29
+wait3   half_wait_apply_bridge 1   wait    1    -1        1        1
+basic3  half_wait_apply_bridge 1  basic    1    -1        1        3
+bridge3 half_wait_apply_bridge 1 bridge    1     1        1        1
+wait4   half_wait_apply_bridge 2   wait    1    -1        7        7
+basic4  half_wait_apply_bridge 2  basic    1    -1        7       21
+bridge4 half_wait_apply_bridge 2 bridge    1     1        7        7
+wait5   half_wait_apply_bridge 3   wait    1    -1       41       41
+basic5  half_wait_apply_bridge 3  basic    1    -1       41      123
+bridge5 half_wait_apply_bridge 3 bridge    1     1       41       41
+        half_token_nodes
+wait                   0
+basic                  0
+bridge                 0
+wait1                  0
+basic1                 0
+bridge1                0
+wait2                  0
+basic2                 0
+bridge2                0
+wait3                  0
+basic3                 0
+bridge3                0
+wait4                  4
+basic4                12
+bridge4                4
+wait5                 25
+basic5                75
+bridge5               25
+PASS matched full-support finer-ledger experiment and graph gates/deltas.
+real 34.76
+user 19.00
+sys 1.86

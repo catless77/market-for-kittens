@@ -1,0 +1,10 @@
+II-M37 — bounded M36 re-review response, 2026-12-28
+Repository entry and exit: main, HEAD 319801a4d735ecdbf68bc3caaebcef27a4cd0a10, clean; no direct repository modification.
+Three supplied M36 re-reviews read in full; substantive text preserved with temporary signed source links removed.
+PASS make qualify (verification/m37-qualify.log): evidence and numerical-result digests, 58 regenerated report artifacts, 34 semantic mutation checks (including nine new M37 checks), and PDF text checks.
+PASS make pdf / final PDF: 31 pages, 27 tables, 3 figures, no undefined references or overfull boxes. Final rendered page contact sheets inspected for layout.
+PASS make replay-m37 against the separately extracted unchanged M36 engine: 4 full-support ledger optimization queries and 2 fixed-policy retention evaluations; 22 fresh CSV files exactly reproduced; runtime 58.55 s (verification/m37-engine-reproduction.log).
+Each fresh query/evaluation uses the declared 2,457,504 labelled-world support. The ledger optimization residuals are within the declared numerical tolerance.
+M27/M28 reference and independent root pricing receipts retained from M36; M29–M33 production optimization campaigns were not rerun here. The M37 replay is same-engine reproduction, not an independent solver implementation.
+The exact counterexamples are elementary algebra with machine-checked illustrative arithmetic; they do not supply joint-scalar or rectangular career-model preference-regret solutions.
+No real-world calibration, author declarations, or human peer review is claimed. This is a methodological review candidate.

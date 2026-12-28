@@ -1,0 +1,14 @@
+/nix/store/j0hldai2k6ch691p6dlh4v75c1ym73mq-bash-5.3p9/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8): No such file or directory
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+  query_id  worlds          E          J          C          T          U D
+1  d02:o01 2457504 0.08061381 0.08061381 0.02687127 0.02687127 0.01679513 0
+2  d02:o02 2457504 0.05283267 0.10530224 0.05375840 0.07489279 0.05564046 0
+           K      FRESH
+1 0.00000000 0.08061381
+2 0.03125097 0.01867159
+PASS separate full-support fresh-hire and retention floors; worldwise decomposition, original endpoint replay and path/state correspondence.

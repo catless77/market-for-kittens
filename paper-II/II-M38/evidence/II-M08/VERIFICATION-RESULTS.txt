@@ -1,0 +1,160 @@
+II-M08 qualification receipt — 2026-12-27
+Entry repository HEAD: 41673b4; installed M07 was untracked; exact manifest matches delivered M07.
+Exit observed HEAD: 82ed36a549d58b7fd343f014b260d8799bd7f4bc; no tracked source or Git state edited by this session.
+Eleven frozen baseline inputs compared byte-for-byte to installed M07.
+R version 4.5.3 (2026-03-11) 
+ aarch64-apple-darwin25.6.0 
+CORE PASS: 284 checks; signal marginals/exact encoding, event masses, analytical information and fee controls, stopping and robust LP
+history-tree replay/pricing: matched 0 none PASS; 271 nodes; 28 unique prices
+history-tree replay/pricing: matched 0 probe PASS; 419 nodes; 56 unique prices
+history-tree replay/pricing: matched 0 free PASS; 1084 nodes; 28 unique prices
+history-tree replay/pricing: matched 0 perfect PASS; 1084 nodes; 28 unique prices
+history-tree replay/pricing: matched 1 none PASS; 34 nodes; 30 unique prices
+history-tree replay/pricing: matched 1 probe PASS; 154 nodes; 60 unique prices
+history-tree replay/pricing: matched 1 free PASS; 136 nodes; 36 unique prices
+history-tree replay/pricing: matched 1 perfect PASS; 136 nodes; 32 unique prices
+history-tree replay/pricing: matched 2 none PASS; 1064 nodes; 34 unique prices
+history-tree replay/pricing: matched 2 probe PASS; 1712 nodes; 68 unique prices
+history-tree replay/pricing: matched 2 free PASS; 4256 nodes; 40 unique prices
+history-tree replay/pricing: matched 2 perfect PASS; 4256 nodes; 38 unique prices
+history-tree replay/pricing: matched 3 none PASS; 1508 nodes; 34 unique prices
+history-tree replay/pricing: matched 3 probe PASS; 3284 nodes; 68 unique prices
+history-tree replay/pricing: matched 3 free PASS; 6032 nodes; 38 unique prices
+history-tree replay/pricing: matched 3 perfect PASS; 6032 nodes; 42 unique prices
+history-tree replay/pricing: matched 4 none PASS; 2793 nodes; 34 unique prices
+history-tree replay/pricing: matched 4 probe PASS; 5801 nodes; 68 unique prices
+history-tree replay/pricing: matched 4 free PASS; 11172 nodes; 40 unique prices
+history-tree replay/pricing: matched 4 perfect PASS; 11172 nodes; 44 unique prices
+history-tree replay/pricing: matched 5 none PASS; 5943 nodes; 36 unique prices
+history-tree replay/pricing: matched 5 probe PASS; 10751 nodes; 72 unique prices
+history-tree replay/pricing: matched 5 free PASS; 23772 nodes; 46 unique prices
+history-tree replay/pricing: matched 5 perfect PASS; 23772 nodes; 51 unique prices
+history-tree replay/pricing: matched 6 none PASS; 8474 nodes; 52 unique prices
+history-tree replay/pricing: matched 6 probe PASS; 18378 nodes; 104 unique prices
+history-tree replay/pricing: matched 6 free PASS; 33896 nodes; 56 unique prices
+history-tree replay/pricing: matched 6 perfect PASS; 33896 nodes; 56 unique prices
+history-tree replay/pricing: matched 7 none PASS; 12350 nodes; 48 unique prices
+history-tree replay/pricing: matched 7 probe PASS; 31350 nodes; 104 unique prices
+history-tree replay/pricing: matched 7 free PASS; 49400 nodes; 56 unique prices
+history-tree replay/pricing: matched 7 perfect PASS; 49400 nodes; 62 unique prices
+history-tree replay/pricing: matched 8 none PASS; 20550 nodes; 62 unique prices
+history-tree replay/pricing: matched 8 probe PASS; 55822 nodes; 124 unique prices
+history-tree replay/pricing: matched 8 free PASS; 82200 nodes; 62 unique prices
+history-tree replay/pricing: matched 8 perfect PASS; 82200 nodes; 66 unique prices
+history-tree replay/pricing: matched 9 none PASS; 33040 nodes; 66 unique prices
+history-tree replay/pricing: matched 9 probe PASS; 92072 nodes; 132 unique prices
+history-tree replay/pricing: matched 9 free PASS; 132160 nodes; 66 unique prices
+history-tree replay/pricing: matched 9 perfect PASS; 132160 nodes; 64 unique prices
+history-tree replay/pricing: matched 10 none PASS; 51184 nodes; 44 unique prices
+history-tree replay/pricing: matched 10 probe PASS; 125768 nodes; 88 unique prices
+history-tree replay/pricing: matched 10 free PASS; 204736 nodes; 44 unique prices
+history-tree replay/pricing: matched 10 perfect PASS; 204736 nodes; 44 unique prices
+history-tree replay/pricing: matched 11 none PASS; 70624 nodes; 48 unique prices
+history-tree replay/pricing: matched 11 probe PASS; 145208 nodes; 96 unique prices
+history-tree replay/pricing: matched 11 free PASS; 282496 nodes; 48 unique prices
+history-tree replay/pricing: matched 11 perfect PASS; 282496 nodes; 48 unique prices
+history-tree replay/pricing: matched 12 none PASS; 80101 nodes; 52 unique prices
+history-tree replay/pricing: matched 12 probe PASS; 154685 nodes; 104 unique prices
+history-tree replay/pricing: matched 12 free PASS; 320404 nodes; 52 unique prices
+history-tree replay/pricing: matched 12 perfect PASS; 320404 nodes; 52 unique prices
+history-tree replay/pricing: stress 4 none PASS; 2091 nodes; 36 unique prices
+history-tree replay/pricing: stress 4 probe PASS; 3955 nodes; 76 unique prices
+history-tree replay/pricing: stress 4 free PASS; 8364 nodes; 40 unique prices
+history-tree replay/pricing: stress 4 perfect PASS; 8364 nodes; 48 unique prices
+history-tree replay/pricing: stress 6 none PASS; 4956 nodes; 48 unique prices
+history-tree replay/pricing: stress 6 probe PASS; 12564 nodes; 96 unique prices
+history-tree replay/pricing: stress 6 free PASS; 19824 nodes; 54 unique prices
+history-tree replay/pricing: stress 6 perfect PASS; 19824 nodes; 60 unique prices
+history-tree replay/pricing: stress 8 none PASS; 14596 nodes; 40 unique prices
+history-tree replay/pricing: stress 8 probe PASS; 44372 nodes; 80 unique prices
+history-tree replay/pricing: stress 8 free PASS; 58384 nodes; 44 unique prices
+history-tree replay/pricing: stress 8 perfect PASS; 58384 nodes; 44 unique prices
+history-tree replay/pricing: stress 12 none PASS; 60505 nodes; 36 unique prices
+history-tree replay/pricing: stress 12 probe PASS; 121385 nodes; 72 unique prices
+history-tree replay/pricing: stress 12 free PASS; 242020 nodes; 36 unique prices
+history-tree replay/pricing: stress 12 perfect PASS; 242020 nodes; 32 unique prices
+VERIFIED: 4 signals; 68 graphs; 4158436 unmerged history-tree nodes; 3525 policy columns; 175548 rules; 6800 solutions; 10586 certificates; 800 runway summaries; 11560 comparisons; 680 M07 correspondence rows
+MUTANTS PASS: 33 specific output-level diagnostic witnesses; not production source mutation coverage
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m04-general.csv: OK
+m04-terminal.csv: OK
+m05-liquidity.csv: OK
+m06-core.R: OK
+m07-bundles.csv: OK
+m07-contexts.csv: OK
+m07-events.csv: OK
+m07-mandates.csv: OK
+m07-priors.csv: OK
+m07-recovery.csv: OK
+m07-solutions.csv: OK
+solved matched 0 none nodes 253 
+solved matched 0 probe nodes 396 
+solved matched 0 free nodes 1011 
+solved matched 0 perfect nodes 204 
+solved matched 1 none nodes 33 
+solved matched 1 probe nodes 145 
+solved matched 1 free nodes 132 
+solved matched 1 perfect nodes 84 
+solved matched 2 none nodes 689 
+solved matched 2 probe nodes 1126 
+solved matched 2 free nodes 3109 
+solved matched 2 perfect nodes 580 
+solved matched 3 none nodes 915 
+solved matched 3 probe nodes 2298 
+solved matched 3 free nodes 4612 
+solved matched 3 perfect nodes 692 
+solved matched 4 none nodes 1951 
+solved matched 4 probe nodes 4134 
+solved matched 4 free nodes 9316 
+solved matched 4 perfect nodes 804 
+solved matched 5 none nodes 3590 
+solved matched 5 probe nodes 6908 
+solved matched 5 free nodes 18347 
+solved matched 5 perfect nodes 916 
+solved matched 6 none nodes 4691 
+solved matched 6 probe nodes 10553 
+solved matched 6 free nodes 24784 
+solved matched 6 perfect nodes 964 
+solved matched 7 none nodes 6182 
+solved matched 7 probe nodes 15960 
+solved matched 7 free nodes 33509 
+solved matched 7 perfect nodes 1036 
+solved matched 8 none nodes 8780 
+solved matched 8 probe nodes 26443 
+solved matched 8 free nodes 49436 
+solved matched 8 perfect nodes 1104 
+solved matched 9 none nodes 12878 
+solved matched 9 probe nodes 41146 
+solved matched 9 free nodes 74036 
+solved matched 9 perfect nodes 1144 
+solved matched 10 none nodes 18638 
+solved matched 10 probe nodes 52422 
+solved matched 10 free nodes 111969 
+solved matched 10 perfect nodes 1172 
+solved matched 11 none nodes 23617 
+solved matched 11 probe nodes 57401 
+solved matched 11 free nodes 150017 
+solved matched 11 perfect nodes 1196 
+solved matched 12 none nodes 25463 
+solved matched 12 probe nodes 59247 
+solved matched 12 free nodes 165884 
+solved matched 12 perfect nodes 1208 
+solved stress 4 none nodes 1822 
+solved stress 4 probe nodes 3402 
+solved stress 4 free nodes 7295 
+solved stress 4 perfect nodes 476 
+solved stress 6 none nodes 4072 
+solved stress 6 probe nodes 9627 
+solved stress 6 free nodes 16240 
+solved stress 6 perfect nodes 552 
+solved stress 8 none nodes 10853 
+solved stress 8 probe nodes 31680 
+solved stress 8 free nodes 43461 
+solved stress 8 perfect nodes 628 
+solved stress 12 none nodes 45766 
+solved stress 12 probe nodes 91618 
+solved stress 12 free nodes 183727 
+solved stress 12 perfect nodes 676 
+II-M08: signals 4; graphs 68; columns 3525; rules 175548; solutions 6800; certificates 10586; dual 77380; support 15173; runway 800; comparison 11560 
+PASS: ten fresh CSVs byte-identical to independently verified frozen expected outputs
+PASS: independently checked phase I/II certificates against unmerged history-tree pricing and direct conditional-world replay; scope numerical, not real-arithmetic formal verification or empirical evidence.

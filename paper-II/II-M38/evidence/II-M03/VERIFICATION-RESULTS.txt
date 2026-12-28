@@ -1,0 +1,47 @@
+Qualification environment: Rscript (R) version 4.5.3 (2026-03-11)
+Date: 2026-12-27
+Canonical run: make qualify
+
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m01-funnel.csv: OK
+m01-model.R: OK
+m01-payoffs.csv: OK
+m02-core.R: OK
+m02-expected-market.csv: OK
+m02-expected-strata.csv: OK
+Rscript --vanilla verify.R expected config
+PASS independent reference: 50232 cells; beliefs 1344; screening 3528; strata 24192; market 9072; allocation 12096 
+Rscript --vanilla tests/test-core.R
+PASS 4290 prior-cost-technology cases against 18-rule enumeration; frontier, ties, domains, zero support
+PASS M02 historical bridge: 264 markets; 792 strata
+PASS 63 matched local conditional decisions, belief coincidence, absent cohorts, capacity, error denominators, refill
+PASS noncanonical all-competent slack-market counterexample to universal V dominance
+Rscript --vanilla tests/test-mutants.R expected
+REJECT ignore reachable-pool Bayes beliefs:VALUE_actual 
+REJECT collapse competence into accuracy beliefs:VALUE_perceived 
+REJECT stale belief replaced by actual beliefs:VALUE_assumed_F 
+REJECT missing state beliefs:KEY 
+REJECT test cost ignored screening:VALUE_perceived_net 
+REJECT invalid value of information screening:VALUE_EVSI 
+REJECT wrong no-test policy screening:VALUE_policy 
+REJECT false-positive branch flipped screening:VALUE_pass_flag 
+REJECT conditional acceptance wrong screening:VALUE_alpha01 
+REJECT truth-like priority leaked screening:VALUE_weight 
+REJECT realized/perceived conflation screening:VALUE_realized_net 
+REJECT retention not conditional screening:VALUE_retention 
+REJECT capacity leakage allocation:VALUE_screened 
+REJECT duplicate signal cell allocation:KEY 
+REJECT excluded absent cohort mislabeled strata:NA_sustain_prob 
+REJECT non-screened treated as rejected strata:VALUE_rejected 
+REJECT candidate cost dropped strata:VALUE_net_utility 
+REJECT wrongful rejection mislabeled market:VALUE_wrongful_rejected 
+REJECT inaccuracy confused with low competence market:VALUE_inaccurate_started 
+REJECT undefined mistake rate treated as zero market:NA_inaccurate_acceptance_rate 
+REJECT cost of screening omitted market:VALUE_test_cost 
+REJECT vacancies ignored market:VALUE_unused_capacity 
+REJECT column missing market:SCHEMA 
+PASS 23 diagnostic-specific output mutations
+II-M03: beliefs 168; screening 126; strata 1008; market 336; allocation 1008 
+PASS independent reference: 50232 cells; beliefs 1344; screening 3528; strata 24192; market 9072; allocation 12096 
+PASS: five fresh CSVs byte-identical to frozen expected outputs
+II-M03 QUALIFIED: Bayesian local screening, inherited capacity, independent reference

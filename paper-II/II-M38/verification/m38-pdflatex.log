@@ -1,0 +1,4 @@
+python3 verify-editorial38.py *.tex
+/Library/TeX/texbin/pdflatex -halt-on-error -interaction=nonstopmode -output-directory=build paper.tex >build/pass1.log
+/Library/TeX/texbin/pdflatex -halt-on-error -interaction=nonstopmode -output-directory=build paper.tex >build/pass2.log
+python3 -c 'import pathlib,re; s=pathlib.Path("build/paper.aux").read_text(); assert re.search(r"\\newlabel\{tab:ledger\}\{\{2\}",s) and re.search(r"\\newlabel\{tab:fractional-ledger\}\{\{12\}",s)'

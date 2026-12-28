@@ -1,0 +1,38 @@
+null device 
+          1 
+  query_id  worlds          E          J          C          T          U D
+1  d02:o01 2457504 0.08061381 0.08061381 0.02687127 0.02687127 0.01679513 0
+2  d02:o02 2457504 0.05283267 0.10530224 0.05375840 0.07489279 0.05564046 0
+           K
+1 0.00000000
+2 0.03125097
+                                 panel                   case      score
+H3.rescaled                         H3               rescaled 0.07149686
+H3.half_wait_apply_bridge           H3 half_wait_apply_bridge 0.07149686
+H5 hold.rescaled               H5 hold               rescaled 0.08751267
+H5 hold.half_wait_apply_bridge H5 hold half_wait_apply_bridge 0.08741774
+                                  adv_lower    adv_upper distress
+H3.rescaled                    0.0760154890 7.601550e-02        0
+H3.half_wait_apply_bridge      0.0760154890 7.601550e-02        0
+H5 hold.rescaled               0.0006645347 6.645423e-04        0
+H5 hold.half_wait_apply_bridge 0.0000000000 7.611926e-09        0
+                               half_token_branches
+H3.rescaled                                      0
+H3.half_wait_apply_bridge                      145
+H5 hold.rescaled                                 0
+H5 hold.half_wait_apply_bridge                3415
+  margin  cost positive no_above open
+1  1e-06 0.000        9       24    3
+2  1e-06 0.001        0       24   12
+3  1e-05 0.000        7       24    5
+4  1e-05 0.001        0       24   12
+5  1e-04 0.000        4       24    8
+6  1e-04 0.001        0       24   12
+7  1e-03 0.000        0       24   12
+8  1e-03 0.001        0       27    9
+  margin positive no_above open
+1  1e-06       72        0    0
+2  1e-05       72        0    0
+3  1e-04       71        1    0
+4  1e-03       66        4    2
+PASS M37: full participation curves, exact joint vertex failure and rectangular regret examples, deterministic-reference counts, gain thresholds, ledger and retention replay correspondence.

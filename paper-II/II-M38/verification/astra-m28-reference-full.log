@@ -1,0 +1,120 @@
+bash verify-panels.sh expected
+independent d01:p01:01 prefix3 joint p01 fixed worlds 2457504 admitted 0 
+independent d01:p02:01 prefix3 joint p02 fixed worlds 2457504 admitted 0 
+independent context d01 prefix3 2 joint PASS
+independent d02:p01:01 prefix3 joint p01 fixed worlds 2457504 admitted 0 
+independent d02:p02:01 prefix3 joint p02 fixed worlds 2457504 admitted 0 
+independent context d02 prefix3 3 joint PASS
+independent d03:p01:01 prefix3 joint p01 fixed worlds 2457504 admitted 0 
+independent d03:p02:01 prefix3 joint p02 fixed worlds 2457504 admitted 0 
+independent context d03 prefix3 4 joint PASS
+independent d04:p01:01 prefix3 joint p01 fixed worlds 2457504 admitted 0 
+independent d04:p02:01 prefix3 joint p02 fixed worlds 2457504 admitted 0 
+independent context d04 prefix3 5 joint PASS
+independent d05:p01:01 prefix3 joint p01 fixed worlds 2457504 admitted 0 
+independent d05:p02:01 prefix3 joint p02 fixed worlds 2457504 admitted 0 
+independent context d05 prefix3 6 joint PASS
+independent d06:p01:01 prefix3 nominal p01 fixed worlds 307188 admitted 0 
+independent d06:p02:01 prefix3 nominal p02 fixed worlds 307188 admitted 0 
+independent context d06 prefix3 3 nominal PASS
+II-M28 independent normalized-history dual pricing, universal risk and full fixed-world forward replay PASS
+independent d07:p01:01 base4 joint p01 fixed worlds 2457504 admitted 0 
+independent d07:p02:01 base4 joint p02 fixed worlds 2457504 admitted 0 
+independent context d07 base4 2 joint PASS
+independent d08:p01:01 base4 joint p01 fixed worlds 2457504 admitted 0 
+independent d08:p02:01 base4 joint p02 fixed worlds 2457504 admitted 0 
+independent context d08 base4 3 joint PASS
+independent d09:p01:01 base4 joint p01 fixed worlds 2457504 admitted 0 
+independent d09:p02:01 base4 joint p02 fixed worlds 2457504 admitted 0 
+independent context d09 base4 4 joint PASS
+independent d10:p01:01 base4 joint p01 fixed worlds 2457504 admitted 0 
+independent d10:p02:01 base4 joint p02 fixed worlds 2457504 admitted 0 
+independent context d10 base4 5 joint PASS
+independent d11:p01:01 base4 joint p01 fixed worlds 2457504 admitted 0 
+independent d11:p02:01 base4 joint p02 fixed worlds 2457504 admitted 0 
+independent context d11 base4 6 joint PASS
+independent d12:p01:01 base4 nominal p01 fixed worlds 307188 admitted 0 
+independent d12:p02:01 base4 nominal p02 fixed worlds 307188 admitted 0 
+independent context d12 base4 3 nominal PASS
+II-M28 independent normalized-history dual pricing, universal risk and full fixed-world forward replay PASS
+independent d13:p01:01 hold5 joint p01 fixed worlds 2457504 admitted 0 
+independent d13:p02:01 hold5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d13 hold5 2 joint PASS
+independent d14:p01:01 hold5 joint p01 fixed worlds 2457504 admitted 0 
+independent d14:p02:01 hold5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d14 hold5 3 joint PASS
+independent d15:p01:01 hold5 joint p01 fixed worlds 2457504 admitted 0 
+independent d15:p02:01 hold5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d15 hold5 4 joint PASS
+independent d16:p01:01 hold5 joint p01 fixed worlds 2457504 admitted 0 
+independent d16:p02:01 hold5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d16 hold5 5 joint PASS
+independent d17:p01:01 hold5 joint p01 fixed worlds 2457504 admitted 0 
+independent d17:p02:01 hold5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d17 hold5 6 joint PASS
+independent d18:p01:01 hold5 nominal p01 fixed worlds 307188 admitted 0 
+independent d18:p02:01 hold5 nominal p02 fixed worlds 307188 admitted 0 
+independent context d18 hold5 3 nominal PASS
+II-M28 independent normalized-history dual pricing, universal risk and full fixed-world forward replay PASS
+independent d19:p01:01 rebound5 joint p01 fixed worlds 2457504 admitted 0 
+independent d19:p02:01 rebound5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d19 rebound5 2 joint PASS
+independent d20:p01:01 rebound5 joint p01 fixed worlds 2457504 admitted 0 
+independent d20:p02:01 rebound5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d20 rebound5 3 joint PASS
+independent d21:p01:01 rebound5 joint p01 fixed worlds 2457504 admitted 0 
+independent d21:p02:01 rebound5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d21 rebound5 4 joint PASS
+independent d22:p01:01 rebound5 joint p01 fixed worlds 2457504 admitted 0 
+independent d22:p02:01 rebound5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d22 rebound5 5 joint PASS
+independent d23:p01:01 rebound5 joint p01 fixed worlds 2457504 admitted 0 
+independent d23:p02:01 rebound5 joint p02 fixed worlds 2457504 admitted 4 
+independent d23:p02:02 rebound5 joint p02 fixed worlds 2457504 admitted 0 
+independent context d23 rebound5 6 joint PASS
+independent d24:p01:01 rebound5 nominal p01 fixed worlds 307188 admitted 0 
+independent d24:p02:01 rebound5 nominal p02 fixed worlds 307188 admitted 0 
+independent context d24 rebound5 3 nominal PASS
+II-M28 independent normalized-history dual pricing, universal risk and full fixed-world forward replay PASS
+independent d25:p01:01 hold5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d25:p02:01 hold5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d25 hold5_duration 2 joint PASS
+independent d26:p01:01 hold5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d26:p02:01 hold5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d26 hold5_duration 3 joint PASS
+independent d27:p01:01 hold5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d27:p02:01 hold5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d27 hold5_duration 4 joint PASS
+independent d28:p01:01 hold5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d28:p02:01 hold5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d28 hold5_duration 5 joint PASS
+independent d29:p01:01 hold5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d29:p02:01 hold5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d29 hold5_duration 6 joint PASS
+independent d30:p01:01 hold5_duration nominal p01 fixed worlds 307188 admitted 0 
+independent d30:p02:01 hold5_duration nominal p02 fixed worlds 307188 admitted 0 
+independent context d30 hold5_duration 3 nominal PASS
+II-M28 independent normalized-history dual pricing, universal risk and full fixed-world forward replay PASS
+independent d31:p01:01 rebound5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d31:p02:01 rebound5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d31 rebound5_duration 2 joint PASS
+independent d32:p01:01 rebound5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d32:p02:01 rebound5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d32 rebound5_duration 3 joint PASS
+independent d33:p01:01 rebound5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d33:p02:01 rebound5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d33 rebound5_duration 4 joint PASS
+independent d34:p01:01 rebound5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d34:p02:01 rebound5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d34 rebound5_duration 5 joint PASS
+independent d35:p01:01 rebound5_duration joint p01 fixed worlds 2457504 admitted 0 
+independent d35:p02:01 rebound5_duration joint p02 fixed worlds 2457504 admitted 0 
+independent context d35 rebound5_duration 6 joint PASS
+independent d36:p01:01 rebound5_duration nominal p01 fixed worlds 307188 admitted 0 
+independent d36:p02:01 rebound5_duration nominal p02 fixed worlds 307188 admitted 0 
+independent context d36 rebound5_duration 3 nominal PASS
+II-M28 independent normalized-history dual pricing, universal risk and full fixed-world forward replay PASS
+II-M28 independent finite-policy, vertex, nested-set and cross-preference reporting PASS
+real 175.05
+user 223.41
+sys 66.54

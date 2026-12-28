@@ -1,0 +1,138 @@
+II-M20 QUALIFICATION — 2026-12-28
+Rscript (R) version 4.5.3 (2026-03-11)
+Installed M19 manifest identical to prepared M19; 212 entries verified.
+=== Baseline ===
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M20 M19 manifest correspondence: 173 baseline files + all inherited configs; declared equilibrium design reproduced
+=== Core + independent complete verification + report ===
+Rscript tests/test-core.R
+II-M20 core: weighted support interval, sparse cap rows and auxiliary normalization, pure endpoints, and ex-ante lottery guarantees PASS
+Rscript verify.R expected
+independent k001:d10:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k001:d10:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k001:d10:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k001:d10:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k001 d10 continuous preference envelope 1.525794e-09 
+independent k007:d10:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k007:d10:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k007:d10:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k007:d10:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k007 d10 continuous preference envelope 1.525794e-09 
+independent k003:d00:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:03:01 exact full trajectory replay and global support pricing; admitted 1 
+independent k003:d00:03:02 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:05:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:06:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:07:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:08:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003 d00 continuous preference envelope 0.0001989379 
+independent k003:d10:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:05:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:06:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:07:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:08:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:09:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:10:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:11:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10:12:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003 d10 continuous preference envelope 7.857514e-06 
+independent k003:d10_r025:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003 d10_r025 continuous preference envelope 7.237988e-05 
+independent k009:d00:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d00:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d00:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009 d00 continuous preference envelope 1.525754e-09 
+independent k009:d10:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009 d10 continuous preference envelope 1.525754e-09 
+independent k009:d10_r025:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:05:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009 d10_r025 continuous preference envelope 0.0001486025 
+II-M20 independent verification: all eight slices; full oracle, support pricing, trajectory separation, continuous preference bounds 
+Rscript verify-report.R expected
+II-M20 report: all eight continuous observed-witness regions and 104 floor intervals/infeasibilities verified; inherited endpoints and mandate correspond
+=== Independent-verifier mutations ===
+Rscript tests/test-mutants.R
+REJECTED support REF20_SUPPORT 
+REJECTED dual REF20_GLOBAL_PRICE 
+REJECTED extrema REF20 group extrema 
+REJECTED path REF20_SEPARATION_MEMBERSHIP 
+REJECTED interval REF20_INTERVAL_BOUND 
+REJECTED weight REF20_ADAPTIVE_WEIGHT 
+REJECTED regret_cap REF20_REGRET_CAP 
+REJECTED admission REF20_ROW_ADMISSION 
+REJECTED regions REF20_REGION_PARTITION 
+REJECTED floor REF20_FLOOR_BOUND 
+II-M20 10 independent-verifier output mutations rejected
+=== Regeneration ===
+k001:d10:01:01 w 0.0000000 master 492 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 scoregap 1.53e-09 added 0 CLOSED_NUMERIC 
+k001:d10:02:01 w 1.0000000 master 492 E D U R 0.0088290 0.1000000 0.0251130 0.5006801 scoregap 1.01e-09 added 0 CLOSED_NUMERIC 
+k001:d10:03:01 w 0.9826716 master 492 E D U R 0.0088290 0.0000000 0.3778999 0.1478932 scoregap 1.02e-09 added 0 CLOSED_NUMERIC 
+k001:d10:04:01 w 0.9436649 master 492 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 scoregap 1.03e-09 added 0 CLOSED_NUMERIC 
+k001 d10 queries 4 max preference gap 1.525794e-09 
+k007:d10:01:01 w 0.0000000 master 492 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 scoregap 1.53e-09 added 0 CLOSED_NUMERIC 
+k007:d10:02:01 w 1.0000000 master 492 E D U R 0.0088290 0.0000000 0.1313420 0.3944511 scoregap 1.01e-09 added 0 CLOSED_NUMERIC 
+k007:d10:03:01 w 0.9781071 master 492 E D U R 0.0088290 0.0000000 0.3778999 0.1478932 scoregap 1.02e-09 added 0 CLOSED_NUMERIC 
+k007:d10:04:01 w 0.9436649 master 492 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 scoregap 1.03e-09 added 0 CLOSED_NUMERIC 
+k007 d10 queries 4 max preference gap 1.525794e-09 
+k003:d00:01:01 w 0.0000000 master 1603 E D U R 0.0000000 0.0000000 0.5257931 0.1019800 scoregap 1.53e-09 added 0 CLOSED_NUMERIC 
+k003:d00:02:01 w 1.0000000 master 1603 E D U R 0.0943380 0.0000000 0.1459473 0.4169674 scoregap 1.09e-09 added 0 CLOSED_NUMERIC 
+k003:d00:03:01 w 0.8010517 master 1603 E D U R 0.0836163 0.0000000 0.2271512 0.2986419 scoregap 0.00826 added 1 CONTINUE 
+k003:d00:03:02 w 0.8010517 master 1604 E D U R 0.0906221 0.0000000 0.2318737 0.2939195 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d00:04:01 w 0.7643374 master 1604 E D U R 0.0803731 0.0000000 0.2660987 0.2596945 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d00:05:01 w 0.9585465 master 1604 E D U R 0.0922923 0.0000000 0.2175728 0.3082203 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d00:06:01 w 0.9722310 master 1604 E D U R 0.0943380 0.0000000 0.1683769 0.3945377 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d00:07:01 w 0.8954227 master 1604 E D U R 0.0921539 0.0000000 0.2188330 0.3069601 scoregap 1.11e-09 added 0 CLOSED_NUMERIC 
+k003:d00:08:01 w 0.7636556 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1019800 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003 d00 queries 8 max preference gap 0.0001989379 
+k003:d10:01:01 w 0.0000000 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1019800 scoregap 1.53e-09 added 0 CLOSED_NUMERIC 
+k003:d10:02:01 w 1.0000000 master 1604 E D U R 0.0986911 0.1000000 0.0784599 0.4821293 scoregap 1.09e-09 added 0 CLOSED_NUMERIC 
+k003:d10:03:01 w 0.8192551 master 1604 E D U R 0.0906221 0.0000000 0.2318737 0.2939195 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d10:04:01 w 0.7643374 master 1604 E D U R 0.0803731 0.0000000 0.2660987 0.2596945 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d10:05:01 w 0.9500313 master 1604 E D U R 0.0966075 0.1000000 0.1542432 0.3715499 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d10:06:01 w 0.9284180 master 1604 E D U R 0.0922923 0.0000000 0.2175728 0.3082203 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d10:07:01 w 0.9732404 master 1604 E D U R 0.0986911 0.1000000 0.1041356 0.4564536 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d10:08:01 w 0.8954227 master 1604 E D U R 0.0921539 0.0000000 0.2188330 0.3069601 scoregap 1.11e-09 added 0 CLOSED_NUMERIC 
+k003:d10:09:01 w 0.9362082 master 1604 E D U R 0.0926966 0.0094806 0.2116844 0.3141088 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d10:10:01 w 0.9600759 master 1604 E D U R 0.0986911 0.1000000 0.1041356 0.4564536 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d10:11:01 w 0.7636556 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1019800 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d10:12:01 w 0.7695508 master 1604 E D U R 0.0906221 0.0000000 0.2318737 0.2939195 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003 d10 queries 12 max preference gap 7.857514e-06 
+k003:d10_r025:01:01 w 0.0000000 master 1604 E D U R 0.0068169 0.0000000 0.5000205 0.0730252 scoregap 1.99e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:02:01 w 1.0000000 master 1604 E D U R 0.0221453 0.0000000 0.4527679 0.0730252 scoregap 1.2e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:03:01 w 0.7550618 master 1604 E D U R 0.0084554 0.0000000 0.4952665 0.0730252 scoregap 1.15e-09 added 0 CLOSED_NUMERIC 
+k003 d10_r025 queries 3 max preference gap 7.237988e-05 
+k009:d00:01:01 w 0.0000000 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1803755 scoregap 1.53e-09 added 0 CLOSED_NUMERIC 
+k009:d00:02:01 w 1.0000000 master 1604 E D U R 0.2141851 0.0000000 0.0761682 0.4496249 scoregap 1.21e-09 added 0 CLOSED_NUMERIC 
+k009:d00:03:01 w 0.6773397 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1803755 scoregap 1.17e-09 added 0 CLOSED_NUMERIC 
+k009 d00 queries 3 max preference gap 1.525754e-09 
+k009:d10:01:01 w 0.0000000 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1803755 scoregap 1.53e-09 added 0 CLOSED_NUMERIC 
+k009:d10:02:01 w 1.0000000 master 1604 E D U R 0.2141851 0.0000000 0.0761682 0.4496249 scoregap 1.21e-09 added 0 CLOSED_NUMERIC 
+k009:d10:03:01 w 0.6773397 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1803755 scoregap 1.17e-09 added 0 CLOSED_NUMERIC 
+k009 d10 queries 3 max preference gap 1.525754e-09 
+k009:d10_r025:01:01 w 0.0000000 master 1604 E D U R 0.0135275 0.0000000 0.4745921 0.1226761 scoregap 1.99e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:02:01 w 1.0000000 master 1604 E D U R 0.0454316 0.0000000 0.4031171 0.1226761 scoregap 1.36e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:03:01 w 0.6913876 master 1604 E D U R 0.0377395 0.0000000 0.4241914 0.1226761 scoregap 1.25e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:04:01 w 0.6754971 master 1604 E D U R 0.0161862 0.0000000 0.4695293 0.1226761 scoregap 1.24e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:05:01 w 0.7326034 master 1604 E D U R 0.0393572 0.0000000 0.4198599 0.1226761 scoregap 1.27e-09 added 0 CLOSED_NUMERIC 
+k009 d10_r025 queries 5 max preference gap 0.0001486025 
+II-M20 reproduction: all 17 CSV tables byte-identical
+=== Scope ===
+42 queries, 43 rounds, eight continuous preference slices, all certified at 2e-4; 30 best-witness regions; 104 floors: 70 certified resolution, 31 infeasible, 3 bounded.
+M19 30-cell result unchanged; no new J2 continuous frontier.
+All numerical certificates conditional on frozen constructed model, not empirical or formal rational proof.

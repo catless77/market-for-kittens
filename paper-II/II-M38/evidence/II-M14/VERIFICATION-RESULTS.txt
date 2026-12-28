@@ -1,0 +1,62 @@
+II-M14 qualification | 2026-12-27
+Constructed model; no empirical data or practical recommendation.
+Canonical run:
+II-M14 oracle 1440; pools 156; solutions 2406; certificates 2406; dual 259878; support 3891; feasibility 3744; columns 17936; rules 8832 
+
+Baseline and design:
+bash tests/check-baseline.sh
+II-M14 M13 manifest correspondence: 91 baseline files + 4 inherited design files PASS
+config/caps.csv: OK
+config/floors.csv: OK
+config/weights.csv: OK
+II-M13 design: 30 contexts; 6 parameter pairs
+II-M14 declared design reproduction PASS
+II-M14 analytic core: 40 assertions PASS
+
+Independent core and report verification:
+II-M14 independent verification: 30 contexts; 156 pools; 108159 unique-context/group history nodes; 2406 global pricing certificates; 491 deterministic policy replays; 156 M13 mandate overlap checks
+II-M14 independent report verification: all seven derived tables PASS
+
+Executable semantic mutation tests:
+Rscript tests/test-mutants.R
+killed support mass => M14_REF_SUPPORT 
+killed negative mixture weight => M14_REF_SUPPORT 
+killed unknown support column => M14_REF_SUPPORT 
+killed missing dual row => M14_REF_DUAL_ROWS 
+killed duplicate dual row => M14_REF_DUAL_ROWS 
+killed cap RHS corruption => M14_REF_DUAL_DOMAIN 
+killed negative inequality multiplier => M14_REF_DUAL_DOMAIN 
+killed regret auxiliary underpriced => M14_REF_DUAL_DOMAIN 
+killed global price intercept lowered => M14_REF_GLOBAL_PRICE 
+killed global pricing claim => M14_REF_GLOBAL_PRICE 
+killed employment claim => M14_REF_METRICS 
+killed distress claim => M14_REF_METRICS 
+killed utility claim => M14_REF_METRICS 
+killed regret claim => M14_REF_METRICS 
+killed infeasible tightened employment floor => M14_REF_METRICS 
+killed primal objective claim => M14_REF_PRIMAL 
+killed dual objective claim => M14_REF_GAP 
+killed gap claim => M14_REF_GAP 
+killed column utility corruption => M14 policy replay U 
+killed changed common oracle => M14_REF_METRICS 
+killed missing reachable history => REF_RULE_COVERAGE 
+killed wrong public state => REF_RULE_STATE 
+killed unavailable action => REF_RULE_AVAILABLE 
+killed duplicate history => REF_RULE_DUPLICATE 
+killed false feasibility => M14 feasibility status 
+killed missing required frontier problem => M14_REF_CAP_COVERAGE 
+killed supporting_lines slope => supporting_lines slope 
+killed envelope upper => envelope upper 
+killed feasibility_counts feasible => feasibility_counts feasible 
+killed menu_gains lower_gain => menu_gains lower_gain 
+killed disclosure classification => disclosure classification 
+killed tradeoffs regret_reduction => tradeoffs regret_reduction 
+killed pareto max_dominating_U_improvement => pareto max_dominating_U_improvement 
+II-M14 semantic mutations: 33 killed
+
+Clean reproduction:
+II-M14 oracle 1440; pools 156; solutions 2406; certificates 2406; dual 259878; support 3891; feasibility 3744; columns 17936; rules 8832 
+II-M14 derived reports: supporting_lines 936; envelope 31356; feasibility_counts 96; menu_gains 540; disclosure 180; tradeoffs 720; pareto 30 
+II-M14 reproduction: all 16 CSV tables byte-identical
+
+The baseline, test, verify, mutants and reproduce targets were executed as separate commands; make plot also passed. The first core toy assertion chose the wrong balanced expected answer and was corrected analytically (0.3 rather than 0.15); final 40 assertions pass. A first column-value mutation targeted a nonbinding per-world coordinate, so direct phase metrics did not change; revised mutation tests independent deterministic column replay, correctly rejecting corruption. Final suite passes.

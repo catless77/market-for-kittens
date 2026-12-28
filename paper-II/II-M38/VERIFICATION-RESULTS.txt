@@ -1,0 +1,13 @@
+II-M38 — final bounded review response, 2026-12-28
+Repository entry and exit: main, HEAD 273824159db8105034ec8b1c32e9ad41d105299a, clean; no direct repository modification.
+M37 base: existing prepared payload and installed source manifest match. Original evidence, report artifacts, M35 results and M37 numerical results unchanged (exact recursive diff).
+Input: three supplied M37 textual/report re-reviews read; attached patch and full R listing retained as retrieved text, redacted temporary signed URLs. The user reports Neon's unconditional endorsement. No human peer review is claimed.
+PASS application of editorial patch (all hunks clean); source and code qualification:
+- exact evidence inventory: 252 files match 33 original milestone manifests; 285 evidence hashes, M35/M37/M38 result hashes.
+- 58 generated report artifacts, unchanged from M37, exactly regenerated.
+- 40 semantic mutants rejected (34 inherited and six new M38 editorial/numerical).
+- unique label source check, no multiply defined LaTeX labels; actual auxiliary mapping Table 2 (per-action ledger) and Table 12 (fractional), PDF textual cross-reference and deterministic P1 row verified.
+- make pdf, final 31-page PDF, 27 tables, 3 figures; no overfull boxes, undefined refs or duplicate labels; all final pages visually inspected by rendered contact sheets.
+PASS make replay-m38 on unchanged separately extracted M36 replay engine: exact three CSVs reproduced (32 ledger rows, 2 fresh-hire witnesses, 16 per-regime rows). The ledger check is a two-world no-distress-cap relaxation and retained feasible full-support lower witness or stop, not 32 full global pricing solves. Gaps numerically <3e-10 with 1e-10 outward allowance per endpoint. Two newly replayed fixed policies cover 2,457,504 worlds each and satisfy E=K+FRESH within floating-point tolerance for every world. No new optimization of K or FRESH.
+The independently implemented ledger bound is conditional on the M37 full-support lower certificates; the fresh hire diagnostic uses same-engine replay. Original M27/M28 and M37 computations retained from predecessor receipts; upstream campaigns not rerun. Alternate-origin and paid-question optional reviewer computations not promoted to new author-verified results.
+No empirical calibration, actual author declarations, human peer review, or submission is claimed.

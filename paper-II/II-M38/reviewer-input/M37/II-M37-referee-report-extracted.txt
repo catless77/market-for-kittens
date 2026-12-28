@@ -1,0 +1,343 @@
+<PARSED TEXT FOR PAGE: 1 / 6>
+THIRD REVIEW / DECISION ANALYSIS                                                  THE MARKET FOR KITTENS II / M37
+
+
+
+01   EDITORIAL DECISION
+
+
+The Market for Kittens II
+Career Entry under Liquidity Constraints and Uncertain Objectives
+Kedi Nekovič, project attribution    ·   31 manuscript pages     ·   M36 to M37
+
+
+Accept subject to minor textual corrections
+I recommend an editorial check after the corrections on p. 4. I would submit this version as a constructed case
+study in decision analysis once those edits and the author declarations are complete. Its strongest result is that
+two defensible measures of career success lead the same worker to take different first actions. The deadline
+objective gives credit for a hire that has yet to face a retention test. M37 now measures that difference directly.
+
+What changed my assessment
+The revision makes the limits of the preference analysis visible from the abstract onward. It explains why one
+cannot transfer its vertex argument to a different criterion. It also distinguishes a tiny positive bound from a
+gain large enough to matter under a stated convention. The new cash experiment tests a real change in feasible
+actions. I found no numerical defect that overturns these results.
+
+Concern                     Assessment               Reason
+
+Meaning of success                                   The two final employment dates separate a new hire from a
+                            Resolved                 completed stay. I reproduced both probabilities.
+Preference domain                                    Separate outcome floors and 𝜆 ≥ 6 are explicit. Both
+                            Resolved                 counterexamples on p. 11 work.
+Runway and scale                                     Figure 2 exposes the near-tie. Tables 12 and 20 separate
+                            Resolved                 changes in the model from changes in the reporting threshold.
+Market coverage             Clarify                  Several initial markets share a queue but can react differently.
+                                                     State which representative governs later adjustment.
+Precision and               Correct                  A strict interval includes its first failing point. Two tables have
+cross-references                                     the same source label.
+
+Two findings from this review
+Across all 16 combinations of the four ledger settings at cash 3, only bridge income changes the five-period
+optimum. Separately, the worst-case probability of a fresh final hire is 1.87% for the ever-entry policy.
+Subtracting the displayed guarantees would give 2.16%. Both findings help explain the existing results.
+Inclusion is optional.
+
+  Scope of the verdict. The response addresses the substantive concerns in the three reports it lists. I
+  also compared M37 with my separate M36 report. I would require no new preference sweep, calibration
+  exercise or broad optimization campaign for the claims now made. Author declarations and a durable
+  release still need attention.
+
+
+
+
+Evidence. Revised manuscript, response dated 2026-12-28 and project evidence. This AI-assisted methodological
+assessment is advisory. Journal acceptance and human peer review remain separate.
+
+
+2026-12-28   |   Methodological review   |   v0.37.0-review                                                     1   /   6
+<PARSED TEXT FOR PAGE: 2 / 6>
+THIRD REVIEW / DECISION ANALYSIS                                                   THE MARKET FOR KITTENS II / M37
+
+
+
+02   OPENING EXAMPLE           /   MANUSCRIPT PP. 1–5
+
+
+What did the worker actually achieve?
+At cash 3, with three periods, joint stress and 𝜆 = 6, the deadline plan takes bridge work, builds evidence and
+makes its first application at the deadline. The ever-entry plan applies at once. After a hire it works while
+employed. If previously hired and then separated, it stops at the last decision. Otherwise it keeps applying.
+
+Worst-case probability                                                            Deadline plan         Ever-entry plan
+
+Employed at the deadline, 𝑔 𝐸                                                           8.06138%                   5.28327%
+Entered at least once, 𝑔 𝐽                                                              8.06138%                  10.53022%
+Employed at both final dates, 𝑔𝐾                                                               0                   3.12510%
+Fresh hire in the final period, 𝑔 𝐸 −𝐾                                                  8.06138%                   1.86716%
+The first three rows reproduce Table 1 at higher precision. The last row is a referee calculation. Every row takes its own
+minimum over the same support.
+
+A direct calculation
+In a fixed world let ℎ𝑡 be its low-skill basic-application hire probability after stress and 𝑟 its retention probability.
+For the ever-entry plan the probability of employment at date two is 𝑝 2 = ℎ1𝑟 + (1 − ℎ1 )ℎ2 . A separation at
+date two leads to stopping. Hence
+                                                                                              3
+                                                                                              ∏
+             Pr(𝐾) = 𝑟 𝑝 2 ,         Pr(𝐸) = 𝑟 𝑝 2 + (1 − ℎ1 ) (1 − ℎ2 )ℎ3 ,    Pr(𝐽) = 1 −          (1 − ℎ𝑡 ).
+                                                                                               𝑡=1
+
+The deadline plan cannot be employed at date two. Its zero is mechanical. The other plan’s 3.13% is
+an unconditional chance of two consecutive employed endpoints. In the two worlds below, the retention
+probability conditional on having a job at date two is 56%.
+
+Why the minima must stay separate
+Two admissible worlds for the ever-entry plan illustrate the distinction. Both use a .65 hire multiplier and
+𝑟 = .56. All entries below are percentages within each world.
+
+Early contraction                                                              Both dates       Final hire         Deadline
+
+Frozen background, w012                                                            3.12510           3.00725        6.13235
+Adjustment from w006                                                               3.18790           2.09537        5.28327
+
+Thus 𝑔 𝐸 − 𝑔𝐾 = .02158170 exceeds the actual minimum of Pr(𝐸 − 𝐾) by about 0.291 percentage points. In
+fact 𝑔 𝐸 −𝐾 ≤ 𝑔 𝐸 − 𝑔𝐾 since 𝐸 = 𝐾 + (𝐸 − 𝐾) and the minimum of a sum is at least the sum of the minima. The
+paper already cautions against subtracting separate minima. This example makes the cost of doing so tangible.
+
+  Editorial judgment. Keep Table 1 early. It gives the reader a reason to care about the modeling choice
+  before the optimization machinery appears. Keep the explicit restriction to a fixed-policy diagnostic.
+
+
+
+
+Evidence. Table 1 and §4.3. Reconstructed path indices from M16 kernels and M17 state transitions, then evaluated each
+formula over 307,188 trajectories in each of eight regimes.
+
+
+2026-12-28    |   Methodological review    |   v0.37.0-review                                                        2   /   6
+<PARSED TEXT FOR PAGE: 3 / 6>
+THIRD REVIEW / DECISION ANALYSIS                                                       THE MARKET FOR KITTENS II / M37
+
+
+
+03   LIQUIDITY    /   MANUSCRIPT PP. 7–9, 12–13
+
+
+Which cash change removes the advantage?
+The manuscript changes four quantities together. I varied the wait cost, basic-application cost, bridge income
+and minimum cash for bridge work independently over {.5, 1}. This gives 16 combinations at each horizon. I
+held initial cash at 3, 𝜆 = 6, the distress cap at .10 and the duration multiplier at one. The five-period hold
+design repeats period four’s kernel.
+
+Design                                                          Bridge income        Cases     First action   Advantage
+
+Three periods                                                          .5 or 1          16          Bridge    .076015489
+Five periods, hold                                                           1           8          Bridge    .000664535
+Five periods, hold                                                          .5           8            Stop    .000000000
+The advantage is 6𝑔 𝐸 + 𝑔𝑈 − 𝑈stop . The manuscript runs four of the 32 cases. The extension and bounds below are
+independent review results, computed in floating point.
+
+Why the fifth period matters
+Follow the original policy through bridge work, building evidence and the first evidence application. If that
+application fails, it takes bridge work again. The final application costs two tokens.
+
+Cash after each step                                                     Start        Bridge    Build    Apply     Bridge
+
+Unit bridge income                                                               3         4         3         1           2
+Half income, gate .5                                                             3       3.5       2.5        .5           1
+At a unit gate even the second bridge action is unavailable with .5 left. If the first application succeeds but
+work ends in separation, the half-income plan has only 1.5 for reapplication. Three periods require no second
+application. Neither original deadline policy uses waiting or a basic application.
+
+How to rule out a better strategy
+For any feasible policy, including any lottery, and any two admitted worlds 𝑥, 𝑦,
+
+                                         6𝑔 𝐸 (𝜋) + 𝑔𝑈 (𝜋) ≤ 6 E 𝑥𝜋 [𝐸] + E 𝑦𝜋 [𝑈].
+
+I maximized the right side without the distress cap. At each public history the recursion carries both world
+probabilities and chooses one common action. The objective is linear in an ex-ante lottery, so a deterministic
+maximizer suffices for this upper bound. I then evaluated feasible rules on the full support. For three periods
+the original rule remains feasible at every setting. For five periods the original rule works with unit income,
+and stop supplies the lower bound with half income. Each has zero ever-distress. The upper and lower values
+agree within 10−10 in all 32 cases. With half income at five periods, even the best non-stop first action falls at
+least .0253 below stop in this relaxation.
+Interpretation. The original five-period gain exceeds .0005 and falls below .001. The new gain clears neither.
+Only the finer reporting margin changes the participation classification. These results identify a mechanism
+on this binary grid, with all other terms fixed.
+
+
+
+
+Evidence. Table 12. Under r110 the three-period bound uses early closure w006 for both coordinates. The five-period
+bound uses frozen late-deep w012 for 𝐸 and early closure w005 for 𝑈, all p01. Full state indices and witness calculations
+are in the R file.
+
+
+2026-12-28   |   Methodological review     |   v0.37.0-review                                                      3   /   6
+<PARSED TEXT FOR PAGE: 4 / 6>
+THIRD REVIEW / DECISION ANALYSIS                                               THE MARKET FOR KITTENS II / M37
+
+
+
+04    REQUIRED CORRECTIONS          /     MANUSCRIPT PP. 3–4, 25, 29
+
+
+Three edits before submission
+1     Define the support after grouping initial markets
+Section 3 correctly distinguishes admission at the initial date from post-shock adjustment. It reports 95
+admitted source slices out of 108, including all 27 in the three anchor markets. Appendix A then describes
+exact structural deduplication. This is exact for the listed initial queue attributes. It does not imply equality of
+future adjustment under alternative technologies.
+In the central market, 22 origins reduce to 12 representatives. Six groups have multiple origins. I recomputed
+the low-skill basic-application kernel after one round of adjustment for each alternative, two vacancy levels,
+two pass scales and both move orders. Four of 80 paired tests differ. All 48 retained controls reproduce the
+saved kernels.
+
+Example at one vacancy, w001                                               Hire probability      Flag probability
+
+Retained baseline, firm moves first                                                  .051098               .001762
+Alternative faster strict assessment, same order                                     .063596               .005021
+I added the four specific late-deep alternatives to a sensitivity check of 396 saved policies. Across 32,472
+additional policy–world evaluations the largest deterioration in a coordinate floor was below 2 × 10−14 , with
+no increase in worst distress. This is reassuring for the checked paths. It does not test every alternative closure
+path.
+
+    Suggested wording. We group origins by their initial screening environment. The technology and gap of
+    each representative in Table 23 govern subsequent adjustment. Identical initial queues can react differently
+    after a shock. The trajectory count is exhaustive conditional on this selection. Initial admission requires a
+    pure equilibrium. After activation, a reachable cycle can supply an endpoint.
+
+2     Correct the excluded endpoint in Appendix D.2
+The earliest stored failure is the low-heavy, three-vacancy, budget-20 market at .088498011. That point is
+strictly below .0885 and is excluded. The printed 0 ≤ 𝑥 < .0885 includes it. Use the saved precision or
+describe the cutoff as approximately .0885. The 420-cell counts stand. Define inaccurate only to require a
+nonempty pure equilibrium set in which every equilibrium contains at least one inaccurate claimant.
+
+3     Repair the ledger cross-reference
+Page 4 sends readers to Table 12 for per-action primitives. The correct destination is Table 2. Both captions
+declare tab:ledger. The PDF checker accepts the resulting resolved but incorrect link. Give the fractional
+table a unique label and reject duplicate labels during the build.
+
+
+
+
+Evidence. Appendices A and D, Tables 2, 12, 23 and 27. M10 frontiers, M11 origins, M16 kernels, M27 and M28
+mixtures. The proposed patch implements all three corrections.
+
+
+2026-12-28    |   Methodological review    |   v0.37.0-review                                               4   /   6
+<PARSED TEXT FOR PAGE: 5 / 6>
+THIRD REVIEW / DECISION ANALYSIS                                                  THE MARKET FOR KITTENS II / M37
+
+
+
+05   PREFERENCE REGRET         /   MANUSCRIPT PP. 10–20
+
+
+How much survives a change of criterion?
+The two counterexamples answer the right questions
+For separately guaranteed coordinates, 𝑉 (𝑎) = max 𝜋 𝑎 ⊤ 𝑔(𝜋) is convex in 𝑎. Subtracting a fixed policy’s
+linear score preserves convexity. Proposition 2 applies to the reported polytopes. P1 fixes the career share at
+6/7 and P2 ranges from 6/7 to one. The scalar participation sweep at lower weights cannot establish regret
+results there.
+For the joint-world example let 𝑠 = min(𝑡, 1 − 𝑡) and 𝑞 be the weight on A. The ideal is max(1/4, 𝑠) and the
+policy earns 1/4 + 𝑞(𝑠 − 1/4). On either side of 𝑠 = 1/4 regret is linear, so its supremum is max(𝑞, 1 − 𝑞)/4.
+The true minimax value is 1/8 at 𝑞 = 1/2. Checking endpoints alone selects B with apparent regret zero and
+actual regret 1/4. The example is stronger when stated this way.
+The separate one-step rectangular example gives max(𝑞, 1 − 𝑞), hence 1/2 with mixing versus one without it.
+It correctly refutes the inference from deterministic scalar control to deterministic preference regret. Table 9
+now compares like scalar criteria at cap zero, .071222 persistent versus .068557 rectangular. The career-model
+rectangular regret problem remains open.
+
+How much weight should an editor give the counts?
+The saved-policy mixtures recover median lower shares of 82.3% and 83.0% of the gain over the best saved
+single plan. I reproduced all 72 small games. This comparison materially narrows the case for global search.
+It leaves intact the separate cost of requiring a deterministic plan.
+
+Normalized margin                                       Free questions      Paid questions       Deterministic cost
+
+10−6                                                           9 / 24 / 3          0 / 24 / 12                72 / 0 / 0
+10−5                                                           7 / 24 / 5          0 / 24 / 12                72 / 0 / 0
+10−4                                                           4 / 24 / 8          0 / 24 / 12                71 / 1 / 0
+.001                                                          0 / 24 / 12           0 / 27 / 9                66 / 4 / 2
+Each triple counts lower bound above margin / upper bound at or below / unresolved. The first two columns use M37’s 36
+P2 contexts at half corruption. The fee is .001 per paid question. The last column uses 72 cases against the mixed ideal.
+At .001 no free-question gain is certified above the margin, while 12 remain unresolved. The .001 participation
+margin is in unscaled units and corresponds to .00014286 at 𝜆 = 6. Treating these two conventions as
+interchangeable would distort the comparison. For Table 15 the separate deterministic-reference counts of 31
+and 25 also reproduce.
+Optional refinement. The fee-sensitive bound from my M36 report again rules out profitable paid questioning
+in four more cases (d10, d13, d16, d31). At 10−6 this gives 0 / 28 / 8. M37’s more conservative paid row is
+valid.
+For completeness, write 𝐿 for the lower bound on root sacrifice weighted by the normalized preference dual 𝑝.
+For any two leaves with mean fee 𝑐,¯ let 𝐵 be the vertices truthful at neither, and 𝑡 𝑣 the highest truthful fee at 𝑣.
+Worst paid loss 𝑊 satisfies                               ∑
+                                                 𝐿 + 𝑐¯ + 𝑣 ∈ 𝐵 𝑝 𝑣 𝑡 𝑣
+                                           𝑊≥            ∑              .
+                                                    1 + 𝑣∈ 𝐵 𝑝𝑣
+Off 𝐵 nature can split mass equally between the pair. On 𝐵 pair each leaf with a truthful leaf and drop its
+nonnegative sacrifice. Averaging gives the inequality. The script checks every pair with a 10−8 deduction
+from 𝐿.
+
+Evidence. Tables 9, 13–15 and 17–20. The largest covered P2 root width is 5.97365 × 10−8 . The patch changes the
+statement on p. 19 to an outward bound.
+
+
+2026-12-28   |   Methodological review   |   v0.37.0-review                                                     5   /   6
+<PARSED TEXT FOR PAGE: 6 / 6>
+THIRD REVIEW / DECISION ANALYSIS                                               THE MARKET FOR KITTENS II / M37
+
+
+
+06   REPRODUCIBILITY AND FINAL FORM
+
+
+What I verified
+I read the supplied M37 manuscript and response and used the matching project release for the executable
+checks. The new results, source tables and main claims agree with the supplied text. I compared the retained
+evidence with M36 and used the unchanged replay modules for this round.
+
+Check                            Outcome and limits
+
+Release integrity                All 498 main manifest entries passed. The retained evidence check verified 252
+                                 files against 33 source manifests.
+Report regeneration              All 58 generated files matched, including three figures. All 34 deliberately
+                                 altered test cases were rejected. The original build nevertheless let the duplicate
+                                 table label pass.
+Fresh M37 execution              Four optimizations and two fixed-policy evaluations reproduced all 22 new
+                                 CSVs byte for byte. Each calculation covered 2,457,504 labelled worlds.
+Independent calculations         I reconstructed the paths, checked the endpoint formulas and bounded 32 ledger
+                                 cases. I repeated the M36 checks on the retained evidence, including 1,332 tree
+                                 tests and 1,440 loss rows.
+Limits                           The earlier full M27 and M28 validations carry over for unchanged inputs. I did
+                                 not rerun every upstream optimization or establish the general coupled optimum.
+                                 Numerical agreement is conditional on the constructed model.
+
+Reproduce the review
+Unpack the M37 main ZIP and the M36 replay-engine ZIP into a common directory. The subdirectories
+II-M37, II-M27 and II-M28 should be siblings under paper-II. Place the R script and patch in the common
+directory. The base-R checks run without changing the manuscript.
+Rscript II-M37-referee-checks.R .
+cd paper-II/II-M37
+make qualify && make pdf && make replay-m37
+
+Use the editorial patch on a working copy
+From that copy’s II-M37 directory run the following, adjusting the path to the patch as needed.
+patch -p1 < ../../II-M37-editorial.patch
+make pdf && python3 verify-paper.py build/paper.pdf
+I applied the patch to an isolated copy. The rebuilt 31-page PDF passed the text check and the duplicate-label
+warning disappeared. The patch also clarifies the Table 3 budgets and skill mixes, the pure-package restriction
+in Appendix D.1 and the superseded points in Figure 3. It changes no results file. The patch excludes the
+referee’s additional numerical findings. A revised release will need its own PDF and manifests.
+
+  Recommendation to the authors. Finish the editorial corrections, confirm authorship, affiliations,
+  funding and competing interests, and provide stable links to both archives. Retain the AI disclosure.
+  Submit as a computational case study. The model supplies no estimate of real mentoring effects or returns
+  to misrepresentation.
+
+
+
+
+Evidence. The original manuscript and archives were left unchanged. This review concerns version 0.37.0-review.
+
+
+2026-12-28   |   Methodological review   |   v0.37.0-review                                                 6   /   6

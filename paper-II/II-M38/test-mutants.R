@@ -1,0 +1,32 @@
+# Mutations bypass SHA admission intentionally to exercise the report semantics.
+args<-commandArgs(FALSE); script<-sub("^--file=","",args[grepl("^--file=",args)][1])
+wd<-dirname(normalizePath(script)); src<-file.path(wd,"evidence")
+tmp<-tempfile("m34-mutants-");dir.create(tmp)
+on.exit(unlink(tmp,recursive=TRUE))
+stopifnot(file.copy(src,tmp,recursive=TRUE))
+root<-file.path(tmp,"evidence");dest<-file.path(tmp,"generated")
+run<-function(m,file,label,mutate){
+  p<-file.path(root,sprintf("II-M%02d",m),"expected",paste0(file,".csv"))
+  orig<-readBin(p,"raw",n=file.info(p)$size)
+  on.exit(writeBin(orig,p))
+  z<-read.csv(p,stringsAsFactors=FALSE); z<-mutate(z)
+  write.csv(z,p,row.names=FALSE)
+  cmd<-file.path(R.home("bin"),"Rscript")
+  out<-suppressWarnings(system2(cmd,shQuote(c(file.path(wd,"synthesize.R"),root,dest)),stdout=TRUE,stderr=TRUE))
+  status<-attr(out,"status")
+  if(is.null(status)||status==0||!any(grepl(paste0("Error: ",label),out,fixed=TRUE))){
+    cat(out,sep="\n");stop(paste("MUTANT_NOT_REJECTED",label))
+  }
+  cat("PASS rejected ",label,"\n",sep="")
+}
+run(1,"funnel","FUNNEL",function(z){z$sustained[1]<-z$sustained[1]+.01;z})
+run(10,"samples","EQUILIBRIUM_COUNTS",function(z){i<-which(z$scope=="all")[1];z$truthful_only[i]<-z$truthful_only[i]+1;z})
+run(25,"best_pure","MIXING_COUNTEREXAMPLE",function(z){i<-which(z$cash==3&z$support=="nominal"&z$lambda==3);z$eligible[i]<-"basic";z})
+run(27,"contrasts","DURATION_CONTRAST",function(z){i<-which(grepl("^duration",z$contrast)&z$status=="NEGATIVE")[1];z$status[i]<-"POSITIVE";z})
+run(29,"outcomes","M29_COST",function(z){z$randomization_cost_lower[1]<-z$randomization_cost_lower[1]+.001;z})
+run(33,"gains","GAIN_FORMULA_33_net",function(z){z$net_gain_lower[1]<-z$net_gain_lower[1]+.01;z})
+run(33,"summary","SUMMARY_CLASS",function(z){z$net_positive[1]<-99;z})
+run(33,"anchors","M33_RESIDUAL",function(z){z$method[z$method=="NUMERIC_BOUND"]<-"PRICED";z})
+run(33,"gains","GAIN_SCOPE_33",function(z)z[-1,])
+unlink(tmp,recursive=TRUE)
+cat("PASS nine report-layer semantic mutation checks.\n")

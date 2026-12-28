@@ -1,0 +1,8 @@
+COORDINATE WITNESS 0.0696663 0.0696663 joint score 0.0696663 D 0 seed 34 
+ROUND 1 worlds 34 lower 0.07122226 upper 0.07122226 gap 1.071222e-09 D 0 
+                    policy  own_lower  own_upper coordinate      joint D
+1 coordinate_optimal_saved 0.06966630 0.06966630  0.0696663 0.06966630 0
+2          joint_optimized 0.07122226 0.07122226  0.0694028 0.07122226 0
+   worlds context lambda objective numeric_status
+1 2457504     d02      6  balanced  PRIOR_NUMERIC
+2 2457504     d02      6  balanced CLOSED_NUMERIC

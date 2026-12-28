@@ -1,0 +1,73 @@
+Qualification environment: Rscript (R) version 4.5.3 (2026-03-11)
+Date: 2026-12-27
+Canonical run: make qualify
+
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m04-actions.csv: OK
+m04-general.csv: OK
+m04-kernel.csv: OK
+m04-terminal.csv: OK
+m04-worlds.csv: OK
+Rscript --vanilla tests/test-core.R
+PASS Bayes support, sequential odds, dominance, 400 M04 rows, cash/default/penalty timing, exhaustive probe-game conditional rules, unrestricted-set counterexample
+PASS 1170 all-prior action-set comparisons, 1404 information comparisons, 720 restricted-mandate checks
+Rscript --vanilla verify.R expected config --mutants
+reference matched 4 0 adaptive 
+reference matched 4 0.25 adaptive 
+reference matched 4 0.25 frozen 
+reference matched 4 0.5 adaptive 
+reference matched 4 0.5 frozen 
+reference matched 4 0.75 adaptive 
+reference matched 4 0.75 frozen 
+reference matched 4 1 adaptive 
+reference matched 6 0 adaptive 
+reference matched 6 0.25 adaptive 
+reference matched 6 0.25 frozen 
+reference matched 6 0.5 adaptive 
+reference matched 6 0.5 frozen 
+reference matched 6 0.75 adaptive 
+reference matched 6 0.75 frozen 
+reference matched 6 1 adaptive 
+reference stress 4 0 adaptive 
+reference stress 4 0.25 adaptive 
+reference stress 4 0.25 frozen 
+reference stress 4 0.5 adaptive 
+reference stress 4 0.5 frozen 
+reference stress 4 0.75 adaptive 
+reference stress 4 0.75 frozen 
+reference stress 4 1 adaptive 
+PASS independent reference: 265742 cells; bridge 2800; events 6710; posterior 5490; evaluation 138240; information 18252; action_sets 8424; frontier 72722; mandates 12960; graph 144 
+REJECT M04 bridge lost bridge:KEY 
+REJECT transition aggregation wrong bridge:VALUE_transition_error 
+REJECT persistent market likelihood changed events:VALUE_p_right 
+REJECT event reward corrupted events:VALUE_reward 
+REJECT upfront expense omitted events:VALUE_upfront 
+REJECT cash charge lost events:VALUE_cash_delta 
+REJECT observed state corrupted events:VALUE_to 
+REJECT no-information event changes prior posterior:VALUE_posterior_left 
+REJECT likelihood normalization wrong posterior:VALUE_mixture 
+REJECT wrong objective weight evaluation:VALUE_wX 
+REJECT infeasible initial action evaluation:VALUE_action 
+REJECT score incorrectly equated to planning value evaluation:VALUE_score 
+REJECT planning score altered evaluation:VALUE_planning_score 
+REJECT terminal employment omitted evaluation:VALUE_employment 
+REJECT default risk hidden evaluation:VALUE_distress 
+REJECT cash shortfall not tracked evaluation:VALUE_cash_end 
+REJECT inaccurate action count changed evaluation:VALUE_inaccurate 
+REJECT unsupported world reported as observed evaluation:NA_left_utility 
+REJECT duplicate policy key evaluation:KEY 
+REJECT clairvoyant bound wrong information:VALUE_perfect 
+REJECT Bayesian learning gain invented information:VALUE_learning_gain 
+REJECT unrestricted advantage fabricated action_sets:VALUE_gap 
+REJECT dominance witness altered frontier:VALUE_utility 
+REJECT equivalent alias count lost frontier:VALUE_equivalent 
+REJECT infeasible mandate treated as feasible mandates:VALUE_status 
+REJECT constraint loosened mandates:VALUE_min_employment 
+REJECT no feasible utility replaced by zero mandates:NA_utility 
+REJECT tie list dropped mandates:SCHEMA 
+REJECT reachable node count altered graph:VALUE_nodes 
+REJECT event edge count altered graph:VALUE_edges 
+PASS 30 diagnostic-specific output mutations
+II-M05: bridge 400; events 610; posterior 610; evaluation 4608; information 1404; action_sets 702; frontier 5594; mandates 720; graph 24 
+PASS: nine fresh CSVs byte-identical to independently verified frozen expected outputs
+II-M05 QUALIFIED: M04 observation bridge, persistent-world Bayesian recursion, liquidity, policy-menu frontiers and mandates

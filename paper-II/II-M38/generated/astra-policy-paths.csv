@@ -1,0 +1,16 @@
+"column","context_id","query_id","round","run_id","t","path","status","skill","ready","node_cash","ever","used","probed","spell","first_hire","career_periods","action","lambda"
+"c0006","d02","d02:o01",1,"d02:o01:01",1,"root","U","L",0,3,0,0,0,0,0,0,"bridge",1
+"c0006","d02","d02:o01",1,"d02:o01:01",2,"root/bridge:bridge","U","L",0,4,0,0,0,1,0,0,"build",1
+"c0006","d02","d02:o01",1,"d02:o01:01",3,"root/bridge:bridge/build:ready","U","L",1,3,0,0,0,2,0,0,"evidence",1
+"c0007","d02","d02:o02",1,"d02:o02:01",1,"root","U","L",0,3,0,0,0,0,0,0,"basic",1
+"c0007","d02","d02:o02",1,"d02:o02:01",2,"root/basic:hire","E","L",0,2,0,0,0,0,1,1,"work",1
+"c0007","d02","d02:o02",1,"d02:o02:01",2,"root/basic:flag","U","L",0,2,0,0,0,1,0,0,"basic",1
+"c0007","d02","d02:o02",1,"d02:o02:01",2,"root/basic:reject","U","L",0,2,0,0,0,1,0,0,"basic",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:flag/basic:hire","E","L",0,1,0,0,0,0,2,1,"work",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:reject/basic:hire","E","L",0,1,0,0,0,0,2,1,"work",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:flag/basic:flag","U","L",0,1,0,0,0,2,0,0,"basic",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:reject/basic:flag","U","L",0,1,0,0,0,2,0,0,"basic",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:flag/basic:reject","U","L",0,1,0,0,0,2,0,0,"basic",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:reject/basic:reject","U","L",0,1,0,0,0,2,0,0,"basic",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:hire/work:stay","E","L",0,3,0,0,0,0,1,2,"work",1
+"c0007","d02","d02:o02",1,"d02:o02:01",3,"root/basic:hire/work:separate","U","L",0,3,0,0,0,1,1,1,"stop",1

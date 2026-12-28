@@ -1,0 +1,94 @@
+\section{Complete background construction for the central design}\label{app:background}
+
+The strategic source supplies conditional transition kernels; it is not itself the focal decision problem. In the static eight-person game there are five low-skill and three high-skill candidates in the low-heavy design (three and five in the high-heavy design). Within each skill, choose one of withdrawal, basic truthful, evidence-based truthful, and inaccurate enhanced claims. The last is an abstract background category. Its presence does not define an inaccurate focal strategy. The market has one committed screening regime from the four combinations of light/strict and neutral/focused. Vacancies are 1, 2 or 3 and screening budget 20 or 26; the central case starts with three vacancies and budget 26.
+
+\begin{table}[htbp]\centering\small
+\caption{Constructed background screen probabilities conditional on being assessed. Each entry is (pass, flag); residual is ordinary rejection.}
+\begin{tabular}{lcc}
+\toprule Category & Light & Strict\\
+\midrule
+Low, basic & (.58,.02) & (.38,.03)\\
+Low, evidence & (.67,.02) & (.48,.025)\\
+Low, inaccurate & (.70,.07) & (.18,.48)\\
+High, basic & (.82,.015) & (.77,.025)\\
+High, evidence & (.91,.01) & (.91,.02)\\
+High, inaccurate & (.87,.06) & (.55,.38)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The active cell $i$ has count $n_i$, submission/ticket count $m_i=1$ for basic and 2 for either enhanced category, intake load $l_i=m_i$ unless the equal-intake variant sets $l_i=1$. Queue weights $w_i=m_i \gamma^{1\{\mathrm{enhanced}\}}$ use $\gamma=1$ (neutral) or $1.7$ (focus). Light assessment takes two tokens with payoff cost .045, strict three with cost .09; the faster-strict variant takes two rather than three. Withdrawal has zero load, weight and payoff. Assessment budget is $b=\max(0,\lfloor(B-\sum_i n_i l_i)/t_g\rfloor)$, where $B$ is total budget and $t_g$ is per-assessment tokens. Each period selects without replacement. Stops occur at zero remaining vacancies $j$, zero assessment budget $b$, or no active candidates. For current count vector $n$, $q_i=n_iw_i/\sum_k n_kw_k$. If $A(n,j,b)$ denotes the vector of expected screens by category, then
+\[
+ A(n,j,b)=\sum_i q_i\{e_i+p_i A(n-e_i,j-1,b-1)
+ +(1-p_i)A(n-e_i,j,b-1)\},
+\]
+with zero vector on stop. Expected hires and flags are $H_i=p_i A_i$, $F_i=f_i A_i$. A flag is a rejection, not an additional hire. For the source technology pass factor $s\in\{.75,1\}$ (after source admission), use $p_i'=sp_i$, $f_i'=f_i+(1-s)p_i/4$ before recomputing the queue. This differs from later focal-only stress.
+
+Let wage 1, static discount .85, productivity $y_L=1.15$, $y_H=2.45$, separation costs .18 for applicant and .30 for firm, worker flag cost .45, firm flagged truthful cost .24 and flagged inaccurate cost .06, intake payoff cost .018 per load. Effort cost at source is 0 for withdrawal, .07 basic, .22 evidence, .10 inaccurate. Retention for basic/evidence is .70 low, .91 high; inaccurate retention uses $r_i=r_{\rm truthful}-\ell(r_{\rm truthful}-r_{\rm inaccurate,0})$ with baseline inaccurate values .45/.72 and gap $\ell\in\{0,1,2\}$ in source admission. For nonempty active categories,
+\[
+ u_i=\frac{H_i[1+.85(r_i-(1-r_i).18)]-.45F_i}{n_i}-c_i.
+\]
+The firm objective is
+\[
+ \Pi=\sum_i\{H_i[y_i-1+.85(r_i(y_i-1)-(1-r_i).30)]-k_iF_i\}
+ -.018\sum_i n_i l_i-e_g\sum_i A_i .
+\]
+Here $k_i$ is the relevant employer flag cost and $e_g$ the assessment payoff cost. A unilateral worker switch is evaluated in the destination profile with restored counts; the firm holds worker choices fixed. Pure equilibrium requires no unilateral improvement above the source $10^{-9}$ convention. At evidence cost .22, cross the baseline, equal-intake and faster-strict technologies with three gap scales. For each admitted equilibrium remove one person from each occupied low-skill category in turn. The 22 central origin records form 12 groups by initial counts, weights, pass and flag probabilities, and intake and evaluation tokens. We carry the technology and gap of the representative in Table~\ref{tab:sources} into later adjustment. Origins in a group can respond differently after a shock. Trajectory counts are exhaustive conditional on this selection. The background keeps seven rivals across dates.
+
+\begin{table}[htbp]\centering\small
+\caption{Central source bank: each row contains seven rivals (four low, three high); all omitted categories have zero count. Gap is source retention-gap scale; I and E denote inaccurate enhanced and evidence categories, not focal outcomes.}\label{tab:sources}
+\resizebox{\linewidth}{!}{\tbl{sources}}
+\end{table}
+
+For each source use training success in $\{.35,.65,.90\}$ crossed with the two pass factors and five vacancy paths defined in the main text. At $t=1$ retain the source. Before first change in current vacancies, no adjustment; after activation it remains on even at a rebound. Three finite rules are retained: frozen; most profitable strictly positive worker move then best regime change; or best regime change then worker move. A worker move remains within type, uses the first tied best source and destination in category order (out/basic/evidence/inaccurate within low then high), and recomputes neighboring payoffs. A regime change uses first tied best in light-neutral, light-focus, strict-neutral, strict-focus order. An improvement must exceed $10^{-8}$; ties are within that tolerance of the best and must themselves exceed it. One move of each kind per period at most; everyone uses the current vacancies, not future demand or focal outcomes.
+
+In addition to these three rules, enumerate all $\binom{7}{3}\binom{6}{3}=700$ weak count profiles for the central rival composition, each with four regimes. Build the directed graph at each primitive/vacancy key. For each occupied worker category retain all strictly profitable best destinations for that category; include all strictly profitable best employer switches. The closure correspondence $C_j(s)$ contains every state in a reachable sink strongly connected component from $s$; ties, cyclic sinks, and pure states included per the above tolerance. Stationary nonactivated stages retain the source/state without optimization. Prefix multiplicities follow
+\[
+ N_1(s)=1\{s=s_1\},\qquad N_{t+1}(v)=\sum_{s:v\in C_{j_{t+1}}(s)}N_t(s)
+\]
+using identity when inactive. Count endpoint sequences, not internal improvement paths. The endpoint sequence and rule/parameter labels are fixed prior to focal actions. For 12 sources, six parameter pairs and five paths, the finite part has $12\cdot6\cdot5\cdot3=1080$ labels. The verified prefix table has 360 base/path rows and closure counts in Table~\ref{tab:worldcount}. They sum to 306,108; together 307,188 labels, times eight focal shock regimes. The exact source, path and initial rules are now explicit. Full prefix regeneration still relies on enumerating the graph with these equations and the frozen implementation; the packet also carries the original manifest-bound counts and source-origin tables.
+
+\begin{table}[htbp]\centering\small
+\caption{Closure histories by path in the central four-period construction. Counts are labels, not probabilities.}\label{tab:worldcount}
+\tbl{world-count}
+\end{table}
+
+For a focal application insert one person into the appropriate basic/evidence and low/high cell of the carried seven-person state, recompute the queue, divide expected focal cell hires and flags by its new count, and assign residual rejection. Apply focal shock and duration multipliers only \emph{after} this calculation. No focal action alters the subsequent background state. This provides a one-way kernel generator, not a simultaneous dynamic game.
+
+\section{Worked example and exact scope of the finite model}
+
+A simple hand calculation avoids relying on the optimization program. In the central source, before any application, consider the three-period policy stop/outside/outside. Starting cash 3 and low skill, stopping costs one token and changes status to absorbing outside; flow .08, then cash increments of one with .18 each period. Its utility is $.08+.85(.18)+.85^2(.18)+.85^3(.10)=.4244625$ precisely as a terminating decimal. It has $E=J=C=T=D=0$ in every world. A second concrete branch-level check in the frozen nominal kernel \texttt{frozen:flat:p01:w001} uses the queue above: conditional on an application being assessed with low/basic light screening and the .75 pass-scale state, pass is $.435$, flag $.05625$, reject $.50875$ exactly. The queue gives screening probability .342682 (rounded); unconditional hire mass is .149067 and flag mass .019276. They multiply the conditional masses by the assessment probability, not one. With .70 retention, the five branches in the table give $E=.073043$, $J=T=.149067$, $C=.108819$, $D=0$, $U=.440212$. Focal .65 stress then multiplies the \emph{unconditional} hire mass; it does not change flag mass. The file \texttt{worked-example.csv} reports a complete three-period deterministic application/stop/work policy from one named kernel trajectory, cross-checked from the branch formula. These illustrations are exact decimal identities where stated; the large-world LPs are floating point.
+
+\begin{table}[htbp]\centering\small
+\caption{Worked deterministic policy in the named nominal world (three periods, cash 3): apply basic, work if employed and otherwise stop, then work or outside as applicable. Path probabilities and utility components in the companion CSV are computed from the queue kernel.}
+\tbl{worked-example}
+\end{table}
+
+\noindent\textbf{Notation.} $H$: horizon; $c$: context; $w$: fixed world; $\pi$: policy; $E,J,C,T,U,D$: deadline employment, ever entry, occupancy, entry timing, utility and ever-distress. $a$: normalized weights; $\lambda$: career-to-utility weight ratio; $P_1,P_2$: preference sets; $\bar d$: cap; $x_j$: mixture weights; $q_k$: metric hypographs. $Z_H$ denotes the terminal status (called $S_H$ in earlier development notation); the descriptive initial-vacancy labels avoid collision with $J$. $K$ denotes a completed final retention test in the opening diagnostic; it is not an optimized preference coordinate.
+
+\section{Certification algorithms}\label{app:algorithm}
+
+Let $v_{wk}(j)$ be the expectation of outcome $k$ under deterministic history rule $j$ in fixed world $w$, $d_w(j)$ the distress probability. With nonnegative weights $a_k$, common mixture $x$, running bounds for a finite row set $W_m$ and policy columns $J_m$, the separate-coordinate master is
+\begin{align*}
+ \max_{x,q}\quad &a^Tq\\
+ \mathrm{s.t.}\quad &\sum_jx_j=1,\quad x_j\ge0,\\
+ &q_k-\sum_j v_{wk}(j)x_j\le0\qquad(w\in W_m,k),\\
+ &\sum_j d_w(j)x_j\le \bar d\qquad(w\in W_m).
+\end{align*}
+The $q_k$ may be shifted by fixed lower bounds for the implementation; that shift is added back. Let $\mu_{wk}\ge0$ denote hypograph dual weights, $\eta_w\ge0$ distress dual weights, and $\alpha$ the unrestricted simplex dual. Dual feasibility requires $\sum_w\mu_{wk}=a_k$ for free $q_k$ (or the corresponding inequality for nonnegative shifted auxiliaries) and
+\[
+ \alpha\ge \max_j\left[\sum_{w,k}\mu_{wk}v_{wk}(j)-\sum_w\eta_w d_w(j)\right].
+\]
+Then $\alpha+\bar d\sum_w\eta_w$ bounds the original maximization above for free $q$. Pricing is backward induction over the unmerged public action/observation history tree. For a history $h$, $P_w(h)$ is the product of conditional event probabilities on that action/observation history, without a prior; for each legal action add the dual-weighted immediate reward contribution $\sum_w\mu_{wU}P_w(h)\sum_o p_w(o|h,b)\beta^{t-1}u(h,b,o)$ and the sum of optimal child values. At leaves evaluate terminal features with their raw per-world likelihoods, including $-\eta_w P_w(h)D(h)$. Choose the largest legal action value at each node, with fixed deterministic tie handling. This prices every compatible deterministic policy, not only the current columns. A separate reference uses normalized conditional likelihoods and independent replay in the predecessor work.
+
+\begin{enumerate}
+\item Form a finite initial world row subset and feasible seed columns (including stop).
+\item Solve the restricted master. Repair dual signs and auxiliary sums with nonnegative additions as required; price globally on the admitted history graph. If the reduced cost warrants a new column, insert it and repeat. Reprice the final dual to bound the all-column restricted-row problem.
+\item Evaluate feasible policy weights on all fixed worlds by forward products grouped by event pattern. Check conserved probability mass, metric ranges, and the risk cap. A feasible policy gives a lower bound independent of row relaxation. If candidate violates a constraint or has a smaller full-world coordinate, add the offending world. Preserve best lower and smallest dual upper across rounds.
+\item Stop with the computed interval if width is within numerical tolerance, or report a bounded residual when budgets prevent closure. A failed price may leave a valid non-priced envelope but must not be fabricated.
+\end{enumerate}
+The full tree has potentially exponential size in horizon, with branching driven jointly by legal actions and outcomes. The LP rows grow linearly in selected worlds times metrics, and columns can grow up to the number of deterministic rules (exponential even in tree size); there is no polynomial-complexity claim. Grouping by application-event pattern and training/retention coefficients accelerates full replay; it does not replace checking all declared worlds. For the joint scalar objective, use one hypograph $z\le \sum_k a_k\sum_jv_{wk}(j)x_j$ for each world, changing pricing to $\mu_{wk}=\mu_w a_k$ exactly. The newly run matched comparison uses that formulation and full-support replay but shares the frozen graph, pricer and evaluator rather than independently reimplementing them.
+
+For coordinate-floor preference regret only, use the vertex anchors $B_L(a),B_U(a)$ and $r\ge B_L(a)-a\cdot q$ with the same risk/metric constraints. Lower anchors and subset worlds relax minimization; full-feasible replay with upper anchors supplies its upper bound. In branch-and-price, split a fractional history choice into disjoint fixed permitted action branches, retaining every deterministic policy in exactly one child when its history is reached; unreachable-history choices are immaterial and can be canonically completed. At each node the relaxation permits compatible mixtures; node lower bounds and incumbent deterministic replay upper bounds are combined across the complete live frontier. A node with no certified price or unprocessed budget retains its established bound. This is a minimization; lower bounds do not become selected deterministic policies. The pure-reference bound in Section~\ref{sec:detref} uses feasible deterministic rows, not a new complete deterministic-anchor optimization.
+
+The value-of-information menus evaluate exact/noisy answer cells, each with the specified anchor and regret interval. The root may decline questions; static and adaptive menus are nested. For the contamination model the world-robust guarantees are conditional on final leaf, not averaged as an undifferentiated policy lottery. As stated in the main text, candidate segments give upper bounds and the unrestricted coupled lower inequality gives lower bounds. These are valid finite-model constructions, not a globally solved arbitrary questionnaire problem.
