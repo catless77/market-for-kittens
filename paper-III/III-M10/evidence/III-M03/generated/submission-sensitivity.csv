@@ -1,0 +1,4 @@
+"scenario","status","lower","upper","classification"
+"unknown_submission_counts","CONDITIONAL_ON_SUBMISSION_BOUNDS",-0.4,0.8,"UNRESOLVED"
+"audited_submission_intervals","CONDITIONAL_ON_SUBMISSION_BOUNDS",0.358974358974359,0.483333333333333,"POSITIVE_MATERIAL"
+"all_submit","CONDITIONAL_ON_SUBMISSION_BOUNDS",0.4,0.4,"POSITIVE_MATERIAL"

@@ -1,0 +1,7 @@
+# M11 release gate
+
+- Technical: 84 source pins, ten predecessor manifests, unchanged M09/M10 model and result bank; closing certificates; full rebuild and actual chart geometry checks. See QUALIFICATION.md.
+- Scientific: all four M10 AI-assisted reviews recommend bounded corrections rather than expansion. M11 resolves the joint-minima wording, reproduction parameters, H2 scope/linked-resolution identification, figure negative controls and companion/bibliographic issues. No new human peer review; no journal acceptance. Close structural model development; empirical evidence is the next scientific dependency.
+- Accountable human prerequisites before distribution: authorship, conflict/funding/AI disclosure; independent methodological and bilingual factual review; archival availability of relevant Papers I and II and prior code to referees subject to privacy review; ethical/data governance and privacy release review of the entire derivative, including addendum, historical records and reidentification/small-cell/differencing risk. No claim of exemption.
+- Offer comparable factual correction opportunity to account author, provider and platform; invitation unsent. Do not distribute identifying historical provenance registers or local-path materials. No case-specific private records obtained. Independent data custodian/access not secured.
+- No admitted cohort data; population rates, causal findings about moderation or service, individual conduct and legal outcomes remain unidentified. Nonresponse or inability to obtain records is not confirmation.
