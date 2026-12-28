@@ -1,0 +1,3 @@
+"world","N","published","adverse_public","not_adverse_public","start_public","nonstart_public","adverse","starts","resolved","public_adverse_fraction","cohort_adverse_fraction","cohort_start_fraction","capture_ratio"
+"A",1000,210,10,200,200,10,40,700,15,0.0476190476190476,0.04,0.7,1.2
+"B",1000,210,10,200,200,10,600,250,520,0.0476190476190476,0.6,0.25,0.0333333333333333

@@ -1,0 +1,12 @@
+scenario,classes,labels,uniform_unique,common_weak,vertex_choices,vertex_label_counts,min_placement_minus_none,max_placement_minus_none,min_witness,max_witness
+neutral,800,8656,placement,placement,placement:800,placement:8656,0.06971060218700353,0.1425891140642408,c0627,c0165
+linked,800,8656,none,none,none:800,none:8656,-0.03354218350999805,-0.021306491481652756,c0197,c0407
+linked_L3,800,8656,NONE,,none:28;placement:772,none:264;placement:8392,-0.0018923973654669801,0.013150859188887143,c0623,c0165
+partial_resolution,800,8656,placement,placement,placement:800,placement:8656,0.023674266320918402,0.05629694414733821,c0627,c0165
+resolution_independent,800,8656,placement,placement,placement:800,placement:8656,0.06971060218700353,0.1425891140642408,c0627,c0165
+quality_retention,800,8656,both,both,both:800,both:8656,-0.03354218350999805,-0.021306491481652756,c0197,c0407
+quality_both,800,8656,both,both,both:800,both:8656,0.23932033148427267,0.35434611162487384,c0165,c0407
+outcome_correlated_evaluation,800,8656,placement,placement,placement:800,placement:8656,0.07584878030248143,0.15409473671982798,c0627,c0165
+reversed_resolution,800,8656,placement,placement,placement:800,placement:8656,0.11574693805308867,0.22888128398114338,c0627,c0165
+low_effort_effect,800,8656,none,none,none:800,none:8656,-0.03961753856382133,-0.03779590688999024,c0197,c0407
+high_effort_cost,800,8656,none,none,none:800,none:8656,-0.11354218350999812,-0.10130649148165283,c0197,c0407
