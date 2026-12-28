@@ -1,0 +1,5 @@
+world,policy,h1,h2,retain
+strong,self,0.30,0.30,0.80
+strong,mentor,0.50,0.45,0.85
+weak,self,0.20,0.20,0.75
+weak,mentor,0.28,0.25,0.75

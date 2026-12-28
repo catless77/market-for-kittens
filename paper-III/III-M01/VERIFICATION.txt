@@ -1,0 +1,8 @@
+PASS finite ratio comparisons: 1680 ; sharp count bounds, witness invariants, fees, settlement and two-period independent formulas, mixed optimum checks.
+PASS exact generated CSV replay
+PASS rejected: count_upper
+PASS rejected: ratio_direction
+PASS rejected: refundable_fee
+PASS rejected: settlement_sign
+PASS rejected: reserve_equality
+PASS rejected: mix_worst_world
