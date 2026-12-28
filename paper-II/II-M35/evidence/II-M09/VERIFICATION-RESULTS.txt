@@ -1,0 +1,79 @@
+II-M09 v0.9.0 — verification receipt (2026-12-27)
+Canonical base R execution; no external packages.
+Rscript (R) version 4.5.3 (2026-03-11)
+Operator repository (read-only audit): HEAD a10c378dee5b757efec713d46b13ffc9b0df08e1; tree 212418173262e2ce87eadeb0473ef8e79b01b9d3; working tree clean.
+M08 manifest and model/note are frozen in baseline/; previous milestones unchanged.
+Qualification command: make qualify
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m08-SHA256SUMS: OK
+m08-model.md: OK
+m08-research-note.md: OK
+Rscript --vanilla tests/test-core.R
+II-M09 core: 1288 checks
+Rscript --vanilla verify.R expected config
+verified low_heavy_J1_B20 
+verified low_heavy_J2_B20 
+verified low_heavy_J3_B20 
+verified low_heavy_J1_B26 
+verified low_heavy_J2_B26 
+verified low_heavy_J3_B26 
+verified high_heavy_J1_B20 
+verified high_heavy_J2_B20 
+verified high_heavy_J3_B20 
+verified high_heavy_J1_B26 
+verified high_heavy_J2_B26 
+verified high_heavy_J3_B26 
+II-M09 independent verification: 53760 queue/payoff outcomes; 805248 unilateral applicant edges; all twelve tables checked
+Rscript --vanilla tests/test-mutants.R
+killed outcomes screen_slots => outcomes screen_slots 
+killed outcomes expected_screened => outcomes expected_screened 
+killed outcomes expected_hires => outcomes expected_hires 
+killed outcomes expected_retained => outcomes expected_retained 
+killed outcomes expected_flags => outcomes expected_flags 
+killed outcomes expected_false_flags => outcomes expected_false_flags 
+killed outcomes expected_inaccurate_hires => outcomes expected_inaccurate_hires 
+killed outcomes expected_high_hires => outcomes expected_high_hires 
+killed outcomes expected_screen_tokens => outcomes expected_screen_tokens 
+killed outcomes intake_cost => outcomes intake_cost 
+killed outcomes screen_cost => outcomes screen_cost 
+killed outcomes applicant_payoff => outcomes applicant_payoff 
+killed outcomes firm_payoff => outcomes firm_payoff 
+killed outcomes welfare => outcomes welfare 
+killed outcomes inaccurate_count => outcomes inaccurate_count 
+killed outcomes enhanced_accuracy => outcomes enhanced_accuracy 
+killed outcomes enhanced_high_skill => outcomes enhanced_high_skill 
+killed outcomes screen_L_inaccurate => outcomes screen_L_inaccurate 
+killed outcomes hire_H_inaccurate => outcomes hire_H_inaccurate 
+killed outcomes pay_L_inaccurate => outcomes pay_L_inaccurate 
+killed outcomes row => outcomes key coverage 
+killed strategic applicant_regret => strategic applicant_regret 
+killed strategic firm_regret => strategic firm_regret 
+killed strategic pure_nash => strategic pure_nash 
+killed strategic best_profile => applicant witness 
+killed equilibria row => equilibria key coverage 
+killed planner welfare => planner welfare 
+killed summary status => summary status 
+killed summary min_max_regret => summary min_max_regret 
+killed fixed_screen candidate_nash_count => fixed_screen candidate_nash_count 
+killed externalities profitable_to_inaccurate => externalities profitable_to_inaccurate 
+killed witnesses welfare_gain => witnesses welfare_gain 
+killed equilibrium_deviations row => equilibrium_deviations key coverage 
+killed paths firm_best => paths firm_best 
+II-M09 mutants: 34 diagnostic-specific mutations killed
+solved low_heavy_J1_B20 profiles 1120 pure all 2;truthful 0 
+solved low_heavy_J2_B20 profiles 1120 pure all 2;truthful 1 
+solved low_heavy_J3_B20 profiles 1120 pure all 4;truthful 4 
+solved low_heavy_J1_B26 profiles 1120 pure all 2;truthful 0 
+solved low_heavy_J2_B26 profiles 1120 pure all 2;truthful 2 
+solved low_heavy_J3_B26 profiles 1120 pure all 2;truthful 2 
+solved high_heavy_J1_B20 profiles 1120 pure all 2;truthful 1 
+solved high_heavy_J2_B20 profiles 1120 pure all 2;truthful 1 
+solved high_heavy_J3_B20 profiles 1120 pure all 3;truthful 3 
+solved high_heavy_J1_B26 profiles 1120 pure all 2;truthful 1 
+solved high_heavy_J2_B26 profiles 1120 pure all 3;truthful 3 
+solved high_heavy_J3_B26 profiles 1120 pure all 2;truthful 2 
+II-M09: scenarios 12; profiles 2240; strategic 63840; equilibria 48; planner 48; summary 24; fixed_screen 96; externalities 96; witnesses 144; equilibrium_deviations 421; outcomes 53760; paths 480 
+PASS: twelve fresh CSVs byte-identical to independently verified frozen outputs
+II-M09 QUALIFIED: exact finite queue, capacity and accounting, exhaustive pure-strategy game, independent forward-prefix oracle
+Preview: Rscript --vanilla plot.R preview/II-M09-strategic.png; rendered and visually inspected.
+Scope: pure strategies only; no empirical calibration or mixed-equilibrium claims.

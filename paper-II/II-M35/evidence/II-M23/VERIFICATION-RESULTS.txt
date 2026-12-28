@@ -1,0 +1,126 @@
+II-M23 executed verification receipt — 2026-12-28
+Rscript (R) version 4.5.3 (2026-03-11)
+=== Installed M22 baseline ===
+Installed M22 manifest identical and 277 entries verified.
+=== Baseline manifest and equilibrium configuration ===
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M23 M22 manifest correspondence: 227 baseline files + all inherited configs; declared equilibrium design reproduced
+=== Core checks (corrected harness) ===
+Rscript tests/test-core.R
+II-M23 core: factorial mass, support membership, mixed-world retention, nominal exact equality, invariant exit PASS
+=== Independent optimiser and exact full-world replay ===
+independent t01:01:01 nominal fixed worlds 307188 admitted 1 
+independent t01:01:02 nominal fixed worlds 307188 admitted 1 
+independent t01:01:03 nominal fixed worlds 307188 admitted 2 
+independent t01:01:04 nominal fixed worlds 307188 admitted 0 
+independent t01:02:01 nominal fixed worlds 307188 admitted 1 
+independent t01:02:02 nominal fixed worlds 307188 admitted 0 
+independent t01:03:01 nominal fixed worlds 307188 admitted 0 
+independent t03:01:01 corner fixed worlds 307188 admitted 1 
+independent t03:01:02 corner fixed worlds 307188 admitted 0 
+independent t03:02:01 corner fixed worlds 307188 admitted 1 
+independent t03:02:02 corner fixed worlds 307188 admitted 1 
+independent t03:02:03 corner fixed worlds 307188 admitted 0 
+independent t03:03:01 corner fixed worlds 307188 admitted 0 
+independent t05:01:01 joint fixed worlds 2457504 admitted 1 
+independent t05:01:02 joint fixed worlds 2457504 admitted 0 
+independent t05:02:01 joint fixed worlds 2457504 admitted 1 
+independent t05:02:02 joint fixed worlds 2457504 admitted 1 
+independent t05:02:03 joint fixed worlds 2457504 admitted 0 
+independent t05:03:01 joint fixed worlds 2457504 admitted 1 
+independent t05:03:02 joint fixed worlds 2457504 admitted 0 
+independent t02:01:01 nominal fixed worlds 307188 admitted 2 
+independent t02:01:02 nominal fixed worlds 307188 admitted 0 
+independent t02:02:01 nominal fixed worlds 307188 admitted 1 
+independent t02:02:02 nominal fixed worlds 307188 admitted 1 
+independent t02:02:03 nominal fixed worlds 307188 admitted 0 
+independent t02:03:01 nominal fixed worlds 307188 admitted 0 
+independent t04:01:01 corner fixed worlds 307188 admitted 1 
+independent t04:01:02 corner fixed worlds 307188 admitted 0 
+independent t04:02:01 corner fixed worlds 307188 admitted 1 
+independent t04:02:02 corner fixed worlds 307188 admitted 1 
+independent t04:02:03 corner fixed worlds 307188 admitted 0 
+independent t04:03:01 corner fixed worlds 307188 admitted 1 
+independent t04:03:02 corner fixed worlds 307188 admitted 0 
+independent t06:01:01 joint fixed worlds 2457504 admitted 1 
+independent t06:01:02 joint fixed worlds 2457504 admitted 0 
+independent t06:02:01 joint fixed worlds 2457504 admitted 1 
+independent t06:02:02 joint fixed worlds 2457504 admitted 1 
+independent t06:02:03 joint fixed worlds 2457504 admitted 0 
+independent t06:03:01 joint fixed worlds 2457504 admitted 1 
+independent t06:03:02 joint fixed worlds 2457504 admitted 0 
+II-M23 independent exact fixed-world union replay and global pricing PASS
+=== Independent transfer and paired comparisons (corrected numeric-label comparison) ===
+independent transfer r000 all 18 policies
+independent transfer r100 all 18 policies
+independent transfer r010 all 18 policies
+independent transfer r110 all 18 policies
+independent transfer r001 all 18 policies
+independent transfer r101 all 18 policies
+independent transfer r011 all 18 policies
+independent transfer r111 all 18 policies
+II-M23 independent full transfer and paired world replay PASS
+=== Targeted verifier semantic mutants ===
+Rscript tests/test-mutants.R
+REJECTED missing-regime-transfer : Error: REF23_TRANSFER_SCOPE Execution halted 
+REJECTED false-transfer-feasibility : Error: REF23_TRANSFER_SCORE Execution halted 
+REJECTED incorrect-union-employment : Error: REF23_REPORT_NUMBER Execution halted 
+REJECTED risk-cap-relabel : Error: REF23_UNION_FEASIBLE Execution halted 
+REJECTED false-pointwise-dominance : Error: REF23_DOMINANCE_LABEL Execution halted 
+REJECTED false-ranking : Error: REF23_DOMINANCE_LABEL Execution halted 
+REJECTED missing-paired-world-regime : Error: REF23_PAIR_SCOPE Execution halted 
+REJECTED invalid-preference-bound : Error: REF23_REPORT_NUMBER Execution halted 
+REJECTED false-nominal-score : Error: REF23_REPORT_NUMBER Execution halted 
+REJECTED incorrect-information-gap : Error: REF23_REPORT_NUMBER Execution halted 
+REJECTED world-bank-count : Error: REF23_COVERAGE Execution halted 
+REJECTED wrong-stress-factor : Error: REF23 regimes retention Execution halted 
+II-M23 12 semantic verifier mutants rejected
+=== Clean run and output reproduction ===
+t01:01:01 cash 2 nominal lambda 3 E D U 0.0815512 0.0000000 0.1366317 gap 0.172 add 1 CONTINUE 
+t01:01:02 cash 2 nominal lambda 3 E D U 0.0742058 0.0000000 0.1738322 gap 0.08347 add 1 CONTINUE 
+t01:01:03 cash 2 nominal lambda 3 E D U 0.0538779 0.0000000 0.3456027 gap 0.03275 add 2 CONTINUE 
+t01:01:04 cash 2 nominal lambda 3 E D U 0.0000000 0.0000000 0.5257931 gap 1.131e-09 add 0 CLOSED_NUMERIC 
+t01:02:01 cash 2 nominal lambda 6 E D U 0.0836163 0.0000000 0.2271512 gap 0.008836 add 1 CONTINUE 
+t01:02:02 cash 2 nominal lambda 6 E D U 0.0906221 0.0000000 0.2318737 gap 1.111e-09 add 0 CLOSED_NUMERIC 
+t01:03:01 cash 2 nominal lambda Inf E D U 0.0986911 0.1000000 0.0750352 gap 1.094e-09 add 0 CLOSED_NUMERIC 
+t03:01:01 cash 2 corner lambda 3 E D U 0.0530083 0.0000000 0.1194972 gap 0.1113 add 1 CONTINUE 
+t03:01:02 cash 2 corner lambda 3 E D U 0.0000000 0.0000000 0.5257931 gap 1.131e-09 add 0 CLOSED_NUMERIC 
+t03:02:01 cash 2 corner lambda 6 E D U 0.0417975 0.0000000 0.1308320 gap 0.039 add 1 CONTINUE 
+t03:02:02 cash 2 corner lambda 6 E D U 0.0502910 0.0000000 0.1416643 gap 0.01381 add 1 CONTINUE 
+t03:02:03 cash 2 corner lambda 6 E D U 0.0000000 0.0000000 0.5257931 gap 1.075e-09 add 0 CLOSED_NUMERIC 
+t03:03:01 cash 2 corner lambda Inf E D U 0.0583293 0.1000000 0.0146194 gap 1.056e-09 add 0 CLOSED_NUMERIC 
+t05:01:01 cash 2 joint lambda 3 E D U 0.0530083 0.0000000 0.1194972 gap 0.1113 add 1 CONTINUE 
+t05:01:02 cash 2 joint lambda 3 E D U 0.0000000 0.0000000 0.5257931 gap 1.131e-09 add 0 CLOSED_NUMERIC 
+t05:02:01 cash 2 joint lambda 6 E D U 0.0417975 0.0000000 0.1308320 gap 0.0583 add 1 CONTINUE 
+t05:02:02 cash 2 joint lambda 6 E D U 0.0521652 0.0000000 0.1351382 gap 0.01751 add 1 CONTINUE 
+t05:02:03 cash 2 joint lambda 6 E D U 0.0000000 0.0000000 0.5257931 gap 1.075e-09 add 0 CLOSED_NUMERIC 
+t05:03:01 cash 2 joint lambda Inf E D U 0.0581063 0.1000000 0.0135698 gap 0.0002636 add 1 CONTINUE 
+t05:03:02 cash 2 joint lambda Inf E D U 0.0583293 0.1000000 0.0146194 gap 1.056e-09 add 0 CLOSED_NUMERIC 
+t02:01:01 cash 6 nominal lambda 3 E D U 0.2141851 0.0000000 0.0761682 gap 0.1866 add 2 CONTINUE 
+t02:01:02 cash 6 nominal lambda 3 E D U 0.2141851 0.0000000 0.0761682 gap 1.18e-09 add 0 CLOSED_NUMERIC 
+t02:02:01 cash 6 nominal lambda 6 E D U 0.2071403 0.0000000 -0.0542175 gap 0.02968 add 1 CONTINUE 
+t02:02:02 cash 6 nominal lambda 6 E D U 0.2120524 0.0000000 0.0395329 gap 0.00858 add 1 CONTINUE 
+t02:02:03 cash 6 nominal lambda 6 E D U 0.2141851 0.0000000 0.0761682 gap 1.194e-09 add 0 CLOSED_NUMERIC 
+t02:03:01 cash 6 nominal lambda Inf E D U 0.2141851 0.0000000 0.0761682 gap 1.214e-09 add 0 CLOSED_NUMERIC 
+t04:01:01 cash 6 corner lambda 3 E D U 0.1192590 0.0000000 -0.0292862 gap 0.1288 add 1 CONTINUE 
+t04:01:02 cash 6 corner lambda 3 E D U 0.0000000 0.0000000 0.5257931 gap 1.131e-09 add 0 CLOSED_NUMERIC 
+t04:02:01 cash 6 corner lambda 6 E D U 0.1254346 0.0000000 -0.0768386 gap 0.009804 add 1 CONTINUE 
+t04:02:02 cash 6 corner lambda 6 E D U 0.1245206 0.0000000 -0.1520737 gap 0.004956 add 1 CONTINUE 
+t04:02:03 cash 6 corner lambda 6 E D U 0.1192590 0.0000000 -0.0292862 gap 1.098e-09 add 0 CLOSED_NUMERIC 
+t04:03:01 cash 6 corner lambda Inf E D U 0.1252141 0.0000000 -0.0949881 gap 0.002483 add 1 CONTINUE 
+t04:03:02 cash 6 corner lambda Inf E D U 0.1254346 0.0000000 -0.0768386 gap 1.125e-09 add 0 CLOSED_NUMERIC 
+t06:01:01 cash 6 joint lambda 3 E D U 0.1192590 0.0000000 -0.0292862 gap 0.1288 add 1 CONTINUE 
+t06:01:02 cash 6 joint lambda 3 E D U 0.0000000 0.0000000 0.5257931 gap 1.131e-09 add 0 CLOSED_NUMERIC 
+t06:02:01 cash 6 joint lambda 6 E D U 0.1254346 0.0000000 -0.0768386 gap 0.009804 add 1 CONTINUE 
+t06:02:02 cash 6 joint lambda 6 E D U 0.1245206 0.0000000 -0.1520737 gap 0.004956 add 1 CONTINUE 
+t06:02:03 cash 6 joint lambda 6 E D U 0.1192590 0.0000000 -0.0292862 gap 1.098e-09 add 0 CLOSED_NUMERIC 
+t06:03:01 cash 6 joint lambda Inf E D U 0.1252141 0.0000000 -0.0949881 gap 0.002483 add 1 CONTINUE 
+t06:03:02 cash 6 joint lambda Inf E D U 0.1254346 0.0000000 -0.0768386 gap 1.125e-09 add 0 CLOSED_NUMERIC 
+II-M23 transfer and dominance report PASS
+II-M23 reproduction: all 19 CSV tables byte-identical
+=== Disposition ===
+18 queries closed numerically; 40 rounds; 24 real adverse world admissions. 42,391,944 candidate-world expansions, 44,235,072 policy-world transfers. All 19 CSVs byte-identical. 12 semantic mutants rejected. No out-of-grid, regret or empirical claim.

@@ -1,0 +1,3 @@
+"policy","own_lower","own_upper","coordinate","joint","D","worlds","context","lambda","objective","numeric_status"
+"coordinate_optimal_saved",0.069666299863139,0.0696663009328051,0.069666299863139,0.069666299863139,0,2457504,"d02",6,"balanced","PRIOR_NUMERIC"
+"joint_optimized",0.0712222622585378,0.0712222633297599,0.0694027997570915,0.0712222622585378,0,2457504,"d02",6,"balanced","CLOSED_NUMERIC"

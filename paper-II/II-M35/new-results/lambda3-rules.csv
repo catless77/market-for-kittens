@@ -1,0 +1,4 @@
+"column","t","path","status","skill","ready","node_cash","ever","used","probed","spell","first_hire","career_periods","action"
+"c0001",1,"root","U","L",0,3,0,0,0,0,0,0,"stop"
+"c0001",2,"root/stop:exit","O","L",0,2,0,0,0,1,0,0,"outside"
+"c0001",3,"root/stop:exit/outside:outside","O","L",0,3,0,0,0,2,0,0,"outside"

@@ -1,0 +1,51 @@
+# Sources and provenance
+
+Checked bibliographic identifiers and literature records 2026-12-28.
+All numerical input and all model parameter values come from the constructed
+milestone evidence, not the literature. These references motivate methods or
+mechanisms; no empirical result is transported to the model's target market.
+
+| Work | Identifier | Relevance / boundary |
+|---|---|---|
+| Akerlof (1970), The Market for Lemons | https://doi.org/10.2307/1879431 | Asymmetric information; not a model-specific sanction or rate |
+| Spence (1973), Job Market Signaling | https://doi.org/10.2307/1882010 | Observed signal vs productive ability; not the calibration of truthful/inaccurate claims |
+| McCall (1970), Economics of Information and Job Search | https://doi.org/10.2307/1879403 | Search and opportunity costs; no estimated outside option |
+| Mortensen and Pissarides (1994), Job Creation and Job Destruction in the Theory of Unemployment | https://doi.org/10.2307/2297896 | Heterogeneous employment flows; tagged model does not solve general equilibrium |
+| Kroft, Lange and Notowidigdo (2013), Duration Dependence and Labor Market Conditions: Evidence from a Field Experiment | https://doi.org/10.1093/qje/qjt015 | Callback duration sensitivity in a different setting; does not identify our factor .85 or bridge-work effect |
+| Iyengar (2005), Robust Dynamic Programming | https://doi.org/10.1287/moor.1040.0129 | Robust transition uncertainty; no assumption of rectangular uncertainty for a fixed hidden world |
+| Nilim and El Ghaoui (2005), Robust Control of Markov Decision Processes with Uncertain Transition Matrices | https://doi.org/10.1287/opre.1050.0216 | Robust decision framework; not a claim that the exact implementation is their algorithm |
+| Manski (2004), Statistical Treatment Rules for Heterogeneous Populations | https://doi.org/10.1111/j.1468-0262.2004.00530.x | Decision regret under incomplete knowledge; our comparator is a world-robust benchmark |
+| Vayanos et al. (2020), Robust Active Preference Elicitation | https://arxiv.org/abs/2003.01899 | Robust comparison-query motivation; cited preprint, not a claim of novelty or replication |
+
+Original model and results: paper-II/II-M01 through II-M33 at HEAD
+bd54020682f0826fe3604ecbc15de6c3af6dfa08, with 33 original manifests retained.
+The original M34 selection contained 220 files matching their original manifest digest. See
+EVIDENCE-SHA256SUMS, verification/repository-head.txt and
+REVIEWER-GUIDE.md. The evidence manifest covers this copy's bytes; it does not
+independently authenticate the original experiments as empirical observations.
+No external field dataset, private transcript, platform report, or individual
+case entered the numerical synthesis.
+
+## II-M35 additions
+
+The source evidence for II-M01–M33 remains bound to
+`bd54020682f0826fe3604ecbc15de6c3af6dfa08`; II-M34 (the reviewed paper)
+was admitted from clean repository HEAD
+`b7b4f905b2e5036f267aec8cfd182b260ebb2562`. II-M35 extends the exact
+selection by 21 files, to 241 selected and 33 original manifests. The new
+experiments use the unchanged II-M27 execution engine (graph, pricer and
+evaluator), plus an explicit joint-score master, controlled design variants,
+and a separate rectangular scalar recursion. `verification/` and
+`NEW-RESULTS-SHA256SUMS` bind the fresh receipts. The additions to the
+bibliography are methodological context, not independent data for this model.
+
+| Added work | Purpose |
+|---|---|
+| Wiesemann, Kuhn and Rustem (2013), Robust Markov decision processes | Coupled robust transition ambiguity |
+| Goyal and Grand-Clément, Robust Markov decision processes: Beyond rectangularity | Limits of rectangular models |
+| Gilboa and Schmeidler (1989), Maxmin expected utility with non-unique prior | Distinguish maxmin decision criterion from subjective expected utility |
+| Boutilier et al. (2006), Constraint-based optimization and utility elicitation using the minimax decision criterion | Regret-based elicitation |
+| Kahn (2010), The long-term labor market consequences of graduating from college in a bad economy | Recession entry/scarring motivation |
+| Oreopoulos, von Wachter and Heisz (2012), The short- and long-term career effects of graduating in a recession | Recession entry/scarring motivation |
+| Chetty (2008), Moral hazard versus liquidity and optimal unemployment insurance | Liquidity/search motivations |
+| Lübbecke and Desrosiers (2005), Selected topics in column generation | Established pricing and restricted master methods |

@@ -1,0 +1,58 @@
+II-M02 v0.2.0 | 2026-12-27 | executable canonical scenario qualification
+Rscript (R) version 4.5.3 (2026-03-11)
+Input custody: market-for-kittens main HEAD 71e18b4; installed M01 manifest checked; five baseline files bound separately.
+Executed: make qualify, make plot. Plot regenerated after replacing non-ASCII delta labels; final PNG visually inspected.
+All counts are deterministic qualification cases or constructed divisible masses, not real data.
+cd baseline && shasum -a 256 -c M01-INPUT-SHA256SUMS
+m01-expected-funnel.csv: OK
+m01-expected-utility.csv: OK
+m01-funnel.csv: OK
+m01-model.R: OK
+m01-payoffs.csv: OK
+Rscript --vanilla verify.R expected config
+PASS: 137 canonical input cells; 26144 output cells across 6 tables.
+PASS: independent bisection allocation, nested payoff evaluation, counterfactual decomposition, continuous capacity roots and slack M01 bridge.
+            strata.csv             market.csv      decomposition.csv 
+                 15840                   3696                   3080 
+ refill_comparison.csv capacity_frontiers.csv         m01_bridge.csv 
+                  1056                   2352                    120 
+Rscript --vanilla tests/test-core.R
+PASS: 1620 independent allocation grid cases and 5184 paired policy market cases ( 10368 market evaluations).
+PASS: domains, conservation, zero-charge boundary, zero mass, refill monotonicity on fixed inputs, slack M01 reduction, displacement, retention-only, exact roots.
+Rscript --vanilla tests/test-mutants.R expected
+REJECTED: duplicate_strategy [ M02_DESIGN_KEYS ]
+REJECTED: zero_priority [ M02_DESIGN_DOMAIN ]
+REJECTED: negative_capacity [ M02_DESIGN_DOMAIN ]
+REJECTED: reference_priority_shift [ M02_CONTROL_ROLES ]
+REJECTED: retention_control_contaminated [ M02_CONTROL_ROLES ]
+REJECTED: joint_delta_not_matched [ M02_CONTROL_ROLES ]
+REJECTED: pool_probability_exceeds_unit [ M02_INTERVENTION_DOMAIN ]
+REJECTED: admissible_but_changed_cohort_as_canonical [ M02_CONFIG_COHORT_N ]
+REJECTED: duplicate_stratum [ M02_VERIFY_STRATA_KEYS ]
+REJECTED: capacity_ignored [ M02_VERIFY_STRATA_screened ]
+REJECTED: screen_rejection_ignored [ M02_VERIFY_STRATA_rejected ]
+REJECTED: retention_as_starts [ M02_VERIFY_STRATA_retained ]
+REJECTED: per_capita_denominator_pool [ M02_VERIFY_STRATA_sustain_prob ]
+REJECTED: group_payoff_excludes_cost [ M02_VERIFY_STRATA_net_utility ]
+REJECTED: refill_charged_as_no_refill [ M02_VERIFY_MARKET_consumed ]
+REJECTED: unused_slot_conflated_with_unfilled [ M02_VERIFY_MARKET_unfilled ]
+REJECTED: aggregate_hiring_exceeds_capacity [ M02_VERIFY_MARKET_started ]
+REJECTED: focal_gain_claimed_net_gain [ M02_VERIFY_DECOMP_delta_market_screened ]
+REJECTED: displacement_sign_reversed [ M02_VERIFY_DECOMP_delta_other_started ]
+REJECTED: wrong_comparison_focal [ M02_VERIFY_DECOMP_KEYS ]
+REJECTED: refill_additional_starts_erased [ M02_VERIFY_REFILL_extra_started ]
+REJECTED: continuous_root_rounded_to_grid [ M02_VERIFY_FRONTIER_tie_J ]
+REJECTED: slack_tail_missing [ M02_VERIFY_FRONTIER_KEYS ]
+REJECTED: endpoint_role_drift [ M02_VERIFY_FRONTIER_status ]
+REJECTED: source_bridge_broken [ M02_VERIFY_BRIDGE_m02_sustained ]
+REJECTED: comparison_table_missing [ M02_VERIFY_INVENTORY ]
+PASS: 26 diagnostic-specific input/output mutations rejected; clean controls passed.
+GENERATED II-M02: strata.csv=792, market.csv=264, decomposition.csv=220, refill_comparison.csv=132, capacity_frontiers.csv=168, m01_bridge.csv=12
+PASS: 137 canonical input cells; 26144 output cells across 6 tables.
+PASS: independent bisection allocation, nested payoff evaluation, counterfactual decomposition, continuous capacity roots and slack M01 bridge.
+            strata.csv             market.csv      decomposition.csv 
+                 15840                   3696                   3080 
+ refill_comparison.csv capacity_frontiers.csv         m01_bridge.csv 
+                  1056                   2352                    120 
+PASS: six fresh CSVs byte-identical to frozen expected outputs
+II-M02 QUALIFIED: deterministic capacity model, M01 slack bridge, independent checks

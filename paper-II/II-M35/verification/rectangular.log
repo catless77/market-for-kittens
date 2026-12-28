@@ -1,0 +1,9 @@
+  action      value
+1   wait 0.04420893
+2  train 0.02025839
+3  build 0.04417862
+4  basic 0.06855696
+5   stop 0.06063750
+6 bridge 0.05420893
+[1] 0.06855696
+PASS rectangular comparison; exact discrete marginal sets, floating-point DP, pathwise zero-distress rule.

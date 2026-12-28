@@ -1,0 +1,62 @@
+II-M13 independent qualification | 2026-12-27
+All reported numbers are constructed-model results, not empirical estimates.
+Canonical run:
+II-M13 contexts 30; parameters 6; slices 108; origins 244; worlds 528; kernels 2112; thresholds 12; membership 2112; oracle 2880; graphs 420; solutions 2640; policy_metrics 52456; certificates 3254; dual 126062; support 5408; columns 81956; rules 69730; transfers 1080; transfer_metrics 48288 
+
+Predecessor and design custody, executable tests:
+bash tests/check-baseline.sh
+II-M13 M12 manifest correspondence: 82 included files PASS
+config/contexts.csv: OK
+config/parameters.csv: OK
+II-M13 design: 30 contexts; 6 parameter pairs
+II-M13 declared design reproduction PASS
+Rscript tests/test-core.R
+II-M13 core: 3330 assertions PASS
+Rscript tests/test-mutants.R
+killed column utility => column replay U 
+killed column employment => column replay E 
+killed first action mass => column replay first_wait 
+killed state cash => REF_RULE_STATE 
+killed mixture mass => REF_SUPPORT 
+killed primal objective => REF_PRIMAL_OBJECTIVE 
+killed dual price => REF_GLOBAL_PRICE 
+killed upper bound => REF_PRIMAL_DUAL_GAP 
+killed dual RHS => REF_DUAL_DOMAIN 
+killed negative dual multiplier => REF_DUAL_DOMAIN 
+killed aggregate utility => policy_metrics U 
+killed summary => solutions worst_utility 
+killed missing rule => REF_RULE_COVERAGE 
+killed illegal action => REF_RULE_ACTION 
+killed hidden parameter leakage => REF_RULE_COVERAGE 
+killed missing phase => REF_PHASE_COVERAGE 
+killed false status => REF_STATUS 
+killed joint hire kernel => joint kernels hire 
+killed wrong persistent training probability => joint worlds train_success 
+killed missing disclosure membership => membership key coverage 
+killed shifted diagnostic threshold => thresholds threshold 
+killed omitted context => contexts key coverage 
+killed omitted parameter combination => parameters pass_scale 
+killed oracle inflation => oracle known_world_optimum 
+killed graph shrink => graphs nodes 
+killed transferred utility misreport => transfer_metrics U 
+killed transfer summary misreport => transfers worst_distress 
+killed aggregates value_lo => aggregates value_lo 
+killed aggregates branches => aggregates branches 
+killed contrasts gain_class => contrasts gain_class 
+killed contrasts slack_reduction_lo => contrasts slack_reduction_lo 
+killed transfer_comparison classification => transfer_comparison classification 
+killed transfer_range strict_losses => transfer_range strict_losses 
+killed binding parameter_id => binding parameter_id 
+II-M13 semantic mutations: 34 killed
+
+Independent core verifier:
+II-M13 M12 overlap: 102 parameter-informed contexts; 612 objective results; 1632 oracle rows PASS
+II-M13 independent verification: 30 contexts; 810963 history nodes; 3254 global pricing certificates; 3694 replayed deterministic policies; 976 transferred policy mixtures; all nineteen core tables checked
+II-M13 independent report verification: all five derived tables PASS
+
+Fresh reproduction:
+II-M13 contexts 30; parameters 6; slices 108; origins 244; worlds 528; kernels 2112; thresholds 12; membership 2112; oracle 2880; graphs 420; solutions 2640; policy_metrics 52456; certificates 3254; dual 126062; support 5408; columns 81956; rules 69730; transfers 1080; transfer_metrics 48288 
+II-M13 reports: aggregates 1200; contrasts 1920; transfer_comparison 1080; transfer_range 180; binding 9622 
+II-M13 reproduction: all 24 CSV tables byte-identical
+
+The baseline, test, verify, mutants and reproduce targets were executed in separate commands; make plot also passed.

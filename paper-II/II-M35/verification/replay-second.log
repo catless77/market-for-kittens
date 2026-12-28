@@ -1,0 +1,77 @@
+=== compare-objectives ===
+/nix/store/j0hldai2k6ch691p6dlh4v75c1ym73mq-bash-5.3p9/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8): No such file or directory
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+COORDINATE WITNESS 0.0696663 0.0696663 joint score 0.0696663 D 0 seed 34 
+ROUND 1 worlds 34 lower 0.07122226 upper 0.07122226 gap 1.071222e-09 D 0 
+                    policy  own_lower  own_upper coordinate      joint D
+1 coordinate_optimal_saved 0.06966630 0.06966630  0.0696663 0.06966630 0
+2          joint_optimized 0.07122226 0.07122226  0.0694028 0.07122226 0
+   worlds context lambda objective numeric_status
+1 2457504     d02      6  balanced  PRIOR_NUMERIC
+2 2457504     d02      6  balanced CLOSED_NUMERIC
+real 23.84
+user 34.65
+sys 32.23
+=== sensitivity ===
+/nix/store/j0hldai2k6ch691p6dlh4v75c1ym73mq-bash-5.3p9/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8): No such file or directory
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+base 1 score 0.0696663 0.0696663 D 0 
+lambda0 1 score 0.4244625 0.4244625 D 0 
+lambda1 1 score 0.2122312 0.2122313 D 0 
+lambda3 1 score 0.1061156 0.1061156 D 0 
+beta70 1 score 0.06520802 0.06520802 D 0 
+beta95 1 score 0.07922198 0.07922198 D 0 
+terminal80 1 score 0.06863334 0.06863335 D 0 
+terminal150 1 score 0.07128811 0.07128811 D 0 
+cap0 1 score 0.0696663 0.0696663 D 0 
+cap20 1 score 0.0696663 0.0696663 D 0 
+scale2 1 score 0.0696663 0.0696663 D 0 
+train1p5 1 score 0.0696663 0.0696663 D 0 
+          case      lower      upper D  adv_lower    adv_upper classification
+1         base 0.06966630 0.06966630 0 0.06320160 6.320161e-02       MATERIAL
+2      lambda0 0.42446250 0.42446250 0 0.00000000 1.424461e-09  WITHIN_MARGIN
+3      lambda1 0.21223125 0.21223125 0 0.00000000 2.424461e-09  WITHIN_MARGIN
+4      lambda3 0.10611562 0.10611563 0 0.00000000 4.424461e-09  WITHIN_MARGIN
+5       beta70 0.06520802 0.06520802 0 0.12795616 1.279562e-01       MATERIAL
+6       beta95 0.07922198 0.07922198 0 0.05536634 5.536635e-02       MATERIAL
+7   terminal80 0.06863334 0.06863335 0 0.05597091 5.597092e-02       MATERIAL
+8  terminal150 0.07128811 0.07128811 0 0.07455428 7.455429e-02       MATERIAL
+9         cap0 0.06966630 0.06966630 0 0.06320160 6.320161e-02       MATERIAL
+10       cap20 0.06966630 0.06966630 0 0.06320160 6.320161e-02       MATERIAL
+11      scale2 0.06966630 0.06966630 0 0.06320160 6.320161e-02       MATERIAL
+12    train1p5 0.06966630 0.06966630 0 0.06320160 6.320161e-02       MATERIAL
+PASS sensitivity: matched baseline and unit-rescaling checks.
+real 75.26
+user 59.01
+sys 15.27
+=== rectangular ===
+/nix/store/j0hldai2k6ch691p6dlh4v75c1ym73mq-bash-5.3p9/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8): No such file or directory
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+  action      value
+1   wait 0.04420893
+2  train 0.02025839
+3  build 0.04417862
+4  basic 0.06855696
+5   stop 0.06063750
+6 bridge 0.05420893
+[1] 0.06855696
+PASS rectangular comparison; exact discrete marginal sets, floating-point DP, pathwise zero-distress rule.
+real 12.37
+user 13.06
+sys 2.92
+PASS independent second execution; all 51 fresh result CSVs byte-identical.

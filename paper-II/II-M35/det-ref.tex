@@ -1,0 +1,11 @@
+\subsection{A deterministic reference ideal}\label{sec:detref}
+For a decision maker restricted to deterministic policies, a different comparison uses $V_D(a)=\max_{j\in\F_D}a\cdot g(j)$, and $R_{DD}=\min_{j\in\F_D}\max_{a\in P}[V_D(a)-a\cdot g(j)]$. This removes the cost of the inaccessible mixed ideal; vertex reduction still holds. Let $R_{DM}$ denote the original deterministic regret against the mixed ideal. For each vertex, the best fully replayed feasible deterministic rule (including stop) provides a lower anchor $L_D(a)$; the original mixed upper anchor $U_M(a)$ also bounds $V_D(a)$ above. With $G=\max_{v\in\mathrm{vert}(P)}(U_M(v)-L_D(v))_+$,
+\[
+\max(0,L_{DM}-G)\le R_{DD}\le U_{DM}.
+\]
+This follows since at every vertex the ideal changes by between zero and $G$; minimizing the worst sacrifice preserves these inequalities. An available feasible deterministic witness can further tighten the upper bound. These are conservative bounds rather than a solution of all deterministic anchor problems.
+\begin{table}[htbp]\centering\small
+\caption{Deterministic-reference regret: median interval endpoints across 36 contexts per set, positive lower bounds above $10^{-6}$ and numerically closed counts (width $\le2\times10^{-7}$).}\label{tab:detref}
+\tbl{detref}
+\end{table}
+Positive deterministic-reference lower regret is therefore established in 31 P1 and 25 P2 contexts; only one interval closes. The remaining 71 retain uncertainty; a zero lower bound does not establish zero regret. Free exact queries weakly improve the optimized value by menu nesting; their positive gains and persistence with nonzero costs or noise are the substantive conditional findings, not a universal value of questioning.

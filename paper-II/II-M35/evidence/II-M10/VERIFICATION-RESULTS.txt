@@ -1,0 +1,111 @@
+II-M10 v0.10.0 — verification receipt (2026-12-27)
+Rscript (R) version 4.5.3 (2026-03-11)
+Operator repository (read-only audit): HEAD 90a5d871ccdb5c9bbaa909d7a1005dd4db8f5f65; tree dd717b7e1d6267edd6cfe8a4f10098d3cb9e62ee; working tree clean.
+M09 installed and prepared manifests matched and were verified; committed M09 manifest also matched.
+Qualification command: make qualify
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m09-MODEL.md: OK
+m09-RESEARCH-NOTE.md: OK
+m09-SHA256SUMS: OK
+m09-equilibria.csv: OK
+m09-planner.csv: OK
+m09-summary.csv: OK
+Rscript --vanilla tests/test-core.R
+II-M10 core: 1613 checks
+Rscript --vanilla verify.R expected config
+M09 baseline equilibrium/planner/summary correspondence PASS
+verified low_heavy_J1_B20 
+verified low_heavy_J2_B20 
+verified low_heavy_J3_B20 
+verified low_heavy_J1_B26 
+verified low_heavy_J2_B26 
+verified low_heavy_J3_B26 
+verified high_heavy_J1_B20 
+verified high_heavy_J2_B20 
+verified high_heavy_J3_B20 
+verified high_heavy_J1_B26 
+verified high_heavy_J2_B26 
+verified high_heavy_J3_B26 
+II-M10 independent verification: 840 scope-blocks; 376320 queue rows; 2234400 profile/regime interval candidates; 28183680 applicant affine edges; all nine tables checked
+Rscript --vanilla tests/test-mutants.R
+killed equilibria lo => equilibria lo 
+killed equilibria hi => equilibria hi 
+killed equilibria inaccurate => equilibria inaccurate 
+killed equilibria evidence => equilibria evidence 
+killed equilibria participants => equilibria participants 
+killed equilibria applications => equilibria applications 
+killed equilibria intake => equilibria intake 
+killed equilibria screen_slots => equilibria screen_slots 
+killed equilibria hires => equilibria hires 
+killed equilibria retained => equilibria retained 
+killed equilibria flags => equilibria flags 
+killed equilibria false_flags => equilibria false_flags 
+killed equilibria inaccurate_hires => equilibria inaccurate_hires 
+killed equilibria applicant0 => equilibria applicant0 
+killed equilibria firm => equilibria firm 
+killed equilibria welfare0 => equilibria welfare0 
+killed equilibria firm_regret => equilibria firm_regret 
+killed equilibria lo => equilibria boundary tick 
+killed equilibria row => equilibria key coverage 
+killed planner row => planner key coverage 
+killed planner welfare0 => planner welfare0 
+killed planner hi => planner hi 
+killed segments pure => segments pure 
+killed segments truthful => segments truthful 
+killed segments inaccurate => segments inaccurate 
+killed segments no_pure => segments no_pure 
+killed segments truthful_only => segments truthful_only 
+killed segments inaccurate_only => segments inaccurate_only 
+killed segments coexist => segments coexist 
+killed segments planner => segments planner 
+killed segments planner_truthful => segments planner_truthful 
+killed segments row => segments key coverage 
+killed samples planner_welfare => samples planner_welfare 
+killed samples pure => samples pure 
+killed samples min_gap => samples min_gap 
+killed robust truthful_only_conditions => robust truthful_only_conditions 
+killed frontiers prefix_end => frontiers prefix_end 
+killed contrasts inaccurate_possible_removed => contrasts inaccurate_possible_removed 
+II-M10 mutants: 39 diagnostic-specific mutations killed
+solved low_heavy_J1_B20 
+solved low_heavy_J2_B20 
+solved low_heavy_J3_B20 
+solved low_heavy_J1_B26 
+solved low_heavy_J2_B26 
+solved low_heavy_J3_B26 
+solved high_heavy_J1_B20 
+solved high_heavy_J2_B20 
+solved high_heavy_J3_B20 
+solved high_heavy_J1_B26 
+solved high_heavy_J2_B26 
+solved high_heavy_J3_B26 
+II-M10: profiles 2240; scenarios 12; equilibria 11245; planner 5064; segments 31778; samples 3360; robust 3218; frontiers 12; contrasts 240 
+PASS: nine fresh CSVs byte-identical to independently verified frozen outputs
+II-M10 QUALIFIED: exact conditional affine frontiers, independently bounded interval endpoints, matched-world robustness, M09 correspondence
+Additional frozen source correspondence gate (now included in make baseline):
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m09-MODEL.md: OK
+m09-RESEARCH-NOTE.md: OK
+m09-SHA256SUMS: OK
+m09-equilibria.csv: OK
+m09-planner.csv: OK
+m09-summary.csv: OK
+bash tests/check-baseline.sh
+M09 frozen correspondence: R/design-m09.R : OK
+M09 frozen correspondence: R/queue-m09.R : OK
+M09 frozen correspondence: tests/oracle-m09.R : OK
+M09 frozen correspondence: config/actions.csv : OK
+M09 frozen correspondence: config/markets.csv : OK
+M09 frozen correspondence: config/payoff.csv : OK
+M09 frozen correspondence: config/populations.csv : OK
+M09 frozen correspondence: config/regimes.csv : OK
+M09 frozen correspondence: config/retention.csv : OK
+M09 frozen correspondence: config/screen.csv : OK
+M09 frozen correspondence: config/types.csv : OK
+M09 frozen correspondence: baseline/m09-equilibria.csv : OK
+M09 frozen correspondence: baseline/m09-planner.csv : OK
+M09 frozen correspondence: baseline/m09-summary.csv : OK
+M09 frozen correspondence: baseline/m09-MODEL.md : OK
+M09 frozen correspondence: baseline/m09-RESEARCH-NOTE.md : OK
+Preview: Rscript --vanilla plot.R preview/II-M10-frontiers.png; final rendering visually inspected.
+Scope: pure strategies only; continuous cost axis under discrete conditions; synthetic assumptions; no empirical calibration or mixed-equilibrium claims.

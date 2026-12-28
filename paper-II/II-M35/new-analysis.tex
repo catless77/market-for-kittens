@@ -1,0 +1,27 @@
+\subsection{Alternative scalar criteria and ambiguity structures}\label{sec:joint}
+The coordinate criterion is appropriate only if the decision maker values the vector of individually assured floors (e.g., separate guarantees to different stakeholders). It is not expected utility within a single realized world. A decision maker who instead values the worst outcome of a composite score should use $V_c^{\rm joint}(a)=\max_{\pi\in\F_c}\min_w\sum_k a_k\E_w^\pi[k]$. Preference regret above and below is relative to the chosen robust ideal; this separates ambiguity about causal transitions from ambiguity about values, but does not estimate either. Joint-world regret against a world-informed decision maker would address another question.
+
+For one matched central joint context (three periods, cash 3, weight $\lambda=6$, balanced career components), we reoptimize the joint objective on all 2,457,504 labelled worlds. Table~\ref{tab:joint} gives the two feasible witnesses evaluated under both criteria. The jointly optimized score lies in $[.0712222623,.0712222634]$; the coordinate-designed witness has joint score .0696663. Conversely its coordinate score exceeds the joint-designed witness's coordinate score by .0002635. Thus the criteria reverse the ranking, even when both witnesses have zero distress. The joint value gain is .001556 normalized units: a sensitivity demonstration, not a population-wide finding or a proof that one criterion is intrinsically better.
+\begin{table}[htbp]\centering\small
+\caption{Matched scalar criteria: full persistent support, zero distress of both witnesses, cap .10. Entries are normalized scores, not percentages.}\label{tab:joint}
+\tbl{joint-comparison}
+\end{table}
+
+For an action-rectangular alternative, nature may choose a new kernel from the projected set of feasible one-step kernels after each state/action, independently of previous choices. Each chosen kernel is normalized; individual event minima are not combined into an invalid distribution. At zero distress cap, exclude every action admitting a positive-probability path to distress under these choices. Backward maximization over actions and minimization over the projected kernels is then valid by rectangularity. The scalar persistent optimum above has zero distress, hence is also optimal within its numerical interval at cap zero. The rectangular value below it is .068557 (gap at least .0026653). This new dynamic programme prices the entire projected kernel set; the comparison is restricted to this one context, this scalar objective, and cap zero. We do not infer a rectangular mixed-versus-deterministic regret gap or a positive-cap rectangular solution.
+\begin{table}[htbp]\centering\small
+\caption{Matched persistent and action-rectangular objectives at cap zero. The latter is a different ambiguity model.}\label{tab:rect}
+\tbl{rectangular}
+\end{table}
+
+\subsection{Sensitivity to design constants}\label{sec:sens}
+Earlier full-support controlled panels were omitted from the first synthesis. Table~\ref{tab:struct} shows nested vacancy-path sets and other single-factor changes in the nominal four-period, initial-three-vacancy design. The resulting endpoints depend strongly on the admissible paths. The cap also matters: cash 2 has maximum terminal guarantee 9.43\% at cap zero versus 9.87\% at .10, while at cash 6 both attain 21.42\%. The earlier cohort of 35 matched scalar context/weight designs has material participation counts 4, 4, 14, 26 and 30 for $\lambda=0,1,3,6,12$ respectively. This is a scalar preference sweep, not an expanded minimax-preference or questionnaire experiment. An earlier sensitivity varies the outside flow option from 0 to .36; we do not treat the inherited .18 as universal.
+\begin{table}[htbp]\centering\small
+\caption{Recovered controlled nominal full-support comparisons. Each number is the maximum guaranteed terminal employment (percent), cap .10, horizon four. Mild and flat path sets are proper restrictions of the baseline.}\label{tab:struct}
+\tbl{structural}
+\end{table}
+
+We additionally reprice and replay 12 queries over the full joint support in the focal three-period cash-3 context (Table~\ref{tab:sens}). One factor at a time varies from the baseline, which uses the coordinate-minimum balanced score and $\lambda=6$. The participation advantage is the unscaled score above that design's own stop score. At weights 0, 1 and 3 there is no material advantage; at 6 the advantage is positive. Changes in discount and terminal reward matter even here, whereas this baseline witness is feasible at cap zero and raising the cap to .20 yields no improvement at tolerance. These are not globally insensitive parameters. Doubling initial cash and every cash cost and increment is merely a change of units, a check of implementation invariance. A genuinely finer half-token ledger with training cost 1.5 (voluntary basic actions still require at least one original token, and a search remainder below one forces default at the next actionable period) also leaves this focal value unchanged. This test does not determine the three-, four- and five-period runway thresholds at finer granularity. Other primitives and the full preference/noise panels remain untested under these changes.
+\begin{table}[htbp]\centering\small
+\caption{One-context controlled full-support reoptimization. Score uses normalized weights, advantage uses unscaled units; material margin .001. All numbers are conditional.}\label{tab:sens}
+\tbl{new-sensitivity}
+\end{table}
