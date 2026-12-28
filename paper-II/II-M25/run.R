@@ -1,0 +1,5 @@
+options(warn=2)
+source("R/design25.R")
+source("R/adaptive25.R")
+source("R/solve25.R")
+a<-commandArgs(TRUE);solve25(read20(),if(length(a))a[1]else"expected")
