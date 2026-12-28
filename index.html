@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An exploratory methodological case study of public claims about IT career mentoring, reporting units, selection, and partial identification.">
+  <meta name="description" content="Two research manuscripts on IT career mentoring, the evidence behind employment claims, and how newcomers can make career decisions in uncertain job markets.">
   <meta name="color-scheme" content="light dark">
   <title>The Market for Kittens — Research</title>
   <style>
@@ -25,50 +25,65 @@
     }
     main {
       width: min(100% - 3rem, 49rem);
-      margin: clamp(2.5rem, 9vw, 7rem) auto 4rem;
+      margin: clamp(2.5rem, 7vw, 5rem) auto 4rem;
     }
     .project {
-      margin: 0 0 2.5rem;
+      margin: 0 0 2rem;
       padding-bottom: 1rem;
       border-bottom: 1px solid var(--line);
       font-weight: 650;
       font-size: .95rem;
     }
     h1 {
-      font: 500 clamp(2.05rem, 6vw, 3.65rem)/1.12 Georgia, "Times New Roman", serif;
+      font: 500 clamp(2.1rem, 6vw, 3.65rem)/1.12 Georgia, "Times New Roman", serif;
       letter-spacing: -.035em;
-      margin: 0 0 .75rem;
+      margin: 0 0 1.25rem;
       max-width: 24ch;
     }
-    .subtitle {
-      font: italic 1.2rem/1.4 Georgia, "Times New Roman", serif;
-      margin: 0 0 1.5rem;
-      color: var(--muted);
+    h2 {
+      font: 500 clamp(1.45rem, 4vw, 2rem)/1.25 Georgia, "Times New Roman", serif;
+      letter-spacing: -.02em;
+      margin: 0 0 .6rem;
     }
-    p { margin: 0 0 1.1rem; }
+    p { margin: 0 0 1.05rem; }
+    .intro { font-size: 1.15rem; }
     .publication {
-      margin-top: 2rem;
-      padding: 1.3rem 0 1.15rem;
+      margin-top: 1.7rem;
+      padding-top: 1.7rem;
       border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
+    }
+    .subtitle {
+      font: italic 1.05rem/1.4 Georgia, "Times New Roman", serif;
+      margin: 0 0 .85rem;
+      color: var(--muted);
     }
     .details {
       color: var(--muted);
       font-size: .9rem;
-      margin: .65rem 0 0;
+      margin: .55rem 0 0;
     }
     a.paper {
       display: inline-block;
       background: var(--accent);
       color: var(--button-text);
       border-radius: .35rem;
-      padding: .8rem 1.15rem;
+      padding: .75rem 1rem;
       text-decoration: none;
       font-weight: 650;
+      line-height: 1.4;
     }
     a.paper:hover { text-decoration: underline; }
     a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
-    .limitations { margin-top: 1.3rem; font-size: .93rem; color: var(--muted); }
+    .limitations {
+      margin-top: 1.7rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      font-size: .93rem;
+      color: var(--muted);
+    }
+    @media (max-width: 420px) {
+      main { width: calc(100% - 2rem); }
+    }
     @media (prefers-color-scheme: dark) {
       :root {
         --background: #14231c;
@@ -84,15 +99,27 @@
 <body>
   <main>
     <p class="project">The Market for Kittens</p>
-    <h1>What can public claims tell us about IT career mentoring?</h1>
-    <p class="subtitle">A case study of reporting units and selection on 2R</p>
-    <p>We study what publicly reported figures can—and cannot—establish about the IT career-mentoring marketplace, using the Russian platform 2R as a case study. Our exploratory analysis examines survey selection, employer encounters and reported employment outcomes, deriving conditional bounds under explicit assumptions.</p>
-    <p>The aim is not to determine whether a particular platform or individual has acted improperly, but to distinguish evidence from assumptions and identify what additional information would be needed to evaluate disputed claims.</p>
-    <div class="publication">
-      <a class="paper" href="2r-research-M20-paper.pdf" type="application/pdf">Read the M20 manuscript (PDF)</a>
-      <p class="details">Version 0.20.0-review · 2026-12-27 · 14 pages</p>
-    </div>
-    <p class="limitations">Exploratory review manuscript, not peer-reviewed or independently empirically validated. The calculations do not establish market-wide prevalence, causal effects, or individual wrongdoing. The PDF retains its original controlled-review notice.</p>
+    <h1>Finding a first job in an uncertain market</h1>
+    <p class="intro">What does it take to start a career in IT when competition is high, reliable information is scarce, and time and money are limited? We explore what the available evidence can tell us and how newcomers might think through their choices.</p>
+
+    <section class="publication" aria-labelledby="paper-one">
+      <h2 id="paper-one">Paper I — What can we trust about career mentoring claims?</h2>
+      <p class="subtitle">A case study of reporting units and selection on 2R</p>
+      <p>Mentoring platforms publish survey results and employment figures, but what do they actually measure? Using 2R as a case study, we examine how incomplete information, survey selection and reporting choices affect the conclusions we can draw.</p>
+      <a class="paper" href="2r-research-M20-paper.pdf" type="application/pdf">Read Paper I (PDF)</a>
+      <p class="details">M20 · v0.20.0-review · 2026-12-27 · 14 pages</p>
+    </section>
+
+    <section class="publication" aria-labelledby="paper-two">
+      <h2 id="paper-two">Paper II — Choosing a career entry strategy</h2>
+      <p class="subtitle">Career Entry under Liquidity Constraints and Uncertain Objectives</p>
+      <p>When jobs are scarce, should a newcomer apply immediately, build genuine skills and evidence, take temporary work, or stop searching? We build a mathematical model to compare these choices under uncertain conditions.</p>
+      <p>One key finding: the strategy that makes sense for getting a first job can differ from the one that makes sense for still being employed at a deadline. The resources available to a newcomer and how they define success can change the best decision.</p>
+      <a class="paper" href="market-for-kittens-II-M38-paper.pdf" type="application/pdf">Read Paper II (PDF)</a>
+      <p class="details">II-M38 · v0.38.0-review · 2026-12-28 · 31 pages</p>
+    </section>
+
+    <p class="limitations">Both are research manuscripts, not human-peer-reviewed publications. Paper I does not establish individual misconduct or market-wide causal effects. Paper II uses constructed scenarios, not measured job-finding probabilities or personalized career advice. Neither paper establishes that misrepresenting credentials improves real-world career outcomes.</p>
   </main>
 </body>
 </html>
