@@ -1,0 +1,28 @@
+PASS killed ignore A attribution
+PASS killed ignore B attribution
+PASS killed discard team reward
+PASS killed double A reward
+PASS killed omit team payroll
+PASS killed omit cost shock
+PASS killed reward solo output
+PASS killed omit B physical output
+PASS killed omit raw moment conservation
+PASS killed omit credited predecessor check
+PASS killed reverse slope direction
+PASS killed admit open singleton
+PASS killed open boundary witness
+PASS killed drop internal ties
+PASS killed ignore B deviations
+PASS killed drop weak A ties
+PASS killed omit signing cap
+PASS killed admit negative signing transfer
+PASS killed ignore tied responses
+PASS killed ignore other scenarios
+PASS killed omit no-pure guard
+PASS killed ignore harm
+PASS killed ignore productivity
+PASS killed ignore error cap
+PASS killed reject equality at error cap
+PASS killed charge just one transfer
+PASS killed ignore B participation
+PASS 27 compiled semantic mutants

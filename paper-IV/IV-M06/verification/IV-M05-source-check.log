@@ -1,0 +1,39 @@
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C.UTF-8",
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the standard locale ("C").
+paper-II/II-M27/SHA256SUMS: OK
+paper-II/II-M27/R/graph27.R: OK
+paper-II/II-M27/R/design27.R: OK
+paper-II/II-M27/expected/rules.csv: OK
+paper-II/II-M27/expected/support.csv: OK
+paper-II/II-M27/expected/queries.csv: OK
+paper-II/II-M27/expected/design.csv: OK
+paper-II/II-M27/baseline/m17/expected/worlds.csv: OK
+paper-II/II-M27/baseline/m17/expected/kernels.csv: OK
+paper-II/II-M27/baseline/m17/expected/demand.csv: OK
+paper-II/II-M38/SHA256SUMS: OK
+paper-II/II-M38/paper.tex: OK
+paper-II/II-M38/model-appendix.tex: OK
+paper-IV/IV-M01/SHA256SUMS: OK
+paper-IV/IV-M01/model.py: OK
+paper-IV/IV-M01/inputs/worlds.json: OK
+paper-IV/IV-M02/SHA256SUMS: OK
+paper-IV/IV-M02/model.py: OK
+paper-IV/IV-M02/m02-results/dynamic-outcomes.csv: OK
+paper-IV/IV-M03/SHA256SUMS: OK
+paper-IV/IV-M03/model.py: OK
+paper-IV/IV-M03/m03-results/dynamic-bundle-outcomes.csv: OK
+paper-IV/IV-M04/SHA256SUMS: OK
+paper-IV/IV-M04/model.py: OK
+paper-IV/IV-M04/m04-results/dynamic-pair-outcomes.csv: OK
+PASS frozen predecessor manifest: paper-II/II-M27
+PASS frozen predecessor manifest: paper-II/II-M38
+PASS frozen predecessor manifest: paper-IV/IV-M01
+PASS frozen predecessor manifest: paper-IV/IV-M02
+PASS frozen predecessor manifest: paper-IV/IV-M03
+PASS frozen predecessor manifest: paper-IV/IV-M04
+PASS embedded frozen IV-M04 model, complete inputs, pair outcome CSV

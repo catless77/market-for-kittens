@@ -1,0 +1,49 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8): No such file or directory
+shasum -a 256 -c SHA256SUMS >/dev/null
+python3 test_mutants.py
+PASS rejected ESCALATE_WITHOUT_SIGNAL
+PASS rejected NEVER_ESCALATE
+PASS rejected PRIVATE_WORLD_TO_CONTROLLER
+PASS rejected IGNORE_ATTRIBUTION
+PASS rejected CREDIT_DESTROYED_OUTPUT
+PASS rejected BONUS_DOUBLE_COUNT
+PASS rejected ALL_SIGNAL_TRUE_RATE
+PASS rejected IGNORE_REVIEW
+PASS rejected NO_MONITOR_COST
+PASS rejected NO_REVIEW_COST
+PASS rejected FREE_ATTRIBUTION
+PASS rejected NO_PROCESS_COST
+PASS rejected FALSE_IS_VERIFIED_TRUTH
+PASS rejected FALSE_FINDING_NO_EXIT
+PASS rejected PRIVATE_FALSE_PUBLIC
+PASS rejected NO_FALSE_ACCESS_EFFECT
+PASS rejected OVERLAY_PERMANENT_TRUTH
+PASS rejected REVIEWS_HIDE_DISMISSED_SIGNAL
+PASS rejected DISMISSAL_CREATES_TRUE_RECORD
+PASS rejected DOUBLE_VERIFICATION
+PASS rejected NO_ORDINARY_VICTIM_EXIT
+PASS rejected NO_FALSE_SANCTION_LOSS
+PASS rejected FALSE_SANCTION_NOT_EXPENSED
+PASS rejected MONITOR_COST_NOT_EXPENSED
+PASS rejected NO_PURE_TIES
+PASS rejected BEST_CASE_PARTICIPATION
+PASS rejected IGNORE_WORKER_RESERVATION
+PASS rejected IGNORE_HARM_SCREEN
+PASS rejected ARBITRARY_CONTRACT_TIE
+PASS 29 compiled semantic mutants.
+PASS IV-M04 reduction: 384 oriented rows x 210 exact inherited metrics; sealed decimal parity.
+PASS independent observable feedback, signal/review, truthful record/access, payroll attribution, resource, path and employer-admission witnesses.
+PASS 176197 exact assertions.
+PASS profiles and correspondence constructed_A H=3 private_free
+PASS profiles and correspondence constructed_A H=3 shared_record
+PASS profiles and correspondence constructed_B H=3 private_free
+PASS profiles and correspondence constructed_B H=3 shared_record
+PASS profiles and correspondence constructed_C H=3 private_free
+PASS profiles and correspondence constructed_C H=3 shared_record
+PASS profiles and correspondence constructed_A H=5 private_free
+PASS profiles and correspondence constructed_B H=5 private_free
+PASS profiles and correspondence constructed_C H=5 private_free
+PASS profiles and correspondence constructed_A H=5 shared_record
+PASS exact reported claim witnesses: complete pure correspondence, selection counts, opportunity-cost refusal, reviewed false discipline and modeled gain/participation conflict.
+PASS 1120 oriented profiles, 70 correspondence envelopes, 210 participation decisions, 30 selections, 640 fixed-contract contrasts, 36 signal audits.
+PASS exact seven-CSV regeneration.
