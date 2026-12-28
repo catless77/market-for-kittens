@@ -1,0 +1,11 @@
+options(warn=2)
+args<-commandArgs(TRUE);dest<-if(length(args))args[1]else"expected";rd<-function(n)read.csv(file.path(dest,paste0(n,".csv")),stringsAsFactors=FALSE)
+P<-rd("posteriors");Q<-rd("questions");B<-rd("best_question");D<-rd("design");A<-rd("anchors");S<-rd("solves")
+Q<-merge(Q,D[c("context_id","panel","support","cash")],by="context_id",sort=FALSE);B<-merge(B,D[c("context_id","panel","support","cash")],by="context_id",sort=FALSE)
+group<-function(z,cols,f){k<-unique(z[cols]);out<-lapply(seq_len(nrow(k)),function(i){r<-k[i,];ix<-rep(TRUE,nrow(z));for(n in cols)ix<-ix&z[[n]]==r[[n]];cbind(r,f(z[ix,]))});do.call(rbind,out)}
+sm<-group(Q,c("preference_id","question_id","support"),function(z)data.frame(contexts=nrow(z),material_gain=sum(z$gain_lower>1e-6),unresolved_material=sum(z$gain_lower<=1e-6&z$gain_upper>1e-6),no_material_gain=sum(z$gain_upper<=1e-6),gain_lower_min=min(z$gain_lower),gain_lower_max=max(z$gain_lower),gain_upper_max=max(z$gain_upper),fraction_lower_max=max(z$fraction_lower),finite_material_gain=sum(z$finite_gain_lower>1e-6)))
+bm<-group(B,c("preference_id","support"),function(z)data.frame(contexts=nrow(z),material_gain=sum(z$positive_gain),certified_unique=sum(z$certified_unique),q01_selected=sum(z$selected_question=="q01"),q02_selected=sum(z$selected_question=="q02"),q03_selected=sum(z$selected_question=="q03"),gain_lower_min=min(z$gain_lower),gain_lower_max=max(z$gain_lower),gain_upper_max=max(z$gain_upper)))
+write.csv(sm,file.path(dest,"summary.csv"),row.names=FALSE);write.csv(bm,file.path(dest,"best_summary.csv"),row.names=FALSE)
+cat("anchors",nrow(A),"closed",sum(A$status=="CLOSED_NUMERIC"),"new",sum(A$kind=="MIDPOINT"),"new closed",sum(A$kind=="MIDPOINT"&A$status=="CLOSED_NUMERIC"),"max gap",max(A$gap),"\n")
+cat("posteriors",nrow(P),"closed",sum(P$status=="CLOSED_NUMERIC"),"max gap",max(P$gap),"ignore",sum(P$upper_source=="IGNORE"),"new replays",sum(S$replayed),"\n")
+print(sm,row.names=FALSE);print(bm,row.names=FALSE)

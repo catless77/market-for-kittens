@@ -1,0 +1,51 @@
+II-M30 six complete panel shards merged in declared order
+anchors 576 closed 573 new 288 new closed 285 max gap 0.0001631653 
+posteriors 360 closed 357 max gap 0.0003979314 ignore 62 new replays 388 
+ preference_id question_id support contexts material_gain unresolved_material
+           p01         q01   joint       30            13                   0
+           p01         q02   joint       30             4                   0
+           p02         q01   joint       30             9                   0
+           p02         q02   joint       30             7                   0
+           p02         q03   joint       30            30                   0
+           p01         q01 nominal        6             1                   0
+           p01         q02 nominal        6             0                   0
+           p02         q01 nominal        6             0                   0
+           p02         q02 nominal        6             0                   0
+           p02         q03 nominal        6             6                   0
+ no_material_gain gain_lower_min gain_lower_max gain_upper_max
+               17   0.0000000000   0.0051799452   5.179950e-03
+               26   0.0000000000   0.0017911364   1.791141e-03
+               21   0.0000000000   0.0016006544   1.600659e-03
+               23   0.0000000000   0.0019308182   1.930823e-03
+                0   0.0002829306   0.0077331335   7.733138e-03
+                5   0.0000000000   0.0003180531   3.180576e-04
+                6   0.0000000000   0.0000000000   2.419176e-09
+                6   0.0000000000   0.0000000000   2.455170e-09
+                6   0.0000000000   0.0000000000   2.455170e-09
+                0   0.0001105081   0.0065533622   6.553367e-03
+ fraction_lower_max finite_material_gain
+         0.31205591                    1
+         0.09500961                    0
+         0.06602978                    0
+         0.09832437                    0
+         0.31900524                    5
+         0.03416994                    0
+         0.00000000                    0
+         0.00000000                    0
+         0.00000000                    0
+         0.21877745                    1
+ preference_id support contexts material_gain certified_unique q01_selected
+           p01   joint       30            17               17           26
+           p02   joint       30            30               30            0
+           p01 nominal        6             1                1            6
+           p02 nominal        6             6                6            0
+ q02_selected q03_selected gain_lower_min gain_lower_max gain_upper_max
+            4            0   0.0000000000   0.0051799452   0.0051799496
+            1           29   0.0003913714   0.0077331335   0.0077331378
+            0            0   0.0000000000   0.0003180531   0.0003180576
+            0            6   0.0001105081   0.0065533622   0.0065533667
+II-M30 independent report aggregation PASS
+2026-12-28 11:03:01.784 R[88806:885640809] XType: Using static font registry.
+null device 
+          1 
+M30_MERGED_REPORT_READY

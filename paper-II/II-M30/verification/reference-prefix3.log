@@ -1,0 +1,54 @@
+independent new full replay d01 c0013 PASS
+independent new full replay d01 c0014 PASS
+independent new full replay d01 c0015 PASS
+independent new full replay d01 c0016 PASS
+independent new full replay d01 c0017 PASS
+independent new full replay d01 c0018 PASS
+independent new full replay d01 c0019 PASS
+independent context d01 18 LPs, 10 posterior intervals, robust information value PASS
+independent new full replay d02 c0013 PASS
+independent new full replay d02 c0014 PASS
+independent new full replay d02 c0015 PASS
+independent new full replay d02 c0016 PASS
+independent new full replay d02 c0017 PASS
+independent new full replay d02 c0018 PASS
+independent new full replay d02 c0019 PASS
+independent new full replay d02 c0020 PASS
+independent context d02 18 LPs, 10 posterior intervals, robust information value PASS
+independent new full replay d03 c0011 PASS
+independent new full replay d03 c0012 PASS
+independent new full replay d03 c0013 PASS
+independent new full replay d03 c0014 PASS
+independent new full replay d03 c0015 PASS
+independent new full replay d03 c0016 PASS
+independent new full replay d03 c0017 PASS
+independent new full replay d03 c0018 PASS
+independent new full replay d03 c0019 PASS
+independent context d03 18 LPs, 10 posterior intervals, robust information value PASS
+independent new full replay d04 c0013 PASS
+independent new full replay d04 c0014 PASS
+independent new full replay d04 c0015 PASS
+independent new full replay d04 c0016 PASS
+independent new full replay d04 c0017 PASS
+independent new full replay d04 c0018 PASS
+independent new full replay d04 c0019 PASS
+independent new full replay d04 c0020 PASS
+independent context d04 18 LPs, 10 posterior intervals, robust information value PASS
+independent new full replay d05 c0013 PASS
+independent new full replay d05 c0014 PASS
+independent new full replay d05 c0015 PASS
+independent new full replay d05 c0016 PASS
+independent new full replay d05 c0017 PASS
+independent new full replay d05 c0018 PASS
+independent new full replay d05 c0019 PASS
+independent new full replay d05 c0020 PASS
+independent context d05 18 LPs, 10 posterior intervals, robust information value PASS
+independent new full replay d06 c0009 PASS
+independent new full replay d06 c0010 PASS
+independent new full replay d06 c0011 PASS
+independent new full replay d06 c0012 PASS
+independent new full replay d06 c0013 PASS
+independent new full replay d06 c0014 PASS
+independent new full replay d06 c0015 PASS
+independent context d06 18 LPs, 10 posterior intervals, robust information value PASS
+II-M30 independent geometry, global dual pricing, source witnesses, extrema, and regret intervals PASS

@@ -1,0 +1,17 @@
+REJECTED fake-summary-gain : REF30_SUMMARY 
+REJECTED false-best-summary : REF30_BEST_SUMMARY 
+REJECTED missing-posterior : REF30_EXTRA_SCOPE 
+REJECTED wrong-midpoint : REF30_VERTEX 
+REJECTED missing-boundary-vertex : REF30_CELL_GEOMETRY 
+REJECTED wrong-budget : REF30_BUDGET 
+REJECTED wrong-master-world : REF30_MASTER 
+REJECTED false-prior-source : REF30_PRIOR_METRICS 
+REJECTED invalid-target-dual : REF30_DUAL_TARGET 
+REJECTED fake-global-price : REF30_GLOBAL_PRICE 
+REJECTED false-midpoint-upper : REF30_NEW_ANCHOR 
+REJECTED false-posterior : REF30_POSTERIOR_INTERVAL 
+REJECTED false-finite-comparator : REF30_FINITE_COMPARATOR 
+REJECTED false-information-value : REF30_INFORMATION_VALUE 
+REJECTED false-best-question : REF30_BEST_QUESTION 
+REJECTED false-full-extremum : REF30_EXACT_EXTREMA 
+II-M30 16 semantic verifier mutants rejected

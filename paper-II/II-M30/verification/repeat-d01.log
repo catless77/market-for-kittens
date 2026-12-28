@@ -1,0 +1,3 @@
+Independent production d01 run (single context) versus d01 rows of complete prefix3 panel:
+shared design tables compared byte-for-byte; context-local tables compared exact header and d01 rows.
+All 24 CSV tables matched byte-for-byte.

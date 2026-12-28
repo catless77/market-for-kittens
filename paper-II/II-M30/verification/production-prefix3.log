@@ -1,0 +1,53 @@
+replay d01:ANCHOR:m01 c0013 D 0.00000 
+replay d01:CELL:p01:q01:N c0014 D 0.00000 
+replay d01:CELL:p01:q02:Y c0015 D 0.00000 
+replay d01:CELL:p02:q01:N c0016 D 0.00000 
+replay d01:CELL:p02:q02:Y c0017 D 0.00000 
+replay d01:CELL:p02:q03:Y c0018 D 0.00000 
+replay d01:CELL:p02:q03:N c0019 D 0.00000 
+context d01 anchors 16 / 16 posteriors 10 / 10 candidates 19 
+replay d02:ANCHOR:m01 c0013 D 0.00000 
+replay d02:CELL:p01:q01:Y c0014 D 0.00000 
+replay d02:CELL:p01:q01:N c0015 D 0.00000 
+replay d02:CELL:p01:q02:Y c0016 D 0.00000 
+replay d02:CELL:p02:q01:N c0017 D 0.00000 
+replay d02:CELL:p02:q02:Y c0018 D 0.00000 
+replay d02:CELL:p02:q03:Y c0019 D 0.00000 
+replay d02:CELL:p02:q03:N c0020 D 0.00000 
+context d02 anchors 16 / 16 posteriors 10 / 10 candidates 20 
+replay d03:ANCHOR:m07 c0011 D 0.00000 
+replay d03:ANCHOR:m08 c0012 D 0.00000 
+replay d03:CELL:p01:q01:Y c0013 D 0.00000 
+replay d03:CELL:p01:q01:N c0014 D 0.00000 
+replay d03:CELL:p01:q02:N c0015 D 0.00000 
+replay d03:CELL:p02:q01:N c0016 D 0.00000 
+replay d03:CELL:p02:q02:N c0017 D 0.00000 
+replay d03:CELL:p02:q03:Y c0018 D 0.00000 
+replay d03:CELL:p02:q03:N c0019 D 0.00000 
+context d03 anchors 16 / 16 posteriors 10 / 10 candidates 19 
+replay d04:ANCHOR:m07 c0013 D 0.00000 
+replay d04:ANCHOR:m08 c0014 D 0.00000 
+replay d04:CELL:p01:q01:Y c0015 D 0.00000 
+replay d04:CELL:p01:q02:Y c0016 D 0.00000 
+replay d04:CELL:p02:q01:N c0017 D 0.00000 
+replay d04:CELL:p02:q02:N c0018 D 0.00000 
+replay d04:CELL:p02:q03:Y c0019 D 0.00000 
+replay d04:CELL:p02:q03:N c0020 D 0.00000 
+context d04 anchors 16 / 16 posteriors 10 / 10 candidates 20 
+replay d05:ANCHOR:m07 c0013 D 0.00000 
+replay d05:ANCHOR:m08 c0014 D 0.00000 
+replay d05:CELL:p01:q01:Y c0015 D 0.00000 
+replay d05:CELL:p01:q02:Y c0016 D 0.00000 
+replay d05:CELL:p02:q01:N c0017 D 0.00000 
+replay d05:CELL:p02:q02:N c0018 D 0.00000 
+replay d05:CELL:p02:q03:Y c0019 D 0.00000 
+replay d05:CELL:p02:q03:N c0020 D 0.00000 
+context d05 anchors 16 / 16 posteriors 10 / 10 candidates 20 
+replay d06:ANCHOR:m01 c0009 D 0.00000 
+replay d06:CELL:p01:q01:N c0010 D 0.00000 
+replay d06:CELL:p01:q02:Y c0011 D 0.00000 
+replay d06:CELL:p02:q01:N c0012 D 0.00000 
+replay d06:CELL:p02:q02:Y c0013 D 0.00000 
+replay d06:CELL:p02:q03:Y c0014 D 0.00000 
+replay d06:CELL:p02:q03:N c0015 D 0.00000 
+context d06 anchors 16 / 16 posteriors 10 / 10 candidates 15 

@@ -1,0 +1,67 @@
+replay d07:ANCHOR:m01 c0014 D 0.00000 
+replay d07:ANCHOR:m03 c0015 D 0.10000 
+replay d07:ANCHOR:m05 c0016 D 0.00000 
+replay d07:ANCHOR:m06 c0017 D 0.00000 
+replay d07:CELL:p01:q01:Y c0018 D 0.00000 
+replay d07:CELL:p01:q01:N c0019 D 0.00000 
+replay d07:CELL:p01:q02:Y c0020 D 0.00000 
+replay d07:CELL:p02:q01:N c0021 D 0.00000 
+replay d07:CELL:p02:q02:N c0022 D 0.00000 
+replay d07:CELL:p02:q03:Y c0023 D 0.05487 
+replay d07:CELL:p02:q03:N c0024 D 0.00000 
+context d07 anchors 16 / 16 posteriors 10 / 10 candidates 24 
+replay d08:ANCHOR:m03 c0016 D 0.00000 
+replay d08:ANCHOR:m05 c0017 D 0.00000 
+replay d08:ANCHOR:m07 c0018 D 0.00000 
+replay d08:CELL:p01:q01:Y c0019 D 0.00000 
+replay d08:CELL:p01:q01:N c0020 D 0.00000 
+replay d08:CELL:p01:q02:Y c0021 D 0.00000 
+replay d08:CELL:p02:q01:N c0022 D 0.00000 
+replay d08:CELL:p02:q02:Y c0023 D 0.00000 
+replay d08:CELL:p02:q03:Y c0024 D 0.00000 
+replay d08:CELL:p02:q03:N c0025 D 0.00000 
+context d08 anchors 16 / 16 posteriors 10 / 10 candidates 25 
+replay d09:ANCHOR:m04 c0014 D 0.10000 
+replay d09:ANCHOR:m07 c0015 D 0.00000 
+replay d09:ANCHOR:m08 c0016 D 0.00000 
+replay d09:CELL:p01:q01:N c0017 D 0.00000 
+replay d09:CELL:p01:q02:Y c0018 D 0.00000 
+replay d09:CELL:p02:q01:N c0019 D 0.00000 
+replay d09:CELL:p02:q02:Y c0020 D 0.00000 
+replay d09:CELL:p02:q03:Y c0021 D 0.00000 
+replay d09:CELL:p02:q03:N c0022 D 0.00000 
+context d09 anchors 16 / 16 posteriors 10 / 10 candidates 22 
+replay d10:ANCHOR:m04 c0016 D 0.10000 
+replay d10:ANCHOR:m07 c0017 D 0.00000 
+replay d10:ANCHOR:m08 c0018 D 0.00000 
+replay d10:CELL:p01:q01:N c0019 D 0.00000 
+replay d10:CELL:p01:q02:Y c0020 D 0.00000 
+replay d10:CELL:p02:q01:N c0021 D 0.00000 
+replay d10:CELL:p02:q02:Y c0022 D 0.00000 
+replay d10:CELL:p02:q02:N c0023 D 0.00000 
+replay d10:CELL:p02:q03:Y c0024 D 0.00000 
+replay d10:CELL:p02:q03:N c0025 D 0.00000 
+context d10 anchors 16 / 16 posteriors 10 / 10 candidates 25 
+replay d11:ANCHOR:m01 c0010 D 0.00000 
+replay d11:ANCHOR:m02 c0011 D 0.00000 
+replay d11:ANCHOR:m07 c0012 D 0.00000 
+replay d11:ANCHOR:m08 c0013 D 0.00000 
+replay d11:CELL:p01:q01:Y c0014 D 0.00000 
+replay d11:CELL:p01:q02:N c0015 D 0.00000 
+replay d11:CELL:p02:q01:Y c0016 D 0.00000 
+replay d11:CELL:p02:q02:N c0017 D 0.00000 
+replay d11:CELL:p02:q03:Y c0018 D 0.00000 
+replay d11:CELL:p02:q03:N c0019 D 0.00000 
+context d11 anchors 16 / 16 posteriors 10 / 10 candidates 19 
+replay d12:ANCHOR:m01 c0016 D 0.00000 
+replay d12:ANCHOR:m04 c0017 D 0.10000 
+replay d12:ANCHOR:m05 c0018 D 0.00000 
+replay d12:ANCHOR:m07 c0019 D 0.00000 
+replay d12:ANCHOR:m08 c0020 D 0.00000 
+replay d12:CELL:p01:q01:N c0021 D 0.00000 
+replay d12:CELL:p01:q02:Y c0022 D 0.00000 
+replay d12:CELL:p02:q01:N c0023 D 0.00000 
+replay d12:CELL:p02:q02:Y c0024 D 0.00000 
+replay d12:CELL:p02:q03:Y c0025 D 0.00000 
+replay d12:CELL:p02:q03:N c0026 D 0.00000 
+context d12 anchors 16 / 16 posteriors 10 / 10 candidates 26 

@@ -1,0 +1,5 @@
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M30 M29 manifest correspondence: 358 baseline files + all inherited configs; declared equilibrium design reproduced

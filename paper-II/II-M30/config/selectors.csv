@@ -1,0 +1,4 @@
+"selector","rule"
+"least","least_state"
+"greatest","greatest_state"
+"cycle_middle","lower_median_cyclic_if_available_else_all"
