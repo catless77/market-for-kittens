@@ -1,0 +1,36 @@
+options(warn=2)
+src<-"expected";files<-list.files(src,full.names=TRUE);dir<-tempfile("m29-mutants-");dir.create(dir);stopifnot(all(file.copy(files,dir)))
+on.exit(unlink(dir,recursive=TRUE),add=TRUE)
+mut<-function(name,file,edit,script="verify-report.R",arg=NULL,expect=NULL){
+ p<-file.path(dir,paste0(file,".csv"));original<-readLines(p);z<-read.csv(p,stringsAsFactors=FALSE);w<-edit(z);stopifnot(!identical(z,w));write.csv(w,p,row.names=FALSE,na="NA")
+ log<-tempfile();s<-system2("Rscript",c(script,shQuote(dir),arg),stdout=log,stderr=log);out<-readLines(log);unlink(log)
+ writeLines(original,p)
+ if(s==0||(!is.null(expect)&&!any(grepl(expect,out,fixed=TRUE))))stop(paste("MUTANT_SURVIVED_OR_WRONG_FAILURE",name,paste(tail(out,3),collapse=" ")),call.=FALSE)
+ cat("REJECTED",name,":",paste(tail(out,2),collapse=" "),"\n");flush.console()
+}
+# Fast report-layer attacks.
+mut("false-summary-cost","summary",function(x){x$positive_cost[1]<-0L;x},expect="REF29_SUMMARY")
+mut("false-complexity","complexity",function(x){x$det_rule_entries[1]<-999L;x},expect="REF29_COMPLEXITY")
+mut("false-cross-preference","cross_preference",function(x){x$loss_lower[1]<-.9;x},expect="REF29_CROSS")
+mut("false-preference-premium","preference_expansion",function(x){x$premium_upper[1]<-.9;x},expect="REF29_PREMIUM")
+mut("false-outcome","outcomes",function(x){x$randomization_cost_lower[1]<-.9;x},expect="REF29_OUTCOMES_QUERY")
+# Global scope attacks (before expensive full forward replay).
+mut("missing-query","queries",function(x)x[-1,],script="verify.R",arg="d01",expect="REF29_QUERY_SCOPE")
+mut("wrong-budget","budget",function(x){x$node_budget[1]<-99L;x},script="verify.R",arg="d01",expect="REF29_BUDGET")
+mut("wrong-benchmark","anchors",function(x){x$upper[1]<-.9;x},script="verify.R",arg="d01",expect="REF29_BASELINE_ANCHORS")
+mut("wrong-master-world","master",function(x){x$environment[1]<-x$environment[2];x},script="verify.R",arg="d01",expect="REF29_MASTER_CORRESPONDENCE")
+mut("false-catalog-value","policy_catalog",function(x){x$E[1]<-.9;x},script="verify.R",arg="d01",expect="REF29_CATALOG_PAYOFF")
+mut("wrong-deterministic-state","policy_rules",function(x){x$node_cash[1]<-99L;x},script="verify.R",arg="d01",expect="M15_REF_RULE_STATE")
+mut("false-prior-column","prior_constituents",function(x){x$column[1]<-"c9999";x},script="verify.R",arg="d01",expect="REF29_PRIOR_CONSTITUENTS")
+mut("false-full-extremum","separation",function(x){i<-which(x$metric=="J")[1];x$value[i]<-.9;x},script="verify.R",arg="d01",expect="REF29_EXACT_EXTREMA")
+# Certificate/partition attacks: these must not pass even with valid
+# other nodes, valid candidate replays and unchanged query outputs.
+mut("missing-child","nodes",function(x){i<-tail(which(x$query_id=="d01:p01"&x$status=="OPEN_BUDGET"),1);x[-i,]},script="verify.R",arg="d01",expect="REF29_PARTITION")
+mut("noncovering-branch","nodes",function(x){i<-which(x$query_id=="d01:p01"&x$side=="EXCLUDE")[1];x$side[i]<-"FIX";x},script="verify.R",arg="d01",expect="REF29_PARTITION")
+mut("false-inherited-bound","nodes",function(x){i<-which(x$query_id=="d01:p01"&x$side=="FIX")[1];x$inherited_lower[i]<-.9;x},script="verify.R",arg="d01",expect="REF29_PARENT")
+mut("invalid-target-dual","node_dual",function(x){i<-x$query_id=="d01:p01"&x$node_id=="n001"&startsWith(x$row,"pref:");x$multiplier[i]<-0;x},script="verify.R",arg="d01",expect="REF29_DUAL_TARGET")
+mut("fake-price","nodes",function(x){x$price[1]<-x$price[1]+.1;x},script="verify.R",arg="d01",expect="REF29_GLOBAL_PRICE")
+mut("false-screen-membership","candidate_screen",function(x){x$finite_constituent[1]<-!x$finite_constituent[1];x},script="verify.R",arg="d01",expect="REF29_SCREEN_SCOPE")
+mut("false-cost-interval","queries",function(x){x$randomization_cost_lower[1]<-.9;x},script="verify.R",arg="d01",expect="REF29_QUERY_INTERVALS")
+unlink(dir,recursive=TRUE)
+cat("II-M29 20 semantic verifier mutants rejected\n")
