@@ -1,0 +1,12 @@
+id,source_id,displayed_metric,reported_value,units,scope,admission
+D01,P16,case_count,2609,cases,selected confirmed-offer corpus,SOURCE_LEVEL_ONLY
+D02,P16,headline_mean_time_to_offer,5,months,selected confirmed-offer corpus; displayed rounded value,SOURCE_LEVEL_ONLY
+D03,P16,headline_median_offer,290000,RUB_gross,selected confirmed-offer corpus,SOURCE_LEVEL_ONLY
+D04,P16,median_time_from_start_to_offer,140,days,selected confirmed-offer corpus; displayed metric,SOURCE_LEVEL_ONLY
+D05,P16,median_first_job_offer,265000,RUB_gross,selected first-job display; stated,SOURCE_LEVEL_ONLY
+D06,P16,median_offer_without_experience,265000,RUB_gross,selected subgroup display,SOURCE_LEVEL_ONLY
+D07,P16,median_offer_with_experience,330500,RUB_gross,selected subgroup display,SOURCE_LEVEL_ONLY
+D08,P16,displayed_share_without_experience,58,percent,selected displayed cases; rounded,SOURCE_LEVEL_ONLY
+D09,P16,displayed_share_with_experience,33,percent,selected displayed cases; rounded,SOURCE_LEVEL_ONLY
+D10,P16,displayed_share_change_direction,9,percent,selected displayed cases; rounded,SOURCE_LEVEL_ONLY
+D11,P17,announcement_case_count,1205,cases,earlier announcement; not same cohort; exact post date not established,SOURCE_LEVEL_ONLY

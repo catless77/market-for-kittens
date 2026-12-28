@@ -1,0 +1,25 @@
+# III-M08 — response to the second Astra referee report
+
+**Target:** III-M07, manifest SHA-256 02fd6db89e83d96baf4cc7afe7c541c51fc9cf72e9c8889009631a21993e115b. This is a bounded successor, not a new market model. The AI-assisted review is not external human peer review. The M07 report correctly disclosed its own earlier derivation error; M07 had adopted that result without testing the profit level. We correct our published candidate and add causal negative controls and an independent level-of-profit check. We did not execute the review attachment as code.
+
+| Finding | M08 response and evidence | Disposition |
+|---|---|---|
+| C08 omitted first-work fee | §6 now derives the *level* of profit before exit; exit tie (2.4+.5j+.5w)/(.0625+.1875j). Corrected range 17.23936–27.51202; previous 16.25309–27.07156. All 800 corrections explicit in generated/M08-exit-comparison.csv; at loss 17 prior formula wrongly predicts 20 declines, native engine chooses none in all 800. Exact 800 placement, exit and quality ties and both sides; native engine comparison and independent zero from two profit levels. | Corrected; no native engine change |
+| C11 audit coercion | M08 analyze_audit validates plain numeric integer-valued count/clock columns before conversion. Exact factor-coded 16-unit witness rejected, malformed types and metadata tested, int/double equivalent. | Closed in successor |
+| C11 audit output | Empty and populated schema includes observed_direction, direction and hypothesis_decision. Strict positive supported if L>0, contradicted if U≤0, otherwise indeterminate. Partial/sample count bounds diagnostic only; population unresolved. Inclusive 5pp materiality unchanged. | Closed in successor; empirical admission blocked |
+| R2 parsed PDF | Ordered whitespace-delimited tokens preserve boundaries in this release; the 3% row modified from 784/16 to 78/416 now fails with sealed source restored. Table 7 row mass 800 explicitly checked. Former six negative controls retained, new seventh. | Closed in successor |
+| C06 stronger H2 | §4.4 constructs per-class A*/B* schedules fixed before provider action. Equal cohort size and identical per-learner multinomial H2 observation law (under independent draws), submission and visible-adverse cells, opposite unique best actions. Exact fractions and unchanged native engine evaluate all five choices in each system. Minimum margins .02986736 and .00062004. Not identity of hiring outcomes, not equality of realized samples, not evidence that these schedules hold. | Accepted conditional existence result |
+| R1 | M07 repaired count functions retained; R regressions (including warning-as-error count tests) reexecuted. Original historical CSVs/schemas remain frozen; no attempt to overwrite M07's input/output. | Retained |
+| C01–C03 competing evidence | Dashboard and linked policy rechecked; 14.2 positive removal while negative feedback persists made explicit, without inferring actual historic practice. | Attributed sources only |
+| Bibliography and Russian | Restored [9] and [10] article titles, Kevin Breuer initial K, clarified withdrawal experiments versus assumed schedule; Hall [7], Hu et al. [8]. Updated clock and official-platform wording. | Corrected |
+| R3 packaging | Strip ZIP entry extra fields, owner/group metadata and historical timestamps; fixed canonical ZIP date, normalized regular modes. Neither local account paths nor direct participant links included. Distinct private provenance chain retained. Contextual reidentification remains possible. | Derivative prepared, human privacy review outstanding |
+| C04–C05, C07, C09–C10 | No changes to theory, market support, triggers or prior numerical results other than exit. M07 generated CSV values checked against M08: identical outside exit fields; two new exact constructive result CSVs and exit macros. | Retained conditional |
+| C11–C12 inference | No evidence enters the empirical audit. No conduct, population rate, effect or legal assertion; symmetrical independent aggregate audit invitation still unsent. | Unidentified |
+
+## Correction note for the record
+
+The no-additional-effort strategy earns first-paid-work compensation even without added support. The previously printed exit thresholds were all too low. This was an error in the reported boundary, not the payoff engine. The placement/no-effort thresholds and every reported loss-4 action remain unchanged. Preserve M07 as a historical version; use M08 for the corrected formula and CSVs. M08 does not overwrite Paper I/II or predecessors.
+
+## Remaining release conditions
+
+Astra's second assessment recommends conditional publication *after* the listed repairs; this does not certify M08. Accountable authorship, conflicts/funding/AI disclosure, human methodological and bilingual factual review, privacy/consent review and comparable factual-response opportunity for involved parties remain necessary. No publication or messages sent. No further theoretical expansion needed to answer the originally formulated conditional questions.

@@ -1,0 +1,8 @@
+# III-M08 qualification — 2026-12-28
+
+- Frozen M07 manifest and all 64 named payload files verified before copying. Source check pins 64 originals and verifies all seven predecessor manifests and M07-to-M08 generated correspondence. Only historical exit fields change; numbers.tex adds two macros. Historical output schemas untouched.
+- Base R: M07 integer/double overflow, million-unit, rational and threshold regressions; M08 factor-coded 16-unit witness, ambiguous count/clock types, six direction cases, empty/populated schema and sample/population separation. Complete strict-positive decision: supported if L>0, contradicted if U≤0, otherwise indeterminate.
+- Python: 8,800 feedback payoffs/choices, 800 matched gains, 6,400 sensitivity worlds, 5,600 cross-engine predecessor decisions; exact 2,400 placement/exit/quality ties and side controls. Original engine independently recovers 800 exits from two profit levels and evaluates 8,000 boundary/side/loss-17 calls; all 800 actual choices at loss 17 are none, versus 20 legacy predicted declines.
+- Exact and native 1,600 A*/B* choices; 800 matched H2 multinomial laws. Smallest winning margins .02986736 and .00062004. No new regimes, parameters calibrated to actual behavior, or market expansions.
+- PDF: 15 pages, ten captions, 37 token-preserving ordered numeric rows, Table 7 row mass, two-pass rebuild equivalent extracted content, seven negative controls including digit migration 784/16 → 78/416. Rendered contact sheet inspected. Standalone exact sealed identity remains a separate gate.
+- No repository mutation or GitHub publication. Independent human/empirical/consent/factual-response gates remain open.
