@@ -1,0 +1,9 @@
+PASS 1566 exact or tolerance-aware assertions; independent state-mass and labeled-queue replay.
+PASS rejected QUEUE_ASSESSMENT
+PASS rejected FLAG_PENALTY
+PASS rejected DETECTION_OMITTED
+PASS rejected WAGE_DOUBLE_COUNT
+PASS rejected LEARNING_OMITTED
+PASS rejected RETENTION_OFF_BY_ONE
+PASS rejected POSTHIRE_SANCTION_OMITTED
+PASS 7 semantic mutants.
