@@ -1,0 +1,20 @@
+PASS 1440 M04 executable matched cases, full source-label/class conservation and M04 publication breakpoint
+PASS 6400 independent full-path comparisons for analytical high-cash outcomes and all split-payment structural paths
+PASS 8800 publication world/assumption intersections and 48000 split-fee world/settings, all breakpoints, all effort/decline comparisons and prior-scope guards
+PASS 57600 matched independent rebate-path evaluations; 100 unchanged-history cash monotonicity checks; both signs under changed histories
+PASS empirical gate remains empty
+PASS exact generated CSV replay
+python3 -B test-mutants.py
+PASS rejected: drop_retention_regime
+PASS rejected: screen_factor
+PASS rejected: analytic_deadline
+PASS rejected: split_stay_trigger
+PASS rejected: repeat_work_fee
+PASS rejected: late_only_rebate
+PASS rejected: double_rebate
+PASS rejected: terminal_cash_as_reserve
+PASS rejected: wrong_refund_incentive
+PASS rejected: ignore_quality
+PASS rejected: swap_resolution
+PASS rejected: vertex_false_uniform
+PASS exact finite bank and M04 comparison evidence reconstruction

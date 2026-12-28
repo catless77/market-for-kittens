@@ -1,0 +1,6 @@
+id,kind,inspected,source,admission
+M04,predecessor,2026-12-28,paper-III/III-M04/SHA256SUMS,30 files verified; exact model and named evidence copied; 1440 executable comparisons
+M27,predecessor,2026-12-28,paper-II/II-M27/baseline/m16/expected/kernels.csv; expected/regimes.csv,exact pinned files; all central finite trajectories; 2 named closure paths from M04
+M03,predecessor,2026-12-28,paper-III/III-M03,source observation and empirical identification blocker unchanged
+L07,academic,2026-12-28,https://www.journals.uchicago.edu/doi/full/10.1086/380402,publisher metadata and abstract; distinct historical institution; no transfer of findings to 2R
+L08,academic,2026-12-28,https://www.nber.org/papers/w9002,publisher working-paper abstract and published-version metadata; outcome versus impact measurement

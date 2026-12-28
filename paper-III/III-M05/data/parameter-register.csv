@@ -1,0 +1,21 @@
+parameter,values,status,notes
+background_labels,1080 finite plus 2 named closure,exact theoretical predecessor slice,not all closure paths or a random sample
+focal_regimes,all 8 M27 rows,exact theoretical predecessor,training multiplier inert in rules without training
+effective_classes,800,deterministic exact equivalence grouping,8656 label-regime pairs with multiplicities; not market weights
+horizon,3 for M04 correspondence;5 for stress,constructed named horizon,period 5 holds period 4 kernel; periods not real days
+policy,ledger,declared fixed rule,M04 five-rule comparison only; no new learner optimum
+high_cash,8 tokens,constructed,cash minus upfront at least 4 for H5 analytical formula
+publication_contract,upfront 3;first work .5;no-hire refund .5,constructed,M04 example; no rebate
+split_contract,upfront 1;total contingent 1;refund 0,constructed,fee work+stay sum 1; split quarters
+placement_lift,.15 or .02,constructed,fraction of residual rejection converted to truthful hire
+retention_lift,.50 or .15,constructed,fraction of residual separation converted to stay
+placement_cost,.02;.04;.08;.12,constructed,default .04
+retention_cost,.01;.04;.08,constructed,default .04
+overhead,.10,constructed,provider per-engagement cost
+feedback_q0_q1,.25/.25 or .45/.10,constructed,adverse evaluation probabilities conditional on J; not measured dissatisfaction or legal breach
+resolution_s0_s1,1/0;.5/0;.5/.5;.25/.75,constructed,documented resolution conditional on adverse report; not automatically refund
+visibility_vu_vr,1/1;1/.25,constructed,visibility bundles processes; not moderation estimate
+quality_effect,0 or .5 per support effort,constructed,relative reduction in adverse evaluation probability
+reputation_loss,0;3;4 or calculated pairwise tie,constructed,per visible adverse evaluation; no real cost
+rebate_grid,cash 3;4;5 / deposit 1;1.5;2 / rebate .5 or deposit / split work .5 or 1,constructed,unconditional rebate after period 2 vs after horizon; fixed placement effort; reserve 1
+provider_prior,all probability distributions on declared support,mathematical sensitivity,linear expected payoff; no empirical prior inferred
