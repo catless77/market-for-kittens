@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Two research manuscripts on IT career mentoring, the evidence behind employment claims, and how newcomers can make career decisions in uncertain job markets.">
+  <meta name="description" content="Three research manuscripts on IT career mentoring: employment evidence, career entry choices, and the incentives and information revealed by review systems.">
   <meta name="color-scheme" content="light dark">
   <title>The Market for Kittens — Research</title>
   <style>
@@ -57,6 +57,8 @@
       margin: 0 0 .85rem;
       color: var(--muted);
     }
+    .supplement { margin: .85rem 0 0; font-size: .95rem; }
+    .supplement a { color: var(--accent); text-underline-offset: .15em; }
     .details {
       color: var(--muted);
       font-size: .9rem;
@@ -99,8 +101,8 @@
 <body>
   <main>
     <p class="project">The Market for Kittens</p>
-    <h1>Finding a first job in an uncertain market</h1>
-    <p class="intro">What does it take to start a career in IT when competition is high, reliable information is scarce, and time and money are limited? We explore what the available evidence can tell us and how newcomers might think through their choices.</p>
+    <h1>Careers, evidence and incentives in IT mentoring</h1>
+    <p class="intro">What does it take to start a career in IT when competition is high, reliable information is scarce, and time and money are limited? We explore what the available evidence can tell us, how newcomers might think through their choices, and how contracts and review systems can shape the incentives of a mentoring provider.</p>
 
     <section class="publication" aria-labelledby="paper-one">
       <h2 id="paper-one">Paper I — What can we trust about career mentoring claims?</h2>
@@ -119,7 +121,17 @@
       <p class="details">II-M38 · v0.38.0-review · 2026-12-28 · 31 pages</p>
     </section>
 
-    <p class="limitations">Both are research manuscripts, not human-peer-reviewed publications. Paper I does not establish individual misconduct or market-wide causal effects. Paper II uses constructed scenarios, not measured job-finding probabilities or personalized career advice. Neither paper establishes that misrepresenting credentials improves real-world career outcomes.</p>
+    <section class="publication" aria-labelledby="paper-three">
+      <h2 id="paper-three">Paper III — Can reviews reveal mentoring incentives?</h2>
+      <p class="subtitle">Partial Identification and Provider Incentives in Success-Linked Mentoring</p>
+      <p>When a mentor is paid partly for a learner’s success, does that necessarily make extra placement support worthwhile? And can a platform’s visible reviews tell us whether the provider has such an incentive?</p>
+      <p>We construct pairs of hypothetical systems with the same probability distribution of observed reviews, including the same submission rate, but opposite optimal provider choices. The result holds across 800 constructed classes and survives a second example in which every review outcome has positive probability. Reviews alone cannot distinguish these mechanisms; independently measured outcomes and additional assumptions are needed.</p>
+      <a class="paper" href="market-for-kittens-III-M12.1-paper.pdf" type="application/pdf">Read Paper III (PDF)</a>
+      <p class="details">III-M12.1 · Conditional working paper · 2026-12-28 · 14 pages</p>
+      <p class="supplement"><a href="market-for-kittens-III-M12.1-model.zip" type="application/zip">Reproduce the synthetic model (ZIP)</a> · <a href="market-for-kittens-III-M12.1-paper-I-addendum.md" download>Proposed Paper I addendum (Markdown)</a></p>
+    </section>
+
+    <p class="limitations">These are research working papers, not independent human-peer-reviewed publications. Paper I does not establish individual misconduct or market-wide causal effects. Paper II uses constructed scenarios, not measured job-finding probabilities or personalized career advice. Paper III demonstrates conditional mathematical mechanisms, not actual provider intentions, behavior, misconduct, or effects of moderation. The number of constructed classes is not a sample size. Paper III’s empirical identification, human review, disclosure and privacy/factual-response reviews remain outstanding.</p>
   </main>
 </body>
 </html>
