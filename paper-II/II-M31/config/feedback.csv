@@ -1,0 +1,4 @@
+"feedback_id","order","trigger","worker_moves","firm_moves"
+"frozen","none","never",0,0
+"worker_first","worker_then_firm","first_vacancy_change",1,1
+"firm_first","firm_then_worker","first_vacancy_change",1,1

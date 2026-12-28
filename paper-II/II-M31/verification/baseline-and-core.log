@@ -1,0 +1,14 @@
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M31 M30 manifest correspondence: 392 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M31 core rational geometry / adaptive path-cost / thresholds / conservative mixture / pair witness PASS
+Rscript tests/test-lp.R
+M27_LP_CHECKED_PIVOT_RETRY: Lapack routine dgesv: system is exactly singular: U[27,27] = 0 
+captured LP certified lp-failure-hold5-duration.dput value 2.94887351036 
+M27_LP_CHECKED_PIVOT_RETRY: Lapack routine dgesv: system is exactly singular: U[31,31] = 0 
+captured LP certified lp-failure-rebound5.dput value 3.00077060894 
+II-M27 checked-pivot degenerate master test PASS; 2 captured failure fixtures

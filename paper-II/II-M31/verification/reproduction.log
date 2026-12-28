@@ -1,0 +1,41 @@
+context d01 18 globally priced LPs; 16 pair cells; zero new full replays
+context d02 18 globally priced LPs; 16 pair cells; zero new full replays
+context d03 18 globally priced LPs; 16 pair cells; zero new full replays
+context d04 18 globally priced LPs; 16 pair cells; zero new full replays
+context d05 18 globally priced LPs; 16 pair cells; zero new full replays
+context d06 18 globally priced LPs; 16 pair cells; zero new full replays
+context d07 18 globally priced LPs; 16 pair cells; zero new full replays
+context d08 18 globally priced LPs; 16 pair cells; zero new full replays
+context d09 18 globally priced LPs; 16 pair cells; zero new full replays
+context d10 18 globally priced LPs; 16 pair cells; zero new full replays
+context d11 18 globally priced LPs; 16 pair cells; zero new full replays
+context d12 18 globally priced LPs; 16 pair cells; zero new full replays
+context d13 18 globally priced LPs; 16 pair cells; zero new full replays
+context d14 18 globally priced LPs; 16 pair cells; zero new full replays
+context d15 18 globally priced LPs; 16 pair cells; zero new full replays
+context d16 18 globally priced LPs; 16 pair cells; zero new full replays
+context d17 18 globally priced LPs; 16 pair cells; zero new full replays
+context d18 18 globally priced LPs; 16 pair cells; zero new full replays
+context d19 18 globally priced LPs; 16 pair cells; zero new full replays
+context d20 18 globally priced LPs; 16 pair cells; zero new full replays
+M31_HULL_PAIR_FALLBACK: M27_RETRY_NO_STABLE_PIVOT 
+context d21 18 globally priced LPs; 16 pair cells; zero new full replays
+context d22 18 globally priced LPs; 16 pair cells; zero new full replays
+M28_CHECKED_PIVOT_RETRY Lapack routine dgesv: system is exactly singular: U[34,34] = 0 
+context d23 18 globally priced LPs; 16 pair cells; zero new full replays
+context d24 18 globally priced LPs; 16 pair cells; zero new full replays
+context d25 18 globally priced LPs; 16 pair cells; zero new full replays
+context d26 18 globally priced LPs; 16 pair cells; zero new full replays
+context d27 18 globally priced LPs; 16 pair cells; zero new full replays
+context d28 18 globally priced LPs; 16 pair cells; zero new full replays
+context d29 18 globally priced LPs; 16 pair cells; zero new full replays
+context d30 18 globally priced LPs; 16 pair cells; zero new full replays
+context d31 18 globally priced LPs; 16 pair cells; zero new full replays
+context d32 18 globally priced LPs; 16 pair cells; zero new full replays
+context d33 18 globally priced LPs; 16 pair cells; zero new full replays
+context d34 18 globally priced LPs; 16 pair cells; zero new full replays
+context d35 18 globally priced LPs; 16 pair cells; zero new full replays
+context d36 18 globally priced LPs; 16 pair cells; zero new full replays
+II-M31 six complete panel shards merged in declared order
+
+Verified all 30 expected CSV files byte-identical with second complete run (diff -qr exit 0).

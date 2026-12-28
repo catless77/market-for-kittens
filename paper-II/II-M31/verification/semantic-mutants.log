@@ -1,0 +1,21 @@
+Rscript tests/test-mutants.R
+REJECTED missing-pair : REF31_PAIR_SCOPE 
+REJECTED wrong-vertex : REF31_VERTEX 
+REJECTED wrong-cell : REF31_PAIR_GEOMETRY 
+REJECTED wrong-cost : REF31_COST_DESIGN 
+REJECTED wrong-tree : REF31_TREE_DESIGN 
+REJECTED wrong-master : REF31_MASTER 
+REJECTED false-anchor : REF31_ANCHOR_BOUNDS 
+REJECTED fake-global-price : REF30_GLOBAL_PRICE 
+REJECTED invalid-hull-bound : REF31_HULL_VALUE 
+REJECTED invalid-hull-dual : REF31_HULL_DUAL 
+REJECTED invalid-witness-mass : REF31_WITNESS_MASS 
+REJECTED false-posterior : REF31_PAIR_INTERVAL 
+REJECTED false-leaf : REF31_REPORT_LEAF 
+REJECTED false-score-with-cost : REF31_TREE_VALUE 
+REJECTED false-menu : REF31_MENU 
+REJECTED false-threshold : REF31_THRESHOLD 
+REJECTED frontier-gap : REF31_FRONTIER_COVERAGE 
+REJECTED false-frontier-line : REF31_FRONTIER_WITNESS 
+REJECTED false-summary : REF31_SUMMARY_GAIN 
+II-M31 19 semantic verifier mutants rejected

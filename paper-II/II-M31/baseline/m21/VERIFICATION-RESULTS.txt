@@ -1,0 +1,177 @@
+II-M21 QUALIFICATION — 2026-12-28
+Rscript (R) version 4.5.3 (2026-03-11)
+Installed M20 manifest identical to prepared M20; 231 entries verified.
+=== Inherited baseline and executable fallback core ===
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M21 M20 manifest correspondence: 196 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M21 group interval, exact fallback and actual omitted-path witness, constant-payoff pruning PASS
+=== Real J2 group exact audit ===
+II-M21 exact fallback audit: 34,465 real J2 trajectories, polynomial extrema, independent direct replay and attaining labels agree
+=== Independent J2 group certificates ===
+independent k002:d00:01:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d00:02:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d00:03:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d00:04:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10:01:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10:02:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10:03:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10:04:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10:05:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10:06:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10:07:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10_r025:01:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10_r025:02:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k002:d10_r025:03:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:01:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:02:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:03:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:04:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:05:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:06:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:07:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d00:08:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:01:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:02:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:03:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:04:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:05:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:06:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:07:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10:08:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10_r025:01:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10_r025:02:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+independent k008:d10_r025:03:01 full bound, oracle, dual and panel replay; pruned 17881830 expanded 0 
+II-M21 independent J2 weighted support, full group bounds, panel correspondence and continuous preference certificates PASS
+=== Independent J3 exact refinement ===
+independent k003:d00:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:03:01 exact full trajectory replay and global support pricing; admitted 1 
+independent k003:d00:03:02 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:05:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:06:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:07:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:08:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:09:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d00:10:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003 d00 continuous preference envelope 7.868396e-06 
+independent k003:d10_r025:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:05:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:06:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003:d10_r025:07:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k003 d10_r025 continuous preference envelope 1.406385e-06 
+independent k009:d10_r025:01:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:02:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:03:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:04:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:05:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:06:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:07:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:08:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009:d10_r025:09:01 exact full trajectory replay and global support pricing; admitted 0 
+independent k009 d10_r025 continuous preference envelope 2.299502e-06 
+II-M20 independent verification: three refined J3 slices; full oracle, support pricing, trajectory separation, continuous preference bounds 
+=== Report, original floors and combined verification ===
+II-M21 report: 6 slices and 78 floor intervals/infeasibilities verified; inherited endpoints and mandate correspond
+II-M21 report: 3 slices and 39 floor intervals/infeasibilities verified; inherited endpoints and mandate correspond
+II-M21 all three original M20 floor target intersections independently verified
+II-M21 combined 14 slices and original 182 floor targets: 121 resolution, 61 infeasible, zero residual
+=== Independent-verifier mutations ===
+REJECTED coverage REF21 coverage 
+REJECTED support REF20_SUPPORT 
+REJECTED dual REF20_GLOBAL_PRICE 
+REJECTED bound REF21_GROUP_INTERVAL 
+II-M21 4 independent verifier mutations rejected
+REJECTED prune REF21_PRUNING 
+REJECTED count REF21_COVERAGE_TOTAL 
+REJECTED witness REF21_WITNESS_WORLD 
+REJECTED admission REF21_ROW_ADMISSION 
+II-M21 4 independent verifier mutations rejected
+REJECTED regions REF20_REGION_PARTITION 
+REJECTED residual REF21_RESIDUAL_BOUND 
+REJECTED floor_identity REF21_ORIGINAL_FLOOR 
+II-M21 3 independent verifier mutations rejected
+=== Reproduction ===
+k002:d00:01:01 w 0.0000000 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+k002:d00:02:01 w 1.0000000 E D U R 0.0393772 0.0000000 0.1297620 0.3960311 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+k002:d00:03:01 w 0.9095627 E D U R 0.0393772 0.0000000 0.1383867 0.3874064 expanded 0 gap 1.05e-09 added 0 CLOSED_NUMERIC 
+k002:d00:04:01 w 0.9077351 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.05e-09 added 0 CLOSED_NUMERIC 
+k002 d00 queries 4 max preference gap 1.525794e-09 
+k002:d10:01:01 w 0.0000000 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+k002:d10:02:01 w 1.0000000 E D U R 0.0428664 0.1000000 0.0612336 0.4645595 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+k002:d10:03:01 w 0.9155219 E D U R 0.0393772 0.0000000 0.1383867 0.3874064 expanded 0 gap 1.05e-09 added 0 CLOSED_NUMERIC 
+k002:d10:04:01 w 0.9077351 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.05e-09 added 0 CLOSED_NUMERIC 
+k002:d10:05:01 w 0.9567320 E D U R 0.0413605 0.0416407 0.1033064 0.4224867 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+k002:d10:06:01 w 0.9654437 E D U R 0.0428664 0.1000000 0.0662575 0.4595357 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+k002:d10:07:01 w 0.9464890 E D U R 0.0393772 0.0000000 0.1383867 0.3874064 expanded 0 gap 1.04e-09 added 0 CLOSED_NUMERIC 
+k002 d10 queries 7 max preference gap 8.387491e-05 
+k002:d10_r025:01:01 w 0.0000000 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+k002:d10_r025:02:01 w 1.0000000 E D U R 0.0025411 0.0000000 0.5007931 0.0250000 expanded 0 gap 1.05e-09 added 0 CLOSED_NUMERIC 
+k002:d10_r025:03:01 w 0.9077351 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.05e-09 added 0 CLOSED_NUMERIC 
+k002 d10_r025 queries 3 max preference gap 1.525794e-09 
+k008:d00:01:01 w 0.0000000 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+k008:d00:02:01 w 1.0000000 E D U R 0.1124626 0.0000000 -0.1541517 0.6799448 expanded 0 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+k008:d00:03:01 w 0.8580748 E D U R 0.1025124 0.0000000 -0.0542234 0.5800166 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+k008:d00:04:01 w 0.8498051 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+k008:d00:05:01 w 0.9094436 E D U R 0.1117121 0.0000000 -0.1318410 0.6576342 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+k008:d00:06:01 w 0.8940337 E D U R 0.1072915 0.0000000 -0.0915147 0.6173078 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+k008:d00:07:01 w 0.9674564 E D U R 0.1117121 0.0000000 -0.1318410 0.6576342 expanded 0 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+k008:d00:08:01 w 0.8864016 E D U R 0.1072915 0.0000000 -0.0915147 0.6173078 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+k008 d00 queries 8 max preference gap 0.0001715734 
+k008:d10:01:01 w 0.0000000 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+k008:d10:02:01 w 1.0000000 E D U R 0.1124626 0.0000000 -0.1541517 0.6799448 expanded 0 gap 1.11e-09 added 0 CLOSED_NUMERIC 
+k008:d10:03:01 w 0.8580748 E D U R 0.1025124 0.0000000 -0.0542234 0.5800166 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+k008:d10:04:01 w 0.8498051 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+k008:d10:05:01 w 0.9094436 E D U R 0.1117121 0.0000000 -0.1318410 0.6576342 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+k008:d10:06:01 w 0.8940337 E D U R 0.1072915 0.0000000 -0.0915147 0.6173078 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+k008:d10:07:01 w 0.9674564 E D U R 0.1117121 0.0000000 -0.1318410 0.6576342 expanded 0 gap 1.1e-09 added 0 CLOSED_NUMERIC 
+k008:d10:08:01 w 0.8864016 E D U R 0.1072915 0.0000000 -0.0915147 0.6173078 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+k008 d10 queries 8 max preference gap 0.0001715734 
+k008:d10_r025:01:01 w 0.0000000 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+k008:d10_r025:02:01 w 1.0000000 E D U R 0.0044185 0.0000000 0.5007931 0.0250000 expanded 0 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+k008:d10_r025:03:01 w 0.8498051 E D U R 0.0000000 0.0000000 0.5257931 0.0000000 expanded 0 gap 1.08e-09 added 0 CLOSED_NUMERIC 
+k008 d10_r025 queries 3 max preference gap 1.525794e-09 
+k003:d00:01:01 w 0.0000000 master 1603 E D U R 0.0000000 0.0000000 0.5257931 0.1019800 scoregap 1.53e-09 added 0 CLOSED_NUMERIC 
+k003:d00:02:01 w 1.0000000 master 1603 E D U R 0.0943380 0.0000000 0.1459473 0.4169674 scoregap 1.09e-09 added 0 CLOSED_NUMERIC 
+k003:d00:03:01 w 0.8010517 master 1603 E D U R 0.0836163 0.0000000 0.2271512 0.2986419 scoregap 0.00826 added 1 CONTINUE 
+k003:d00:03:02 w 0.8010517 master 1604 E D U R 0.0906221 0.0000000 0.2318737 0.2939195 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d00:04:01 w 0.7643374 master 1604 E D U R 0.0803731 0.0000000 0.2660987 0.2596945 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d00:05:01 w 0.9585465 master 1604 E D U R 0.0922923 0.0000000 0.2175728 0.3082203 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d00:06:01 w 0.9722310 master 1604 E D U R 0.0943380 0.0000000 0.1683769 0.3945377 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003:d00:07:01 w 0.8954227 master 1604 E D U R 0.0921539 0.0000000 0.2188330 0.3069601 scoregap 1.11e-09 added 0 CLOSED_NUMERIC 
+k003:d00:08:01 w 0.7636556 master 1604 E D U R 0.0000000 0.0000000 0.5257931 0.1019800 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d00:09:01 w 0.7695508 master 1604 E D U R 0.0906221 0.0000000 0.2318737 0.2939195 scoregap 1.12e-09 added 0 CLOSED_NUMERIC 
+k003:d00:10:01 w 0.9600759 master 1604 E D U R 0.0943380 0.0000000 0.1683769 0.3945377 scoregap 1.1e-09 added 0 CLOSED_NUMERIC 
+k003 d00 queries 10 max preference gap 7.868396e-06 
+k003:d10_r025:01:01 w 0.0000000 master 1604 E D U R 0.0068169 0.0000000 0.5000205 0.0730252 scoregap 1.99e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:02:01 w 1.0000000 master 1604 E D U R 0.0221453 0.0000000 0.4527679 0.0730252 scoregap 1.2e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:03:01 w 0.7550618 master 1604 E D U R 0.0084554 0.0000000 0.4952665 0.0730252 scoregap 1.15e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:04:01 w 0.7563568 master 1604 E D U R 0.0221453 0.0000000 0.4527679 0.0730252 scoregap 1.15e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:05:01 w 0.7436793 master 1604 E D U R 0.0074076 0.0000000 0.4984016 0.0730252 scoregap 1.16e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:06:01 w 0.7326595 master 1604 E D U R 0.0070940 0.0000000 0.4992662 0.0730252 scoregap 1.17e-09 added 0 CLOSED_NUMERIC 
+k003:d10_r025:07:01 w 0.7495003 master 1604 E D U R 0.0084138 0.0000000 0.4953919 0.0730252 scoregap 1.16e-09 added 0 CLOSED_NUMERIC 
+k003 d10_r025 queries 7 max preference gap 1.406385e-06 
+k009:d10_r025:01:01 w 0.0000000 master 1604 E D U R 0.0135275 0.0000000 0.4745921 0.1226761 scoregap 1.99e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:02:01 w 1.0000000 master 1604 E D U R 0.0454316 0.0000000 0.4031171 0.1226761 scoregap 1.36e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:03:01 w 0.6913876 master 1604 E D U R 0.0377395 0.0000000 0.4241914 0.1226761 scoregap 1.25e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:04:01 w 0.6754971 master 1604 E D U R 0.0161862 0.0000000 0.4695293 0.1226761 scoregap 1.24e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:05:01 w 0.7326034 master 1604 E D U R 0.0393572 0.0000000 0.4198599 0.1226761 scoregap 1.27e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:06:01 w 0.6556700 master 1604 E D U R 0.0136684 0.0000000 0.4743305 0.1226761 scoregap 1.26e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:07:01 w 0.6777858 master 1604 E D U R 0.0377395 0.0000000 0.4241914 0.1226761 scoregap 1.23e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:08:01 w 0.7337812 master 1604 E D U R 0.0400218 0.0000000 0.4180340 0.1226761 scoregap 1.27e-09 added 0 CLOSED_NUMERIC 
+k009:d10_r025:09:01 w 0.7280859 master 1604 E D U R 0.0393572 0.0000000 0.4198599 0.1226761 scoregap 1.29e-09 added 0 CLOSED_NUMERIC 
+k009 d10_r025 queries 9 max preference gap 2.299502e-06 
+II-M21 reproduction: all 37 CSV tables byte-identical
+=== Disposition ===
+33 J2 support queries, 33 rounds, all six slices certified at 2e-4; all 7,920 group/candidate pairs pruned w.r.t. exact expansion; 590,100,390 covered trajectory/candidate combinations.
+26 J3 support queries, 27 rounds, all three original M20 residual floors closed to <5e-9; 14 combined slices, 182 original floors (121 resolution, 61 infeasible).
+No J2 real optimization candidate required exact fallback; forced executable test and real-group independent audit PASS.
+Constructed model, no empirical calibration or formal rational proof.
