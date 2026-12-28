@@ -1,0 +1,228 @@
+II-M24 executed verification receipt — 2026-12-28
+Rscript (R) version 4.5.3 (2026-03-11)
+=== Installed M23 baseline ===
+Installed M23 manifest identical and 289 entries verified.
+=== Baseline manifest and core checks ===
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M24 M23 manifest correspondence: 245 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M24 core: root mask, truthful root set, universal path risk floor, training trap, crossing and interior envelope gap PASS
+=== Independent constrained optimizer, risk proof, and exact fixed-world replay ===
+independent a01:01:01 nominal basic fixed worlds 307188 admitted 0 
+independent a01:02:01 nominal basic fixed worlds 307188 admitted 0 
+independent a01:03:01 nominal basic fixed worlds 307188 admitted 0 
+independent a01:04:01 nominal basic fixed worlds 307188 admitted 0 
+independent class a01 basic 2 nominal FEASIBLE min risk 0 
+independent class a02 train 2 nominal INFEASIBLE_PROVED min risk 1 
+independent a03:01:01 nominal build fixed worlds 307188 admitted 0 
+independent a03:02:01 nominal build fixed worlds 307188 admitted 0 
+independent a03:03:01 nominal build fixed worlds 307188 admitted 0 
+independent a03:04:01 nominal build fixed worlds 307188 admitted 0 
+independent class a03 build 2 nominal FEASIBLE min risk 0 
+independent a04:01:01 nominal bridge fixed worlds 307188 admitted 0 
+independent a04:02:01 nominal bridge fixed worlds 307188 admitted 0 
+independent a04:03:01 nominal bridge fixed worlds 307188 admitted 0 
+independent a04:04:01 nominal bridge fixed worlds 307188 admitted 0 
+independent class a04 bridge 2 nominal FEASIBLE min risk 0 
+independent a05:01:01 nominal wait fixed worlds 307188 admitted 0 
+independent a05:02:01 nominal wait fixed worlds 307188 admitted 0 
+independent a05:03:01 nominal wait fixed worlds 307188 admitted 0 
+independent a05:04:01 nominal wait fixed worlds 307188 admitted 0 
+independent class a05 wait 2 nominal FEASIBLE min risk 0 
+independent class a06 stop 2 nominal FEASIBLE min risk 0 
+independent a13:01:01 joint basic fixed worlds 2457504 admitted 0 
+independent a13:02:01 joint basic fixed worlds 2457504 admitted 0 
+independent a13:03:01 joint basic fixed worlds 2457504 admitted 2 
+independent a13:03:02 joint basic fixed worlds 2457504 admitted 0 
+independent a13:04:01 joint basic fixed worlds 2457504 admitted 0 
+independent class a13 basic 2 joint FEASIBLE min risk 0 
+independent class a14 train 2 joint INFEASIBLE_PROVED min risk 1 
+independent a15:01:01 joint build fixed worlds 2457504 admitted 0 
+independent a15:02:01 joint build fixed worlds 2457504 admitted 0 
+independent a15:03:01 joint build fixed worlds 2457504 admitted 0 
+independent a15:04:01 joint build fixed worlds 2457504 admitted 0 
+independent class a15 build 2 joint FEASIBLE min risk 0 
+independent a16:01:01 joint bridge fixed worlds 2457504 admitted 0 
+independent a16:02:01 joint bridge fixed worlds 2457504 admitted 0 
+independent a16:03:01 joint bridge fixed worlds 2457504 admitted 0 
+independent a16:04:01 joint bridge fixed worlds 2457504 admitted 0 
+independent class a16 bridge 2 joint FEASIBLE min risk 0 
+independent a17:01:01 joint wait fixed worlds 2457504 admitted 0 
+independent a17:02:01 joint wait fixed worlds 2457504 admitted 0 
+independent a17:03:01 joint wait fixed worlds 2457504 admitted 0 
+independent a17:04:01 joint wait fixed worlds 2457504 admitted 0 
+independent class a17 wait 2 joint FEASIBLE min risk 0 
+independent class a18 stop 2 joint FEASIBLE min risk 0 
+independent a07:01:01 nominal basic fixed worlds 307188 admitted 0 
+independent a07:02:01 nominal basic fixed worlds 307188 admitted 0 
+independent a07:03:01 nominal basic fixed worlds 307188 admitted 0 
+independent a07:04:01 nominal basic fixed worlds 307188 admitted 0 
+independent class a07 basic 6 nominal FEASIBLE min risk 0 
+independent a08:01:01 nominal train fixed worlds 307188 admitted 0 
+independent a08:02:01 nominal train fixed worlds 307188 admitted 1 
+independent a08:02:02 nominal train fixed worlds 307188 admitted 0 
+independent a08:03:01 nominal train fixed worlds 307188 admitted 1 
+independent a08:03:02 nominal train fixed worlds 307188 admitted 0 
+independent a08:04:01 nominal train fixed worlds 307188 admitted 0 
+independent class a08 train 6 nominal FEASIBLE min risk 0 
+independent a09:01:01 nominal build fixed worlds 307188 admitted 0 
+independent a09:02:01 nominal build fixed worlds 307188 admitted 0 
+independent a09:03:01 nominal build fixed worlds 307188 admitted 0 
+independent a09:04:01 nominal build fixed worlds 307188 admitted 0 
+independent class a09 build 6 nominal FEASIBLE min risk 0 
+independent a10:01:01 nominal bridge fixed worlds 307188 admitted 0 
+independent a10:02:01 nominal bridge fixed worlds 307188 admitted 0 
+independent a10:03:01 nominal bridge fixed worlds 307188 admitted 0 
+independent a10:04:01 nominal bridge fixed worlds 307188 admitted 0 
+independent class a10 bridge 6 nominal FEASIBLE min risk 0 
+independent a11:01:01 nominal wait fixed worlds 307188 admitted 0 
+independent a11:02:01 nominal wait fixed worlds 307188 admitted 0 
+independent a11:03:01 nominal wait fixed worlds 307188 admitted 0 
+independent a11:04:01 nominal wait fixed worlds 307188 admitted 0 
+independent class a11 wait 6 nominal FEASIBLE min risk 0 
+independent class a12 stop 6 nominal FEASIBLE min risk 0 
+independent a19:01:01 joint basic fixed worlds 2457504 admitted 1 
+independent a19:01:02 joint basic fixed worlds 2457504 admitted 0 
+independent a19:02:01 joint basic fixed worlds 2457504 admitted 1 
+independent a19:02:02 joint basic fixed worlds 2457504 admitted 0 
+independent a19:03:01 joint basic fixed worlds 2457504 admitted 0 
+independent a19:04:01 joint basic fixed worlds 2457504 admitted 0 
+independent class a19 basic 6 joint FEASIBLE min risk 0 
+independent a20:01:01 joint train fixed worlds 2457504 admitted 0 
+independent a20:02:01 joint train fixed worlds 2457504 admitted 2 
+independent a20:02:02 joint train fixed worlds 2457504 admitted 2 
+independent a20:02:03 joint train fixed worlds 2457504 admitted 0 
+independent a20:03:01 joint train fixed worlds 2457504 admitted 1 
+independent a20:03:02 joint train fixed worlds 2457504 admitted 1 
+independent a20:03:03 joint train fixed worlds 2457504 admitted 0 
+independent a20:04:01 joint train fixed worlds 2457504 admitted 0 
+independent class a20 train 6 joint FEASIBLE min risk 0 
+independent a21:01:01 joint build fixed worlds 2457504 admitted 0 
+independent a21:02:01 joint build fixed worlds 2457504 admitted 0 
+independent a21:03:01 joint build fixed worlds 2457504 admitted 0 
+independent a21:04:01 joint build fixed worlds 2457504 admitted 0 
+independent class a21 build 6 joint FEASIBLE min risk 0 
+independent a22:01:01 joint bridge fixed worlds 2457504 admitted 0 
+independent a22:02:01 joint bridge fixed worlds 2457504 admitted 0 
+independent a22:03:01 joint bridge fixed worlds 2457504 admitted 0 
+independent a22:04:01 joint bridge fixed worlds 2457504 admitted 0 
+independent class a22 bridge 6 joint FEASIBLE min risk 0 
+independent a23:01:01 joint wait fixed worlds 2457504 admitted 0 
+independent a23:02:01 joint wait fixed worlds 2457504 admitted 0 
+independent a23:03:01 joint wait fixed worlds 2457504 admitted 0 
+independent a23:04:01 joint wait fixed worlds 2457504 admitted 0 
+independent class a23 wait 6 joint FEASIBLE min risk 0 
+independent class a24 stop 6 joint FEASIBLE min risk 0 
+II-M24 independent class feasibility, restricted global pricing and exact fixed-world union replay PASS
+=== Independent continuous class envelopes and ordering ===
+independent continuous report 2 nominal PASS
+independent continuous report 2 joint PASS
+independent continuous report 6 nominal PASS
+independent continuous report 6 joint PASS
+II-M24 independent class frontiers, all ordered pair intervals and ranking cells PASS
+=== Targeted verifier semantic mutants ===
+Rscript tests/test-mutants.R
+REJECTED missing-class-frontier : Error: REF24_FRONTIER_SCOPE Execution halted 
+REJECTED wrong-flex-origin : Error: REF24_ZERO_ID Execution halted 
+REJECTED wrong-pure-upper : Error: REF24_REPORT_NUMBER Execution halted 
+REJECTED fake-mixing-advantage : Error: REF24_PURE_RANK Execution halted 
+REJECTED wrong-class-exclusion : Error: REF24_CLASS_RANK Execution halted 
+REJECTED infeasible-class-threshold : Error: REF24_INFEASIBLE_THRESHOLD Execution halted 
+REJECTED false-threshold : Error: REF24_REPORT_NUMBER Execution halted 
+REJECTED false-envelope-gap : Error: REF24_REPORT_NUMBER Execution halted 
+REJECTED missing-dominance-interval : Error: REF24_SUPERIORITY_COUNT Execution halted 
+REJECTED wrong-continuous-ranking : Error: REF24_RANKING_LABEL Execution halted 
+REJECTED false-risk-floor : Error: REF24_FEASIBILITY Execution halted 
+REJECTED unchecked-world-seed : Error: REF24_WARM_SCOPE Execution halted 
+REJECTED wrong-constrained-root : Error: REF24_FIRST Execution halted 
+II-M24 13 semantic verifier mutants rejected
+=== Clean run and output reproduction ===
+a01:01:01 cash 2 nominal basic lambda 0 E D U 0.0232957 0.0000000 0.4368895 gap 1.437e-09 add 0 CLOSED_NUMERIC 
+a01:02:01 cash 2 nominal basic lambda 3 E D U 0.0580221 0.0000000 0.3371344 gap 1.128e-09 add 0 CLOSED_NUMERIC 
+a01:03:01 cash 2 nominal basic lambda 6 E D U 0.0887942 0.0000000 0.2346732 gap 1.11e-09 add 0 CLOSED_NUMERIC 
+a01:04:01 cash 2 nominal basic lambda Inf E D U 0.0887942 0.0000000 0.2346732 gap 1.089e-09 add 0 CLOSED_NUMERIC 
+a03:01:01 cash 2 nominal build lambda 0 E D U 0.0000000 0.0000000 0.2807931 gap 1.281e-09 add 0 CLOSED_NUMERIC 
+a03:02:01 cash 2 nominal build lambda 3 E D U 0.0843421 0.0000000 0.0868653 gap 1.085e-09 add 0 CLOSED_NUMERIC 
+a03:03:01 cash 2 nominal build lambda 6 E D U 0.0922477 0.0847773 0.0477215 gap 1.086e-09 add 0 CLOSED_NUMERIC 
+a03:04:01 cash 2 nominal build lambda Inf E D U 0.0932484 0.1000000 0.0412088 gap 1.087e-09 add 0 CLOSED_NUMERIC 
+a04:01:01 cash 2 nominal bridge lambda 0 E D U 0.0000000 0.0000000 0.4807931 gap 1.481e-09 add 0 CLOSED_NUMERIC 
+a04:02:01 cash 2 nominal bridge lambda 3 E D U 0.0000000 0.0000000 0.4807931 gap 1.12e-09 add 0 CLOSED_NUMERIC 
+a04:03:01 cash 2 nominal bridge lambda 6 E D U 0.0943380 0.0000000 0.1683769 gap 1.105e-09 add 0 CLOSED_NUMERIC 
+a04:04:01 cash 2 nominal bridge lambda Inf E D U 0.0986911 0.1000000 0.0923387 gap 1.094e-09 add 0 CLOSED_NUMERIC 
+a05:01:01 cash 2 nominal wait lambda 0 E D U 0.0000000 0.0000000 0.4107931 gap 1.411e-09 add 0 CLOSED_NUMERIC 
+a05:02:01 cash 2 nominal wait lambda 3 E D U 0.0000000 0.0000000 0.4107931 gap 1.103e-09 add 0 CLOSED_NUMERIC 
+a05:03:01 cash 2 nominal wait lambda 6 E D U 0.0586395 0.0000000 0.1774344 gap 1.076e-09 add 0 CLOSED_NUMERIC 
+a05:04:01 cash 2 nominal wait lambda Inf E D U 0.0586395 0.0000000 0.1774344 gap 1.059e-09 add 0 CLOSED_NUMERIC 
+a13:01:01 cash 2 joint basic lambda 0 E D U 0.0077528 0.0000000 0.3879699 gap 1.388e-09 add 0 CLOSED_NUMERIC 
+a13:02:01 cash 2 joint basic lambda 3 E D U 0.0077528 0.0000000 0.3879699 gap 1.103e-09 add 0 CLOSED_NUMERIC 
+a13:03:01 cash 2 joint basic lambda 6 E D U 0.0233138 0.0000000 0.2564377 gap 0.006438 add 2 CONTINUE 
+a13:03:02 cash 2 joint basic lambda 6 E D U 0.0083582 0.0000000 0.3850711 gap 1.062e-09 add 0 CLOSED_NUMERIC 
+a13:04:01 cash 2 joint basic lambda Inf E D U 0.0454285 0.0000000 0.1511472 gap 1.045e-09 add 0 CLOSED_NUMERIC 
+a15:01:01 cash 2 joint build lambda 0 E D U 0.0000000 0.0000000 0.2807931 gap 1.281e-09 add 0 CLOSED_NUMERIC 
+a15:02:01 cash 2 joint build lambda 3 E D U 0.0000000 0.0000000 0.2807931 gap 1.07e-09 add 0 CLOSED_NUMERIC 
+a15:03:01 cash 2 joint build lambda 6 E D U 0.0537262 0.0000000 0.0665767 gap 1.056e-09 add 0 CLOSED_NUMERIC 
+a15:04:01 cash 2 joint build lambda Inf E D U 0.0581632 0.1000000 0.0136328 gap 1.054e-09 add 0 CLOSED_NUMERIC 
+a16:01:01 cash 2 joint bridge lambda 0 E D U 0.0000000 0.0000000 0.4807931 gap 1.481e-09 add 0 CLOSED_NUMERIC 
+a16:02:01 cash 2 joint bridge lambda 3 E D U 0.0000000 0.0000000 0.4807931 gap 1.12e-09 add 0 CLOSED_NUMERIC 
+a16:03:01 cash 2 joint bridge lambda 6 E D U 0.0000000 0.0000000 0.4807931 gap 1.069e-09 add 0 CLOSED_NUMERIC 
+a16:04:01 cash 2 joint bridge lambda Inf E D U 0.0583293 0.1000000 0.0443063 gap 1.056e-09 add 0 CLOSED_NUMERIC 
+a17:01:01 cash 2 joint wait lambda 0 E D U 0.0000000 0.0000000 0.4107931 gap 1.411e-09 add 0 CLOSED_NUMERIC 
+a17:02:01 cash 2 joint wait lambda 3 E D U 0.0000000 0.0000000 0.4107931 gap 1.103e-09 add 0 CLOSED_NUMERIC 
+a17:03:01 cash 2 joint wait lambda 6 E D U 0.0000000 0.0000000 0.4107931 gap 1.059e-09 add 0 CLOSED_NUMERIC 
+a17:04:01 cash 2 joint wait lambda Inf E D U 0.0351926 0.0000000 0.1556684 gap 1.035e-09 add 0 CLOSED_NUMERIC 
+a07:01:01 cash 6 nominal basic lambda 0 E D U 0.0232957 0.0000000 0.4368895 gap 1.437e-09 add 0 CLOSED_NUMERIC 
+a07:02:01 cash 6 nominal basic lambda 3 E D U 0.2141851 0.0000000 0.0761682 gap 1.18e-09 add 0 CLOSED_NUMERIC 
+a07:03:01 cash 6 nominal basic lambda 6 E D U 0.2141851 0.0000000 0.0761682 gap 1.194e-09 add 0 CLOSED_NUMERIC 
+a07:04:01 cash 6 nominal basic lambda Inf E D U 0.2141851 0.0000000 0.0761682 gap 1.214e-09 add 0 CLOSED_NUMERIC 
+a08:01:01 cash 6 nominal train lambda 0 E D U 0.0000000 0.0000000 0.2107931 gap 1.211e-09 add 0 CLOSED_NUMERIC 
+a08:02:01 cash 6 nominal train lambda 3 E D U 0.1399246 0.0000000 -0.0531265 gap 0.02847 add 1 CONTINUE 
+a08:02:02 cash 6 nominal train lambda 3 E D U 0.1754514 0.0000000 -0.0489862 gap 1.119e-09 add 0 CLOSED_NUMERIC 
+a08:03:01 cash 6 nominal train lambda 6 E D U 0.1837336 0.0000000 -0.1118206 gap 0.005631 add 1 CONTINUE 
+a08:03:02 cash 6 nominal train lambda 6 E D U 0.1898609 0.0000000 -0.1110678 gap 1.147e-09 add 0 CLOSED_NUMERIC 
+a08:04:01 cash 6 nominal train lambda Inf E D U 0.1911791 0.0000000 -0.1232706 gap 1.191e-09 add 0 CLOSED_NUMERIC 
+a09:01:01 cash 6 nominal build lambda 0 E D U 0.0000000 0.0000000 0.2807931 gap 1.281e-09 add 0 CLOSED_NUMERIC 
+a09:02:01 cash 6 nominal build lambda 3 E D U 0.1954548 0.0000000 0.0176794 gap 1.151e-09 add 0 CLOSED_NUMERIC 
+a09:03:01 cash 6 nominal build lambda 6 E D U 0.1954548 0.0000000 0.0176794 gap 1.17e-09 add 0 CLOSED_NUMERIC 
+a09:04:01 cash 6 nominal build lambda Inf E D U 0.2071403 0.0000000 -0.0542175 gap 1.207e-09 add 0 CLOSED_NUMERIC 
+a10:01:01 cash 6 nominal bridge lambda 0 E D U 0.0000000 0.0000000 0.4807931 gap 1.481e-09 add 0 CLOSED_NUMERIC 
+a10:02:01 cash 6 nominal bridge lambda 3 E D U 0.1954548 0.0000000 0.0476794 gap 1.159e-09 add 0 CLOSED_NUMERIC 
+a10:03:01 cash 6 nominal bridge lambda 6 E D U 0.1954548 0.0000000 0.0476794 gap 1.174e-09 add 0 CLOSED_NUMERIC 
+a10:04:01 cash 6 nominal bridge lambda Inf E D U 0.1954548 0.0000000 0.0476794 gap 1.195e-09 add 0 CLOSED_NUMERIC 
+a11:01:01 cash 6 nominal wait lambda 0 E D U 0.0000000 0.0000000 0.4107931 gap 1.411e-09 add 0 CLOSED_NUMERIC 
+a11:02:01 cash 6 nominal wait lambda 3 E D U 0.1954548 0.0000000 -0.0223206 gap 1.141e-09 add 0 CLOSED_NUMERIC 
+a11:03:01 cash 6 nominal wait lambda 6 E D U 0.1954548 0.0000000 -0.0223206 gap 1.164e-09 add 0 CLOSED_NUMERIC 
+a11:04:01 cash 6 nominal wait lambda Inf E D U 0.1954548 0.0000000 -0.0223206 gap 1.195e-09 add 0 CLOSED_NUMERIC 
+a19:01:01 cash 6 joint basic lambda 0 E D U 0.0077528 0.0000000 0.3879699 gap 0.0231 add 1 CONTINUE 
+a19:01:02 cash 6 joint basic lambda 0 E D U 0.0077528 0.0000000 0.3879699 gap 1.388e-09 add 0 CLOSED_NUMERIC 
+a19:02:01 cash 6 joint basic lambda 3 E D U 0.0138683 0.0000000 0.3620265 gap 0.003927 add 1 CONTINUE 
+a19:02:02 cash 6 joint basic lambda 3 E D U 0.0077528 0.0000000 0.3879699 gap 1.103e-09 add 0 CLOSED_NUMERIC 
+a19:03:01 cash 6 joint basic lambda 6 E D U 0.1254346 0.0000000 -0.0768386 gap 1.097e-09 add 0 CLOSED_NUMERIC 
+a19:04:01 cash 6 joint basic lambda Inf E D U 0.1254346 0.0000000 -0.0768386 gap 1.125e-09 add 0 CLOSED_NUMERIC 
+a20:01:01 cash 6 joint train lambda 0 E D U 0.0000000 0.0000000 0.2107931 gap 1.211e-09 add 0 CLOSED_NUMERIC 
+a20:02:01 cash 6 joint train lambda 3 E D U 0.0352106 0.0000000 -0.0480871 gap 0.05803 add 2 CONTINUE 
+a20:02:02 cash 6 joint train lambda 3 E D U 0.0201444 0.0000000 0.0829479 gap 0.02088 add 2 CONTINUE 
+a20:02:03 cash 6 joint train lambda 3 E D U 0.0000000 0.0000000 0.2107931 gap 1.053e-09 add 0 CLOSED_NUMERIC 
+a20:03:01 cash 6 joint train lambda 6 E D U 0.0864788 0.0000000 -0.1203283 gap 0.007663 add 1 CONTINUE 
+a20:03:02 cash 6 joint train lambda 6 E D U 0.0919886 0.0000000 -0.1571774 gap 0.007541 add 1 CONTINUE 
+a20:03:03 cash 6 joint train lambda 6 E D U 0.1020092 0.0000000 -0.1844291 gap 1.061e-09 add 0 CLOSED_NUMERIC 
+a20:04:01 cash 6 joint train lambda Inf E D U 0.1047449 0.0000000 -0.2042007 gap 1.105e-09 add 0 CLOSED_NUMERIC 
+a21:01:01 cash 6 joint build lambda 0 E D U 0.0000000 0.0000000 0.2807931 gap 1.281e-09 add 0 CLOSED_NUMERIC 
+a21:02:01 cash 6 joint build lambda 3 E D U 0.1131628 0.0000000 -0.0375073 gap 1.075e-09 add 0 CLOSED_NUMERIC 
+a21:03:01 cash 6 joint build lambda 6 E D U 0.1192590 0.0000000 -0.0592862 gap 1.094e-09 add 0 CLOSED_NUMERIC 
+a21:04:01 cash 6 joint build lambda Inf E D U 0.1245206 0.0000000 -0.1520737 gap 1.125e-09 add 0 CLOSED_NUMERIC 
+a22:01:01 cash 6 joint bridge lambda 0 E D U 0.0000000 0.0000000 0.4807931 gap 1.481e-09 add 0 CLOSED_NUMERIC 
+a22:02:01 cash 6 joint bridge lambda 3 E D U 0.0000000 0.0000000 0.4807931 gap 1.12e-09 add 0 CLOSED_NUMERIC 
+a22:03:01 cash 6 joint bridge lambda 6 E D U 0.1192590 0.0000000 -0.0292862 gap 1.098e-09 add 0 CLOSED_NUMERIC 
+a22:04:01 cash 6 joint bridge lambda Inf E D U 0.1192590 0.0000000 -0.0292862 gap 1.119e-09 add 0 CLOSED_NUMERIC 
+a23:01:01 cash 6 joint wait lambda 0 E D U 0.0000000 0.0000000 0.4107931 gap 1.411e-09 add 0 CLOSED_NUMERIC 
+a23:02:01 cash 6 joint wait lambda 3 E D U 0.0000000 0.0000000 0.4107931 gap 1.103e-09 add 0 CLOSED_NUMERIC 
+a23:03:01 cash 6 joint wait lambda 6 E D U 0.1192590 0.0000000 -0.0992862 gap 1.088e-09 add 0 CLOSED_NUMERIC 
+a23:04:01 cash 6 joint wait lambda Inf E D U 0.1192590 0.0000000 -0.0992862 gap 1.119e-09 add 0 CLOSED_NUMERIC 
+II-M24 class envelope, continuous superiority and participation thresholds PASS
+II-M24 reproduction: all 21 CSV tables byte-identical
+=== Disposition ===
+96 anchors: 72 closed numerically, 16 analytic stop values, 8 proved infeasible. 81 rounds, 12 actual adverse world admissions, 117,345,816 candidate-world evaluations. 256 certified open pair intervals, 102 open ranking cells. All 21 CSVs byte-identical; 13 semantic mutants rejected. No empirical, continuous shock or regret claim.
