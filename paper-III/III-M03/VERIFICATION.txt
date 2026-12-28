@@ -1,0 +1,14 @@
+M02-model.R: OK
+PASS 9687 fixed/interval margin comparisons (429 observed-size instances); attainable extrema; exact 5pp and inconsistency/empty-group checks
+PASS 216 bounded-incomplete-frame comparisons over all omitted counts
+PASS 4761 nested submission comparisons; administrative attribution not identified
+PASS admission separation: zero empirical cohort tables
+PASS exact generated CSV replay
+./test-mutants.sh
+PASS rejected: unknown_group_mask
+PASS rejected: hall_capacity
+PASS rejected: omit_cap
+PASS rejected: gap_sign
+PASS rejected: empty_group
+PASS rejected: strict_margin
+PASS rejected: funnel_denominator

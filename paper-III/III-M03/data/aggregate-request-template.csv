@@ -1,0 +1,1 @@
+cohort_id,question,service_group,policy_version,window_start,window_end,as_of,verified_subset_units,omitted_cap,cohort_N,g1_total_lo,g1_total_hi,visible_total_lo,visible_total_hi,g1_public,g1_not_public,g1_unknown,g0_public,g0_not_public,g0_unknown,gu_public,gu_not_public,gu_unknown,independent_roster_receipt,margin_receipt,linkage_receipt,maturity_receipt,reviewer_receipt
