@@ -1,0 +1,28 @@
+shasum -a 256 -c SHA256SUMS >/dev/null
+python3 test_mutants.py
+PASS rejected WORKER_CAPACITY_BYPASS
+PASS rejected PROVIDER_CAPACITY_BYPASS
+PASS rejected DISCLOSURE_ALWAYS_REQUIRED
+PASS rejected PERMISSION_ALWAYS_REQUIRED
+PASS rejected ALL_DELEGATION_DECEPTIVE
+PASS rejected PERMISSION_MASKS_SHORTFALL
+PASS rejected DOUBLE_PROVIDER_OUTPUT
+PASS rejected FREE_PROVIDER_FOR_WORKER
+PASS rejected SECOND_WAGE_NOT_EXPENSED
+PASS rejected PROVIDER_COST_OMITTED
+PASS rejected PROVIDER_CREDITS_SKILL
+PASS rejected COMPENSATION_FOLLOWS_ACTUAL_NOT_PROMISED
+PASS rejected PREPAY_MENU_BYPASS
+PASS rejected PREPAY_CASH_NOT_DEBITED
+PASS rejected VERIFICATION_ON_COMPLIANCE
+PASS rejected SECONDARY_DISCOVERY_FIRES_PRIMARY
+PASS rejected ORDINARY_EXIT_CREATES_RECORD
+PASS rejected CONTINUE_AFTER_DISCOVERY
+PASS rejected WORLD_ORACLE_LEAK
+PASS rejected HAZARD_DOUBLE_COUNT
+PASS 20 compiled semantic mutants.
+PASS archived II paths: 10 cases, 588 histories, state, mass, ledger; IV-M02: 162 rows x 27 exact metrics and archived decimal parity.
+PASS independent capacity, obligations, event partition, dated record, transfer, prepayment, learning, correction and exact path/aggregate tests.
+PASS 12885 exact assertions.
+PASS exact reported claim witnesses (18 matched contexts; divergence counts and selected career comparisons).
+PASS exact five-CSV regeneration.
