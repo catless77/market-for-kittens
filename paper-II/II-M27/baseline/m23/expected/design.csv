@@ -1,0 +1,7 @@
+"cash","support","context_id","scenario","H","outside_reward","train_tokens","bridge_net","bridge_reward","cap"
+2,"nominal","t01","low_heavy_J3_B26",4,0.18,2,1,0.12,0.1
+6,"nominal","t02","low_heavy_J3_B26",4,0.18,2,1,0.12,0.1
+2,"corner","t03","low_heavy_J3_B26",4,0.18,2,1,0.12,0.1
+6,"corner","t04","low_heavy_J3_B26",4,0.18,2,1,0.12,0.1
+2,"joint","t05","low_heavy_J3_B26",4,0.18,2,1,0.12,0.1
+6,"joint","t06","low_heavy_J3_B26",4,0.18,2,1,0.12,0.1
