@@ -1,0 +1,12 @@
+PASS profiles and correspondence constructed_A H=3 private_free
+PASS profiles and correspondence constructed_A H=3 shared_record
+PASS profiles and correspondence constructed_B H=3 private_free
+PASS profiles and correspondence constructed_B H=3 shared_record
+PASS profiles and correspondence constructed_C H=3 private_free
+PASS profiles and correspondence constructed_C H=3 shared_record
+PASS profiles and correspondence constructed_A H=5 private_free
+PASS profiles and correspondence constructed_B H=5 private_free
+PASS profiles and correspondence constructed_C H=5 private_free
+PASS profiles and correspondence constructed_A H=5 shared_record
+PASS exact reported claim witnesses: complete pure correspondence, selection counts, opportunity-cost refusal, reviewed false discipline and modeled gain/participation conflict.
+PASS 1120 oriented profiles, 70 correspondence envelopes, 210 participation decisions, 30 selections, 640 fixed-contract contrasts, 36 signal audits.

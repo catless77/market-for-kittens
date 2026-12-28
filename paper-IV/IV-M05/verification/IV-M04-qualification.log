@@ -1,0 +1,57 @@
+shasum -a 256 -c SHA256SUMS >/dev/null
+python3 test_mutants.py
+PASS rejected INTERACT_WITHOUT_COWORKER
+PASS rejected RESIDUAL_TIME_BYPASS
+PASS rejected MENU_IGNORES_BUNDLE_LOAD
+PASS rejected MENU_IGNORES_CORRECTION
+PASS rejected ALL_PAY_RELATIVE
+PASS rejected NO_RELATIVE_PAY
+PASS rejected UNCAPPED_SHARE
+PASS rejected DOUBLE_PURSE
+PASS rejected SINGLE_WORKER_BONUS
+PASS rejected COOPERATION_CREDITED_TO_GIVER
+PASS rejected HARM_CREATES_OWN_OUTPUT
+PASS rejected NO_OUTPUT_LOSS
+PASS rejected LOSS_UNBOUNDED
+PASS rejected FREE_INTERACTION
+PASS rejected NO_HARM_VERIFICATION
+PASS rejected DOUBLE_VERIFICATION
+PASS rejected NO_VICTIM_EXIT
+PASS rejected PRIVATE_EVENT_BECOMES_PUBLIC
+PASS rejected VICTIM_ACCUSED
+PASS rejected FREE_ORDINARY_EXIT
+PASS rejected LEARNING_CREDIT_ON_EXIT
+PASS rejected PROBABILITY_DOUBLE_COUNT
+PASS rejected FIRM_BONUS_EXPENSE_OMITTED
+PASS rejected POLICY_WORLD_ORACLE
+PASS 24 compiled semantic mutants.
+PASS IV-M03 reduction: 198 rows x 72 exact inherited metrics; sealed decimal parity.
+PASS independent output, time, payroll, cause partition, actor/victim record, exact joint/path and role-symmetry witnesses.
+PASS 32604 exact assertions.
+PASS profiles constructed_A H=3 private_free equal
+PASS profiles constructed_A H=3 private_free relative
+PASS profiles constructed_A H=3 shared_record equal
+PASS profiles constructed_A H=3 shared_record relative
+PASS profiles constructed_A H=5 private_free equal
+PASS profiles constructed_A H=5 private_free relative
+PASS profiles constructed_A H=5 shared_record equal
+PASS profiles constructed_A H=5 shared_record relative
+PASS profiles constructed_B H=3 private_free equal
+PASS profiles constructed_B H=3 private_free relative
+PASS profiles constructed_B H=3 shared_record equal
+PASS profiles constructed_B H=3 shared_record relative
+PASS profiles constructed_B H=5 private_free equal
+PASS profiles constructed_B H=5 private_free relative
+PASS profiles constructed_B H=5 shared_record equal
+PASS profiles constructed_B H=5 shared_record relative
+PASS profiles constructed_C H=3 private_free equal
+PASS profiles constructed_C H=3 private_free relative
+PASS profiles constructed_C H=3 shared_record equal
+PASS profiles constructed_C H=3 shared_record relative
+PASS profiles constructed_C H=5 private_free equal
+PASS profiles constructed_C H=5 private_free relative
+PASS profiles constructed_C H=5 shared_record equal
+PASS profiles constructed_C H=5 shared_record relative
+PASS exact reported claim witnesses; fixed-profile payroll invariance, divergence counts and selected career comparisons.
+PASS 384 oriented profile outcomes, 384 matched deviations, 192 payroll-scheme contrasts, 96 slot audits, 24 bundle capacity contrasts.
+PASS exact six-CSV regeneration.
