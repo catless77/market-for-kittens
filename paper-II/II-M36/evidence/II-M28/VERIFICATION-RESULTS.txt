@@ -1,0 +1,59 @@
+II-M28 verification record
+Date: 2026-12-28
+R 4.5.3 (2026-03-11); base R only; LC_ALL=C LANG=C.
+Inherited installed repository HEAD:
+80245465b997b5c0254ee385ebbb9fa410d50aad
+Actual Git worktree read-only in this session; no repository mutations.
+
+PASS — Installed M27 full SHA256SUMS verification; local working
+M27 full manifest verification and exact manifest identity with installed
+M27. M28 selected baseline correspondence: 315 files plus M27
+manifest itself; inherited graphs, LP, and configurations checked;
+declared equilibrium CSVs regenerated and compared byte-for-byte.
+
+PASS — Core algebraic LP fixtures: known 50:50 minimax mixture,
+interior convexity, enlarged preference polytope, common optimizer,
+interval propagation and multi-world coupled row initialization.
+Utility lower shift and payoff offset validated for all 36 contexts
+by a realized-path lower bound and feasible stop payoff.
+Inherited degenerate LP fixtures: both captured M27 basis failures
+replayed with checked pivots and primal/dual certificates.
+
+PASS — Complete six-panel production solve, 36 contexts, 2 nested
+preference families, 72 queries, 73 full-support rounds. 71 queries
+close in one round; d23:p02 closes on round two after admission of
+four extreme worlds. 72 CLOSED_NUMERIC, max gap 8.93908294469226e-08,
+maximum observed witness ever-distress probability 0. No bounded
+or missing result. 196 outer global-pricing iterations total.
+153,594,000 fixed world/regime-policy evaluations per full solve
+or independent replay pass (61 joint rounds x 2,457,504 plus 12 nominal
+rounds x 307,188). No stochastic sampling.
+One classified singular dense relaxation required M27's checked-pivot
+retry; full original row and price certificates checked.
+
+PASS — Independent normalized reference history graph and universal
+risk feasibility; exact anchor and preference vertex design;
+72 query certificates, 73 round certificates, full-support direct
+forward replay of all metrics, global dual pricing, master replay,
+extremum attestation, cap/guarantee admissions and incumbent intervals.
+Six complete panel shards independently verified; merged reports
+independently checked across all 36 contexts and 72 queries.
+Reference shares frozen inherited primitive inputs, not production
+tree likelihoods, LP descriptor, forward evaluator or reported bounds.
+M27's anchor intervals inherited under manifest, not independently
+re-optimized in M28.
+
+PASS — 16 semantic verifier mutants rejected for missing vertex loss,
+false vertex score, wrong finite comparator identity, false finite
+loss, false global gain, false expansion premium, false cross-policy
+loss, false vertex weight, optimistic benchmark bound, missing query,
+wrong preference family, invalid preference dual, invalid support
+mass, false full-world extremum, false round regret bound, and wrong
+risk floor. Failures were checked against relevant assertion names.
+
+PASS — 22 CSV result tables written; PNG plot rendered and visually
+checked for labels, alignment, common scales and legibility.
+
+PASS — Fresh second six-panel solve and report regeneration;
+all 22 expected CSV files byte-identical (make reproduce).
+No external data collection or empirical validation is claimed.

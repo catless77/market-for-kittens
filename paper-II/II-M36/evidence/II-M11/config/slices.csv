@@ -1,0 +1,10 @@
+world,lambda,cost
+baseline,0,0.22
+baseline,1,0.22
+baseline,2,0.22
+equal_intake,0,0.22
+equal_intake,1,0.22
+equal_intake,2,0.22
+faster_strict,0,0.22
+faster_strict,1,0.22
+faster_strict,2,0.22

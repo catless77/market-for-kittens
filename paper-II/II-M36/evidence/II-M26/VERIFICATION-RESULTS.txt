@@ -1,0 +1,41 @@
+II-M26 local qualification, 2026-12-28
+Runtime: Rscript 4.5.3 (2026-03-11); LC_ALL=C LANG=C; base R.
+PASS installed M25: 332 manifest entries verified; frozen M25 manifest identical.
+Repository preflight HEAD: 2396bc8aaccb2fec8dd3624920d83480da943d13; working tree clean.
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M26 M25 manifest correspondence: 281 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M26 core: exact H4 correspondence, same-world tail copies, late first application, train liquidity trap and recovery action exercised PASS
+PASS full independent normalized-history dual pricing and full fixed-world forward replay:
+36 new flex contexts; 36 focused class risk checks; 236 new numerical queries; 240 rounds.
+144 base, 62 threshold, 30 numerical focused class queries; 6 analytic focused stop rows.
+All new support queries CLOSED_NUMERIC; four admissions; max achieved gap 7.218696e-08.
+1080 finite + 306108 closure worlds per regime = 307188; joint 2457504.
+II-M26 independent normalized-history dual pricing, universal risk and full fixed-world forward replay PASS
+II-M26 independent anchor lineage, adaptive thresholds, horizon/recovery contrasts, focus rankings and tail audit PASS
+REJECTED missing-frontier : Error: REF26_FRONTIER_SCOPE Execution halted 
+REJECTED wrong-inherited-origin : Error: REF26_FRONTIER_SCOPE Execution halted 
+REJECTED false-adaptive-midpoint : Error: REF26_REPORT_NUMBER Execution halted 
+REJECTED false-horizon-summary : Error: REF26_REPORT_NUMBER Execution halted 
+REJECTED false-liquidity-cutoff : Error: REF26_REPORT_NUMBER Execution halted 
+REJECTED false-contrast-status : Error: REF26_CONTRAST_STATUS Execution halted 
+REJECTED missing-contrast : Error: REF26_CONTRAST_ID Execution halted 
+REJECTED false-recovery-gain : Error: REF26_REPORT_NUMBER Execution halted 
+REJECTED false-focus-ranking : Error: REF26_FOCUS_SUMMARY Execution halted 
+REJECTED incorrect-tail-audit : Error: REF26_REPORT_NUMBER Execution halted 
+REJECTED incorrect-tail-design : Error: REF26_DESIGN Execution halted 
+REJECTED bad-seed : Error: REF26_TREE_SEED_SCOPE Execution halted 
+REJECTED false-recovery-extremum : Error: REF26_EXACT_EXTREMA Execution halted 
+REJECTED wrong-late-state : Error: M15_REF_RULE_STATE Execution halted 
+REJECTED wrong-risk-floor : Error: REF26_FEASIBILITY Execution halted 
+II-M26 15 semantic verifier mutants rejected
+PASS fresh run.R + report.R in separate directory, all 28 CSV tables byte-identical.
+PASS descriptive base-R preview rendered and inspected.
+Residual: 31/36 new context threshold brackets exceed .10 target after budget.
+No uniform continuous envelope-width target in M26; max final normalized gap ~.04368.
+No current-world empirical qualification, or publication/peer-review claim.
+PASS installer check against actual clean M25 repository; mock install and idempotent rerun; rejects both extra nested file and modified nested manifest. Repository itself untouched.

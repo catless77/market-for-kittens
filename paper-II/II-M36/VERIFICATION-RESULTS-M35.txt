@@ -1,0 +1,33 @@
+II-M35 — 2026-12-28 — QUALIFIED REVIEW CANDIDATE (NUMERICAL)
+Entry: clean market-for-kittens main b7b4f905b2e5036f267aec8cfd182b260ebb2562.
+Prior M01–M33 source identity bd54020682f0826fe3604ecbc15de6c3af6dfa08.
+Repository read-only; no commits, staging, branch or remote change.
+
+PASS evidence admission: 241 selected source files match original manifests;
+33 original manifest copies, 274 selected-evidence SHA-256 checks.
+PASS new computational comparison: 2,457,504 labelled worlds, full replay,
+34 master worlds, one row-generation round, joint gap 1.0712221e-9.
+PASS scalar sensitivity: all twelve queries full support, closed numerically.
+PASS rectangular scalar DP: zero distress cap, projected finite kernel sets.
+PASS re-execution: 51 result CSVs byte-identical across two executions.
+Timed second execution arm64 macOS, R 4.5.3 (single machine; not a cross-method
+benchmark): compare-objectives 23.84 s; sensitivity 75.26 s; rectangular 12.37 s.
+PASS new report-layer checks: score/replay extrema correspondence, risk cap,
+mixture mass, scope and rankings.
+PASS source-derived deterministic-reference bounds on 72 contexts/sets:
+P1 31 positive lower, P2 25; one numerically closed and 71 open.
+PASS source-derived branch example and historical sensitivity.
+PASS exact regeneration of 25 report artifacts, including two vector charts,
+two new analysis CSVs, all generated LaTeX tables.
+PASS 9 prior + 8 new semantic report-layer mutants rejected.
+PASS pdfLaTeX two passes, no overfull boxes, undefined references or citations.
+PASS PDF text gate: 22 tables, 2 figures, key numbers and scope; 24 pages.
+Visual check: every page rendered and examined, revised discrete figure
+and outward-rounded threshold table checked.
+See verification/qualify.log and replay-second.log for actual receipts.
+
+NOT QUALIFIED: exact rational large-model certificates, independent
+implementation of all predecessor world/LP algorithms, wider preference
+elicitation, full rectangular regret, multi-context new sensitivity,
+global deterministic-reference anchor solutions, author identity/funding/
+affiliation/interests, empirical validation, human peer review.

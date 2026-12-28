@@ -1,0 +1,61 @@
+II-M29 verification record
+Date: 2026-12-28
+R 4.5.3 (2026-03-11); base R only; LC_ALL=C LANG=C.
+Installed repository entry HEAD:
+80245465b997b5c0254ee385ebbb9fa410d50aad
+M28 installed and staged by operator, not yet committed at entry.
+Both installed and local complete M28 manifests verified with exact
+manifest equality. The repository was accessed read-only.
+
+PASS — Selected M28 baseline correspondence: 337 baseline files
+plus the M28 manifest; inherited graph and LP source, configurations,
+regenerated equilibrium CSVs with exact byte correspondence.
+
+PASS — Analytic price and branch partition fixtures, including
+unreached-history overlap, exact mixture vs deterministic
+sacrifice fixture, and all-branch payoff offset/path utility
+lower bound in 36 contexts. Both M27 captured singular LP
+fixtures replayed with checked pivots and primal/dual certificates.
+
+PASS — Complete six-panel production: 72 queries, 1000 processed
+masked LP nodes (2424 global pricing iterations, maximum 12 per
+node), 1726 total retained nodes, 827 branches, 173 integral-support
+leaves, 726 open-budget leaves, zero numerical-open nodes and zero
+bounded pricing phases. All 1000 processed nodes used .10 cap;
+no relaxed cap-one node was needed. 35 CLOSED_NUMERIC (maximum
+closed gap 2.37927930135662e-09); 37 BOUNDED (maximum interval
+width 0.0130494896557228). Every query has a positive certified
+randomization cost lower bound > 1e-6. All finite pure constituent
+comparators close numerically (maximum gap 1.20001600323327e-09).
+1759 distinct deterministic policy catalog entries, 115 full
+replays, all full-feasible and zero modeled ever-distress.
+
+PASS — Independent pricing, full branch cover and best-first
+frontier, each of 1000 masked dual/primal certificates, all
+1759 catalog rules on the exact frozen master, all candidate
+screens, every finite and global cost interval, all 115 full
+deterministic replays and per-regime extrema. 246,057,588
+fixed-world evaluations per full candidate replay pass
+(98 joint x 2,457,504 plus 17 nominal x 307,188).
+M28 mixed and vertex intervals inherited via verified
+manifest, not re-optimized by M29. Six complete panel shards
+verified separately. Independent report checks passed across all
+36 contexts and 72 queries.
+
+PASS — 20 semantic verifier mutants rejected against the
+expected assertion classes: false summary, complexity, cross
+preference, expansion premium, outcome; missing query, wrong
+budget, benchmark and master; false catalog payoff, wrong rule
+state, false prior column and full extrema; missing child,
+noncovering branch, false inherited bound, invalid preference
+dual, fake price, false finite membership and false cost interval.
+
+PASS — 23 CSV result tables written and independently checked.
+Fresh six-panel solve and report regeneration: all 23 CSVs
+byte-identical. Plot rendered and visually inspected for panel
+alignment, common y scale, interval/closure distinction and labels.
+
+Residual: 37 deterministic global intervals are bounded, not
+point-identified to the numerical tolerance. This is a declared
+computational result, not a verification failure. No empirical
+validation or actual optimal individual career policy is claimed.

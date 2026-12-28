@@ -1,0 +1,13 @@
+"objective","world","strategy","scale_bp","opportunity","sustained","utility","regret","best"
+"sustain_only","W1","P",10000,0.15,0.121125,0.121125,0.135375,FALSE
+"sustain_only","W1","V",10000,0.24,0.2052,0.2052,0.0513,FALSE
+"sustain_only","W1","F",10000,0.3,0.2565,0.2565,0,TRUE
+"sustain_only","W2","P",10000,0.15,0.121125,0.121125,0.084075,FALSE
+"sustain_only","W2","V",10000,0.24,0.2052,0.2052,0,TRUE
+"sustain_only","W2","F",10000,0.3,0.1575,0.1575,0.0477,FALSE
+"constructed_net","W1","P",10000,0.15,0.121125,0.1132625,0.1167125,FALSE
+"constructed_net","W1","V",10000,0.24,0.2052,0.19748,0.032495,FALSE
+"constructed_net","W1","F",10000,0.3,0.2565,0.229975,0,TRUE
+"constructed_net","W2","P",10000,0.15,0.121125,0.1132625,0.0842175,FALSE
+"constructed_net","W2","V",10000,0.24,0.2052,0.19748,0,TRUE
+"constructed_net","W2","F",10000,0.3,0.1575,0.116125,0.081355,FALSE
