@@ -1,0 +1,16 @@
+"scenario","path_id","source_worlds","panel_worlds","exact_trajectories","active_endpoints","cyclic_endpoints","worlds_with_cycle"
+"low_heavy_J1_B20","flat",24,24,24,0,0,0
+"low_heavy_J1_B20","early",24,24,24,72,0,0
+"low_heavy_J1_B20","late_deep",24,24,24,24,0,0
+"low_heavy_J1_B20","middle",24,24,24,48,0,0
+"low_heavy_J1_B20","pulse",24,36,36,108,0,0
+"high_heavy_J2_B26","flat",48,48,48,0,0,0
+"high_heavy_J2_B26","early",48,90,17314818,270,108,36
+"high_heavy_J2_B26","late_deep",48,48,48,48,0,0
+"high_heavy_J2_B26","middle",48,90,153282,180,72,36
+"high_heavy_J2_B26","pulse",48,90,413634,270,72,36
+"low_heavy_J3_B26","flat",72,72,72,0,0,0
+"low_heavy_J3_B26","early",72,102,280026,306,54,18
+"low_heavy_J3_B26","late_deep",72,138,6444,138,54,54
+"low_heavy_J3_B26","middle",72,102,7866,204,36,18
+"low_heavy_J3_B26","pulse",72,108,11700,324,36,18
