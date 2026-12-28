@@ -1,0 +1,10 @@
+PASS frozen column b01 d02:o03:01 c0008 r000 frozen:flat:p01:w001 terminal paths 5 
+PASS frozen column b02 d02:o03:01 c0008 r111 worker_first:middle:p05:w003 terminal paths 5 
+PASS frozen column b03 d09:o08:01 c0011 r000 frozen:flat:p01:w001 terminal paths 43 
+PASS frozen column b04 d09:o08:01 c0011 r111 worker_first:middle:p05:w003 terminal paths 43 
+PASS frozen column b05 d08:o02:01 c0005 r000 frozen:flat:p01:w001 terminal paths 10 
+PASS frozen column b06 d08:o02:01 c0005 r111 worker_first:middle:p05:w003 terminal paths 10 
+PASS frozen column b07 d25:o08:01 c0010 r000 frozen:flat:p01:w001 terminal paths 56 
+PASS frozen column b08 d25:o08:01 c0010 r111 worker_first:middle:p05:w003 terminal paths 56 
+PASS frozen column b09 d31:o08:01 c0014 r000 frozen:flat:p01:w001 terminal paths 37 
+PASS frozen column b10 d31:o08:01 c0014 r111 worker_first:middle:p05:w003 terminal paths 37 

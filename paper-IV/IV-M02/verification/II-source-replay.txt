@@ -1,0 +1,30 @@
+paper-II/II-M27/SHA256SUMS: OK
+paper-II/II-M27/R/graph27.R: OK
+paper-II/II-M27/R/design27.R: OK
+paper-II/II-M27/expected/rules.csv: OK
+paper-II/II-M27/expected/support.csv: OK
+paper-II/II-M27/expected/queries.csv: OK
+paper-II/II-M27/expected/design.csv: OK
+paper-II/II-M27/baseline/m17/expected/worlds.csv: OK
+paper-II/II-M27/baseline/m17/expected/kernels.csv: OK
+paper-II/II-M27/baseline/m17/expected/demand.csv: OK
+paper-II/II-M38/SHA256SUMS: OK
+paper-II/II-M38/paper.tex: OK
+paper-II/II-M38/model-appendix.tex: OK
+paper-IV/IV-M01/SHA256SUMS: OK
+paper-IV/IV-M01/model.py: OK
+paper-IV/IV-M01/inputs/worlds.json: OK
+PASS frozen predecessor manifest: paper-II/II-M27
+PASS frozen predecessor manifest: paper-II/II-M38
+PASS frozen predecessor manifest: paper-IV/IV-M01
+PASS frozen column b01 d02:o03:01 c0008 r000 frozen:flat:p01:w001 terminal paths 5 
+PASS frozen column b02 d02:o03:01 c0008 r111 worker_first:middle:p05:w003 terminal paths 5 
+PASS frozen column b03 d09:o08:01 c0011 r000 frozen:flat:p01:w001 terminal paths 43 
+PASS frozen column b04 d09:o08:01 c0011 r111 worker_first:middle:p05:w003 terminal paths 43 
+PASS frozen column b05 d08:o02:01 c0005 r000 frozen:flat:p01:w001 terminal paths 10 
+PASS frozen column b06 d08:o02:01 c0005 r111 worker_first:middle:p05:w003 terminal paths 10 
+PASS frozen column b07 d25:o08:01 c0010 r000 frozen:flat:p01:w001 terminal paths 56 
+PASS frozen column b08 d25:o08:01 c0010 r111 worker_first:middle:p05:w003 terminal paths 56 
+PASS frozen column b09 d31:o08:01 c0014 r000 frozen:flat:p01:w001 terminal paths 37 
+PASS frozen column b10 d31:o08:01 c0014 r111 worker_first:middle:p05:w003 terminal paths 37 
+PASS exact frozen II reference capture regeneration.
