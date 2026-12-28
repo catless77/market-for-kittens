@@ -1,0 +1,16 @@
+PASS exact M38 named-world H3/H5 ledger correspondence: original rule histories/cash, J/E/C/T/D/U, full-support coordinate floors on matched witnesses, matched advantage; not full-support replay
+PASS 5521 independently enumerated world/rule/effort/contract evaluations, 130407 completed histories; cash, fee, refund, probability, state and payoff correspondence
+PASS 216 effort settings, 18 publication settings plus analytical tie, 72 liquidity settings and 144 bounded learner menu decisions; no real outcome data
+PASS exact generated CSV replay
+python3 -B test-mutants.py
+PASS rejected: screen_factor
+PASS rejected: retention_regime
+PASS rejected: charge_on_hire
+PASS rejected: repeated_first_fee
+PASS rejected: refund_after_separation
+PASS rejected: refund_cures_reserve
+PASS rejected: publication_selection
+PASS rejected: effort_tie
+PASS rejected: reserve_gate
+PASS rejected: cash_fallback
+PASS exact selected evidence reconstruction from pinned external predecessor files

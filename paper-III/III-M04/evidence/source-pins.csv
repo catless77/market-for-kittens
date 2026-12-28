@@ -1,0 +1,16 @@
+repo_path,sha256
+paper-II/II-M27/SHA256SUMS,7796d9c80243207c0b78675d13fd19b5035e7b7e1f066468c18a07535cf1b13c
+paper-II/II-M27/baseline/m16/expected/kernels.csv,fc4c96fb65f62502903bd2908ef2645302510f08b775264e9f6178711d86f423
+paper-II/II-M27/baseline/m17/expected/marginal.csv,a4689411aa83e3e3e4897055730a3abbe406908d8baed0a2a44b25e93dec6f0c
+paper-II/II-M27/baseline/m17/expected/reach_states.csv,adf8abf30f821b785fe8648f14ec6134dfb8bb82024cae3b80fbac6b9839e41f
+paper-II/II-M27/baseline/m17/expected/worlds.csv,22acb22c78b5c36ab742615c301500edb4746dc0ecf54cadb2a679dd411e9661
+paper-II/II-M27/expected/regimes.csv,74b5e996fae9d9680dc7149a4278c5000512089b722afa1513c24e8bb5780a05
+paper-II/II-M38/SHA256SUMS,ae323c2fed1e0f5b82b1853e04690f9492f2c925482b6510a906bb8610492552
+paper-II/II-M38/ledger38.R,285cece16517d0337d2b4292f7c6689bd2f5feb089e4c80acf1d77022bd71bf0
+paper-II/II-M38/m37-results/hold/ledger-results.csv,1e2409ff3a4999508f40c542673849ae6c8be2fc62975ca96ccae83123d32ccc
+paper-II/II-M38/m37-results/hold/rescaled-rules.csv,19417221772e984d90809de557c22683ae451a2be9506c103947c8028eb80fdb
+paper-II/II-M38/m37-results/hold/rescaled-support.csv,329720483e4837aeb2f627729828e534cded3a8ee64ff3ccc1c30b29bd09c81d
+paper-II/II-M38/m37-results/ledger-results.csv,a2c49588c9a05a7010a0b8d8d24ad8e0e74977cc697af4e79d5da7b5a5d38f34
+paper-II/II-M38/m37-results/rescaled-rules.csv,e4bef091c7d9d775e7010cc94aa4e527c1014f3729e9ba51419587d0ab19a3da
+paper-II/II-M38/m37-results/rescaled-support.csv,c2f03b2d19b0240c44a510438bb79978f10af975df434b5003c6e4a907f8502a
+paper-II/II-M38/m38-results/ledger-grid.csv,4d1ef730003786a4723e1158dcaf8e88dc7c0bf188cf9d85f52a6e4a802b27ea

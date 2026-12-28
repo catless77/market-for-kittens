@@ -1,0 +1,7 @@
+id,kind,inspected,source,admission
+M38,predecessor,2026-12-28,paper-II/II-M38/ledger38.R; m37-results and m38-results,exact pinned files plus named input slice
+M27,predecessor,2026-12-28,paper-II/II-M27/baseline/m16 and m17; expected/regimes.csv,exact pinned source paths; extracted rows; no global world replay
+M03,predecessor,2026-12-28,paper-III/III-M03/SHA256SUMS,20 verified entries; staged not committed; empirical blocker unchanged
+L04,academic,2026-12-28,https://doi.org/10.1093/jleo/7.special_issue.24 (author-hosted https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf),publisher metadata and author-hosted introduction; multitask incentives context
+L05,academic,2026-12-28,https://ideas.repec.org/a/rje/bellje/v10y1979ispringp74-91.html,abstract metadata only; imperfect observability context
+L06,methodological_example,2026-12-28,https://www.dol.gov/agencies/eta/performance/performance-indicators,reported separate timed employment and earnings indicators; not applicable law or mentor evidence

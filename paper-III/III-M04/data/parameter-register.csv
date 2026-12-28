@@ -1,0 +1,27 @@
+parameter,value_or_grid,classification,meaning
+horizon,3;5,M38_slice,model periods not days
+worlds_H3,A,M38_slice,closure early p01:w006 state sequence 784.2184.2184.2184
+worlds_H5,X;Y,M38_slice,frozen late_deep p01:w012 and closure early p01:w005 84.2184.2184.2184; date 5 hold
+focal_screen,0.65,M38_slice,r110 hire multiplier; flag unchanged
+retention_factor,0.8,M38_slice,r110 retention multiplier
+low_retention,0.70,M38_slice,base before r110
+discount,0.85,M38_slice,career utility only
+cash_grid,3;4;5;6,constructed,normalized cash tokens; selected example cash 8 for publication
+reserve,0;1,constructed,strict breach below level; not M38 distress
+bridge,1;0.5,M38_slice,baseline one; half diagnostic with gate fixed at one
+deposit_grid,0;0.5;1;1.5;2,constructed,liquidity grid; other contrasts deposit 1 or 3
+fee_grid,0;0.5;1,constructed,one payment at first paid work or first stay; not real fee schedule
+refund_grid,0;0.5;1;deposit,constructed,never-hire refund at end only
+placement_lift,0.15,constructed,fraction of residual rejection converted to truthful hire
+retention_lift,0.50,constructed,fraction of residual separation converted to stay
+placement_cost,0.02;0.04;0.08;0.12,constructed,provider cost; default 0.04
+retention_cost,0.01;0.04;0.08,constructed,provider cost; default 0.04
+overhead,0.10,constructed,provider per-engagement cost
+adverse_evaluation_probability,0.25,constructed,separate hypothetical adverse evaluation independent of career or effort
+unresolved_visibility,1,constructed,not a measured H2 probability
+resolved_visibility,1;0.25,constructed,not a measured H2 probability
+reputation_loss,0..8,constructed,cost per visible adverse evaluation; tie analytically computed
+provider_world_weights,equal,constructed,uniform on named worlds only; not frequencies
+provider_reservation_payoff,0,constructed,includes decline in ties
+learner_distress_cap,0.10,M38_inspired,applied to named-world worst-case ever distress
+learner_reserve_breach_cap,0.10,constructed,applied to named-world worst-case reserve breach
