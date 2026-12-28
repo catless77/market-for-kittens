@@ -1,0 +1,10 @@
+  query_id  worlds          E          J          C          T          U D
+1  d02:o01 2457504 0.08061381 0.08061381 0.02687127 0.02687127 0.01679513 0
+2  d02:o02 2457504 0.05283267 0.10530224 0.05375840 0.07489279 0.05564046 0
+           K
+1 0.00000000
+2 0.03125097
+PASS fixed-policy full-world retention-aware outcome, original endpoint replay and path/state correspondence.
+real 39.10
+user 25.42
+sys 4.46

@@ -1,0 +1,178 @@
+
+1. Static choice and background
+sustain_only maximin V pure minimax F hypothetical mixed regret 0.0247172727 
+constructed_net maximin V pure minimax V hypothetical mixed regret 0.0232202962 
+  cost truthful_only coexist inaccurate_only no_pure
+1 0.00           420       0               0       0
+2 0.10           362      15              38       5
+3 0.22            35     127             234      24
+4 0.40            20     227             172       1
+Initial pure exclusions 13 at the selected anchor markets 0 
+
+2. Market design, stress and feasibility
+         axis path_set cash train_tokens bridge_net  max_E_lower  max_E_upper
+         base     full    2            2          1 0.0986911437 0.0986911448
+         base     full    6            2          1 0.2141851096 0.2141851108
+ path_support     mild    2            2          1 0.1240212455 0.1240212467
+ path_support     flat    2            2          1 0.2060810089 0.2060810102
+ path_support     mild    6            2          1 0.2430341498 0.2430341511
+ path_support     flat    6            2          1 0.3244372218 0.3244372231
+     training     full    2            1          1 0.1015169717 0.1015169728
+     training     full    2            3          1 0.0986911437 0.0986911448
+       bridge     full    2            2          0 0.0620512479 0.0620512490
+     training     full    6            1          1 0.2648766960 0.2648766973
+     training     full    6            3          1 0.2141851096 0.2141851108
+       bridge     full    6            2          0 0.2141851096 0.2141851108
+  cash     nominal       joint    pp_loss relative_loss
+1    2  9.86911437  5.83292806 4.03618631   0.408971480
+2    3 13.74611942  8.23375567 5.51236375   0.401012357
+3    4 19.54548481 11.92589567 7.61958914   0.389838841
+4    5 19.54548481 11.92589567 7.61958914   0.389838841
+5    6 21.41851096 12.54346351 8.87504745   0.414363420
+Max transferred D 0.104955307 
+   cash support lambda    w  pure_lower  pure_upper  flex_lower  flex_upper mixing_gap_lower mixing_gap_upper eligible
+10    3 nominal      3 0.75 0.131448281 0.131448281 0.134072695 0.134072697    0.00262441421    0.00262441535     stop
+   strict_mixing_advantage
+10                    TRUE
+
+3. Reconstruct the 324 scalar scores, feasibility and participation thresholds
+Zero distress at lambda 6 180 of 180  / career only 88 of 144 
+                  0.000001 0.000500 0.000750 0.000900 0.001000 0.010000 0.050000
+prefix3                  2        2        2        2        2        2        2
+base4                    4        4        4        4        4        4        4
+hold5                    3        3        5        6        6        6       NA
+rebound5                 2        2        2        2        2        2        2
+hold5_duration          NA       NA       NA       NA       NA       NA       NA
+rebound5_duration        2        2        2        2        2        2       NA
+                   E J  C T balanced
+prefix3            2 2  2 2        2
+base4              4 2 NA 2        2
+hold5              6 2 NA 2        2
+rebound5           2 2 NA 2        2
+hold5_duration    NA 2 NA 2        2
+rebound5_duration  2 2 NA 2        2
+    cash            E             U advantage_lower advantage_upper        witness_root
+109    2 0.0000000000  0.6119241562  3.33066907e-16  7.61192287e-09   stop=1.0000000000
+118    3 0.0941201219  0.0478679595  6.64534670e-04  6.64542283e-04 bridge=1.0000000000
+127    4 0.0941201219  0.0478679595  6.64534670e-04  6.64542283e-04 bridge=1.0000000000
+136    5 0.0943744886  0.0465591622  8.81937272e-04  8.81944885e-04 bridge=1.0000000000
+145    6 0.1186947679 -0.0600245718  4.02198793e-02  4.02198869e-02 bridge=1.0000000000
+   objective            E            J            C            T            U           L        witness_root
+10         E 0.0806138096 0.0806138096 0.0268712699 0.0268712699 0.0167951314 0.000000000 bridge=1.0000000000
+11         J 0.0528326678 0.1053022419 0.0537583984 0.0748927867 0.0556404560 0.205396496  basic=1.0000000000
+12         C 0.0138443109 0.0441463996 0.0275708981 0.0441463996 0.2853366978 0.135632633  basic=1.0000000000
+13         T 0.0138443109 0.0441463996 0.0275708981 0.0441463996 0.2853366978 0.135632633  basic=1.0000000000
+18  balanced 0.0336399137 0.0696796852 0.0385161618 0.0570042242 0.1894041218 0.165657264  basic=1.0000000000
+
+4. Minimax regret, deterministic restriction and a stronger saved-policy comparator
+Deterministic closures 35 max width 0.0130494897 minimum cost lower 3.08379914e-05 
+Initial mixtures 61 
+p01 medians single/hull/global 0.0182699473 0.0149328686 0.0145656787 median upper residual 0.000627207077 matches to 1e-6 5 median conservative fraction recovered 0.822516348 
+p02 medians single/hull/global 0.0309564554 0.0264550031 0.0247853282 median upper residual 0.00127839766 matches to 1e-6 1 median conservative fraction recovered 0.829816036 
+    id set       single         hull       global   residual_UB    fraction
+3  d02 p01 0.0156049133 0.0129260094 0.0113460213 0.00157999027 0.629013710
+4  d02 p02 0.0277811428 0.0198294740 0.0185875432 0.00124193289 0.864913230
+63 d32 p01 0.0206442007 0.0164549401 0.0153024376 0.00115250472 0.784246267
+64 d32 p02 0.0537495875 0.0354604373 0.0326369593 0.00282348023 0.866265772
+
+5. Elicitation checks
+q03 gains: min, median, max
+         gain_lower     gain_upper fraction_lower
+[1,] 0.000110508099 0.000110512558  0.00671601835
+[2,] 0.003172220998 0.003172225342  0.12406676549
+[3,] 0.007733133545 0.007733137849  0.31900523795
+Exact P2, cost 0 
+         net second adaptive
+positive  36     17        0
+none       0     18       23
+open       0      1       13
+         [,1] [,2] [,3] [,4] [,5]
+positive   36   36   31   27   12
+none        0    0    5    9   24
+open        0    0    0    0    0
+            0%            25%            50%            75%           100% 
+0.000110508101 0.001974807217 0.003247002014 0.005501492128 0.012380123844 
+Exact P2, cost 0.001 
+         net second adaptive
+positive  30      5        2
+none       6     30       30
+open       0      1        4
+         [,1] [,2] [,3] [,4] [,5]
+positive   30   30   26   21    5
+none        6    6   10   15   31
+open        0    0    0    0    0
+            0%            25%            50%            75%           100% 
+0.000000000000 0.000829570048 0.002172220998 0.004219316603 0.010984057349 
+      context_id preference_id net_gain_lower net_gain_upper
+17291        d32           p02 0.000194817971 0.000194822341
+IMPRECISION 0 free 36 0 0 paid 30 6 0 
+IMPRECISION 0.1 free 36 0 0 paid 30 6 0 
+IMPRECISION 0.25 free 36 0 0 paid 29 7 0 
+IMPRECISION 0.5 free 36 0 0 paid 26 10 0 
+IMPRECISION 1 free 0 36 0 paid 0 36 0 
+CORRUPTION 0 free 36 0 0 paid 30 6 0 
+CORRUPTION 0.025 free 36 0 0 paid 30 6 0 
+CORRUPTION 0.05 free 36 0 0 paid 29 6 1 
+CORRUPTION 0.1 free 35 0 1 paid 28 6 2 
+CORRUPTION 0.25 free 30 0 6 paid 14 6 16 
+CORRUPTION 0.5 free 0 0 36 paid 0 6 30 
+CORRUPTION 1 free 0 36 0 paid 0 36 0 
+     context_id objective_id       lower       upper             pricing_issue
+2951        d15         n105 0.105027895 0.111819132 M27_RETRY_NO_STABLE_PIVOT
+Anchors and posteriors open 2007 1521 
+
+6. Reviewer extension: common-transcript lower bound, epsilon >= 1/2
+
+   basic   bridge    build evidence  outside     stop     work 
+     508      403      270      626      593      466      982 
+    query_id                           path   action
+93   d02:o01                           root   bridge
+94   d02:o01             root/bridge:bridge    build
+95   d02:o01 root/bridge:bridge/build:ready evidence
+96   d02:o02                           root    basic
+97   d02:o02                root/basic:hire     work
+98   d02:o02                root/basic:flag    basic
+99   d02:o02              root/basic:reject    basic
+100  d02:o02     root/basic:flag/basic:hire     work
+101  d02:o02   root/basic:reject/basic:hire     work
+102  d02:o02     root/basic:flag/basic:flag    basic
+103  d02:o02   root/basic:reject/basic:flag    basic
+104  d02:o02   root/basic:flag/basic:reject    basic
+105  d02:o02 root/basic:reject/basic:reject    basic
+106  d02:o02      root/basic:hire/work:stay     work
+107  d02:o02  root/basic:hire/work:separate     stop
+Verified dual supports from local M28 files.
+     all_trees_covered
+set   FALSE TRUE
+  p01     0   36
+  p02    12   24
+Uncovered queries d03:p02 d10:p02 d13:p02 d14:p02 d16:p02 d21:p02 d25:p02 d26:p02 d31:p02 d32:p02 d33:p02 d35:p02 
+Max P2 root gap among covered 5.97365132e-08 
+Max root gap among covered 8.93908295e-08 
+P2, cost 0 previously open now ruled out 24 no material in union 24 
+P2, cost 0.001 previously open now ruled out 18 no material in union 24 
+
+7. Constructive gains at 50 percent corruption, free queries, P2
+ context tree rows   root_lower   tree_upper     gain_lower max_leaf_D_bound
+     d10  233  160 0.0253292544 0.0253262845 2.96989423e-06                0
+     d14  233  160 0.0272946963 0.0270949288 1.99767427e-04                0
+     d16  133  160 0.0216636526 0.0215779401 8.57124437e-05                0
+     d21  322  160 0.0196372270 0.0194764348 1.60792242e-04                0
+     d26  233  160 0.0271256448 0.0270799099 4.57348807e-05                0
+     d31  312  160 0.0270062757 0.0269984436 7.83207207e-06                0
+     d32  312  160 0.0326369571 0.0322422034 3.94753634e-04                0
+     d33  133  160 0.0329067489 0.0326790304 2.27718482e-04                0
+     d35  133  160 0.0350144451 0.0349595451 5.48999868e-05                0
+Still open d03 d13 d25 
+These are sufficient bounds conditional on the upstream numerical certificates.
+d14 lower advantage with outside flow .17987: 0.00101665673 
+
+8. Replaying the d02 P2 policy with M28 reference code
+Same d02 P2 witness, E weight 6/7: separate, within-world
+[1] 0.059821995259 0.060337991927
+Balanced: separate, within-world
+[1] 0.064520828483 0.065978124981
+PASS. See the accompanying report for interpretation and limitations.
+real 9.77
+user 9.93
+sys 1.77

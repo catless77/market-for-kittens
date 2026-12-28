@@ -1,0 +1,33 @@
+\subsection{Tightening the half-corruption bounds}\label{sec:half}
+The original half-corruption row left every free-question P2 context unresolved. A further sufficient lower bound uses the \emph{actual nonzero preference-row multipliers} in a globally priced root dual. For each context/set, let $A_*$ be the vertices with a nonzero multiplier in the run certifying $L_R$, the root lower bound. Keep all nonzero multipliers, including tiny positive ones. Dropping only zero-priced preference rows changes neither the dual objective nor globally priced policy weights. Consequently the same certificate establishes
+\[
+ \min_{\pi\in\F_c}\max_{a\in A_*} S_c(\pi,a)\ge L_R
+\]
+to the inherited numerical tolerance. This uses the full global pricing certificate, not the primal support or heuristic selection of tight vertices.
+
+\begin{proposition}[Common-transcript lower bound]
+Suppose for a declared tree two leaves $l,k$ have exact truthful cells whose union contains $A_*$. For $\epsilon\ge 1/2$ and nonnegative query costs, the tree's robust expected conditional regret is at least $L_R$.
+\end{proposition}
+\begin{proof}
+For each $a\in A_*$ at least one of the two leaves is truthful. Nature can put equal mass on the two transcripts, using a truthful one as the uncorrupted half; the same distribution is admissible for every $a$ in this support. Allow $l=k$ for STOP or redundant coverage. For any feasible leaf policies, their equal mixture $\bar\pi$ is feasible by convexity, and componentwise $g(\bar\pi)\ge (g(\pi_l)+g(\pi_k))/2$. Dropping nonnegative costs, the maximized expected conditional regret is therefore at least
+\[
+ \max_{a\in A_*}\{V_c(a)-a\cdot g(\bar\pi)\}\ge L_R.
+\]
+If every tree in the menu has such a covering pair (the pair can differ by tree), the optimized net gain over STOP is at most the root interval width. This is a sufficient test, not a necessary condition for no gain.
+\end{proof}
+There are at most four leaves in the specified menu. Uniform mass across all its leaves gives an analogous admissible common distribution when $\epsilon\ge .75$; the claim is for this fixed deterministic tree menu. In particular at half corruption a binary single question cannot improve the root lower guarantee. Cost is nonnegative, so the cover result also holds with fees.
+
+We independently reconstruct the nine P1 and 28 P2 trees for each context, including early stops, and test the $1{,}332$ tree--context--set combinations using integer-scaled vertex weights. All 36 P1 and 24 P2 contexts pass the all-trees cover. The largest P2 root width among covered contexts is $5.98\times10^{-8}$, below the $10^{-6}$ margin. A fresh full independent normalized-history dual-pricing and forward evaluation of all 72 root problems supports this use of the root lower bounds. The supplement retains the exact dual rows and the actual covering pairs rather than only a list of masks.
+
+For the converse direction we verify nine feasible two-question trees supplied by a reviewer. Each of four leaf policies is an ex-ante lottery over a bank of previously fully evaluated feasible policies: nine scalar solutions, two preference-robust roots, two deterministic witnesses, and ten single-question posterior witnesses in the same context. At each leaf the saved guarantee vectors can be averaged conservatively. All nine families have zero modeled distress at every leaf. With $\underline g_l=\sum_j x_{lj}g(\pi_j)$, for half corruption and free questions the following is an upper bound on the tree value:
+\[
+ \max_{l,k}\max_{a\in\operatorname{vert}(P_l)}
+ \left[B_U(a)-\tfrac12 a\cdot(\underline g_l+\underline g_k)\right].
+\]
+Because $g$ is componentwise concave, this is valid even when directly evaluating the mixture would yield a higher guarantee. For exact cell vertices the two career-pair comparisons create only pair midpoints in addition to the four career axes; the third question splits the career total at $13/14$. Each cut cell is the convex hull of compatible products of these six directions and the applicable endpoints among $12/14,13/14,14/14$. To see this, decompose the career shares into mass in each pair and its admissible within-pair segment, then express the career total as an endpoint mixture. Thus the 18 inherited benchmark directions contain every needed vertex, not merely a sampled grid. The verifier reads the matched upper anchor at each exact vertex, checks integer mass summing to $10^8$ per leaf, enumerates every compatible truthful leaf including ties and every corrupt leaf, and evaluates 160 risk rows per witness (1,440 in total). The resulting feasible tree upper bounds are strictly below the corresponding root lower bounds by more than $10^{-6}$, with gains from $.00000297$ to $.00039475$.
+
+\begin{table}[htbp]\centering\small
+\caption{P2 at $\epsilon=.5$: original coupled bounds and independently verified additional bounds, at normalized numerical reporting margin $10^{-6}$. The 36 contexts are the same in each row.}\label{tab:half}
+\tbl{astra-corruption}
+\end{table}
+Only three free-question contexts remain open (H3 cash 4, H5 hold cash 2, and H5 hold with duration cash 2, all joint support). With uniform cost .001, 24 rather than six contexts exclude gain above the numerical margin; 12 remain open. No positive lower gain is established at that cost and corruption level. These are sufficient lower/upper certificates conditional on the upstream numerical bounds. The general coupled optimum is not solved, nor is the repeated human-answer error process estimated.

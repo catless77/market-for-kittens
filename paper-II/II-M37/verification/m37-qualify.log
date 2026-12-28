@@ -1,0 +1,136 @@
+python3 verify-evidence.py
+PASS: exact evidence inventory; 252 selected files match 33 original milestone manifests; all 285 SHA-256 digests verified.
+python3 verify-astra-input.py
+PASS reviewer-plan extraction bound to admitted local source.
+shasum -a 256 -c NEW-RESULTS-SHA256SUMS >/dev/null
+Rscript verify-new.R
+PASS new evidence: scope, mixture normalization, per-regime extrema, rankings, numerical intervals, scores, risk cap, rectangular root.
+shasum -a 256 -c M37-RESULTS-SHA256SUMS >/dev/null
+null device 
+          1 
+null device 
+          1 
+PASS synthesis: static funnel, strategic grid, 10 liquidity cases, horizon and duration, 324 objective queries, 72 mixed and 72 deterministic, 180 questions, 36,000 gain rows, all M33 summary counts, precision correspondence, and numerical residuals.
+     lower               upper          finite_only_regret anchor_gap_upper   
+ Min.   :0.0000000   Min.   :0.006368   Min.   :0.00000    Min.   :1.000e-09  
+ 1st Qu.:0.0007621   1st Qu.:0.015879   1st Qu.:0.01497    1st Qu.:3.957e-03  
+ Median :0.0106617   Median :0.021539   Median :0.01588    Median :9.619e-03  
+ Mean   :0.0101611   Mean   :0.023052   Mean   :0.01823    Mean   :1.142e-02  
+ 3rd Qu.:0.0159690   3rd Qu.:0.025718   3rd Qu.:0.02338    3rd Qu.:1.796e-02  
+ Max.   :0.0334298   Max.   :0.051872   Max.   :0.04106    Max.   :5.187e-02  
+     lower              upper         finite_only_regret anchor_gap_upper  
+ Min.   :0.000000   Min.   :0.01584   Min.   :0.00000    Min.   :0.003701  
+ 1st Qu.:0.000000   1st Qu.:0.02375   1st Qu.:0.01498    1st Qu.:0.013331  
+ Median :0.004115   Median :0.03510   Median :0.02299    Median :0.022116  
+ Mean   :0.009538   Mean   :0.03299   Mean   :0.02484    Mean   :0.022125  
+ 3rd Qu.:0.017499   3rd Qu.:0.04083   3rd Qu.:0.03832    3rd Qu.:0.026611  
+ Max.   :0.038206   Max.   :0.05187   Max.   :0.04783    Max.   :0.051872  
+Minimum numerical lower gap: 3.083799e-05 
+PASS report-layer review analyses; deterministic-reference bounds not global closure.
+         E          J          C          T          D          U 
+0.07304266 0.14906664 0.10881865 0.14906664 0.00000000 0.44021212 
+PASS worked example, controlled panel, coarser-unit equivalence, rectangular comparison.
+PASS policy histories, threshold margins, outside witness, 72 independently checked hull games, full dual support, 1,332 menu tests, 1,440 corruption rows, 72 updated intervals, effect sizes and source admission.
+     [,1] [,2]       [,3]       [,4]       [,5]   [,6]       [,7]
+[1,] "P1" "0.018270" "0.014933" "0.014566" "82.3" "0.000627" "5" 
+[2,] "P2" "0.030956" "0.026455" "0.024785" "83.0" "0.001278" "1" 
+     [,1]        [,2]         [,3] [,4] [,5]
+[1,] "Free"      "Original"   "0"  "0"  "36"
+[2,] "Free"      "New bounds" "9"  "24" "3" 
+[3,] "Cost .001" "Original"   "0"  "6"  "30"
+[4,] "Cost .001" "New bounds" "0"  "24" "12"
+    context           gain_lower
+d10     d10 2.96989422560873e-06
+d14     d14 1.99767427108765e-04
+d16     d16 8.57124437171584e-05
+d21     d21 1.60792241596291e-04
+d26     d26 4.57348806505616e-05
+d31     d31 7.83207207201084e-06
+d32     d32 3.94753634466380e-04
+d33     d33 2.27718482426358e-04
+d35     d35 5.48999868445268e-05
+  query_id outside_old outside_new            lower_old          lower_new
+1  d14:o01        0.18     0.17987 0.000664534670378303 0.0010166567328783
+null device 
+          1 
+  query_id  worlds          E          J          C          T          U D
+1  d02:o01 2457504 0.08061381 0.08061381 0.02687127 0.02687127 0.01679513 0
+2  d02:o02 2457504 0.05283267 0.10530224 0.05375840 0.07489279 0.05564046 0
+           K
+1 0.00000000
+2 0.03125097
+                                 panel                   case      score
+H3.rescaled                         H3               rescaled 0.07149686
+H3.half_wait_apply_bridge           H3 half_wait_apply_bridge 0.07149686
+H5 hold.rescaled               H5 hold               rescaled 0.08751267
+H5 hold.half_wait_apply_bridge H5 hold half_wait_apply_bridge 0.08741774
+                                  adv_lower    adv_upper distress
+H3.rescaled                    0.0760154890 7.601550e-02        0
+H3.half_wait_apply_bridge      0.0760154890 7.601550e-02        0
+H5 hold.rescaled               0.0006645347 6.645423e-04        0
+H5 hold.half_wait_apply_bridge 0.0000000000 7.611926e-09        0
+                               half_token_branches
+H3.rescaled                                      0
+H3.half_wait_apply_bridge                      145
+H5 hold.rescaled                                 0
+H5 hold.half_wait_apply_bridge                3415
+  margin  cost positive no_above open
+1  1e-06 0.000        9       24    3
+2  1e-06 0.001        0       24   12
+3  1e-05 0.000        7       24    5
+4  1e-05 0.001        0       24   12
+5  1e-04 0.000        4       24    8
+6  1e-04 0.001        0       24   12
+7  1e-03 0.000        0       24   12
+8  1e-03 0.001        0       27    9
+  margin positive no_above open
+1  1e-06       72        0    0
+2  1e-05       72        0    0
+3  1e-04       71        1    0
+4  1e-03       66        4    2
+PASS M37: full participation curves, exact joint vertex failure and rectangular regret examples, deterministic-reference counts, gain thresholds, ledger and retention replay correspondence.
+PASS exact regeneration of report tables, three vector figures and new analysis CSVs.
+Rscript test-mutants.R
+PASS rejected FUNNEL
+PASS rejected EQUILIBRIUM_COUNTS
+PASS rejected MIXING_COUNTEREXAMPLE
+PASS rejected DURATION_CONTRAST
+PASS rejected M29_COST
+PASS rejected GAIN_FORMULA_33_net
+PASS rejected SUMMARY_CLASS
+PASS rejected M33_RESIDUAL
+PASS rejected GAIN_SCOPE_33
+PASS nine report-layer semantic mutation checks.
+Rscript test-new-mutants.R
+PASS rejected JOINT_RANK
+PASS rejected JOINT_REPLAY
+PASS rejected MIXTURE_MASS
+PASS rejected SENS_DESIGN
+PASS rejected SENS_SCOPE
+PASS rejected SENS_SCORE
+PASS rejected SENS_REPLAY
+PASS rejected RECTANGULAR_BOUND
+PASS eight fresh report-layer semantic mutation checks.
+Rscript test-astra-mutants.R
+PASS rejected ASTRA_DEADLINE_RULE
+PASS rejected ASTRA_THRESH_UNITS
+PASS rejected ASTRA_HULL
+PASS rejected ASTRA_ROOT_DUAL
+PASS rejected ASTRA_PLAN_MASS
+PASS rejected ASTRA_PLAN_TREE
+PASS rejected ASTRA_VERTEX_COMPLETENESS
+PASS rejected ASTRA_LEAF_RISK
+PASS eight M36 semantic mutants.
+Rscript test-scope37-mutants.R
+PASS rejected M37_RETENTION_SCOPE
+PASS rejected M37_RETENTION_CORRESPONDENCE
+PASS rejected M37_LEDGER_DELTAS
+PASS rejected M37_LEDGER_FRACTIONAL
+PASS rejected M37_LEDGER_REPLAY
+PASS rejected M37_HALF_COUNTS
+PASS rejected M37_DET_REF_COUNTS
+PASS rejected M37_JOINT_ALGEBRA
+PASS rejected M37_RECT_REGRET_EXAMPLE
+PASS nine M37 semantic mutants.
+python3 verify-paper.py paper.pdf
+PASS PDF text extraction: title, twenty-seven tables, three figures, essential scope and numerical residuals; no unresolved reference placeholders.

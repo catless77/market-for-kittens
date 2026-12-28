@@ -1,0 +1,67 @@
+II-M06 qualification receipt — 2026-12-27
+Baseline repository HEAD: 6c27030c0bcfbdf11a66132ddeb1fc5cf5eac3dc; working tree clean.
+Seven frozen baseline inputs compared byte-for-byte to installed M05.
+R version 4.5.3 (2026-03-11) 
+ aarch64-apple-darwin25.6.0 
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m04-general.csv: OK
+m04-terminal.csv: OK
+m05-evaluation.csv: OK
+m05-events.csv: OK
+m05-liquidity.csv: OK
+m05-mandates.csv: OK
+m05-world-pairs.csv: OK
+Rscript --vanilla tests/test-core.R
+CORE PASS: 101 checks (independent LP vertices, constrained mixtures, Bayes and one-stage DP/default)
+Rscript --vanilla verify.R expected
+<environment: R_GlobalEnv>
+independent graph/columns/prices/certificates: m4_u0_4 PASS
+independent graph/columns/prices/certificates: m4_u0_8 PASS
+independent graph/columns/prices/certificates: m4_u1_8 PASS
+independent graph/columns/prices/certificates: s4_u0_8 PASS
+independent graph/columns/prices/certificates: s4_u1_8 PASS
+independent graph/columns/prices/certificates: m6_u0_4 PASS
+independent graph/columns/prices/certificates: m6_u0_8 PASS
+independent graph/columns/prices/certificates: m6_u0_12 PASS
+VERIFIED: 8 graphs; 146 global columns; 7542 reachable rules; 224 menu columns; 480 solutions; 782 certificates; 240 comparisons
+Rscript --vanilla tests/test-mutants.R
+MUTANTS PASS: 23 specific output-level diagnostic witnesses; not production source mutation coverage
+graph m4_u0_4 669 302 860 
+solved m4_u0_4 all columns 2 
+solved m4_u0_4 truthful columns 2 
+graph m4_u0_8 1666 753 2223 
+solved m4_u0_8 all columns 7 
+solved m4_u0_8 truthful columns 7 
+graph m4_u1_8 953 456 1267 
+solved m4_u1_8 all columns 4 
+solved m4_u1_8 truthful columns 4 
+graph s4_u0_8 10636 5135 13256 
+solved s4_u0_8 all columns 21 
+solved s4_u0_8 truthful columns 21 
+graph s4_u1_8 7131 3905 8941 
+solved s4_u1_8 all columns 7 
+solved s4_u1_8 truthful columns 7 
+graph m6_u0_4 24517 11434 33165 
+solved m6_u0_4 all columns 6 
+solved m6_u0_4 truthful columns 6 
+graph m6_u0_8 65896 32911 89752 
+solved m6_u0_8 all columns 17 
+solved m6_u0_8 truthful columns 17 
+graph m6_u0_12 163428 83176 244301 
+solved m6_u0_12 all columns 9 
+solved m6_u0_12 truthful columns 9 
+II-M06: graphs 8; columns 146; rules 7542; menu_columns 224; solutions 480; certificates 782; support 1066; dual 4514; comparison 240 
+PASS: nine fresh CSVs byte-identical to independently verified frozen expected outputs
+II-M06 QUALIFIED: fixed-world policy evaluation and numerical robust constrained primal/dual certificates
+Final verification rerun with additional prior nesting and point-prior M05 optimum checks:
+<environment: R_GlobalEnv>
+independent graph/columns/prices/certificates: m4_u0_4 PASS
+independent graph/columns/prices/certificates: m4_u0_8 PASS
+independent graph/columns/prices/certificates: m4_u1_8 PASS
+independent graph/columns/prices/certificates: s4_u0_8 PASS
+independent graph/columns/prices/certificates: s4_u1_8 PASS
+independent graph/columns/prices/certificates: m6_u0_4 PASS
+independent graph/columns/prices/certificates: m6_u0_8 PASS
+independent graph/columns/prices/certificates: m6_u0_12 PASS
+VERIFIED: 8 graphs; 146 global columns; 7542 reachable rules; 224 menu columns; 480 solutions; 782 certificates; 240 comparisons
+Qualification scope: certificates and policies, independent floating-point computation. Raw solver pivot/iteration diagnostics not independently reproduced. Baseline M05 menu is inherited, not replayed.

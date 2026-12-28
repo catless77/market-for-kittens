@@ -1,0 +1,77 @@
+II-M27 — Multidimensional Career Outcomes and Duration Dependence
+Verification date: 2026-12-28
+Runtime: Rscript (R) version 4.5.3 (2026-03-11); base R; LC_ALL=C LANG=C
+Repository context: market-for-kittens entry HEAD e15ef1245d5d3b766ae7c3b72289dace606849b1
+No modification of the actual repository, index, history or remotes.
+
+BASELINE PASS: installed II-M26 manifest checked; 294 retained baseline
+files + all inherited configs matched II-M26 manifest; equilibrium
+configuration reproduced; root graph23/graph26 correspondence checked.
+
+CORE PASS: 36 contexts, 9 objectives, four rho=1 complete-graph
+correspondences, application probability shift with multiple spell lengths
+and reset, re-entry, late hire, zero hires and explicit recovery paths.
+
+NUMERICAL REPAIR PASS:
+- Two initial H5 balanced restricted masters exposed exact singular bases
+  in inherited revised simplex (d23 rebound, d29 duration hold).
+- Added checked-pivot retry of exactly the same LP, keeping primary path and
+  independent certificates mandatory. No objective, cap, constraint or
+  support changed.
+- Both captured actual failed LP inputs are included as hexadecimal
+  numeric dput regression fixtures; focused and complete panel capture
+  matrices match bytewise. Both regression LPs pass primal/dual checks;
+  degenerate known-optimum LP also passes.
+- Focused d23 and d29 reruns match their complete panel's 16 numerical
+  tables on corresponding rows after same CSV serialization. Both full
+  queries close; no fallback treated as an unchecked success.
+
+PRODUCTION PASS:
+  36 contexts, 324 queries, all CLOSED_NUMERIC.
+  337 rounds (315 queries 1 round, 5 queries 2 rounds, 4 queries 3 rounds).
+  279 joint rounds x 2,457,504 fixed trajectories and 58 nominal rounds
+  x 307,188: 703,460,520 trajectory-round combinations.
+  20,610 regime/metric extrema rows; 13 admitted worst worlds.
+  Max restricted LP gap: 9.42302653961224e-8.
+  Max final query gap: 8.96161654606598e-8.
+  Max witness D: .100000000000000.
+  Max full-world mass error: 2.37498909427813e-12.
+  Numeric closure only; no empirical identification/estimate.
+
+INDEPENDENT REFERENCE PASS:
+  All six complete panel shards, 36/36 contexts and 337/337 rounds,
+  reconstructed with the final normalized-history reference (sparse
+  direct endpoint accumulation, not production grouped polynomials).
+  Primal/dual checks, global pricing, positive topology, risk proof,
+  total policy state/action rules, all actual fixed-world extrema,
+  selected extremizers, admitted-world replays, incumbent bounds,
+  separator admissions and termination.
+  Deterministic shard merge validated; merged global-scope verification
+  and independent recheck of d01 PASS.
+
+REPORT PASS:
+  324 outcomes, 36 maxima, 900 cross-objective losses,
+  180 candidate evaluations, 60 cutoffs, 324 contrasts, 48 prior
+  correspondences, 10 duration rows.
+  All 48 rho=1 M26 terminal-objective intervals correspond:
+  maximum absolute lower-bound difference 4.024558e-15, identical
+  exported upper bounds.
+  Eight derived reports independently regenerated and all 24 CSVs
+  byte-identical with copied numerical inputs.
+
+MUTANTS PASS: 16/16 rejected at named semantic gates (not mere parse
+errors). Covered false time/occupation/loss/eligibility/cutoff/status,
+missing contrast, false prior bound/duration audit, wrong duration
+scenario/weights, missing query, wrong seed, false entry extremum,
+wrong spell and risk floor.
+
+REPRODUCTION PASS:
+  Fresh independent numerical execution of ALL SIX panels;
+  each of the 16 numerical CSV tables per panel byte-identical.
+  Deterministic merge of the fresh six panels, regeneration of
+  all eight reporting CSVs, and diff against the sealed expected
+  directory: ALL 24 CSV TABLES BYTE-IDENTICAL.
+  This was the parallel panel route, not a single serial run;
+  tested on this R version and runtime. The earlier failed
+  primary runs were not treated as qualification evidence.
+  The rendered 4-panel PNG was visually inspected.

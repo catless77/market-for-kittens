@@ -1,0 +1,414 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,array,xcolor,hyperref,fancyhdr}
+\usepackage[font=small,labelfont=bf]{caption}
+\definecolor{ink}{HTML}{18374A}
+\definecolor{link}{HTML}{216781}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,pdftitle={The Market for Kittens II: Career Entry under Liquidity Constraints and Uncertain Objectives},pdfauthor={Kedi Nekovic (project attribution)}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{The Market for Kittens II}}
+\fancyhead[R]{\small\textcolor{ink}{Methodological review candidate}}
+\fancyfoot[C]{\small\thepage}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.80}
+\renewcommand{\floatpagefraction}{.80}
+\renewcommand{\textfraction}{.08}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\renewcommand{\arraystretch}{1.14}
+\newcommand{\F}{\mathcal F}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\E}{\mathbb E}
+\newcommand{\tbl}[1]{\input{generated/#1.tex}}
+\newtheorem{proposition}{Proposition}
+\title{\textbf{The Market for Kittens II}\\[3pt]
+\large Career Entry under Liquidity Constraints and Uncertain Objectives}
+\author{Kedi Nekovi\v{c}\\\small Project attribution; author disclosures pending}
+\date{2026-12-28\\\small v0.37.0-review \quad Methodological review candidate}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present a computational decision-analysis case study of truthful career-entry planning under persistent market ambiguity, financial constraints and uncertain objectives. In a constructed three-period example, a weighted deadline-employment optimizer first applies in the last period, guaranteeing 8.06\% employment at the deadline but no completed retention test. A weighted ever-entry optimizer applies immediately, guaranteeing 10.53\% entry, 5.28\% deadline employment and 3.13\% employment across the final two periods. Neither is a measure of long-term retention. Four-period endpoints distinguish ambiguity about vacancy histories from tagged-worker transition stress; five-period participation near-ties at low tested cash reserves are sensitive to the reporting margin and genuinely fractional ledger changes. All preference-regret and elicitation results use separately guaranteed outcome floors, not joint worst-world utility, and only career-to-utility weights $\lambda\ge6$. Under those restrictions, mixtures of saved policies recover median lower shares of 82.3\% and 83.0\% of previously reported global-regret improvements; deterministic restriction against a mixed ideal has numerically positive cost in all 72 cases at margin $10^{-6}$. At a 50\% transcript-corruption cap, free-question bounds resolve 33 of 36 previously open cases at that margin (nine positive, 24 none above margin, three open); no positive gain is established at margin .001. The results are conditional on constructed inputs, not a forecast or study of returns to inaccurate credentials. Large optimization bounds are numerical; 28\% of earlier anchor intervals and 54\% of earlier new posterior intervals remain open, and the general coupled contamination optimum is not solved.
+\end{abstract}
+\noindent\textbf{Keywords:} career entry; labour-market contraction; robust optimization; liquidity; minimax regret; preference elicitation.\\
+\textbf{Status:} research draft for critique, not peer-reviewed, not a calibrated forecast.
+
+\section{Introduction}
+
+A newcomer facing a shrinking labour market must decide whether to apply now, build genuine skills or evidence, take temporary noncareer work, delay entry, or leave the target occupation. The quality of applicants is imperfectly observed. Employers face a workload and verification problem; entrants face uncertain access, subsequent separation and personal costs. A headline hiring rate, even if measured accurately, does not identify the value of these decisions.
+
+The companion study (Paper I) takes a partial-identification approach to ambiguous public claims about career mentoring. Neither endorsement of experience inflation nor evidence of employment following a course establishes that fabrication causes hiring or increases long-term utility. Paper II changes the question: \emph{conditional on a declared class of possible mechanisms and a stated objective, what decision guarantees are logically available?} We use no respondent-level records, private transcripts or estimates from the companion study. We do not infer priors, sanctions, wages, or transition rates from its public claims.
+
+The strategic background determines conditional hire and flag kernels supplied to the dynamic problem. It is not a coupled equilibrium of the focal entrant and employers. The focal worker is restricted to truthful actions. We distinguish persistent transition ambiguity, uncertain objective weights, and numerical uncertainty in computed optima.
+
+Our contribution is a controlled comparison of competing definitions of success, resource constraints and the value of clarifying the objective under a common ambiguity set and feasible policy space. Deadline employment is one outcome, not the primary measure of durable success. The preference-regret and query-menu conclusions in Sections~7--8 explicitly concern the sum of separate worst-world coordinate guarantees and the restricted preference domains $\lambda\ge6$. Neither the jointly evaluated robust scalar objective nor weaker career preferences inherit those results. The elementary mathematical identities organize the analysis; they are not new general theorems. We do not claim a new general robust optimization algorithm, an empirical estimate, or a contribution to equilibrium theory independent of the model.
+
+\subsection{Two definitions of success, two plans}\label{sec:opening}
+Consider the same low-skill newcomer with three initial cash tokens, the same joint-stress support, and a three-period evaluation window. With career weight $6/7$ and discounted utility weight $1/7$, the selected numerical witnesses for two career outcomes are single deterministic contingency rules (Table~\ref{tab:opening}). The first works temporarily, builds authentic evidence, and first applies at the deadline. The second applies immediately; if hired, works, and after rejection/flag applies again when still searching. At the final period it works if employed, reapplies if never hired, and stops if previously hired but separated. Their complete rule histories are provided in the supplement.
+
+\begin{table}[htbp]\centering\small
+\caption{Matched three-period numerical witnesses, cash 3, identical market support and weight $\lambda=6$. Separate coordinate guarantees; different outcomes may have different worst worlds. Selected witnesses need not be unique.}\label{tab:opening}
+\tbl{scope-opening}
+\end{table}
+The first plan maximizes its chosen weighted deadline-status objective partly because a final-period hire is already counted as employed, the first career wage would be paid in the next period, and retention is tested only on subsequent work. It has $E=J$ and $C=T=J/3$ path by path. It exposes no career hire to a subsequent separation test within the horizon. This is a property of the specified timing and payoff convention, not a general recommendation to postpone a search. The other plan guarantees more ever-entry, occupancy and utility while accepting lower deadline employment. For a retention-aware diagnostic define $K=\mathbf{1}\{Z_{H-1}=Z_H=\mathrm{career}\}$: in this graph that means the final action is career work and its outcome is stay (no fresh hire in the last period). Full fixed-policy replay in all 2,457,504 worlds gives $g_K=0$ and $.031251$ respectively. This is a separate outcome, not an optimization of $K$, and is not a real-world 90-day retention measure. Deadline status, ever-entry, occupancy and completed retention are distinct. Comparison of outcomes within a world precedes taking minima; subtracting separate robust minima cannot identify the worst probability of prior entry without deadline employment.
+
+\section{Relation to the literature and identification}
+
+Adverse selection and signalling provide a conceptual starting point for the distinction between ability and observed claims \cite{akerlof,spence}. Job search and job creation/destruction models motivate opportunity costs and the possibility that reaching a job differs from remaining in one \cite{mccall,mortensen}. In a different setting, correspondence evidence has found duration-related differences in callbacks \cite{kroft}; their evidence also suggests duration dependence differs with market tightness. Recession-entry scarring studies \cite{kahn,oreopoulos} and search liquidity research \cite{chetty} motivate distinguishing horizons, resources and opportunity costs, not transporting estimates to this design. Research on cash on hand and subsequent search/match quality \cite{card} and temporary-help placements \cite{autor} motivates keeping liquidity, search timing and longer-term outcomes distinct. Neither setting calibrates our bridge option. This motivates sensitivity to the completed noncareer spell but does not estimate our duration factor. Bridge work and training are not unemployment in our model, and a callback is not the eventual hire event.
+
+Robust dynamic programming provides a framework for sensitivity to uncertain transitions \cite{iyengar,nilim,wiesemann,goyal}. Maxmin expected utility \cite{gilboa} provides a decision-theoretic motivation for robust utility, whereas regret-based elicitation \cite{boutilier} motivates minimizing preference sacrifice. Column generation and pricing follow established optimization principles \cite{lubbecke}. Rectangular uncertainty permits certain recursive robust formulations; our main experiment instead selects a full hidden world once and retains it throughout. Replacing that support by independent period-wise extrema generally changes the decision problem. Multiple-environment Markov decision processes \cite{raskin} provide a closely related structural comparison: a shared controller must act under an unknown fixed environment. We use a finite horizon, public history and an absorbing ever-distress indicator. Minimax-regret analysis has been used for decisions under incomplete knowledge, including treatment choice \cite{manski}. Regret-based reward elicitation for MDPs \cite{regan} and robust adaptive preference elicitation \cite{vayanos} motivate this exercise. Our weight inequalities act on separate robust guarantees, not uncertain stage rewards or concrete recommendation comparisons. Here these methods are applied to a continuum of preferences over \emph{robust guarantees}, under a finite labour-market support with contingent actions and a common distress constraint. Our noise experiments distinguish deterministic contrast ambiguity from a cap on expected loss under arbitrary transcript contamination.
+
+There are at least three non-identification problems. First, the real-world transition kernels and feasible policy alternatives are not identified by incomplete public reports. Second, even a correctly identified vector of employment and financial outcomes would not determine the worker's utility trade-off. Third, bounds on self-reported approval or intentions do not identify the prevalence or consequences of materially inaccurate claims. The constructed design below supplies explicit assumptions rather than solving any of these empirical identification problems.
+
+\section{From the strategic background to focal decisions}
+The constructed background has fixed skill types, rival claim/evidence packages, constrained processing and finite employer verification regimes. Queue allocations determine the conditional hire and flag transitions of a tagged truthful candidate. Initial source admission does require pure equilibria: at the declared .22 evidence cost, three processing specifications and three gap levels, 95 of 108 source slices are admitted. All 27 slices in the three selected anchor markets are admitted. Subsequent adjustment retains reachable pure and cyclic improving-move closures rather than forcing eventual pure equilibrium. Appendix~\ref{app:background} specifies the central source, queue, payoff and trajectory construction. Its 307,188 background trajectories per stress regime consist of 1,080 finite-speed paths and 306,108 enumerated closure paths; exhaustive here refers only to the declared finite construction. Neither the tagged worker's demand effects nor employer belief updating are modeled. The separate historical funnel and static game are motivating counterexamples, not estimates used to calibrate the central experiment.
+
+\section{Dynamic decision model}\label{sec:dynamic}
+
+\subsection{States, actions and timing}
+
+A context $c$ fixes the horizon $H$, initial cash tokens, known resource ledger and rewards, admissible fixed-world support $\WW_c$, and known tail/duration convention. The entrant initially has low skill and no verifiable evidence. At each period the public history includes own actions and observed outcomes: cash, skill/evidence, target-career employment, training success, hire/reject/flag and retention/separation. The relevant graph also records outside employment, distress and one-use recovery. A deterministic policy maps admissible public histories to feasible actions. At entry a mixed policy may draw a complete such rule from a distribution; the draw is independent of the hidden world. No policy can condition on that world's identity. Once drawn, the rule responds to the actual observations.
+
+The focal menu includes basic truthful applications, building verifiable evidence, training, noncareer bridge work, waiting, and stopping to take the absorbing outside option, together with the inherited feasible employed and distress/recovery decisions. Bridge work is temporary noncareer work earning resources, not a target-career hire. A guaranteed bridge opportunity consuming the whole period is an assumption: concurrent search is unavailable and bridge availability is not identified. Bridge and waiting advance the same duration clock. This restriction matters: this late-stage model compares truthful entry choices, not the cost or benefit of false credentials. Training consumes two cash tokens; ordinary bridge work adds one token and has constructed reward .12, while stopping yields the inherited outside flow reward .18. Cash is a resource state, not measured savings or months of expenses. The discounted reward includes inherited flow and terminal rewards; utility units are not money. If a sequence depletes cash and forces model distress, later recovery does not erase the ever-distress event.
+
+The per-period cash and reward primitives are reproduced in Table~\ref{tab:ledger}. With discount $\beta=.85$, the path utility is $U=\sum_{t=1}^{H}\beta^{t-1}u_t+\beta^H u_f$. Terminal reward for target employment is 1.15 plus .18 for high skill and .06 for evidence readiness; noncareer search states receive the skill/evidence components alone, outside .10 and distress $-.30$. A cash-zero search state forces default in the next actionable period, not at a reached terminal date. All applicable voluntary search actions require sufficient cash; bridge requires at least one token, stop costs one token. There is no borrowing. Nominal truthful retention is .70 for low skill and .91 for high skill; the hidden pre-stress training-success and screening-pass parameters are selected from $\{.35,.65,.90\}$ and $\{.75,1\}$, respectively. Their source is the constructed configuration, not measured behaviour.
+
+\begin{table}[htbp]\centering\small
+\caption{Selected late-stage cash and utility ledger. Period rewards precede discounting; no action cost is estimated from field data. Kernel outcomes depend on the fixed world and allowed public state.}\label{tab:ledger}
+\begin{tabular}{lrl}
+\toprule Action & Cash change & Current reward / event \\
+\midrule
+Wait & $-1$ & .05 \\
+Train (low skill) & $-2$ & $-.15$; success upgrades skill \\
+Build (not ready) & $-1$ & $-.08$; evidence becomes ready \\
+Basic application & $-1$ & $-.02$; flag subtracts .45\\
+Evidence application (ready) & $-2$ & $-.17$; flag subtracts .45\\
+Bridge & $+1$ & .12; remains noncareer\\
+Stop & $-1$ & .08; enter absorbing outside state\\
+Career work & $+1$ & 1.00; separation subtracts .18\\
+Outside work & $+1$ & .18\\
+Forced default & 0 & $-.55$; enter distress\\
+Distress & 0 & $-.22$\\
+Recovery (one use) & $+2$ on grant & $-.15$; grant probability .45\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Persistent ambiguity, horizon and duration}
+
+The actual market trajectory $w\in\WW_c$ contains the latent strategic background/transition and future contraction path. Nature selects it before actions; the same world is retained throughout. Ex-ante policy mixtures commit before the world or future observations are known; nature cannot condition on the realized lottery draw, and the model promises no sequential reoptimization. For the central three-vacancy case, nominal uncertainty already includes all 307,188 background trajectories. Hidden joint stress introduces the full eight-point Cartesian product of multipliers
+\[
+ (s_h,s_r,s_t)\in\{1,.65\}\times\{1,.80\}\times\{1,.60\}.
+\]
+If an application has inherited conditional outcome masses $(h,f,q)$ (hire, flag, ordinary rejection), then $(h',f',q')=(s_hh,f,q+(1-s_h)h)$. Retention and training success are scaled respectively by $s_r,s_t$. The transformed masses sum to one. The tagged shock does not re-equilibrate the background market. No probability distribution across the eight regimes is assumed, and the 2,457,504 joint labelled worlds are not a sample size.
+
+Underlying source trajectories are formed from the offsets $(0,0,0,0)$, $(0,-1,-1,-1)$, $(0,0,0,-2)$, $(0,0,-1,-1)$ and $(0,-1,0,-1)$ relative to initial vacancies, floored at zero. Thus some admissible paths are flat or have a temporary rebound: this is a finite ambiguity set, not a population-wide monotone forecast. The tagged hire and flag kernels are calculated from constrained background queue outcomes, not by mechanically scaling probabilities by the vacancy ratio. Appendix~\ref{app:background} specifies the queue and adjustment mechanisms and source bank.
+
+For $H=3$ take the first three original periods, for $H=4$ the original four. The $H=5$ hold tail repeats period four's kernel; rebound repeats period one's within that same world. These continuations are sensitivity cases, not predicted market paths. In two further five-period panels let $d_{t-1}$ denote the completed consecutive noncareer spell, with $d_0=0$ and reset after an end-of-period career job. Conditional hire mass is additionally multiplied by $\rho^{d_{t-1}}$, transferring lost mass to ordinary rejection. We test $\rho=1$ and $.85$; this is a known scenario value, not a new random variable or calibrated unemployment-duration effect. Noncareer time includes training and bridge work. Five joint cash values 2--6 and a nominal cash-3 control in each of six panels yield 36 late-stage contexts (30 joint, six nominal). Earlier four-period panels cover more nominal cash values; the scopes are not conflated.
+
+\subsection{Outcomes and robust guarantees}
+
+Let $Z_H$ be terminal status, $\tau$ the first period ending in a career job ($H+1$ if never hired), and $n_E$ the number of career-occupied end-of-period slots. Define path outcomes
+\[
+ E=\mathbf{1}\{Z_H=\mathrm{career}\},\quad J=\mathbf{1}\{\tau\le H\},
+ \quad C=\frac{n_E}{H},\quad T=\frac{H+1-\tau}{H}.
+\]
+Here $J$ denotes a career-entry event. Market designs are described by initial vacancy counts. $C$ measures occupancy rather than tenure at one employer; $T$ uses a censored score rather than a conditional-on-hire mean. Let $U$ denote the inherited discounted utility and $D$ the indicator of ever experiencing model distress. For a common policy $\pi$ define
+\begin{equation}
+ g_k(\pi)=\min_{w\in\WW_c}\E_w^\pi[k],\qquad
+ d(\pi)=\max_{w\in\WW_c}\E_w^\pi[D],\qquad
+ \F_c=\{\pi:d(\pi)\le .10\}.
+ \label{eq:guarantees}
+\end{equation}
+The expectation is over conditional career transitions and policy randomization. No distribution across worlds is imposed. The main panels use separate coordinate minima; in general
+\[
+ \sum_k a_k\min_w\E_w^\pi[k]\ \le\ \min_w\sum_k a_k\E_w^\pi[k]
+\]
+for nonnegative weights. They are distinct decision criteria; Section~\ref{sec:joint} compares their optima in a matched context.
+
+Let $a\ge0$, $\sum a_k=1$ for $k\in\{E,J,C,T,U\}$. Write $V_c(a)=\max_{\pi\in\F_c}a\cdot g(\pi)$. With career weight $\lambda/(1+\lambda)$ applied to a specified career target and utility weight $1/(1+\lambda)$, finite $\lambda$ is equivalent in ranking to $U+\lambda$ times that target, expressed in unscaled score units. The limit $\lambda=\infty$ is career-only. Distress is a constraint even then. The guarantee of a single policy is not the simultaneous attainment of its separately optimized endpoints.
+
+\subsection{Finite-support numerical certificates}
+
+The exact finite graph may contain too many policies or worlds for direct enumeration. A master LP over selected worlds and columns uses ex-ante weights $x_j$ on deterministic contingent rules. Its metric hypographs $q_k$ satisfy $q_k\le\sum_jx_j\E_w^j[k]$ for each admitted world; the analogous distress inequalities require $\sum_jx_j\E_w^j[D]\le .10$. A common rule uses the same $x$ across worlds. Full-world row relaxation gives an upper bound on the maximizing value, but a restricted column master alone does not. Accordingly a dual-weighted history-tree pricing routine bounds the best reduced-cost deterministic rule over the full admissible policy graph. Adding violated world rows tightens the relaxation. A separate forward full-support evaluator verifies the actual policy mixture and obtains a feasible lower bound. Between these bounds the uncomputed optimization residual remains explicit. Master row/column and dual pricing checks are independent of merely reporting a solver objective. Numerical tolerances in the predecessor work are normally $2\times10^{-7}$ in normalized score and $10^{-8}$ for cap admission; these are neither sampling error nor confidence intervals.
+
+The earlier implementation and reference checks are frozen in the predecessor evidence, not all rerun by this synthesis. The preceding scalar comparisons have fresh full-support replay; the preceding re-review also reran independent root-regret pricing and full-world forward replay for every one of the 72 root problems. Appendix~\ref{app:algorithm} specifies the mathematical master, global pricing and forward replay. A global bound for a declared finite set is not a bound for unmodeled worlds. Full support replay costs are computational counts, not data. Some late elicitation bounds use the earlier verified witness bank and globally priced relaxed master without fresh full-world replay.
+
+\begin{proposition}[Nesting and convexification]
+Under a common action graph and objective, expanding the hidden-world support weakly reduces the optimal guaranteed weighted score for nonnegative weights and can shrink feasibility. Mixtures of feasible policies remain feasible; each coordinate guarantee is concave in the policy mixture.
+\end{proposition}
+\begin{proof}
+Every guarantee is the minimum of linear expected outcomes in the mixture weights. The maximum distress probability is the maximum of linear functions. Hence the former is concave, the latter convex. Adding worlds adds inequalities and cannot increase coordinate minima; maximizing over the resulting subset cannot increase the score. This proposition requires matched primitives and does not order horizons or unpaired scenario designs.
+\end{proof}
+
+\section{Liquidity, participation and market stress}
+
+Table~\ref{tab:market} illustrates the nonuniform value of runway in three constructed market designs using the full nominal path support. A larger reserve can open choices, but it does not necessarily change the maximum guaranteed deadline employment: the one-vacancy design is unchanged over the three reported cash anchors. Under three initial vacancies, the larger cash increase coincides with a much larger deadline guarantee. These are not estimated returns to savings.
+
+\begin{table}[htbp]\centering\small
+\caption{Four-period nominal maximum guaranteed deadline employment (percent), cap .10, three cash values and baseline parameters. Each entry is a separate optimum.}\label{tab:market}
+\tbl{market}
+\end{table}
+
+\subsection{Joint transition stress and pure-root comparators}
+
+Holding the central initial vacancy/composition/processing design fixed and taking $H=4$ and cap .10, the nominal maximum deadline guarantee at cash 2 and 6 changes from 20.61\% and 32.44\% on flat-only paths, to 12.40\% and 24.30\% on the flat/middle/pulse subset, then to 9.87\% and 21.42\% on all five paths (Table~\ref{tab:struct}). This first contrast changes the support of vacancy paths and adjustment histories. The next comparison expands transition ambiguity with the vacancy paths fixed. The losses of 4.04 and 8.88 percentage points in the latter contrast are not effects of further vacancy contraction. At six tested cash/preference anchors, the known all-adverse regime optimum is also attainable in the hidden eight-regime support at numerical precision, as reported by the predecessor comparison. This distinguishes nominal-policy transfer risk from the extra cost of hiding the adverse regime.
+
+The central matched four-period panel is Table~\ref{tab:liquidity} and Figure~\ref{fig:liquidity}. Joint stress lowers the optimal terminal guarantee by roughly 41\% relative to the nominal endpoint at cash 2 and 6. At cash 2, transferring one nominal employment-maximizing witness to the joint support gives worst-ever-distress about 10.4955\%, violating the 10\% constraint. Reoptimization is not equivalent to changing only the forecast for a fixed policy. In the cash-2, $\lambda=6$ stress example, immediate stop is optimal to numerical tolerance, whereas the nominal optimum participates. The results compare optimized scores, not uniqueness or optimal sets of first actions.
+
+\begin{table}[htbp]\centering\small
+\caption{Four-period three-vacancy liquidity panel: maximum guaranteed deadline employment in percent, and intervals bracketing the infimum finite $\lambda$ for participation above the historical reporting margin ($>.001$ unscaled advantage over stop). Threshold intervals are rounded outward to two decimals; see raw CSV for solver-precision bounds.}\label{tab:liquidity}
+\setlength{\tabcolsep}{4pt}\tbl{liquidity}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{generated/liquidity.pdf}
+\caption{Matched liquidity endpoints from Table~\ref{tab:liquidity}. Lines connect discrete tested cash levels; no continuous response is estimated.}\label{fig:liquidity}
+\end{figure}
+
+A forced training-first action at cash 2 has minimum worst-case distress one in both supports; at cash 3--6 it has a safe continuation. This follows from the model resource ledger, not the causal effect of actual training. Training later can be feasible. The first-action comparisons optimize subsequent contingent choices and supply a particularly informative counterexample at cash 3, nominal, $\lambda=3$. The best pure root is exit with normalized score .13144828125; the feasible flexible lottery attains at least .13407. The lower certified advantage is .00262. Thus optimizing all continuations after each fixed root cannot always recover the mixed-root optimum. This is a statement about the convexified model, not an instruction to choose a real-life plan by lottery.
+
+The own-horizon immediate-stop utility is $U_{\mathrm{stop}}(H)=.08+\sum_{t=1}^{H-1}.18\beta^{t}+.10\beta^H$, giving .4244625, .525793125 and .61192415625 for $H=3,4,5$. We compare $(1+\lambda)V_c(a)-U_{\mathrm{stop}}(H)$ to the unscaled reporting margin .001, rather than compare raw returns across distinct horizons. The threshold brackets throughout compare the optimal conditional value with the outside option. For a given context with an unchanged outside option, the unscaled participation advantage over always stopping cannot decrease as $\lambda$ increases: every feasible policy has nonnegative career guarantee and outside career outcomes are zero. The endpoints derived by feasible witnesses and Lipschitz bounds are often brackets rather than exact switches. Overlapping brackets, such as cash 4 and 5 nominal, do not establish an ordering.
+
+\section{Time horizon and competing notions of success}
+
+Changing horizons changes both opportunity to enter and opportunity to separate, as well as cumulative reward and the terminal evaluation date. Figure~\ref{fig:participation} displays the computed unscaled advantage over stop for the deadline-oriented objective in all six joint-stress panels at $\lambda=6$. The observed grid is discrete. A cash-6 hold design yields a lower advantage .04021988, versus .000664535 at cash 3 and 4 and .000881937 at 5. These small lower-cash differences are near-ties on the modeled scale; they are not minimum savings recommendations. Reducing the reporting margin from .001 to .0005 changes the first qualifying H5-hold grid point from 6 to 3; full margin-grid classifications are in the supplement rather than a headline sequence. Participation advantage cannot be strictly negative because STOP remains available. Reducing only outside flow from .18000 to .17987 leaves the cash-3 hold witness unchanged (it never uses outside work); its lower advantage rises to .00101665. This makes the first qualifying level at most three at margin .001, without solving a new optimum. The genuinely fractional ledger experiment below tests a different sensitivity and reinforces this near-tie interpretation. Removing the one-use recovery option in 24 matched anchors changes none by the stated contrast margin, because the saved optimal witnesses already avoid distress. Nothing follows about the general value of social protection.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{generated/scope-participation.pdf}
+\caption{Numerical bounds on the participation advantage for the weighted deadline-status target. Left: all six joint-stress panels across the same cash grid; right: H5 hold close-up at cash 2--5. Bounds are too narrow to see at the plotted scale. Lines connect tested points only; dashed lines in the close-up mark reporting margins, not estimated breakpoints.}\label{fig:participation}
+\end{figure}
+
+The five objectives $E,J,C,T,U$ answer different questions. Table~\ref{tab:objectives} reports the outcome vectors including utility and each target's own normalized score. The two C- and T-target witnesses have identical reported vectors, but a different scalar score. Utility already values career work and deadline employment, so adding career scores intentionally gives those outcomes extra weight. If utility is scaled by a positive factor $k$, preserving finite-weight rankings requires $\lambda$ to be multiplied by $k$; preference-dependent normalization can change minimax regret. The utility units and elicitation costs are model conventions. The J-target witness has higher C and lower U than the C-target witness: maximizing a weighted criterion does not maximize one career metric alone. No inference about the set of optimal first actions is made from selected witnesses. The balanced target divides the career weight equally between the four normalized scores.
+
+\begin{table}[htbp]\centering\small
+\caption{H3, joint, cash 3, $\lambda=6$. Separate optimized targets with utility retained; all displayed career scores multiplied by 100. Witnesses have zero modeled distress. C and T are normalized scores, not employment percentages.}\label{tab:objectives}
+\tbl{objectives}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{First tested joint cash with participation advantage above .001 (unscaled) at $\lambda=6$. A dash means no such certificate among tested cash 2--6, not universally impossible. Balanced weights each career score equally.}\label{tab:cutoff}
+\tbl{cutoff}
+\end{table}
+
+The difference persists across panels (Table~\ref{tab:cutoff}). In H4 joint cash 2 at $\lambda=6$, the deadline-target optimum is within the participation reporting margin of stopping, whereas ever-entry yields positive modeled advantage. The division of occupancy by $H$ changes its implicit per-slot value across horizons, so the absence of an occupancy cutoff at selected weights cannot establish that continuous employment is unimportant.
+
+\begin{table}[htbp]\centering\small
+\caption{Five-period joint, cash 6; each cell is a separately optimized pure career lower bound, multiplied by 100. Duration factor .85 acts on the hire mass after the inherited screening transformation. E and J are probabilities; C and T are normalized scores.}\label{tab:duration}
+\tbl{duration}
+\end{table}
+
+H5 hold E (12.09\%) is lower than H4 E (12.54\%) at joint cash 6. The extra terminal separation exposure and changed terminal date mean that an H4 policy need not preserve its deadline objective at H5; neither nesting of horizons nor monotonicity of terminal E follows. The known duration sensitivity changes the pure career endpoints appreciably (Table~\ref{tab:duration}), for example rebound $E$ falls from 20.00\% to 11.82\%. All 48 matched pure career contrasts are certified negative at the stated margin; across the 108 duration contrasts including utility, 94 are negative and 14 within margin. These optimizations are re-run under each assumed factor. They are conditional comparative statics, not a theorem that every policy, actual spell or real callback penalty behaves alike.
+
+\input{new-analysis.tex}
+
+\section{Preference uncertainty and implementability}
+
+\subsection{Minimax sacrifice over a continuum}
+
+A worker may not provide a precise objective even if the market ambiguity set is explicit. Define preference regret relative to the ideal \emph{world-robust} preference-specific benchmark on the same feasible set:
+\begin{equation}
+ S_c(\pi,a)=V_c(a)-a\cdot g(\pi),\qquad
+ R_c(P)=\min_{\pi\in\F_c}\max_{a\in P}S_c(\pi,a).
+ \label{eq:regret}
+\end{equation}
+This is different from regret against a decision maker who knows the true market world, and from regret against the joint-scalar robust ideal. A single worker may care about separate guaranteed minimum standards; we do not claim these preferences are empirically typical. Both preference sets restrict the career total $w_a=a_E+a_J+a_C+a_T$: P1 fixes $w_a=6/7$ and P2 allows $w_a\in[6/7,1]$, with $a_U=1-w_a$. These are constructed continuums (four and eight vertices, respectively), strongly career-weighted by design. Neither addresses all plausible preferences, e.g. those with $\lambda<6$.
+
+\begin{proposition}[Exact vertex reduction]
+For any feasible policy, the maximum sacrifice over a compact preference polytope equals the maximum over its vertices.
+\end{proposition}
+\begin{proof}
+$V_c(a)$ is a maximum of linear functions of $a$ and therefore convex. Subtracting $a\cdot g(\pi)$ preserves convexity. Any $a$ is a convex combination of vertices, and the convex combination of their sacrifices is no larger than their maximum. Each vertex is itself admissible.
+\end{proof}
+This gives a finite exact preference reduction, not a grid approximation of the continuum, \emph{for the coordinate criterion only}. For a joint worst-world objective, the policy value is a minimum of linear functions of $a$ and the ideal is a maximum of such concave functions, not necessarily convex. An exact finite counterexample and a separate rectangular-regret counterexample are given in Section~\ref{sec:joint}; a new continuum analysis would need a different argument. In the master LP, with $B_L(a)\le V_c(a)\le B_U(a)$, lower anchor bounds in the relaxed regret objective yield lower bounds on global regret when backed by dual/global pricing; upper anchors plus a full-feasible witness yield upper bounds on regret. More explicitly, on the full master one may minimize $r$ under $r\ge B_L(a)-a\cdot q$ for all preference vertices and the metric and distress constraints from Section~4. For fixed feasible policy its guarantees attain the corresponding hypographs. Relaxing the world rows and replacing $V_c$ by $B_L$ only lowers the regret optimum; dual/pricing bounds are needed to bound that relaxed optimum despite missing policy columns. The implementation uses a computational shift of utility and an affine change $t=5-r$ to maximize a nonnegative master payoff, without changing the model criterion. Preference-set expansion weakly increases minimized worst sacrifice by set inclusion. It does not imply the same optimizer.
+
+\subsection{Results and implementation restrictions}
+
+For coordinate-floor preferences with $\lambda\ge6$, all 72 mixed-policy optima close numerically within $2\times10^{-7}$. In both sets, the global policy improves over the best saved finite comparator in 36/36 contexts; P1's comparator has five finite-weight policies, P2's has all nine, so cross-family comparisons of comparator gains need care. Median regret and median certified lower gains are reported in Table~\ref{tab:regret}. All 72 selected witnesses have zero modeled ever-distress; so do all 180 selected finite-weight scalar witnesses. Nonnegative distress in each world implies every positive-mass constituent of a zero-distress mixture has zero distress in every world. Hence pooling risky constituents cannot explain these particular gains. Selected initial-action marginals cannot characterize optimal first-action sets; we do not interpret them as recommendations.
+
+\begin{table}[htbp]\centering\small
+\caption{Global mixed minimax regret and deterministic restriction. Medians of normalized regret upper bounds and of certified gain lower bounds against the saved comparator. Pure closure counts sum to 36 per preference set. Median restriction cost endpoints bound the median modeled cost. All units are weighted score.}\label{tab:regret}
+{\small\tbl{regret}}
+\end{table}
+
+\subsection{A stronger saved-policy benchmark}
+A comparison with the best single saved policy conflates obtaining new policies with mixing existing ones. We also take the same five or nine candidate scalar policies, retaining their feasible saved guarantee vectors $g_j$, and minimize
+\[
+ \widehat R=\min_{x\in\Delta}\max_{a\in\operatorname{vert}(P)}
+ \{B_U(a)-a^\top\textstyle\sum_j x_jg_j\}.
+\]
+Concavity makes $\widehat R$ an upper bound on the regret attainable by feasible mixtures of the saved policies. Full-world evaluation of the mixture could improve that bound. The supplement solves all 72 small matrix games with a verified primal/dual saddle gap below $10^{-8}$, and retains each lottery's mass and distress bound. If $[L_S,U_S]$ is the best single-policy interval and $L_R$ the global lower bound, $\max(0,L_S-\widehat R)/(U_S-L_R)$ bounds the share of the former improvement recovered by this inexpensive lottery. We take context-level ratios, then report medians, not ratios of medians.
+\begin{table}[htbp]\centering\small
+\caption{Best single saved-policy, saved-guarantee-mixture and global regret upper bounds (medians per set over 36 contexts). Recovered share is the median of conservative context-level lower bounds. Residual UB bounds additional global improvement above the feasible mixture; within margin counts residual upper bounds at most $10^{-6}$.}\label{tab:hull}
+\resizebox{\linewidth}{!}{\tbl{astra-hull}}
+\end{table}
+Most of the previous improvement is captured without generating a new policy. A positive residual upper bound does not establish a strict further gain; the global optimizer's importance is now bounded against the stronger comparator. All 72 deterministic separation results use the common mixed reference, independently of this comparison.
+
+Requiring a single deterministic contingency rule is not the same as forcing a pure root followed by a randomized continuation, nor is it equivalent to retaining the best constituent of a mixed policy. The deterministic-restriction computation uses bounded branch-and-price to obtain deterministic lower bounds and full-world evaluations to produce feasible upper bounds. The common preference-specific benchmark remains mixed, so the optimal deterministic regret cannot be less than the mixed regret. At normalized numerical margin $10^{-6}$ all 72 restriction-cost lower bounds are positive; at .001, 66 lower bounds exceed the margin, four upper bounds are at or below it and two intervals straddle it. This is not a test of economic relevance. In the original calculation, 35 deterministic optima close, 37 retain intervals (maximum width .01305). Newly optimized single rules improve on the best saved constituent in 61 cases. Strict numerical separation can be established without closing the deterministic optimum, because its lower bound exceeds the mixed upper. These modeled expected-score results do not prescribe randomization by individual workers. A simpler implementable deterministic policy may be preferable when implementation costs or risk attitudes are not represented in the model.
+
+\input{det-ref.tex}
+
+\section{Preference elicitation under imperfect answers}
+
+\subsection{Questions, menus and costs}
+
+We can instead learn part of the objective before drawing a policy. The original comparison questions q01 (deadline employment versus ever hired), q02 (occupancy versus earlier first hire), q03 (career total at least $13/14$, equivalent to $\lambda\ge13$, P2 only) partition the preference set using closed halfspaces (ties allow both reports). These are abstract comparison questions about normalized weights, not empirically tested survey wording. An exact leaf $l$ restricts the preference set to $P_l$. A deterministic tree uses zero, one or up to two distinct questions along a realized path; after each report it can stop or ask an allowed follow-up. There are nine P1 trees and 28 P2 trees including STOP. A leaf incurs actual path cost $c_l\ge0$ in score units; it is not withdrawn from cash. With exact answers the tree's regret is
+\[
+ W_{\tau}(0)=\max_l\{R_c(P_l)+c_l\}.
+\]
+Menus nest: stop or one, static up to two, adaptive up to two. Each includes the simpler alternatives, so the optimized gain against the smaller menu is nonnegative. For intervals $[L_A,U_A]$ (smaller menu) and $[L_B,U_B]$ (larger), the gain is bounded by $[\max(0,L_A-U_B),\max(0,U_A-L_B)]$. We classify a gain as numerically positive at normalized reporting margin $10^{-6}$ if the lower endpoint exceeds that margin, as no gain above margin if the upper endpoint is at most the margin, and otherwise as open. No economic materiality is implied; the same bound pair can be classified at alternative margins.
+
+\begin{table}[htbp]\centering\small
+\caption{Single-question numerical gain above $10^{-6}$ versus no question at zero cost. Each question/set has 36 contexts; no unresolved classification in these rows.}\label{tab:questions}
+\tbl{questions}
+\end{table}
+
+For P1, the best single-question menu gains above the numerical margin in 18 contexts and for P2 in all 36 (Table~\ref{tab:questions}). The P2 career-total comparison gains in all 36, but is not best in every context. Its lower gains range from .000111 to .007733 (median .003172); the complete free exact-answer menu has median lower gain .003247. Reporting positive gains using margins .001, .002 and .005 gives 31, 27 and 12 P2 contexts respectively. These thresholds are not question prices. P1 and P2 change both the preference domain and question menu: their contrast cannot isolate the effect of expanding preference uncertainty. Under exact answers the second question yields certified additional gain in 17 P2 contexts (one unresolved), and none in P1. Paying .001 per question leaves numerically positive total P2 net gain in 30 contexts, with five certified second-question gains and two certified adaptive-over-static gains. In a selected adaptive mechanism at positive cost, a tree can ask q03, then stop after Y and ask q01 after N; attaching cost to actual leaf depth rather than maximum depth changes the robust comparison. The menu includes up to one and stop, so the contrast is against the best simpler alternative, not a hand-selected weak comparator.
+
+\subsection{Pathwise error and contrast magnitude}
+
+The path-error design evaluates exact answers (E0), at most one arbitrary inconsistent report per realized path (E1), and at most two (E2). At zero cost E1 leaves just one P2 context with a numerically positive gain and none in P1; E2 leaves no gain above the numerical margin. In the E1 exception (H5 rebound with duration, cash 3, joint support), first q03 then q02 after Y or q01 after N gives a lower gain about .00019482, but it is not evidence that that questionnaire has value under observed response behaviour. The E1 model intentionally permits an adversary to choose an inconsistent answer on each path, with no rate or independence assumption.
+
+The magnitude-band design instead allows uncertainty in the \emph{magnitude} of the reported contrast. Let $b_k=a_k/w_a$ for career coordinates. The normalized contrasts are
+\[
+ h_1=b_E-b_J,\quad h_2=b_C-b_T,\quad h_3=14w_a-13.
+\]
+At band $\delta$, a Y report is admissible if $h_i\ge-\delta$, N if $h_i\le\delta$. All compatible report paths are allowed, with the true $a$ fixed. This is deterministic ambiguity near a boundary, not a probability that the answer is wrong. Since $w_a>0$, these restrictions are linear in $a$; intersections define compact polytopes. Exact geometry and convex decompositions supply new benchmark bounds, lower via inherited feasible witnesses and relaxed global pricing where available, upper via convexity of $V_c$ and pricing. The tree value is the maximum of leaf regrets plus realized cost as before, but on enlarged cells. At $\delta=0$ this is the exact-response case; at $\delta=1$ all answers are compatible with all preferences, so nonnegative costs cannot justify a positive net gain from asking.
+
+\subsection{Probability cap on arbitrary transcript contamination}
+
+A different estimand is robust expected \emph{conditional} regret. Conditional on the fixed true $a$, a distribution puts at least $1-\epsilon$ mass on an exact truthful transcript and up to $\epsilon$ on an arbitrary admissible transcript of that tree. For each leaf policy $\pi_l\in\F_c$, define $r_l(a)=V_c(a)-a\cdot g(\pi_l)+c_l$. For a truthful path $l$ and corrupted path $k$ (including $k=l$ for zero actual corruption), the robust objective for fixed policies is the maximum over $l$, $a\in P_l$, and $k$ of
+\begin{equation}
+ (1-\epsilon)r_l(a)+\epsilon r_k(a).
+ \label{eq:corruption}
+\end{equation}
+This maximizes convex functions over exact-cell vertices. The minimization over all feasible leaf policies is coupled, not independent noisy posterior optimization. $\epsilon$ caps \emph{whole transcript} corruption conditional on the true preference, not the per-question error rate; one arbitrary transcript may include two wrong reports. The objective averages conditional policy guarantees, not the regret of a joint lottery followed by a single world adversary. We do not equate $\epsilon$ to E1.
+
+A global lower can be constructed without solving the entire coupled problem. Let $R_L(P_l)$ and $R_L(P)$ be inherited certified lower bounds, $c_{\max}$ and $c_{\min}$ the extreme leaf costs. For a fixed most expensive corrupt leaf, concavity of $g$ and feasible mixing imply a lower bound $\max_l[R_L(P_l)+(1-\epsilon)c_l+\epsilon c_{\max}]$; nonnegativity of truthful regret and root minimax gives another $\epsilon[R_L(P)+c_{\max}]+(1-\epsilon)c_{\min}$. Their maximum is valid for unrestricted leaf policies. For the upper, the initial contamination analysis uses complete feasible leaf-policy families from perfect answers, one-error, and root fallback. It optimizes a common mixing coefficient over the three pairwise segments; the maximum row loss is convex piecewise affine in that coefficient. Independent active-slope checks certify the optima of the conservative affine loss envelopes on these restricted segments. These families may not contain the best general coupled policy. At $\epsilon=0$ exact-answer bounds apply; at $\epsilon=1$ root fallback is optimal apart from path cost.
+
+\begin{table}[htbp]\centering\small
+\caption{P2 imprecision: numerically positive, none above margin, and open net gains from asking at margin $10^{-6}$, at zero cost (first three counts) and uniform .001 per question (last three). Each group contains 36 contexts; None means no gain above the margin.}\label{tab:imprecision}
+\tbl{imprecision}
+\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Original P2 transcript corruption bounds: same presentation as Table~\ref{tab:imprecision}, but the parameter is a probability cap rather than a magnitude. None means at or below the numerical margin; open is not no gain.}\label{tab:probability}
+\tbl{corruption}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{generated/elicitation.pdf}
+\caption{P2 at tested grid points: filled markers count positive lower net-gain certificates; open markers add unresolved contexts. Vertical segments are ranges of unresolved classifications, not confidence intervals. No interpolation is shown; the original numerical classifications are retained here, with new half-cap bounds in Table~\ref{tab:half}. The two axes describe different uncertainty models.}\label{fig:elicitation}
+\end{figure}
+
+\input{corruption-extension.tex}
+
+\subsection{Results and remaining uncertainty}
+
+Tables~\ref{tab:imprecision}--\ref{tab:probability} and Figure~\ref{fig:elicitation} summarize the uniform-cost design. At zero cost, all 36 P2 contexts retain numerically positive gain up to $\delta=.5$ on the tested grid; at cost .001 there are 26. At $\epsilon=.25$ there are 30 positive and six open contexts at zero cost; at .5 the original bounds leave all 36 open, but the additional bounds in Table~\ref{tab:half} now establish nine numerically positive, 24 none above $10^{-6}$, and three unresolved. The nine lower gains are $.00000297$--$.00039475$, tiny next to the median root regret .024785. All lower bounds are below .001; this does not exclude larger actual gains. At the normalized margin .001 no free-question context has a positive certificate (24 exclude gain above margin, 12 open); the fee .001 is a separate cost convention. Table~\ref{tab:halfmargin} makes this scale sensitivity explicit. This is not a claim that the coupled optimum is closed. Under the narrower P1 set exact answers gain in 18 contexts, likewise at tested bands up to .5, whereas at $\epsilon=.25$ six have certified gain at zero cost. At the extreme uncertainty endpoints asking has no gain above the numerical margin. The broader design includes two cost profiles and full discrete scales for magnitude, six scales for probability, with separate unresolved counts. The seven heterogeneous cost rays are a different experiment; no frequency distribution across these grid cells is assumed.
+
+For a fixed cost the true net gain versus STOP is weakly decreasing as the allowed imprecision or contamination set widens. Hence positive and none-above-margin grid certificates can bracket an uncertainty frontier; they do not pinpoint a continuous threshold or establish monotonicity of the additional gain from adaptation. In the declared three-question menu, positive costed and imperfect-answer gains are informative; nesting alone only establishes nonnegative gains with free exact answers. The coordinate-floor criterion, restricted preference sets ($\lambda\ge6$), and finite menu are limitations; no positive result is asserted for joint-scalar regret, arbitrary questions or general preferences.
+
+\begin{table}[htbp]\centering\small
+\caption{Reclassification using the same P2 half-corruption/free-question intervals at different normalized score margins. A lower bound must strictly exceed the margin for positivity; an upper bound at or below it excludes gains above the margin.}\label{tab:halfmargin}
+\tbl{scope-half-margins}
+\end{table}
+\section{Verification, reproducibility and remaining limitations}
+
+The source packet freezes the original model and experiment evidence at the documented repository identity: 252 selected files match their original SHA-256 manifests, all 33 of which are included. The report checker uses base R to regenerate numerical tables and three charts from exact selected CSVs, verify 36,000 elicitation gain rows, reconstruct numerical classifications, and check certificate scopes and arithmetic. This is a report-layer check, not a fresh execution of every production optimization. Executable predecessor verifiers and their logs remain evidence; full-support replay was repeated for the 72 mixed roots. The matched joint scalar comparison, controlled sensitivity experiments, and the two new fractional-ledger contrasts reuse the frozen graph, pricer and full-world evaluator; the scalar rectangular recursion uses the projected kernels. The two retention diagnostics use full-world fixed-policy evaluation rather than an optimization. Numerical bounds are floating-point, not exact rational certificates.
+
+\begin{table}[htbp]\centering\small
+\caption{Computational scope and remaining numerical residuals. Counts are solver or report dimensions, not observed samples.}\label{tab:qualification}
+\begin{tabular}{p{.25\linewidth}p{.65\linewidth}}
+\toprule Analysis & Scope and limitation \\
+\midrule
+Scalar and horizon & Anchored robust endpoints and class/threshold comparisons; 324 scalar queries numerically closed; duration factor imposed, outcomes separately optimized.\\
+Mixed preference regret & 72 root optima numerically closed on full declared support, full reference replay.\\
+Deterministic restriction & 35 optima close; 37 bounded; max gap .01305. Numerically positive costs in 72 cases at $10^{-6}$. Deterministic-ideal reference intervals: 71 open.\\
+Preference menus & 7,956 priced master LPs; 7,272 anchor intervals (2,007 open), 2,808 new posterior intervals (1,521 open). One failed anchor price retains a valid unpriced bound. Coupled probability optimum not globally solved.\\
+Contamination bounds & 1,332 menu tests and 1,440 constructive half-corruption rows; three free half-cap contexts retain open classifications at $10^{-6}$.\\
+Criterion diagnostics & One matched joint-score optimization, one action-rectangular scalar recursion, 12 controlled scalar queries and four matched integer/half-token optimizations. Two fixed-policy retention evaluations; no joint-scalar or rectangular preference-regret solution.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+One unpriced noisy posterior anchor (five-period hold, cash 4; exact identifier in the supplement) retains a candidate/convex interval.
+Its interval is approximately $[.1050,.1118]$, not an invented price. The largest new posterior gap is about .00204. The 2,007 open anchors are 27.6\% and the 1,521 open posteriors 54.2\% of their respective counts. The smallest previously certified deterministic-restriction lower cost is .00003084, about 154 times the .0000002 numerical interval tolerance. This is numerical headroom, not a formal exact-error proof. The report distinguishes numerical closure tolerance, reporting margins and actual modeled query costs. The historical .001 participation margin is on the unscaled $U+\lambda E$ advantage, equivalent to $.001/(1+\lambda)$ in its normalized score (at $\lambda=6$, $.000142857$); the regret threshold $10^{-6}$ and sensitivity margins including .001 are on normalized weighted scores. The underlying objectives differ, so even rescaling does not establish an interchangeable economic threshold. Neither is calibrated as human practical significance. In a career-only objective a .01 change in E corresponds to one percentage point of guaranteed deadline employment; for a composite score there is no unique employment equivalent.  The previous independent check normalized a positive finite support whose mass differed from one by about $2.76\times10^{-10}$ before applying the existing checks; no price or cap threshold changed. Numerical closure of a relaxed master does not imply full-world closure. Remaining intervals are limitations, not missing data silently filled with an estimate.
+
+\subsection{External validity and a calibration agenda}
+
+The most important residual is empirical, not numerical. Labour-market contraction here is a finite collection of vacancy paths and transition sensitivities. Employer processing, rival revision and skill composition are constructed; the tagged worker does not affect the background equilibrium, wages or entry at scale. Initial wealth, utility, the outside option, transition probabilities, duration response, preference sets and costs have no empirical calibration. Not all plausible actions or market mechanisms are represented, nor is every stage of a person's career inside a three- to five-period horizon. We are not estimating a probability distribution of worlds or preferences. The counts of positive contexts are not proportions of candidates, and rankings in separate guarantees do not establish worldwise Pareto dominance.
+
+A subsequent empirical programme could enrol a fixed occupation/cohort at a common calendar origin, record cash, distinct activity histories and outside options, link applications to starts and end dates, and follow 90-day retention beyond the deadline. A randomized offer of access to a documented bridge placement rather than ordinary search services could identify the intention-to-treat effect of the offer under defensible follow-up and displacement assumptions. Self-selection into bridge work would not identify that effect. Validation of the questions would require held-out comparisons of understandable outcome bundles and response costs. Such a programme would require measurable opportunity definitions, independently linked offers/starts/retention, validated and truthful credential information, longitudinal unemployment and bridge-work spells, cash and outside-option information, and an instrument that establishes what newcomers value. Employer and candidate outcomes should be linked at well-defined units; response/nonresponse and selection should be explicitly modeled. Identification of causal effects would require credible comparisons rather than transferring the constructed multipliers, observed employment claims or the companion paper's public-source fractions into this model. Elicitation error rates and cost must be validated rather than inferred from these sensitivity axes. The value of collecting such information can be stated as narrowing an ambiguity set or resolving a specified decision interval, not declaring a fabricated certainty.
+
+\section{Discussion and conclusion}
+
+There is no unconditional optimal action in this study. The decision model distinguishes feasibility, basic truthful applications, real skills/evidence, temporary bridge work, and the outside option. The optimal choice can change with cash, horizon, uncertainty and whether the worker cares about obtaining the first job, sustaining employment, or utility. Training-first can be infeasible with scarce modeled resources without implying that later training is unhelpful. Additional runway need not help in severely constrained opportunities. A rebound scenario may change the threshold without guaranteeing that a real rebound is coming. Preference clarification can make a choice more robust even with imperfect information, although highly adverse answers can destroy its guaranteed value.
+
+The initial toy model establishes why the returns to inaccurate signals cannot be inferred merely from weaker opportunities or assumed screening. The strategic background shows that reducing the modeled net cost of truthful evidence can support truthful equilibrium regions, but results depend on game assumptions. The final dynamic model does not permit inaccurate focal actions and cannot compare them with truthful policies. It therefore neither proves nor disproves that real fabrications pay, and it does not justify recommending misrepresentation. More robust conditional decisions do not resolve Paper I's incomplete evidence.
+
+The contribution is methodological: specify what the outcome means, what is uncertain, which choices are feasible, how preferences matter, and where bounds permit a conclusion. The new experiments address named review findings only; broader regret and elicitation recomputation, more ledger and ambiguity sensitivities, and calibration remain future work. This paper is an invitation to critique the model, not a prediction or a prescriptive universal career guide.
+
+\section*{Declarations and availability}
+\textbf{Authorship and interests.} Kedi Nekovi\v{c} is the project's existing attribution. Author identity, affiliations, funding and competing interests must be confirmed by the authors before submission; no unsupported negative declaration is made. AI-assisted research/development and drafting were used. AI critiques are not human peer review. This candidate has not undergone independent human review.
+
+\textbf{Data and code.} All experiment inputs are constructed. No participant-level, private transcript or company-specific evidence is used by this manuscript. The associated reproducibility packet contains editable source, exact selected milestone evidence and original manifests, the R synthesis and report checks, provenance and build receipts. The original executable development modules are located in the project repository (commit specified in the packet). The self-contained report checker needs only base R and the selected files; a separate exact scalar and preference-regret engine archive provides the optional full reference and fresh experiment paths without a repository checkout. Re-running every preceding production optimization still requires its versioned module and is not part of this revision. No external publication or submission is authorized by production of this review candidate.
+
+\clearpage
+\appendix
+\input{model-appendix.tex}
+\section{Historical static benchmark and strategic motivation}
+
+\subsection{The initial employment funnel (historical)}
+
+Let $p$ be the probability of reaching a placement opportunity, $q$ the conditional screening rejection rate, and $r$ the probability of retention conditional on starting. The sustained-employment probability is
+\begin{equation}
+ S=p(1-q)r.
+\end{equation}
+Table~\ref{tab:funnel} compares passive truthful (P), active verifiable (V) and an abstract materially inaccurate claim package (F). All entries are assumed; there is no behavioural intervention specified for implementing F. The example recovers a conditional sign reversal: compared with V, the F outcome is higher by 5.13 percentage points in W1 and lower by 4.77 in W2. The maximin sustained-employment criterion selects V; minimax regret against the best action in each invented world selects F among these three packages. In a separate constructed utility specification including skill benefit, action costs and rejection/early-exit losses, both select V. These results disprove a criterion-free inference even in the toy setting. They neither identify the true uncertainty set nor establish a private return from deception.
+
+\begin{table}[htbp]\centering\small
+\caption{Constructed opportunity, screening and retention funnel (all entries in percent). W1 and W2 are not estimated screening regimes. Regenerated from the selected exact source table.}\label{tab:funnel}
+\tbl{funnel}
+\end{table}
+
+If every $p$ is multiplied by the same $m>0$, all sustained-employment rankings remain unchanged. At $m=0$ they tie. This elementary invariance diagnoses why a contraction model based only on proportionally fewer opportunities cannot establish a changed relative strategy ranking. Fixed costs, capacity allocation, and relative processing/verification can break that invariance. The original programme therefore introduces shared capacity and competing claims, then skill development, history and information.
+
+\subsection{Strategic correspondence, not equilibrium selection}
+
+The historical strategic example introduces a finite strategic background game. Rivals of fixed underlying skill types choose claim/evidence packages, while employers choose verification regimes subject to finite intake and processing constraints. The model enumerates pure equilibrium correspondences of the declared game rather than selecting a convenient equilibrium. In one 420-cell structural design (12 markets, seven processing designs, five retention-disadvantage levels), the net utility cost $x$ of truthful evidence is varied holding productive skill fixed. Table~\ref{tab:equil} reports exact cell classifications. The common initial truthful-only region over these tested cells is $0\le x<0.0885$ in constructed units under the inherited numerical convention. This is a finite design threshold, not a monetary cost or an empirically estimated policy lever. At tested $x=.22$ there are truthful-only, coexistence, inaccurate-only, and no-pure-equilibrium cells. Absence of a pure equilibrium is not absence of any equilibrium. The point is the coexistence taxonomy, not an empirically meaningful threshold; no general vacancy--inaccuracy relationship follows from this table.
+
+\begin{table}[htbp]\centering\small
+\caption{Number of constructed pure-equilibrium classifications, not population frequencies. Each row contains the same 420 design cells.}\label{tab:equil}
+{\setlength{\tabcolsep}{11pt}\tbl{equilibria}}
+\end{table}
+
+The dynamic construction treats the strategic background as uncertain, allows truthful tagged-worker recourse and permits shock-triggered bounded employer/rival adjustment. Reachable pure and cyclic sink-state correspondences under improving moves are enumerated, retaining cases with no pure equilibrium. Thus the later trajectory support is not conditional on pure equilibrium existence. There are simplifying assumptions: finite types, myopic revision, activation by the declared shocks, one-way coupling and no empirically established adjustment timescale. The focal worker does not change background composition or demand. Full-support bounds and sensitivity over the retained cases supersede selected-trajectory bounds on matched queries. In the central three-vacancy experiment the support consists of 1,080 finite-speed paths and 306,108 enumerated closure paths per shock regime. This is exhaustive only over the declared finite trajectory construction, not over actual markets.
+
+
+\begin{thebibliography}{99}\small
+\bibitem{akerlof} G. A. Akerlof (1970). The market for lemons: quality uncertainty and the market mechanism. \emph{Quarterly Journal of Economics}, 84(3), 488--500. \href{https://doi.org/10.2307/1879431}{doi:10.2307/1879431}.
+\bibitem{spence} M. Spence (1973). Job market signaling. \emph{Quarterly Journal of Economics}, 87(3), 355--374. \href{https://doi.org/10.2307/1882010}{doi:10.2307/1882010}.
+\bibitem{mccall} J. J. McCall (1970). Economics of information and job search. \emph{Quarterly Journal of Economics}, 84(1), 113--126. \href{https://doi.org/10.2307/1879403}{doi:10.2307/1879403}.
+\bibitem{mortensen} D. T. Mortensen and C. A. Pissarides (1994). Job creation and job destruction in the theory of unemployment. \emph{Review of Economic Studies}, 61(3), 397--415. \href{https://doi.org/10.2307/2297896}{doi:10.2307/2297896}.
+\bibitem{kroft} K. Kroft, F. Lange and M. J. Notowidigdo (2013). Duration dependence and labor market conditions: evidence from a field experiment. \emph{Quarterly Journal of Economics}, 128(3), 1123--1167. \href{https://doi.org/10.1093/qje/qjt015}{doi:10.1093/qje/qjt015}.
+\bibitem{iyengar} G. N. Iyengar (2005). Robust dynamic programming. \emph{Mathematics of Operations Research}, 30(2), 257--280. \href{https://doi.org/10.1287/moor.1040.0129}{doi:10.1287/moor.1040.0129}.
+\bibitem{nilim} A. Nilim and L. El Ghaoui (2005). Robust control of Markov decision processes with uncertain transition matrices. \emph{Operations Research}, 53(5), 780--798. \href{https://doi.org/10.1287/opre.1050.0216}{doi:10.1287/opre.1050.0216}.
+\bibitem{manski} C. F. Manski (2004). Statistical treatment rules for heterogeneous populations. \emph{Econometrica}, 72(4), 1221--1246. \href{https://doi.org/10.1111/j.1468-0262.2004.00530.x}{doi:10.1111/j.1468-0262.2004.00530.x}.
+\bibitem{vayanos} P. Vayanos, Y. Ye, D. McElfresh, J. Dickerson and E. Rice (2020). Robust active preference elicitation. Preprint, \href{https://arxiv.org/abs/2003.01899}{arXiv:2003.01899}.
+\bibitem{wiesemann} W. Wiesemann, D. Kuhn and B. Rustem (2013). Robust Markov decision processes. \emph{Mathematics of Operations Research}, 38(1), 153--183.
+\bibitem{goyal} V. Goyal and J. Grand-Cl\'ement (2023). Robust Markov decision processes: Beyond rectangularity. \emph{Mathematics of Operations Research}, 48(1), 203--226. \href{https://doi.org/10.1287/moor.2022.1259}{doi:10.1287/moor.2022.1259}.
+\bibitem{gilboa} I. Gilboa and D. Schmeidler (1989). Maxmin expected utility with non-unique prior. \emph{Journal of Mathematical Economics}, 18(2), 141--153.
+\bibitem{boutilier} C. Boutilier, R. Patrascu, P. Poupart and D. Schuurmans (2006). Constraint-based optimization and utility elicitation using the minimax decision criterion. \emph{Artificial Intelligence}, 170, 686--713.
+\bibitem{kahn} L. B. Kahn (2010). The long-term labor market consequences of graduating from college in a bad economy. \emph{Labour Economics}, 17(2), 303--316.
+\bibitem{oreopoulos} P. Oreopoulos, T. von Wachter and A. Heisz (2012). The short- and long-term career effects of graduating in a recession. \emph{American Economic Journal: Applied Economics}, 4(1), 1--29.
+\bibitem{chetty} R. Chetty (2008). Moral hazard versus liquidity and optimal unemployment insurance. \emph{Journal of Political Economy}, 116(2), 173--234.
+\bibitem{lubbecke} M. E. L\"ubbecke and J. Desrosiers (2005). Selected topics in column generation. \emph{Operations Research}, 53(6), 1007--1023.
+\bibitem{raskin} J.-F. Raskin and O. Sankur (2014). Multiple-Environment Markov Decision Processes. \emph{FSTTCS 2014}, LIPIcs 29, 531--543. \href{https://doi.org/10.4230/LIPIcs.FSTTCS.2014.531}{doi:10.4230/LIPIcs.FSTTCS.2014.531}.
+\bibitem{regan} K. Regan and C. Boutilier (2009). Regret-based reward elicitation for Markov decision processes. \emph{UAI 2009}, PMLR R7, 452--459.
+\bibitem{card} D. Card, R. Chetty and A. Weber (2007). Cash-on-hand and competing models of intertemporal behavior: New evidence from the labor market. \emph{Quarterly Journal of Economics}, 122(4), 1511--1560. \href{https://doi.org/10.1162/qjec.2007.122.4.1511}{doi:10.1162/qjec.2007.122.4.1511}.
+\bibitem{autor} D. H. Autor and S. N. Houseman (2010). Do temporary-help jobs improve labor market outcomes for low-skilled workers? Evidence from Work First. \emph{American Economic Journal: Applied Economics}, 2(3), 96--128. \href{https://doi.org/10.1257/app.2.3.96}{doi:10.1257/app.2.3.96}.
+\end{thebibliography}
+\end{document}

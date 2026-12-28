@@ -1,0 +1,4 @@
+"column","t","path","status","skill","ready","node_cash","ever","used","probed","spell","first_hire","career_periods","action"
+"c0006",1,"root","U","L",0,6,0,0,0,0,0,0,"bridge"
+"c0006",2,"root/bridge:bridge","U","L",0,7,0,0,0,1,0,0,"build"
+"c0006",3,"root/bridge:bridge/build:ready","U","L",1,5,0,0,0,2,0,0,"evidence"

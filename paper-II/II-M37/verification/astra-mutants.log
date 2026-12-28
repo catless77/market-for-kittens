@@ -1,0 +1,31 @@
+PASS rejected ASTRA_DEADLINE_RULE
+PASS rejected ASTRA_THRESH_UNITS
+PASS rejected ASTRA_HULL
+PASS rejected ASTRA_ROOT_DUAL
+PASS rejected ASTRA_PLAN_MASS
+PASS rejected ASTRA_PLAN_TREE
+PASS rejected ASTRA_VERTEX_COMPLETENESS
+PASS policy histories, threshold margins, outside witness, 72 independently checked hull games, full dual support, 1,332 menu tests, 1,440 corruption rows, 72 updated intervals, effect sizes and source admission.
+     [,1] [,2]       [,3]       [,4]       [,5]   [,6]       [,7]
+[1,] "P1" "0.018270" "0.014933" "0.014566" "82.3" "0.000627" "5" 
+[2,] "P2" "0.030956" "0.026455" "0.024785" "83.0" "0.001278" "1" 
+     [,1]        [,2]         [,3] [,4] [,5]
+[1,] "Free"      "Original"   "0"  "0"  "36"
+[2,] "Free"      "New bounds" "9"  "24" "3" 
+[3,] "Cost .001" "Original"   "0"  "6"  "30"
+[4,] "Cost .001" "New bounds" "0"  "24" "12"
+    context           gain_lower
+d10     d10 2.96989422560873e-06
+d14     d14 1.99767427108765e-04
+d16     d16 8.57124437171584e-05
+d21     d21 1.60792241596291e-04
+d26     d26 4.57348806505616e-05
+d31     d31 7.83207207201084e-06
+d32     d32 3.94753634466380e-04
+d33     d33 2.27718482426358e-04
+d35     d35 5.48999868445268e-05
+  query_id outside_old outside_new            lower_old          lower_new
+1  d14:o01        0.18     0.17987 0.000664534670378303 0.0010166567328783
+Error in run(path(30, "posteriors"), "ASTRA_LEAF_RISK", function(z) { : 
+  MUTANT_NOT_REJECTED:ASTRA_LEAF_RISK
+Execution halted
