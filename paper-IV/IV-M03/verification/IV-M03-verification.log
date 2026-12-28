@@ -1,0 +1,3 @@
+PASS archived II paths: 10 cases, 588 histories, state, mass, ledger; IV-M02: 162 rows x 27 exact metrics and archived decimal parity.
+PASS independent capacity, obligations, event partition, dated record, transfer, prepayment, learning, correction and exact path/aggregate tests.
+PASS 12885 exact assertions.

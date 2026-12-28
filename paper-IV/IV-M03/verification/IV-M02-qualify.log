@@ -1,0 +1,30 @@
+shasum -a 256 -c SHA256SUMS >/dev/null
+python3 verify.py
+PASS II-M27 reduction: 10 policy-world cases, 588 intermediate/terminal histories, all states and nine metrics.
+PASS IV-M01 exact fraction reduction: 39 policy-world-horizon cases, all 15 metrics.
+PASS independent event identities, dated information and cooldown boundaries, history preservation, transfer and recovery checks; 54 exact path/aggregate comparisons.
+PASS five exact matched scientific claim witnesses.
+PASS 10919 exact or tolerance-aware assertions.
+python3 test_mutants.py
+PASS rejected ERASE_HIRE_DATE_TRUTH
+PASS rejected FLAG_BECOMES_DISCOVERY
+PASS rejected ORDINARY_EXIT_BECOMES_DISCOVERY
+PASS rejected PRIVATE_WORK_RECORD_LEAK
+PASS rejected IGNORE_DURATION
+PASS rejected IGNORE_RECORD_HIRE_EFFECT
+PASS rejected COOLDOWN_OFF_BY_ONE
+PASS rejected RECORD_EXPIRY_OFF_BY_ONE
+PASS rejected FORGET_MATCH_EXIT
+PASS rejected FORGET_REENTRY
+PASS rejected FORGET_VERIFIED_RETURN
+PASS rejected ERASE_EVER_DISTRESS
+PASS rejected WORLD_ORACLE_LEAK
+PASS rejected CONTINUE_DEVIATION_AFTER_CORRECTION
+PASS rejected WAGE_DOUBLE_COUNT
+PASS 15 semantic mutants.
+PASS II-M27 reduction: 10 policy-world cases, 588 intermediate/terminal histories, all states and nine metrics.
+PASS IV-M01 exact fraction reduction: 39 policy-world-horizon cases, all 15 metrics.
+PASS independent event identities, dated information and cooldown boundaries, history preservation, transfer and recovery checks; 54 exact path/aggregate comparisons.
+PASS five exact matched scientific claim witnesses.
+PASS 10919 exact or tolerance-aware assertions.
+PASS exact five-CSV regeneration.
