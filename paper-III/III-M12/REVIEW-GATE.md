@@ -1,0 +1,7 @@
+# M12 release gate
+
+- Technical: sealed M11 predecessor, all existing model and generated/closing outputs unchanged, 88 source pins and eleven historical manifests. M12 adds exact corroboration of selective/common quality scope and one interior matched-law construction. See QUALIFICATION.md.
+- Scientific: the user reports Neon and Kimi accept publication, Sonnet requests minor revision; Astra accepts a conditional working paper. Sonnet and Astra's explicit points are addressed; no human review has occurred. Freeze theoretical development; further substantive progress requires empirical evidence.
+- Accountable human prerequisites before distribution: authorship, conflict/funding/AI disclosure; independent methodological and bilingual factual review; archival availability of relevant Papers I and II and prior code to referees subject to privacy review; ethical/data governance and privacy release review of the entire derivative, including addendum, historical records and reidentification/small-cell/differencing risk. No claim of exemption.
+- Offer comparable factual correction opportunity to account author, provider and platform; invitation unsent. Do not distribute identifying historical provenance registers or local-path materials. No case-specific private records obtained. Independent data custodian/access not secured.
+- No admitted cohort data; population rates, causal findings about moderation or service, individual conduct and legal outcomes remain unidentified. Nonresponse or inability to obtain records is not confirmation.

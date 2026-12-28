@@ -1,0 +1,305 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,tabularx,array,xcolor,hyperref,fancyhdr,enumitem,pgfplots,float}
+\pgfplotsset{compat=1.18}
+\definecolor{ink}{HTML}{183348}
+\definecolor{muted}{HTML}{526573}
+\definecolor{teal}{HTML}{087F82}
+\definecolor{amber}{HTML}{BC7B28}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=teal,pdftitle={The Market for Kittens III: Partial Identification and Provider Incentives in Success-Linked Mentoring},pdfsubject={Conditional methodological working paper}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}THE MARKET FOR KITTENS III}
+\fancyhead[R]{\small\sffamily\color{muted}WORKING PAPER / M11}
+\fancyfoot[L]{\small\sffamily\color{muted}2026-12-28 \enspace | \enspace Conditional analysis}
+\fancyfoot[R]{\small\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=2pt}
+\newtheorem{proposition}{Proposition}
+\input{generated/numbers.tex}
+\input{generated/table-macros.tex}
+\input{editorial/main-tables.tex}
+\input{editorial/main-numbers.tex}
+\begin{document}
+{\color{ink}\sffamily\LARGE\bfseries The Market for Kittens III\par}
+{\color{ink}\sffamily\Large Partial Identification and Provider Incentives\\[2pt]in Success-Linked Mentoring\par}
+\vspace{5pt}
+{\small\sffamily\color{muted}Methodological working paper \enspace | \enspace III-M11 \enspace | \enspace 2026-12-28\par}
+\vspace{8pt}\hrule\vspace{7pt}
+\textbf{Abstract.} Can a review system reveal whether a provider has an incentive to improve learner outcomes? We construct two systems with the same cohort size and the same probability law of eligible adverse-submission counts by financial resolution and visibility, but opposite optimal provider effort. The difference arises before reviews reach the platform. The H2 submission law alone does not identify all-adverse visibility or provider choice; unknown adverse incidence also leaves expected unsubmitted mass unidentified. Under linked resolution, independently observing the same cohort's ever-hire probability identifies the marginal penalty if reputation loss is known. We connect a finite-population review funnel to a fixed-rule, five-period career and contract model, derive an analytical condition for placement incentives, and illustrate its parameter dependence. Established partial-identification and matching methods give audit bounds when labels or denominators are missing. The constructions and exact finite computations are conditional; no real cohort rates, moderation effects, individual misconduct or equilibrium market behavior are estimated. We specify the evidence needed to test the mechanisms.
+
+\textbf{Keywords:} partial identification; review selection; incentive design; mentoring; financial resolution.\quad\textbf{JEL:} C13, D82, J24, L14.
+
+\section{Introduction}
+A verified favorable review is information about a particular experience. It does not by itself establish the distribution of experiences among paying learners. Even a complete record of submitted reviews need not establish which providers would find additional placement support profitable. This distinction matters when coaching contracts link payment to a career milestone and financial remedies can change the route by which feedback becomes visible.
+
+The contribution is methodological, not an empirical investigation of a named participant. The central result is an observational-equivalence construction: the H2 joint count law of visible and hidden eligible adverse submissions, even with cohort size and submission rate, is compatible with opposite optimal provider choices. The proof makes clear how submission selection and the provider's expected reputational loss interact. It also separates the actual missing count from its expected mass and identifies an additional observable that breaks the constructed equivalence. A second result gives an explicit placement-profit boundary and illustrates it on an unchanged, finite synthetic input bank. The remaining partial-identification tools are applications of established methods, not new general results about missing data or matching.
+
+The interpretation is narrow. We assume a declared learner search rule and a provider choosing from five actions at a fixed prior, with no learner strategy optimization, entry, matching, competitive pricing or market equilibrium. The motivating setting supplies questions rather than parameter estimates. The intended audience is researchers and auditors assessing what additional data can distinguish rival explanations.
+
+{\small\color{muted}\textbf{Release status.} Conditional research candidate; independent human methodological, bilingual factual, authorship/disclosure, privacy and factual-response reviews remain open. No participants recruited or private transaction records obtained.}
+\clearpage
+\section{Institutional motivation and related work}
+\textbf{Motivating example.} A public IT mentoring dashboard describes an offer-selected corpus; its dated rules include conditional no-offer process reviews and work-start verification for positive offer feedback. An unverified public account reports a financial remedy and subsequent nonpublication of adverse feedback. The transaction and applicability of the rules are not established. Other policy paths and visibility effects are possible. A monetary remedy need not measure satisfaction. The companion source note records the competing explanations.
+
+\textbf{Relationship to the literature.} Manski's worst-case bounds \cite{manski} motivate the finite count intervals below. Lee \cite{lee} develops treatment-effect bounds with sample selection using a different inferential design; we do not estimate treatment effects or impose his selection assumptions. The audit capacity condition is an application of Hall's theorem \cite{hall}. Our focus is observational equivalence of \emph{joint submission and visibility count laws} across two specified incentive systems, not a new matching theorem.
+
+Dellarocas and Wood \cite{dw} identify latent outcome risks using bilateral reporting under additional restrictions. Our one-sided observation law lacks that information: we show observational equivalence of provider incentives and identify an extra cohort observable under linked resolution. Hu, Zhang and Pavlou \cite{hu09} and Hu, Pavlou and Zhang \cite{hu17} discuss selection in product reviews. Tadelis \cite{tadelis} surveys the economic role and biases of reputation systems; Nosko and Tadelis \cite{nosko} show why platform reputation need not accurately represent seller quality. Mayzlin, Dover and Chevalier \cite{mayzlin} empirically study incentives for review manipulation; our result does not assume fake reviews. Bolton, Greiner and Ockenfels \cite{bolton18} and Bolton et al.\ \cite{bolton23} study strategic feedback withdrawal or changes in feedback rules. In contrast, we hold submission/visibility schedules fixed before provider action and isolate how latent reach changes the provider's choice under an identical observed law. Strategic submission, causal effects of rule changes and generalization to real platforms require further evidence.
+
+Holmstr\"om and Milgrom \cite{hm} emphasize distortion across multiple incentivized tasks. Performance-standard work \cite{courty,heckman} likewise motivates treating measured success as distinct from the outcomes of interest. We illustrate those concerns for placement, paid starts and retention, while not attributing a universal alignment guarantee to those authors or to any provider. A fee contingent on a specified event can create an incentive to obtain that event; it need not ensure that the combined contract and reputational mechanism favors additional effort in all circumstances.
+
+\section{Review coverage: two estimands}
+We distinguish three linked sets in a declared mature cohort: $\mathcal N_i$ (eligible units in group $i$), $\mathcal S_i$ (unique eligible submitters) and $\mathcal V_i$ (unique units visible at the declared snapshot). Counts are $N_i,S_i,V_i$, with groups $i\in\{1,0\}$. A visible record must come through a linked submission. All relevant official routes must be included; when omitted routes, withdrawals or visibility histories cannot be reconciled, nesting and group status remain uncertified rather than imputed.
+
+\textbf{H1: outcome and review coverage.} One first paid enrollment per learner/service; day 0 is enrollment. Group 1 is independently verified new paid target-work start by day 180, group 0 verified no such start by day 180. Measure visibility of any genuine linked review at day 210 on the predeclared surface union. A start on day 181 does not change the first group's definition.
+
+\clearpage
+\textbf{H2: financial resolution and adverse visibility.} One first genuine unfavorable submission independently deemed content-admissible, not merely platform-approved; link duplicates and subsequent attempts. Group 1 is financially unresolved at submission, group 0 documented resolution at submission. Measure visibility at day 30 after that submission. Later resolution does not change the group; partial payment alone is insufficient to classify it. Unknown status and eligibility are distinct. H2 excludes people who did not submit.
+
+\subsection{The funnel and missing outcomes}
+Assume audited nesting $\mathcal V_i\subseteq\mathcal S_i\subseteq\mathcal N_i$ and positive denominators. The total review visibility ratio decomposes as
+\begin{equation}
+ \frac{V_i}{N_i}=\frac{S_i}{N_i}\frac{V_i}{S_i}.
+\end{equation}
+The first factor measures submission reach; the second measures visibility among submitters, not necessarily causal moderation. If $s_{iL}\le S_i\le s_{iU}$ are independently feasible integer intervals with $0<s_{iL}$, $V_i\le s_{iL}\le s_{iU}\le N_i$, the sharp envelope for the difference after submission is
+\begin{equation}
+\left[\frac{V_1}{s_{1U}}-\frac{V_0}{s_{0L}},\frac{V_1}{s_{1L}}-\frac{V_0}{s_{0U}}\right].
+\end{equation}
+The endpoints follow from denominator monotonicity and can be attained by assigning subsets of the stated sizes. Joint dependencies instead require joint feasibility. As an example, if each group has 100 units and $V_1=60,V_0=20$, total visibility differs by +40 percentage points; the conditional gap can range from $-40$ (submission counts 100,20) to $+80$ (60,100). Neither the sign of a total visibility gap nor the sign conditional on submission diagnoses a moderation mechanism.
+
+\textbf{Standard count bounds.} Let an aligned cohort have $N$ unique units, $n_A$ known adverse and $n_B$ known non-adverse. The adverse count $A$ has sharp interval $[n_A,N-n_B]$. If $n_A,n_B>0$ and an independently justified realized capture-ratio bound is $\Gamma^{-1}\le(n_A/A)/(n_B/(N-A))\le\Gamma$, intersect with
+\begin{equation}
+\left[\left\lceil\frac{Nn_A}{n_A+\Gamma n_B}\right\rceil,
+\left\lfloor\frac{N\Gamma n_A}{n_B+\Gamma n_A}\right\rfloor\right].
+\end{equation}
+This follows by cross-multiplication. No finite $\Gamma$ is inferred from reviews alone. External validation of capture or certified frame constraints could justify a restriction; an estimated propensity from a validation sample requires its own uncertainty analysis and does not certify realized capture. If the ratio is undefined or unsupported, use the count bound. Offer-selected records alone do not identify cohort success or time-to-offer; even authentic confirmed offers have no reconciled denominator.
+
+\subsection{Unknown labels, omitted units and audited margins}
+The descriptive estimand is $\Delta=V_1/N_1-V_0/N_0$ for either declared population. Each partial record permits one, two or four of the final cells (group 1 or 0, visible or nonvisible). Write $x_{\mathcal A}$ for the count of records whose allowed set is $\mathcal A\subseteq\{1,2,3,4\}$. Given reconciled cohort size $N$, group-1 total $n_1$ and visible total $n_V$, let $z$ count group-1 visible units. The final capacities are $(z,n_1-z,n_V-z,N-n_1-n_V+z)$. For every nonempty cell subset $T$ require
+\begin{equation}
+\sum_{\mathcal A\subseteq T} x_{\mathcal A}\le \sum_{t\in T}c_t,\qquad
+\Delta(z)=\frac{Nz-n_Vn_1}{n_1(N-n_1)}.
+\end{equation}
+Necessity is immediate; sufficiency follows from matching records to allowed capacity seats by Hall's condition. For fixed $n_1,n_V$ the gap increases in $z$ if $0<n_1<N$. Scan jointly feasible integer margins and the extreme feasible $z$ values. Unconstrained unknown labels can be allocated freely, but certified dependencies must be included; report an envelope, not every interior value as attainable. If either group could be empty, withhold gap classification.
+\clearpage
+Given a distinct subset and a certified omission cap $M$, add $M$ fully unknown units. The envelope expands monotonically: extend an extremizer by one public group-1 unit for the maximum or nonpublic group-1 unit for the minimum. The optimal allocation may split between groups. Without a cap the closure can be $[-1,1]$. For the example in Table~\ref{tab:bounds}, the cap-20 maximum is attained by 10 public group-1 records and 10 nonpublic group-0 records ($50/70-10/50$); the minimum by four nonpublic group-1 records and 16 public group-0 records ($40/64-26/56$). At cap 50, the corresponding extremizing splits (group 1, group 0) are $(28,22)$ for the maximum and $(20,30)$ for the minimum; at cap 100 they are $(57,43)$ and $(47,53)$. Complete and certified partial frames permit different inferences from a convenience sample.
+
+\begin{table}[h!]\centering\small
+\caption{Constructed audit: 40 visible and 20 nonvisible in group 1; 10 visible and 30 nonvisible in group 0. Left, certified omission cap; right, total 150 with group-1 interval 85--95, visible interval 55--65, and exact pair (90,60). All gap values in percentage points.}\label{tab:bounds}
+\begin{tabular}{@{}rrr@{\hskip 15pt}lrr@{}}\toprule
+Cap & Low & High & Evidence & Low & High\\\midrule
+\CoverageMarginsRows
+\bottomrule\end{tabular}
+\end{table}
+
+\section{A self-contained provider decision problem}
+\subsection{Notation and timing}
+Table~\ref{tab:notation} states the main model symbols; all amounts are normalized tokens. The model describes a fixed search rule over five periods, not a fully optimizing learner.
+\begin{table}[H]\centering\small
+\caption{Notation for the career, contract and feedback model.}\label{tab:notation}
+\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}X@{}}\toprule
+Symbol & Definition\\\midrule
+$h,y,s$ & Hire probabilities at periods 3 and 5; low-skill stay probability\\
+$J_e,E_e,K_e$ & Ever hired, employed at horizon, final-period work stay under effort $e$\\
+$W_e,T_e$ & Probability of first paid work, first successful stay by horizon\\
+$c_0,d,g,r$ & Initial cash, deposit, unconditional rebate, terminal no-hire refund\\
+$f_w,f_s,k_e,o$ & First-work fee, first-stay fee, effort cost, overhead\\
+$q_{e0},q_{e1}$ & Adverse-evaluation probability by effort and no-hire/hire outcome\\
+$\sigma_0,\sigma_1$ & Financial-resolution probabilities conditional on adverse evaluation and no hire/hire\\
+$a_U,a_R$; $\pi_U,\pi_R$ & Submission reach; visibility conditional on submission (unresolved/resolved)\\
+$v_U,v_R$; $V_e$ & All-adverse visibility by resolution, $v_z=a_z\pi_z$; per-learner adverse visibility\\
+$\ell,\lambda$ & Reputation loss per visible adverse evaluation; effective marginal penalty\\
+\bottomrule\end{tabularx}
+\end{table}
+The initially unemployed learner is not evidence-ready. Bridge work requires and nets one token; building costs one and creates persistent readiness; basic/evidence applications cost one/two and the latter requires readiness. Career work requires zero cash and pays one whether retained or separated. Hire occurs at the end of application; wages arrive only in later work periods. No borrowing or recovery after distress. \clearpage
+Unaffordable requested applications fall back to bridge if the cash gate allows, otherwise distress; a blocked build is distress. No departure from the fixed rule is optimized here.
+
+The declared rule bridges in period 1, builds evidence in period 2, applies with evidence at 3, works if employed or bridges at 4, and works if employed or applies with evidence at 5. Readiness survives failed applications and separation. Cash must cover each action, including upfront deposit; the reserve-breach indicator $B$ records minimum cash below the specified reserve before terminal refund, and $D_{\rm cash}$ denotes ever-distress. Sufficient cash (at least four tokens net of deposit for the baseline rule, no early rebate) makes all prescribed actions feasible.
+
+The provider chooses $e\in\{\text{none, placement, retention, both, decline}\}$ before outcomes. Decline yields zero. For accepted contracts let $p_e,b_e\in\{0,1\}$ indicate placement/retention. For raw truthful hire/flag kernels $h_t^0,f_t$, screen factor $\alpha$ and retention factor $\beta$, the active transition probabilities are
+\begin{equation}
+ h_t=\alpha h_t^0+.15p_e(1-f_t-\alpha h_t^0),\qquad
+ s=.70\beta+.50b_e(1-.70\beta).
+\end{equation}
+The remaining application mass not assigned to hire or flag is rejection; both failure branches have the same continuation for the modeled outcomes. Period 5 reuses the raw period-4 application kernel; the rule, cash, employment and readiness state still determine the available action. Parameters are fixed per input class and hypothetical. Training factors are inert under this rule. Let $h=h_3$, $y=h_5$. By enumerating the six disjoint high-cash histories (first hire retained twice, retained then separated, separated then rehire or miss, first miss then hire or miss),
+\begin{align}
+ J_e&=h+(1-h)y, & E_e&=hs^2+(1-hs)y, & K_e&=hs^2,\\
+ W_e&=h, & T_e&=hs. &&
+\end{align}
+A fresh final hire counts in $E_e$ but has not necessarily received a career wage. Hence $E_e-K_e$ is the fresh final hire probability. These are modeled events, not observed 90-day retention. The companion retains prior opening fixed-policy coordinate floors; the separate minima need not occur in the same world. They are jointly attainable for the deadline policy (minimizing $J$ forces $J=E=F$ and $K=0$, with $F=E-K$); they cannot all be attained for ever entry, since its minimum $E$ exceeds the sum of the minima of $K$ and $F$ by 0.29101 percentage points. Discounted career flows use $.85^{t-1}$, terminal reward $.85^5$; the argument below compares event probabilities and undiscounted provider receipts, not an optimized learner value.
+
+\subsection{Contract and feedback ledger}
+The provider retains a deposit $d$, pays automatic no-hire refund $r$ at horizon and unconditional rebate $g$ either after a fixed action or at horizon. Once-only fees $f_w,f_s$ are triggered by first paid work and first successful stay. The modeled restrictions $f_w+f_s\le1$ and $r+g\le d$ limit charges to a unit wage and returned deposits, respectively; they are feasibility conventions, not calibrated contracting practices. Wages precede fee debits. On each realized path cash after horizon equals
+\begin{equation}
+ c_5=c_0-d+\text{gross realized cash flows}-f_w I_w-f_s I_s+r(1-I_J)+g.
+\end{equation}
+The provider is risk-neutral over normalized transfers, overhead, effort costs and reputation loss. Resolution is distinct from refund entitlement; no additional settlement cost is specified. Given $v_z$ the total visibility probability among adverse evaluations in resolution group $z\in\{U,R\}$,
+\begin{align}
+ V_e &= (1-J_e)q_{e0}[(1-\sigma_0)v_U+\sigma_0v_R]
+       +J_e q_{e1}[(1-\sigma_1)v_U+\sigma_1v_R],\\
+ \Pi_e &= d-g+f_w W_e+f_s T_e-r(1-J_e)-o-k_e-\ell V_e.
+\end{align}
+Here $v_z=a_z\pi_z$ denotes all-adverse visibility: reach into eligible submission times visibility conditional on such submission. The descriptive H2 gap does not equal $v_U-v_R$ unless additional assumptions align the denominators.
+\clearpage
+\section{When placement incentives reverse}
+\begin{proposition}[Pairwise incentive boundary]
+For constant $q_{e0}=q_{e1}=q$ across effort, constant resolution and visibility schedules, $f_s=0$ and high cash, define $\lambda=\ell q(\sigma_0-\sigma_1)(v_U-v_R)$. With $\Delta$ applied to placement minus no added effort and $\Delta J>0$ (verified for all classes of the fixed bank),
+\begin{equation}
+\Delta\Pi=f_w\Delta W+(r-\lambda)\Delta J-\Delta k,
+\qquad
+\lambda^*=r+\frac{f_w\Delta W-\Delta k}{\Delta J}.
+\end{equation}
+Placement wins the pairwise comparison iff $\lambda<\lambda^*$; at equality the two payoffs tie.
+\end{proposition}
+\textit{Proof.} Holding $q$ and the group schedules fixed makes the visibility difference exactly $q(\sigma_0-\sigma_1)(v_U-v_R)\Delta J$. Subtract the profit equations and divide by the positive $\Delta J$. This does not rank the other three alternatives. $\square$
+
+We illustrate the boundary on the fixed synthetic input bank of 1,082 low-skill kernel labels (1,080 central labels plus two named closure paths) crossed with eight focal screen/retention regime rows: 8,656 pairs grouped by full consumed kernel plus factors into 800 classes. Of these, 352 active H5 signatures and 176 distinct baseline/quality payoff vectors suffice for the corresponding comparisons; the 800 are not independent samples or equiprobable observations. The retention-trigger calculation uses 168 active signatures. The exact decimal inputs and multiplicity map are supplied; the restriction is not the full earlier career-model support.
+
+For the illustrative high-cash contract $c_0=8,d=3,f_w=.5,f_s=g=0,r=.5,o=.10$, effort costs .04 each, $q=.25,\sigma_0=1,\sigma_1=0,v_U=1$, the 800 pointwise boundaries range from \LambdaLo{} to \LambdaHi{} tokens. Equal visibility ($v_R=1$) makes $\lambda=0$; linked visibility ($v_R=.25,\ell=4$) makes $\lambda=.75$. In this particular linked baseline both retention-containing actions are dominated by their counterparts without retention, and no added effort is profitable and optimal in every class. Placement nevertheless increases $J_e$ by 12.28--23.01 percentage points and $E_e$ by 8.75--17.32 points.
+
+\begin{figure}[h!]\centering
+\begin{tikzpicture}
+\begin{axis}[width=.88\linewidth,height=5.0cm,xmin=0,xmax=.65,ymin=0,ymax=7,
+ xlabel={Resolved all-adverse visibility $v_R$},ylabel={Reputation loss $\ell$},
+ xtick={0,.1,.2,.3,.4,.5,.6},ytick={0,1,2,3,4,5,6,7},tick label style={font=\footnotesize},label style={font=\small},legend style={font=\footnotesize,at={(.02,.98)},anchor=north west,draw=none,fill=white},grid=major,grid style={gray!17}]
+\addplot[teal,very thick,domain=0:.65,samples=90]{4*\LambdaLo/(1-x)};\addlegendentry{All placement below}
+\addplot[amber,very thick,dashed,domain=0:.65,samples=90]{4*\LambdaHi/(1-x)};\addlegendentry{All none above}
+\addplot[only marks,mark=*,mark size=2.7pt,ink] coordinates {(.25,4)};\node[font=\footnotesize,anchor=south east] at (axis cs:.25,4){Baseline};
+\end{axis}\end{tikzpicture}
+\caption{Pairwise sign regions at $q=.25,\sigma_0=1,\sigma_1=0,v_U=1$ with other payoff inputs fixed. Between curves the class matters; at a class-specific boundary there is a tie. More generally the curves divide $\ell q(\sigma_0-\sigma_1)(v_U-v_R)$ at the two endpoints. No plausibility distribution is asserted.}\label{fig:region}
+\end{figure}
+\clearpage
+\section{The matched-law nonidentification result}
+The previous proposition explains how all-adverse visibility can change incentives. The audit ordinarily sees only submissions. The following construction separates these layers; its schedules are class-specific and fixed \emph{before} action. It assumes independent learner draws, fixed adverse incidence and no strategic submission choice. Submission can depend on resolution; the model does not assert that endogenous selection on gains preserves the result.
+
+\begin{proposition}[Matched observable laws, opposite choices]\label{prop:matched}
+For each of the 800 classes of the stipulated input bank, there exist two resolution-dependent submission schedules under the high-cash contract and linked financial-resolution assumptions above such that:
+\begin{itemize}
+\item independent learners have the same multinomial law of eligible adverse submissions by resolution and visibility in both systems, including the probability of no submission;
+\item no additional effort is the unique optimal provider choice in system $A^*$, and placement is the unique optimal choice in $B^*$;
+\item the expected missing adverse mass is equal at fixed $q$ but lies in opposite resolution groups. Without known adverse incidence, even total expected missing mass need not be identified by the observed law.
+\end{itemize}
+The result concerns the stipulated mechanisms and contract, not actual market conduct.
+\end{proposition}
+\textit{Construction and proof.} Let $j=J_{\rm none}$ and $J_p=J_{\rm placement}$, with $0<j<J_p<1$. Set the adverse probability $q=1/4$. Under both systems financial resolution of an adverse evaluation follows no hire; all adverse submissions are eligible. Set conditional-on-submission visibility $\pi_U=1,\pi_R=1/4$. This is a boundary construction, not an open-set or common-schedule result. Choose reach probabilities as follows, applied to all effort options:
+\[
+\begin{array}{c|cc|c}
+  &a_U&a_R&\text{optimal effort (verified below)}\\\hline
+ A^*&1&(1-J_p)/(1-j)&\text{none}\\
+ B^*&j/J_p&1&\text{placement}
+\end{array}
+\]
+All reach probabilities lie in $(0,1]$. At the stated choices the unresolved and resolved submission masses are $qj$ and $q(1-J_p)$ in both systems. The per-learner law, in order unresolved visible, unresolved hidden, resolved visible, resolved hidden, no submission, is
+\begin{equation}\label{eq:law}
+(qj,\ 0,\ q(1-J_p)/4,\ 3q(1-J_p)/4,\ 1-q(j+1-J_p)).
+\end{equation}
+For the same cohort size, independent draws give identical multinomial count laws. In each system the provider's all-adverse visibility pair is $(a_U\pi_U,a_R\pi_R)$. Substitute the schedule in the profit equation for each of the five choices. By Proposition 1, $\lambda_A=1-(1-J_p)/(4(1-j))$ and $\lambda_B=j/J_p-1/4$. Exact evaluation verifies $\lambda_B<\lambda^*<\lambda_A$ in every class (minimum distances .00505070 and .19815470, respectively). Adding retention costs .04 without changing $J,W$; no-effort profit exceeds 2.20 in both systems. Thus the stated choices strictly beat all alternatives. Exact fraction evaluation and native-engine correspondence verify the comparisons. The smallest leads over the next choice are .02986736 in $A^*$ and .00062004 in $B^*$. These are finite checking results, not a proof over all possible career or feedback parameters.
+
+\clearpage
+\textbf{A reproducible single-class witness.} One input class has active kernel tuple
+\[ (\alpha h_3^0,f_3,\alpha h_5^0,f_5,.70\beta)=(\WitnessInputs). \]
+The placement lift gives $j=\WitnessJ$, $J_p=\WitnessJP$ (rounded). With the given schedules, its full profit comparisons appear below. This supplies a self-contained numerical existence witness in addition to the complete companion bank. Conditional on the exact stipulated inputs, the strict comparisons hold; rounding is not used to select the winners.
+\begin{table}[h!]\centering\small
+\caption{Constructed single-class witness: expected provider profit by effort in the two matched systems, normalized tokens. Values rounded; maximum in each column is unique.}\label{tab:witness}
+\begin{tabular}{@{}lrr@{}}\toprule
+Effort & System A & System B\\\midrule
+\MainWitnessRows
+\bottomrule\end{tabular}
+\end{table}
+
+\textbf{Finite audit versus conditional probability.} The conditional visibility gap is 75 percentage points, but the realized audit gap is random. If both groups have positive submission counts and there are $n_R$ resolved submissions, the visible resolved count $K_R\sim\mathrm{Binomial}(n_R,1/4)$. Then
+\[
+ D_{H2}=1-K_R/n_R,\qquad
+ \mathbb E[D_{H2}\mid n_R,\ n_U>0]=3/4,\qquad
+ \operatorname{Var}(D_{H2}\mid n_R,\ n_U>0)=\frac{3}{16n_R}.
+\]
+For $n_R=1$ the gap is 0 with probability $1/4$, 1 with probability $3/4$. Exactly .75 is attainable only if $4$ divides $n_R$. A separate fixed-count example (100 submissions per group, 100 versus 25 visible) gives exactly 75 points; it must not be conflated with a finite random realization of Eq.~\eqref{eq:law}.
+
+\textbf{Total missing mass and group allocation.} At fixed $q$, the observed adverse-submission probability is $p_S=q(j+1-J_p)$, hence expected missing adverse share is $m=q-p_S=q(J_p-j)$ (3.07--5.75\% across the classes). In $A^*$ all missing adverse evaluations are resolved, in $B^*$ all are unresolved. Pooled adverse visibility and expected per-learner reputation loss at the chosen efforts are equal; realized finite-census losses need not be equal. Thus even a known incidence $q$ and submission probability $p_S$ do not fix the missing group allocation.
+
+For the more general scaling argument, if $0<q\le1/2$, set $q'=2q$ in $B^*$ and halve both reach probabilities, keeping conditional visibility and all other model inputs unchanged. This is feasible because $q'\le1$ and the original reach probabilities are at most one. Every product $q a_z$ is preserved for every effort option; so is the profit for each option. The observation law is unchanged because each submission cell mass is unchanged and the no-submission cell is its complement. Missing mass increases by $q$ (25 percentage points at the stipulated $q=1/4$). No other adverse-dependent cost is specified in this model. Thus without $q$, even expected missing total can differ under the same law. Exact and native computations confirm this scaling on the same 800 classes. $\square$
+
+\clearpage
+\subsection{What additional information identifies the penalty?}
+Under the deterministic linked-resolution restriction ($\sigma_0=1,\sigma_1=0$), suppose that the same aligned cohort in one class has independently known ever-hire probability $0<x<1$ at the chosen effort. Adverse incidence $q$ is constant across hire outcomes and efforts, and the reach/visibility schedule is fixed across efforts. Let $u,b$ denote the visible unresolved and visible resolved adverse-submission probabilities \emph{per learner}, not conditional-on-submission rates. Then
+\[
+u=xqv_U,\qquad b=(1-x)qv_R,\qquad
+\boxed{\lambda=\ell\left(\frac{u}{x}-\frac{b}{1-x}\right)}.
+\]
+This identity follows by dividing the observed joint masses by the independent hire probabilities and subtracting. With known $\ell$ it identifies the effective penalty without separately identifying $q$, reach or visibility. Comparing with $\lambda^*$ still requires the contract and counterfactual action inputs. It does not identify missing adverse totals, a causal effect or observed provider effort in an unrestricted model. Mixed cohorts, nonlinked resolution, unknown $\ell$, outcome-dependent incidence and sampling error require separate analysis.
+
+For the witness, $u=.079903$, $b=.030844$ in both systems; $x_A=.319611$ and $x_B=.506498$ imply penalties .818669 and .381021, around threshold .613331 (rounded). Exact rational checks recover the penalty in all 1,600 system-class combinations, including unchanged penalties in 800 scaled-$q$ variants. An independent $x$ distinguishes the two constructed choices; H1's paid-start outcome is not ever hire.
+
+\textbf{Identification implications.} If the actual total $A$ of adverse evaluations and the complete actual count $S$ of unique adverse submissions are independently established for the same aligned units (one evaluation per unit), then the actual missing count is $A-S$. Knowing the probability $q$ and the probability $p_S$ identifies the expected share $q-p_S$, not the realized count; knowledge of $q$ alone is insufficient. Neither identifies a causal moderation effect or counterfactual service benefit. Causal interpretation would also demand evidence about common eligibility, response histories, visibility rules and the absence or handling of other outcome-dependent selection.
+
+These constructions demonstrate nonidentification under specific feasible schedules. They do not assert that real-world schedules have those forms, nor that the same reach pair works in every class. Inference under strategic or monotone selection on gains is a separate model question.
+\clearpage
+\section{Sensitivity and contract timing}
+\subsection{Robustness within and outside the stipulated bundle}
+Under the linked baseline the class-specific loss thresholds are 2.93829--3.31014. With $j=J_{\rm none}$ and $w=W_{\rm none}$, no-added-effort profit is $2.4+.5j+.5w-\ell(.0625+.1875j)$; its exit boundary is $(2.4+.5j+.5w)/(.0625+.1875j)$ (17.23936--27.51202). Under the baseline's dominance relations the provider chooses placement, then none, then decline as loss increases for each fixed class or prior, with ties at its boundaries. Other variables can reverse this pattern; the reported intervals are not estimated economic regimes.
+
+At loss 4, equal visibility, partial resolution $(\sigma_0,\sigma_1)=(.5,0)$ or independent resolution $(.5,.5)$ instead select placement in all classes. At loss 3, 772 choose placement and 28 none. Changing adverse quality can also reverse the result. If the probability falls by a relative fraction $\rho$ in both hire states for placement-containing options alone, its profit lead against none increases by $\rho(.25+.75J_p)$. This is an isolated hypothetical perturbation, not an estimated effect of quality. Break-even reductions range from 2.83593 to 5.92727 percent. At 6\%, all 800 select placement with positive exact lead, down to \QualityMinLead{} tokens; 176 distinct payoff vectors underlie this result. The lead is economically small.
+
+\begin{table}[h!]\centering\small
+\caption{Constructed choices when placement reduces adverse incidence by the stated relative percent; fixed linked baseline, loss 4. Counts are input classes, not frequencies.}\label{tab:quality}
+\begin{tabular}{@{}rrr@{}}\toprule
+Reduction (\%) & None & Placement\\\midrule
+\MainQualityRows
+\bottomrule\end{tabular}
+\end{table}
+
+\textbf{Fee trigger.} In these high-cash histories alone, a once-only .5 charge upon hire instead of first paid work is feasible. Its placement-minus-none profit is $.25\Delta J-.04$: 684 classes choose placement rather than 116 choosing none. Hire and first paid work are not interchangeable. This is not a general cash-dependent fee-on-hire extension.
+
+\textbf{Retention.} With high cash, zero reputation loss and fixed placement, a retention lift raises $T_e=hs$ but does not change $J_e$ or $W_e$; the incremental profit is $f_s h\Delta s-c_R$. In the constructed split-fee exercise ($c_0=8,d=1,f_w+f_s=1,r=g=0$, costs .04 per support), first-work-only payments select placement in all 800 classes, whereas first-stay-only compensation selects both in 718 and placement only in 82. The trigger targets a different event, but does not necessarily cover incremental retention cost. Other choices and feedback effects change this conclusion. All detailed tables and prior sensitivity grids remain in the technical record and machine-readable bank.
+\clearpage
+\subsection{Liquidity and timing}
+An equal unconditional rebate received earlier weakly protects reserves on an unchanged cash history. A cash-adaptive rule can nevertheless take a different action when more funds arrive. An optimizing learner could preserve the original path; no optimized welfare loss follows.
+
+Table~\ref{tab:timing} expands the selected matched timing contrasts. In the middle row the learner begins with 3, pays a 1.5 deposit, bridges (+1), builds (-1), and has 1.5 before an early .5 rebate. This makes the period-3 evidence application affordable but exhausts cash beneath the specified one-token reserve. Without the early rebate, the adaptive rule bridges instead. Consequently reserve breach increases by 100 points and distress increases by 70.31--87.92 points. The all-class result depends on the discrete cash thresholds and declared adaptive rule. It is not a prescription to delay refunds or a finding about actual learner distress.
+\begin{table}[h!]\centering\small
+\caption{Early (after period 2) minus horizon unconditional rebate; fixed placement lift .15, refund 0, reserve 1, 800 classes. Differences in deadline status, reserve breach and cash distress in percentage points; hire counts up/down/unchanged.}\label{tab:timing}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llllll@{}}\toprule
+$c_0,d,g$ & $f_w/f_s$ & $\Delta E$ & $\Delta B$ & $\Delta D_{\rm cash}$ & Hire counts\\\midrule
+\MainTimingRows
+\bottomrule\end{tabular}
+\end{table}
+
+\section{From possibility to evidence}
+The empirical questions are descriptive: whether $\Delta_{H1}>0$ and whether $\Delta_{H2}>0$ in predeclared finite populations. They are hypotheses to test, not predicted signs of all admissible models. Opposite signs, within-margin results and unresolved envelopes are all informative. Report sharp endpoints under audited assumptions. An illustrative five-point materiality margin is a prospective reporting convention, not a welfare or legal threshold; select and justify a practical margin with accountable reviewers before observing the data, and show endpoint sensitivity to alternatives. For a strict-positive hypothesis, support requires $L>0$, contradiction $U\le0$, otherwise indeterminacy. Practical magnitude and direction are separate. Unrestricted samples cannot settle a population claim; certified frame constraints may.
+
+\begin{itemize}
+\item \textbf{Outcome frame:} reconciled paid first enrollments, cancellations, no-offer and noncompletion records, actual start, deadline status, retention and dated official review visibility. Distinguish an offer from a paid start or realized earnings.
+\item \textbf{Submission frame:} independent initial adverse submissions, qualifying eligibility, resolution status at submission, alternative routes, withdrawal, appeal and coverage of the day-30 snapshot. To distinguish matched-law mechanisms, measure aligned ever-hire probability separately from H1 paid starts; also measure unsubmitted adverse evaluations and adverse incidence.
+\item \textbf{Contract mechanism:} accepted dated terms, actual payments/refunds, service effort and quality, work and cash histories, and credible alternative outcomes if effects are sought. No view-count or review-share statistic is a causal effect.
+\end{itemize}
+A neutral custodian could provide privacy-reviewed counts, certified caps or jointly feasible margins; no data-sharing commitment exists. Predeclare scope, clocks, policy versions, surfaces, eligibility and classification uncertainty. Protect small cells and overlapping releases; sampling uncertainty needs its own design. See the companion for admission rules. Nonresponse is not confirmation.
+\clearpage
+\section{Conclusion and reproducibility}
+Identical H2 submission laws can coexist with different provider incentives, even with known cohort size and submission rate. Independent same-cohort ever-hire probability and known reputation loss identify the effective penalty under the stated linked-resolution restrictions. Success-linked fees reward declared triggers, but the incremental reward can be offset by reputational costs. The analytical boundary and small sensitivity lead show why this is conditional, not universal.
+
+The next step is independently obtained data and human review. Strategic submission, learner inference and competitive equilibrium are separate research questions. We estimate no actual placement rate and adjudicate no dispute.
+
+\textbf{Availability.} The companion includes the exact unchanged synthetic bank, calculations, source digests, M09 technical record and M10 editorial record. This article states the model and an explicit witness; full support claims are reproducible from the bank. Provide archived Papers I and II and historical code to journal referees after privacy review. Their broader claims are not re-proved here.
+
+\textbf{Declarations.} The motivating inquiry is retrospective; the empirical protocol is prospective but unregistered and not ethics-approved. No recruitment, private records, stakeholder contact or ethical exemption is asserted. Accountable authorship, funding, conflicts, AI-assistance disclosure, independent human methodological review, bilingual factual review, privacy/release review and comparable factual-response opportunity remain pending. AI-assisted adversarial reviews are not independent human validation. The manuscript is a conditional review candidate, not an accepted peer-reviewed publication.
+
+\clearpage
+\begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\bibitem{manski} Manski, C. F. (1990). Nonparametric bounds on treatment effects. \emph{American Economic Review}, 80(2), 319--323.
+\bibitem{lee} Lee, D. S. (2009). Training, wages, and sample selection: Estimating sharp bounds on treatment effects. \emph{Review of Economic Studies}, 76(3), 1071--1102. \href{https://doi.org/10.1111/j.1467-937X.2009.00536.x}{\nolinkurl{doi:10.1111/j.1467-937X.2009.00536.x}}.
+\bibitem{hall} Hall, P. (1935). On representatives of subsets. \emph{Journal of the London Mathematical Society}, 10, 26--30. \href{https://doi.org/10.1112/jlms/s1-10.37.26}{\nolinkurl{doi:10.1112/jlms/s1-10.37.26}}.
+\bibitem{dw} Dellarocas, C., \& Wood, C. A. (2008). The sound of silence in online feedback: Estimating trading risks in the presence of reporting bias. \emph{Management Science}, 54(3), 460--476. \href{https://doi.org/10.1287/mnsc.1070.0747}{\nolinkurl{doi:10.1287/mnsc.1070.0747}}.
+\bibitem{hu09} Hu, N., Zhang, J., \& Pavlou, P. A. (2009). Overcoming the J-shaped distribution of product reviews. \emph{Communications of the ACM}, 52(10), 144--147. \href{https://doi.org/10.1145/1562764.1562800}{\nolinkurl{doi:10.1145/1562764.1562800}}.
+\bibitem{hu17} Hu, N., Pavlou, P. A., \& Zhang, J. (2017). On self-selection biases in online product reviews. \emph{MIS Quarterly}, 41(2), 449--471.
+\bibitem{tadelis} Tadelis, S. (2016). Reputation and feedback systems in online platform markets. \emph{Annual Review of Economics}, 8, 321--340. \href{https://doi.org/10.1146/annurev-economics-080315-015325}{\nolinkurl{doi:10.1146/annurev-economics-080315-015325}}.
+\bibitem{nosko} Nosko, C., \& Tadelis, S. (2026). The limits of reputation in platform markets: An empirical analysis and field experiment. \emph{Quantitative Marketing and Economics}, 24, article 9. \href{https://doi.org/10.1007/s11129-026-09313-1}{\nolinkurl{doi:10.1007/s11129-026-09313-1}}.
+\bibitem{mayzlin} Mayzlin, D., Dover, Y., \& Chevalier, J. (2014). Promotional reviews: An empirical investigation of online review manipulation. \emph{American Economic Review}, 104(8), 2421--2455. \href{https://doi.org/10.1257/aer.104.8.2421}{\nolinkurl{doi:10.1257/aer.104.8.2421}}.
+\bibitem{bolton18} Bolton, G. E., Greiner, B., \& Ockenfels, A. (2018). Dispute resolution or escalation? The strategic gaming of feedback withdrawal options in online markets. \emph{Management Science}, 64(9), 4009--4031. \href{https://doi.org/10.1287/mnsc.2017.2802}{\nolinkurl{doi:10.1287/mnsc.2017.2802}}.
+\bibitem{bolton23} Bolton, G. E., Breuer, K., Greiner, B., \& Ockenfels, A. (2023). Fixing feedback revision rules in online markets. \emph{Journal of Economics \& Management Strategy}, 32(2), 247--256. \href{https://doi.org/10.1111/jems.12512}{\nolinkurl{doi:10.1111/jems.12512}}.
+\bibitem{hm} Holmstr\"om, B., \& Milgrom, P. (1991). Multitask principal-agent analyses: Incentive contracts, asset ownership, and job design. \emph{Journal of Law, Economics, and Organization}, 7 (special issue), 24--52. \href{https://doi.org/10.1093/jleo/7.special_issue.24}{\nolinkurl{doi:10.1093/jleo/7.special_issue.24}}.
+\bibitem{courty} Courty, P., \& Marschke, G. (2004). An empirical investigation of gaming responses to explicit performance incentives. \emph{Journal of Labor Economics}, 22(1), 23--56. \href{https://doi.org/10.1086/380402}{\nolinkurl{doi:10.1086/380402}}.
+\bibitem{heckman} Heckman, J. J., Heinrich, C. J., \& Smith, J. A. (2002). The performance of performance standards. \emph{Journal of Human Resources}, 37(4), 778--811.
+\end{thebibliography}
+\end{document}

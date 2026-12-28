@@ -1,0 +1,4 @@
+cap,min_group1_nonvisible,min_group0_visible,min_gap_exact,max_group1_visible,max_group0_nonvisible,max_gap_exact
+20,4,16,9/56,10,10,18/35
+50,20,30,-1/14,28,22,417/682
+100,47,53,-1007/3317,57,43,6881/9711
