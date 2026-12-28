@@ -1,0 +1,50 @@
+II-M18 EXECUTED QUALIFICATION — 2026-12-28
+Prepared and installed M17 manifests match; both payloads SHA-256 verified.
+Rscript (R) version 4.5.3 (2026-03-11)
+
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M18 M17 manifest correspondence: 145 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M18 core: complete count, nonrectangular two-world witness, actual added row, missing endpoint rejected
+Rscript verify.R expected
+independent k003:employment_zero:01 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 1 
+independent k003:employment_zero:02 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 0 
+independent k003:employment_ten:01 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 0 
+independent k009:employment_zero:01 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 1 
+independent k009:employment_zero:02 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 1 
+independent k009:employment_zero:03 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 0 
+independent k009:employment_ten:01 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 0 
+independent k009:mandate:01 all 306108 closure + 1080 finite worlds; exact-support replay and global pricing; admitted 0 
+II-M18 independent verification: all five cells, all candidate rounds, complete relational closure, forward trajectory replay, global policy pricing, row membership and final bounds
+Rscript verify-report.R expected
+II-M18 30-cell report: 19 closed, 5 infeasible, 6 retained bounded regret cells; M17 inherited rows unchanged
+
+Rscript tests/test-mutants.R
+REJECTED coverage REF18 coverage 
+REJECTED support REF18_SUPPORT 
+REJECTED dual REF18_GLOBAL_PRICE 
+REJECTED extrema REF18 group extrema 
+REJECTED path REF18_SEPARATION_MEMBERSHIP 
+REJECTED admission REF18_ROW_ADMISSION 
+II-M18 6 independent-verifier output mutations rejected
+
+k003:employment_zero:01 master 1602 full 0.080154620 0.000000000 0.165592565 interval 0.080154620 0.097999674 gap 0.0178 added 1 CONTINUE 
+k003:employment_zero:02 master 1603 full 0.094338050 0.000000000 0.145947341 interval 0.094338050 0.094338051 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+k003:employment_ten:01 master 1603 full 0.098691144 0.100000000 0.075035156 interval 0.098691144 0.098691145 gap 1.09e-09 added 0 CLOSED_NUMERIC 
+k009:employment_zero:01 master 1602 full 0.207140342 0.000000000 -0.054217545 interval 0.207140342 0.222449888 gap 0.0153 added 1 CONTINUE 
+k009:employment_zero:02 master 1603 full 0.213279910 0.000000000 0.062960901 interval 0.213279910 0.221930731 gap 0.00865 added 1 CONTINUE 
+k009:employment_zero:03 master 1604 full 0.214185110 0.000000000 0.076168237 interval 0.214185110 0.214185111 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+k009:employment_ten:01 master 1604 full 0.214185110 0.000000000 0.076168237 interval 0.214185110 0.214185111 gap 1.21e-09 added 0 CLOSED_NUMERIC 
+k009:mandate:01 master 1604 full 0.150000000 0.000000000 0.210907869 interval 0.210907869 0.210907870 gap 1.53e-09 added 0 CLOSED_NUMERIC 
+II-M18 reproduction: all 10 CSV tables byte-identical
+
+Scope: five targeted cells; 8 candidate rounds; 306108 labelled closure trajectories + 1080 finite worlds per round.
+Three row insertions, two distinct endpoints sequences. All five cells closed numerically.
+The stage-game graph and J1/J2 / non-targeted objective certificates are inherited M17, not newly executed here.
+Independent normalized forward replay + relational closure join separate from grouped-polynomial production.
+All 10 CSV tables reproduced byte-identically, including full 30-cell report.
+Preview generated and visually inspected. No Git writes to actual repository performed.

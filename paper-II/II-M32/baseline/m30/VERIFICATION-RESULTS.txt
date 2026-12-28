@@ -1,0 +1,28 @@
+II-M30 v0.30.0-research — verification record — 2026-12-28
+BASELINE: PASS — 358 inherited baseline files plus every inherited config
+matched the installed M29 subject manifest; equilibrium design reproduced.
+CORE: PASS — independent exact rational vertex construction, cell
+membership, halfspace/boundary coverage, analytic regret fixture and
+uniform utility offset. Captured LP degeneracy fixtures: 2/2 PASS.
+PRODUCTION: PASS — all six panel shards, 36 contexts, 648 globally priced
+LPs (648 pricing phases closed), 288 inherited + 288 new anchors
+(573/576 numerically closed; 285/288 new); 357/360 posterior intervals
+closed; 3 bounded anchors and 3 bounded posteriors retained explicitly.
+388 new full-support replays; 830,943,540 declared fixed-world /
+policy-mixture evaluations, excluding reference and inherited replays.
+REPORT: PASS — independent aggregation of all 180 question evaluations
+and all 72 best-question decisions, with 180/180 material classifications.
+SEMANTIC MUTANTS: PASS — 16/16 rejected on actual merged CSVs, including
+wrong preference geometry, missing cells, false prior bindings, invalid
+LP dual/price, false anchors, posterior, finite comparator, aggregate
+gain, best-question and extrema claims.
+REPRODUCTION: PASS (one context) — independently rerun d01 matched
+all 24 shared and context-local CSV tables byte-for-byte against merged
+expected. A second full 36-context production run was NOT executed;
+make reproduce is supplied for that separate expensive check.
+REFERENCE: PASS — 36/36 contexts, 648/648 LPs, 360/360 posterior intervals,
+388/388 new full-support replays. All six final reference panel invocations
+completed cleanly; reported pricing, extrema, provenance, source witnesses,
+and interval arithmetic independently checked.
+No empirical calibration; all results conditional on inherited model.
+No Git mutation or push was performed by this milestone.

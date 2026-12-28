@@ -1,0 +1,25 @@
+Rscript tests/test-mutants.R
+II-M32 report d32 p01 all 3 error budgets / 7 cost profiles
+II-M32 report d32 p02 all 3 error budgets / 7 cost profiles
+II-M32 actual merged subject shard correspondence d32 PASS
+REJECTED wrong-error-budget : REF32_ERROR_DESIGN 
+REJECTED wrong-profile : REF32_PROFILE_DESIGN 
+REJECTED wrong-cost : REF32_COST_VALUES 
+REJECTED missing-union-vertex : REF32_UNION_GEOMETRY 
+REJECTED false-root-equivalence : REF32_UNION_SPEC 
+REJECTED missing-posterior : REF32_POSTERIOR_SCOPE 
+REJECTED wrong-master : REF32_MASTER 
+REJECTED false-anchor : REF32_ANCHOR_INHERIT 
+REJECTED fake-global-price : REF30_GLOBAL_PRICE 
+REJECTED false-hull : REF32_HULL_VALUE 
+REJECTED invalid-hull-dual : REF32_HULL_DUAL 
+REJECTED invalid-witness-mass : REF32_WITNESS_MASS 
+REJECTED false-posterior : REF32_POSTERIOR_INTERVAL 
+REJECTED false-leaf : REF32_REPORT_LEAF 
+REJECTED false-path-cost : REF32_TREE_PATH 
+REJECTED false-menu : REF32_MENU 
+REJECTED false-region : REF32_REGION_ENDPOINT 
+REJECTED missing-region : REF32_REGION_SET 
+REJECTED false-ambiguity-penalty : REF32_AMBIGUITY_PENALTY 
+REJECTED false-summary : REF32_SUMMARY_GAIN 
+II-M32 20 semantic verifier mutants rejected

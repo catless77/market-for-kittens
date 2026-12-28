@@ -1,0 +1,5 @@
+"protocol","trigger","revision"
+"frozen","never","none"
+"worker_first","first_vacancy_change","one_ordered_sweep"
+"firm_first","first_vacancy_change","one_ordered_sweep"
+"closure","first_vacancy_change","reachable_sink_selector_panel"
