@@ -1,0 +1,12 @@
+id,family,kind,inspection_date,displayed_date,date_status,retrieval,locator,url,admission
+T01a,T01,complainant_post,2026-12-28,2026-12-25,widget_datetime,browser_text_observed,post 1438,https://t.me/jav_junior/1438,testimony_only
+T01b,T01,complainant_attachments,2026-12-28,2026-12-25,widget_datetime,browser_media_not_rendered,album posts 1439-1448,https://t.me/jav_junior/1447,index_only
+T01c,T01,complainant_followup,2026-12-28,2026-12-25,widget_datetime,browser_text_observed,post 1449; linked 1449-1451 media,https://t.me/jav_junior/1449,testimony_only
+T02,T01,referenced_video,2026-12-28,,unknown,playback_unavailable,09:33 referred to by T01a,https://www.youtube.com/watch?v=rul3esLHB_E&t=573s,not_admitted
+P09v,P,platform_rules,2026-12-28,2026-10-21,effective_date,web_text_observed,sections 1.1-1.3; 2; 3.2; 4; 5; 6; 7; 13-15,https://wiki.2r.ru/s/85e8f1c3-24be-4dc3-b7bd-2bb8ae5e79bd/doc/verifikaciya-otzyvov-ThmSS8QQOz,stated_policy_only
+P09n,P,referenced_negative_rules,2026-12-28,,unknown,not_retrieved,referenced in P09v section 2,,not_admitted
+P10,P,platform_directory,2026-12-28,,snapshot_only,web_text_observed,FAQ and ecosystem sections,https://2r.ru/mentors,stated_policy_only
+P11,P,platform_statement,2026-12-28,,unknown,web_text_observed,post 3603 via channel context,https://t.me/s/m0rtymerr_channel?before=3618,attributed_position_only
+P13,P,mentor_profile,2026-12-28,,snapshot_only,web_text_observed,services; tariffs; agreement section; reviews,https://2r.ru/mentors/5f536aa3895e3d25892ad3ab91efb91f,advertised_terms_only
+P14,REV1,published_positive_review,2026-12-28,,unknown,web_text_observed,post 8156 and mirrored on P13; experienced Java service,https://t.me/s/it_mentors/8156,selected_testimony_only
+P15,P,platform_subscription_offer,2026-12-28,,snapshot_only,web_text_observed,public subscription offer; not case contract,https://2r.ru/public-offerta,wrong_scope_for_case

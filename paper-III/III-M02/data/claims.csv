@@ -1,0 +1,20 @@
+claim_id,source_id,proposition_class,status,case_specific,evidence_needed
+C01,T01a,post_exists_and_claims_refund_assurance,source_observed,yes,original dated chats and complete applicable promise terms
+C02,T01a,actual_contract_149k_plus_50_percent,unverified,yes,signed contract and payment receipts
+C03,T01a,reported_alternative_79k_plus_120_percent,unverified,yes,versioned offer and comparable service scope
+C04,T01a,actual_refund_73000,unverified,yes,redacted bank evidence and settlement text
+C05,T01a,substantive_sessions_six_of_eight,unverified,yes,agreed session definitions and complete dated delivery ledger
+C06,T01a,zero_autoapplications_in_reported_window,unverified,yes,eligibility activation and execution records
+C07,T01a,review_route_required_offer_metadata,unverified,yes,historical bot version and alternative routes
+C08,T01a,review_not_published_after_resolution,unverified,yes,submitted text and event reason records plus documented withdrawal or appeal state
+C09,T01c,Nazarov_allegedly_used_settlement_as_reason,unverified,yes,complete correspondence and response opportunity
+C10,T02,actual_video_refund_guarantee,not_retrieved,yes,lawfully supplied recording or transcript with context
+C11,P09v,document_recognizes_no_offer_reviews,source_observed,no,dated route and implementation audit
+C12,P09v,negative_reviews_follow_separate_extended_procedure,source_observed,no,separate regulation and version linkage
+C13,P11,statement_describes_incomplete_placement_statistics,source_observed,no,dated complete cohort and audit frame
+C14,P11,statement_describes_negotiated_terminations_and_subjective_filter,source_observed,no,versioned actual publication rules and logs
+C15,P13,current_mentor_card_advertises_mixed_fee_menus_and_services,source_observed,no,historical accepted service agreement
+C16,P14,selected_positive_experienced_Java_review_is_public,source_observed,no,underlying outcome records independent of publisher
+C17,T01b,album_and_media_references_present,source_observed,yes,readable original screenshots with participant consent
+C18,P10,FAQ_claims_both_review_valences_publish,source_observed,no,independent all-engagement and all-review audit
+C19,P15,platform_subscription_offer_is_not_the_individual_mentoring_contract,scope_excluded,yes,learner-specific contract

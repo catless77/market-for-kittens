@@ -1,0 +1,4 @@
+"scenario","N","lower","upper","classification"
+"complete",200,0.6,0.6,"POSITIVE_MATERIAL"
+"missing",130,-0.238095238095238,0.619047619047619,"UNRESOLVED"
+"equal",200,0,0,"WITHIN_MARGIN"

@@ -1,0 +1,10 @@
+source_id,inspection_date,service_group,menu_option,displayed_fixed_rub,displayed_postpayment_pct,admission
+P13,2026-12-28,novice,1,99000,120,advertised_snapshot
+P13,2026-12-28,novice,2,129000,80,advertised_snapshot
+P13,2026-12-28,novice,3,149000,30,advertised_snapshot
+P13,2026-12-28,experienced,1,49000,150,advertised_snapshot
+P13,2026-12-28,experienced,2,69000,100,advertised_snapshot
+P13,2026-12-28,experienced,3,129000,20,advertised_snapshot
+P13,2026-12-28,stack_change,1,49000,150,advertised_snapshot
+P13,2026-12-28,stack_change,2,69000,100,advertised_snapshot
+P13,2026-12-28,stack_change,3,129000,20,advertised_snapshot

@@ -1,0 +1,13 @@
+fresh-regimes.csv: OK
+fresh-witnesses.csv: OK
+ledger-grid.csv: OK
+Empirical rows: 0  (no data collected)
+PASS 1134 exhaustive small-count comparisons; endpoint witnesses; exact margin, frame, maturity and source-admission checks; II-M38 selected evidence correspondence.
+PASS exact generated CSV replay
+./test-mutants.sh
+PASS rejected: missing_upper
+PASS rejected: missing_lower
+PASS rejected: lower_strict
+PASS rejected: upper_margin
+PASS rejected: incomplete_scope
+PASS rejected: maturity
