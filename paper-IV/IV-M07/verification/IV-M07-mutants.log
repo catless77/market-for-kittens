@@ -1,0 +1,22 @@
+PASS killed collapse monitor catalogue
+PASS killed ignore alternate monitor
+PASS killed ignore A attribution
+PASS killed ignore B attribution
+PASS killed drop team reward
+PASS killed double A team reward
+PASS killed double B team reward
+PASS killed omit cost uncertainty
+PASS killed omit team payroll
+PASS killed wrong firm pool slope
+PASS killed ignore joint cost
+PASS killed ignore harmful response flag
+PASS killed ignore productive response flag
+PASS killed ignore false discipline
+PASS killed drop raw conservation
+PASS killed fill missing endpoint
+PASS killed omit connected union
+PASS killed fill gap
+PASS killed erase group-only failure distinction
+PASS killed erase common success
+PASS killed incorrect union length
+PASS 21 compiled semantic mutants

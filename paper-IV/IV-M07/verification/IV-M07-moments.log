@@ -1,0 +1,41 @@
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 3 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 3 shared_record
+PASS IV-M06 reference asymmetric moments and reservation constructed_B 3 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_B 3 shared_record
+PASS IV-M06 reference asymmetric moments and reservation constructed_C 3 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_C 3 shared_record
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 5 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_B 5 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_C 5 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 5 shared_record
+PASS careful_review constructed_A 3 private_free
+PASS careful_review constructed_A 3 shared_record
+PASS careful_review constructed_B 3 private_free
+PASS careful_review constructed_B 3 shared_record
+PASS careful_review constructed_C 3 private_free
+PASS careful_review constructed_C 3 shared_record
+PASS careful_review constructed_A 5 private_free
+PASS careful_review constructed_B 5 private_free
+PASS careful_review constructed_C 5 private_free
+PASS careful_review constructed_A 5 shared_record
+PASS precision_review constructed_A 3 private_free
+PASS precision_review constructed_A 3 shared_record
+PASS precision_review constructed_B 3 private_free
+PASS precision_review constructed_B 3 shared_record
+PASS precision_review constructed_C 3 private_free
+PASS precision_review constructed_C 3 shared_record
+PASS precision_review constructed_A 5 private_free
+PASS precision_review constructed_B 5 private_free
+PASS precision_review constructed_C 5 private_free
+PASS precision_review constructed_A 5 shared_record
+PASS low_burden constructed_A 3 private_free
+PASS low_burden constructed_A 3 shared_record
+PASS low_burden constructed_B 3 private_free
+PASS low_burden constructed_B 3 shared_record
+PASS low_burden constructed_C 3 private_free
+PASS low_burden constructed_C 3 shared_record
+PASS low_burden constructed_A 5 private_free
+PASS low_burden constructed_B 5 private_free
+PASS low_burden constructed_C 5 private_free
+PASS low_burden constructed_A 5 shared_record
+PASS 640 oriented rows (160 frozen + 480 alternate); 30 alternate direct asymmetric exact comparisons

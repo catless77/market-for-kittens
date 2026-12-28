@@ -1,0 +1,74 @@
+shasum -a 256 -c SHA256SUMS >/dev/null
+python3 test_mutants.py
+PASS killed ignore A attribution
+PASS killed ignore B attribution
+PASS killed discard team reward
+PASS killed double A reward
+PASS killed omit team payroll
+PASS killed omit cost shock
+PASS killed reward solo output
+PASS killed omit B physical output
+PASS killed omit raw moment conservation
+PASS killed omit credited predecessor check
+PASS killed reverse slope direction
+PASS killed admit open singleton
+PASS killed open boundary witness
+PASS killed drop internal ties
+PASS killed ignore B deviations
+PASS killed drop weak A ties
+PASS killed omit signing cap
+PASS killed admit negative signing transfer
+PASS killed ignore tied responses
+PASS killed ignore other scenarios
+PASS killed omit no-pure guard
+PASS killed ignore harm
+PASS killed ignore productivity
+PASS killed ignore error cap
+PASS killed reject equality at error cap
+PASS killed charge just one transfer
+PASS killed ignore B participation
+PASS 27 compiled semantic mutants
+PASS 188 semantic assertions
+PASS exact moments and original M05 response constructed_A 3 private_free
+PASS exact moments and original M05 response constructed_A 3 shared_record
+PASS exact moments and original M05 response constructed_B 3 private_free
+PASS exact moments and original M05 response constructed_B 3 shared_record
+PASS exact moments and original M05 response constructed_C 3 private_free
+PASS exact moments and original M05 response constructed_C 3 shared_record
+PASS exact moments and original M05 response constructed_A 5 private_free
+PASS exact moments and original M05 response constructed_B 5 private_free
+PASS exact moments and original M05 response constructed_C 5 private_free
+PASS exact moments and original M05 response constructed_A 5 shared_record
+PASS exact cells A5_private_nominal team 0 scenarios 1 feasible 9
+PASS exact cells A5_private_nominal team 1/40 scenarios 1 feasible 5
+PASS exact cells A5_private_nominal team 1/20 scenarios 1 feasible 3
+PASS exact cells A5_private_nominal team 1/10 scenarios 1 feasible 0
+PASS exact cells A5_private_nominal team 3/20 scenarios 1 feasible 0
+PASS exact cells A5_private_strict_errors team 0 scenarios 1 feasible 0
+PASS exact cells A5_private_strict_errors team 1/40 scenarios 1 feasible 0
+PASS exact cells A5_private_strict_errors team 1/20 scenarios 1 feasible 0
+PASS exact cells A5_private_strict_errors team 1/10 scenarios 1 feasible 0
+PASS exact cells A5_private_strict_errors team 3/20 scenarios 1 feasible 0
+PASS exact cells A5_records_uncertain team 0 scenarios 8 feasible 0
+PASS exact cells A5_records_uncertain team 1/40 scenarios 8 feasible 0
+PASS exact cells A5_records_uncertain team 1/20 scenarios 8 feasible 0
+PASS exact cells A5_records_uncertain team 1/10 scenarios 8 feasible 0
+PASS exact cells A5_records_uncertain team 3/20 scenarios 8 feasible 0
+PASS exact cells H3_all_nominal team 0 scenarios 6 feasible 15
+PASS exact cells H3_all_nominal team 1/40 scenarios 6 feasible 15
+PASS exact cells H3_all_nominal team 1/20 scenarios 6 feasible 9
+PASS exact cells H3_all_nominal team 1/10 scenarios 6 feasible 3
+PASS exact cells H3_all_nominal team 3/20 scenarios 6 feasible 0
+PASS exact cells H3_all_uncertain team 0 scenarios 36 feasible 0
+PASS exact cells H3_all_uncertain team 1/40 scenarios 36 feasible 0
+PASS exact cells H3_all_uncertain team 1/20 scenarios 36 feasible 0
+PASS exact cells H3_all_uncertain team 1/10 scenarios 36 feasible 0
+PASS exact cells H3_all_uncertain team 3/20 scenarios 36 feasible 0
+PASS exact cells H5_private_uncertain team 0 scenarios 12 feasible 0
+PASS exact cells H5_private_uncertain team 1/40 scenarios 12 feasible 0
+PASS exact cells H5_private_uncertain team 1/20 scenarios 12 feasible 0
+PASS exact cells H5_private_uncertain team 1/10 scenarios 12 feasible 0
+PASS exact cells H5_private_uncertain team 3/20 scenarios 12 feasible 0
+PASS 1204 exact arrangement cells; 30 group/rate summaries; 6 selection rows; 7 selected response witnesses
+PASS 36344 independent CSV/cell assertions; 1204 complete cells; 7 selected response ledgers
+PASS exact six-CSV regeneration.
