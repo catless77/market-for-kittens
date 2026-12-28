@@ -1,0 +1,9 @@
+id,family,kind,retrieved,displayed_date,date_status,url,scope,admission
+P16,P,current_public_statistics,2026-12-28,2026-12-28,page_update_label,https://2r.ru/statistics,headline; methodology; FAQ; displayed metrics,source_level_only
+P17,P,dashboard_announcement,2026-12-28,,exact_post_date_not_established,https://t.me/m0rtymerr_channel/3672,body read at https://t.me/s/m0rtymerr_channel?before=3683 lines 228-241; forwarded from linked reviews channel,attributed_position_only
+P18,P,channel_scope_announcement,2026-12-28,,exact_post_date_not_established,https://t.me/m0rtymerr_channel/3244,body read at https://t.me/s/m0rtymerr_channel?before=3250 lines 283-287; specified offers-channel policy,attributed_position_only
+P19,P,mentor_recruitment_page,2026-12-28,,snapshot_only,https://2r.ru/become-mentor,recruitment statistics; verification and dispute handling language,stated_policy_only
+P20,P,platform_article,2026-12-28,,exact_post_date_not_established,https://2r.ru/blog/articles/kursy-s-trudoustroystvom-v-it-kak-rabotayut-garantii-i-na-chto-smotret-pered-obucheniem,selected offer dataset description; attributed incentive argument,attributed_position_only
+L01,academic,methodology,2026-12-28,2005,publication_year,https://doi.org/10.1016/j.ijar.2004.10.006,abstract inspected via publisher search result; reopen unavailable,methodological_context_only
+L02,academic,methodology,2026-12-28,2017,publication_year,https://aisel.aisnet.org/misq/vol41/iss2/8/,journal repository abstract and metadata,methodological_context_only
+L03,academic,matching,2026-12-28,2020,publication_year,https://websites.umich.edu/mmustata/Slides_Lecture8_565.pdf,lecture 8 page 3 Hall theorem,mathematical_context

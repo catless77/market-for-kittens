@@ -1,0 +1,9 @@
+III-M06 verification — 2026-12-28
+Repository entry 467f89e (M05 complete); III-M01–M05 manifests verified.
+PASS 46 source pins, 22 exact local copies; full III-M01–M05 source manifests matched.
+PASS independent exact-rational synthetic witness, omitted-cap (through 50 plus breakpoints 32/33), margin and funnel arithmetic.
+PASS finite support counts, breakpoint identities, sensitivity and empty empirical gates.
+PASS exact byte-for-byte table replay and manuscript/PDF identity guards.
+PASS pdflatex two-pass build, no overfull boxes, undefined references or LaTeX errors.
+PASS PDF opened and parsed (12 substantive pages); numerical anchors checked; all page renders inspected together, revised margin table and reference/reproduction page examined separately.
+M06 is editorial/consolidation qualification only. No full-support II-M38 or predecessor model replay claimed; M01–M05 historical verification receipts remain in frozen payloads. No external referee, new empirical record, case adjudication, outreach or publication.
