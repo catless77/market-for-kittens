@@ -1,0 +1,54 @@
+Qualification environment: Rscript (R) version 4.5.3 (2026-03-11)
+Date: 2026-12-27
+Canonical run: make qualify
+
+cd baseline && shasum -a 256 -c INPUT-SHA256SUMS
+m01-funnel.csv: OK
+m03-allocation.csv: OK
+m03-cohort.csv: OK
+m03-screening.csv: OK
+m03-signals.csv: OK
+m03-states.csv: OK
+m03-strata.csv: OK
+Rscript --vanilla verify.R expected config
+PASS independent reference: 447682 cells; bridge 12096; funnel 32256; kernel 31200; terminal 30; policy 60000; action_values 125400; evaluation 26400; trajectory 157500; bounds 2640; menu 160 
+Rscript --vanilla tests/test-core.R
+PASS explicit 4096 policy/adversary pairs; joint-row minimization, switching nature, tie and domain checks
+PASS 1008 M03 strata bridges, 1200 transition rows, wage/skill/retention timing, zero capacity and noncanonical support-boundary witness
+PASS 3000 matched unrestricted/truthful decisions, no canonical inaccurate action tie, fixed-world robust bound and state probabilities
+Rscript --vanilla tests/test-mutants.R expected
+REJECT drop one prior stratum bridge:KEY 
+REJECT misstate prior retained mass bridge:VALUE_retained 
+REJECT reach/retention conflation funnel:VALUE_retained 
+REJECT no screening mislabeled as rejection funnel:VALUE_rejected 
+REJECT policy uses unknown latent group funnel:VALUE_none 
+REJECT wrong capacity path kernel:VALUE_J 
+REJECT salary credited too early kernel:VALUE_wage 
+REJECT learning does not change skill kernel:VALUE_U1 
+REJECT lost training cost kernel:VALUE_cost 
+REJECT new appointment transitions incorrectly kernel:VALUE_E0_00 
+REJECT retention misses separation kernel:VALUE_separation 
+REJECT duplicate state/action kernel:KEY 
+REJECT terminal value omitted terminal:VALUE_value 
+REJECT employment indicator corrupted terminal:VALUE_employment 
+REJECT wrong optimal action policy:VALUE_action 
+REJECT horizon value corrupted policy:VALUE_value 
+REJECT lost tie/runner-up information policy:NA_margin 
+REJECT optimistic instead of pessimistic world action_values:VALUE_lower 
+REJECT wrong worst world action_values:VALUE_worst 
+REJECT changed chosen flag action_values:VALUE_chosen 
+REJECT discounted flow omitted evaluation:VALUE_discounted_flow 
+REJECT terminal accounting wrong evaluation:VALUE_discounted_terminal 
+REJECT regret changed evaluation:VALUE_regret_utility 
+REJECT fixed world falsely given robust guarantee evaluation:NA_rectangular_bound 
+REJECT incorrect employed state mass trajectory:VALUE_employed_end 
+REJECT on-job skill lost trajectory:VALUE_competent_end 
+REJECT event accounting wrong trajectory:VALUE_training 
+REJECT fixed-world minimum changed bounds:VALUE_worst_fixed_value 
+REJECT regret selection omitted menu:VALUE_policies 
+REJECT schema incomplete menu:SCHEMA 
+PASS 30 diagnostic-specific output mutations
+II-M04: bridge 1008; funnel 2688; kernel 1200; terminal 10; policy 6000; action_values 11400; evaluation 1200; trajectory 7500; bounds 240; menu 32 
+PASS independent reference: 447682 cells; bridge 12096; funnel 32256; kernel 31200; terminal 30; policy 60000; action_values 125400; evaluation 26400; trajectory 157500; bounds 2640; menu 160 
+PASS: ten fresh CSVs byte-identical to frozen expected outputs
+II-M04 QUALIFIED: M03 bridge, finite-horizon career MDP, rectangular robustness, two objectives, independent reference

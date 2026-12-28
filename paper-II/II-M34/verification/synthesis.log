@@ -1,0 +1,12 @@
+/nix/store/j0hldai2k6ch691p6dlh4v75c1ym73mq-bash-5.3p9/bin/bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8): No such file or directory
+During startup - Warning messages:
+1: Setting LC_CTYPE failed, using "C" 
+2: Setting LC_COLLATE failed, using "C" 
+3: Setting LC_TIME failed, using "C" 
+4: Setting LC_MESSAGES failed, using "C" 
+5: Setting LC_MONETARY failed, using "C" 
+null device 
+          1 
+null device 
+          1 
+PASS synthesis: static funnel, strategic grid, 10 liquidity cases, horizon and duration, 324 objective queries, 72 mixed and 72 deterministic, 180 questions, 36,000 gain rows, all M33 summary counts, precision correspondence, and numerical residuals.

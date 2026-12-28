@@ -1,0 +1,12 @@
+# Input custody and literature
+
+**Version:** II-M02 v0.2.0, 2026-12-27. The source repository read at entry was market-for-kittens, main, HEAD 71e18b4 ("Add first executable model"), clean and tracking origin/main. The installed II-M01 manifest was checked. The five frozen baseline files are byte-preserving copies of II-M01/R/model.R, config/funnel.csv, config/payoffs.csv, expected/funnel.csv, and expected/utility.csv, renamed under baseline/; baseline/M01-INPUT-SHA256SUMS binds them. Run make baseline. The independent oracle also freezes M01 probability and payoff literals and checks the bridge. No Paper I files, stakeholder material, private respondent data or source images are copied.
+
+All p0, q, r, costs and payoffs at reference are inherited constructed M01 scenarios. The cohort mass of 100 of each of the three packages, six intervention cases, weights and capacity values are introduced at M02 solely as demonstration constants. The capacity values 57 and 60 are included as constructed analytic crossing witnesses, not empirical anchors. Neither reachable pool fractions nor weights represent actual qualification or application behaviour. The six cases are not a sample or probability distribution.
+
+Context checked 2026-12-27 (not parameter calibration):
+
+- Bruno Crépon, Esther Duflo, Marc Gurgand, Roland Rathelot, Philippe Zamora (2013), *Do Labor Market Policies Have Displacement Effects? Evidence from a Clustered Randomized Experiment*, QJE 128(2), 531–580. Earlier working paper https://www.nber.org/papers/w18597 (2012). The experimental design considers both treated youth outcomes and displacement in French job markets, motivating separating individual/private benefit from aggregate effects. The effects and setting do not supply parameter values or validate our deterministic weighted allocation.
+- Dale T. Mortensen and Christopher A. Pissarides (1994), *Job Creation and Job Destruction in the Theory of Unemployment*, Review of Economic Studies 61(3), 397–415, DOI https://doi.org/10.2307/2297896 . Foundational job creation/destruction literature motivates a later endogenous market model. Our fixed J and capped weighted schedule are intentionally much narrower: not the Mortensen–Pissarides model, not job creation/destruction and not a calibrated search equilibrium.
+
+M01's references on signals, learning, duration and measurement remain methodological background. Neither paper supplies empirical measurements for the constructed IT newcomer example.

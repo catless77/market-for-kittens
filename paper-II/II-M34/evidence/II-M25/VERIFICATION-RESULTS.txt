@@ -1,0 +1,49 @@
+II-M25 local qualification, 2026-12-28
+Runtime: Rscript 4.5.3 (2026-03-11); LC_ALL=C LANG=C; base R.
+Repository at preflight: 1a17d43628c8e9a92b16c04d3670c163b607cb59 (M24 committed, clean).
+PASS installed M24 checksum: all 309 manifest entries verified; frozen M24 manifest identical.
+bash tests/check-baseline.sh
+config/build-equilibrium.R: OK
+config/equilibrium.csv: OK
+config/equilibrium-contexts.csv: OK
+config/selectors.csv: OK
+II-M25 M24 manifest correspondence: 263 baseline files + all inherited configs; declared equilibrium design reproduced
+Rscript tests/test-core.R
+II-M25 core: root mask, truthful root set, universal path risk floor, training trap, crossing and interior envelope gap PASS
+PASS independent full reference replay/pricing and pathwise risk proofs:
+70 cases, 186 newly solved support queries, 191 rounds, 6 admissions.
+1080 finite + 306108 closure worlds per regime = 307188; joint 2457504.
+All numerical support queries CLOSED_NUMERIC; max gap 1.52579404666398e-09.
+II-M25 independent class feasibility, restricted global pricing and exact fixed-world union replay PASS
+independent adaptive report 2 nominal PASS
+independent adaptive report 2 joint PASS
+independent adaptive report 3 nominal PASS
+independent adaptive report 3 joint PASS
+independent adaptive report 4 nominal PASS
+independent adaptive report 4 joint PASS
+independent adaptive report 5 nominal PASS
+independent adaptive report 5 joint PASS
+independent adaptive report 6 nominal PASS
+independent adaptive report 6 joint PASS
+II-M25 independent adaptive schedule, liquidity, continuous frontiers and ranking report PASS
+REJECTED missing-frontier : Error: REF25_FRONTIER_SCOPE Execution halted 
+REJECTED wrong-inherited-origin : Error: REF25_ORIGIN_SCOPE Execution halted 
+REJECTED false-adaptive-width : Error: REF25_REPORT_NUMBER Execution halted 
+REJECTED wrong-adaptive-sequence : Error: REF25_ADAPTIVE_BUDGET Execution halted 
+REJECTED false-participation-threshold : Error: REF25_REPORT_NUMBER Execution halted 
+REJECTED fake-mixing-gain : Error: REF25_PURE_RANK Execution halted 
+REJECTED wrong-liquidity-state : Error: REF25_LIQUIDITY_STATE Execution halted 
+REJECTED false-minimum-cash : Error: REF25_REPORT_NUMBER Execution halted 
+REJECTED missing-pair-interval : Error: REF25_DOMINANCE_SCOPE Execution halted 
+REJECTED false-continuous-ranking : Error: REF25_RANK_LABEL Execution halted 
+REJECTED false-risk-floor : Error: REF25_FEASIBILITY Execution halted 
+REJECTED unchecked-world-seed : Error: REF25_WARM_SCOPE Execution halted 
+REJECTED wrong-constrained-root : Error: REF24_FIRST Execution halted 
+II-M25 13 semantic verifier mutants rejected
+PASS fresh run.R + report.R in independent temporary directory, all 26 CSV tables byte-identical.
+PASS descriptive base-R preview rendered and inspected.
+No current-world empirical qualification, or publication/peer-review claim.
+Residual: 1 of 10 contexts exceeds .003 family-envelope target.
+Residual: 4 of 10 final participation brackets wider than .05.
+PASS full independent replay repeated after context-filter cleanup; final verifier source passes.
+PASS installer check against actual clean M24 repository; mock install and idempotent rerun; rejects both extra nested file and modified nested manifest. Repository itself untouched.

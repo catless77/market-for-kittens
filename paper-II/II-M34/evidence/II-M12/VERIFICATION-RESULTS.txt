@@ -1,0 +1,14 @@
+II-M12 qualification, 2026-12-27
+Rscript (R) version 4.5.3 (2026-03-11)
+Installed M11 and prepared M11 manifests and all payload checks matched. Installed M11 untracked before this milestone; Git HEAD 1c6cd3e.
+M11 predecessor manifest SHA-256: 76580ad8283e048e6f24dd6c7ac57c71424d0ad786047d2eb853604e5b485b29.
+M11 retained source/manifest correspondence: 56 included files PASS, plus copied M11 manifest; M08/M10 custody PASS.
+Declared pre-solve grid hash and independent coverage reconstruction PASS.
+M11 no-signal benchmark: 510 solution rows, 752 oracle rows, 51 graph rows exact string equality (ignoring added case_id and ordering).
+II-M12 core: 2229 assertions PASS.
+II-M12 independent verification: 249 cases; 571418 history nodes; 3080 global pricing certificates; 3297 replayed deterministic policies; all fourteen core tables checked
+II-M12 independent report verification: all seven derived tables PASS
+II-M12 semantic mutations: 31 killed
+II-M12 reproduction: all 21 CSV tables byte-identical
+Canonical scope: 249 cases, 313 information-mode graphs, 2634 objective instances, 21 CSV tables.
+All make qualify constituent commands executed successfully; source and finite-model qualification only, no empirical/live qualification.

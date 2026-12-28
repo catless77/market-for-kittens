@@ -1,0 +1,11 @@
+II-M11 verification, 2026-12-27
+Rscript (R) version 4.5.3 (2026-03-11)
+Predecessor Git manifest correspondence: M08/M10 frozen manifests matched repository at entry HEAD 1c6cd3e.
+Baseline: 23 file checks plus correspondence to predecessor manifests PASS.
+Core: 650 assertions PASS.
+II-M11 independent verification: 51 cases; 408978 history nodes; 1903 global pricing certificates; 2010 replayed deterministic policies; all seventeen tables checked
+II-M11 semantic mutations: 27 killed
+II-M11 reproduction: seventeen CSV tables byte-identical
+Original none/level and matched no-exit solutions: 1,122 rows unchanged, maximum difference zero.
+Canonical scope: configured 51 cases, 255 information-mode graphs, 1,734 objective instances; 17 CSV tables.
+No empirical or live qualification. Current source and model only.

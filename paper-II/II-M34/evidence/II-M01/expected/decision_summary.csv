@@ -1,0 +1,7 @@
+"objective","strategy","worst_utility","best_utility","max_regret","maximin","minimax_regret"
+"sustain_only","P",0.121125,0.121125,0.135375,FALSE,FALSE
+"sustain_only","V",0.2052,0.2052,0.0513,TRUE,FALSE
+"sustain_only","F",0.1575,0.2565,0.0477,FALSE,TRUE
+"constructed_net","P",0.1132625,0.1132625,0.1167125,FALSE,FALSE
+"constructed_net","V",0.19748,0.19748,0.032495,TRUE,TRUE
+"constructed_net","F",0.116125,0.229975,0.081355,FALSE,FALSE

@@ -1,0 +1,43 @@
+II-M34 — MANUSCRIPT SYNTHESIS AND REVIEW CANDIDATE
+Date 2026-12-28
+Predecessor HEAD bd54020682f0826fe3604ecbc15de6c3af6dfa08
+
+PASS read-only collection: every one of 220 selected exact files matches its
+     original milestone SHA-256 manifest; all 33 original manifests retained.
+PASS exact admitted evidence inventory and all 253 SHA-256 digests.
+PASS independent base-R report synthesis: eleven TeX result tables and two
+     vector figures; exact byte reproduction on the execution host.
+PASS static funnel and criterion classifications, strategic grid counts,
+     reported full/nominal conditional endpoints, hybrid/mixed counterexample,
+     liquidity, cap, horizon and duration checks, objective panels.
+PASS 324 scalar-objective, 72 mixed-preference, 72 deterministic-restriction,
+     180 single-question rows; all 36,000 M31-M33 gain rows independently
+     checked by opposing-endpoint formulas; all 428 M33 summary groups
+     checked, plus E0/noise-zero correspondence and residual counts.
+PASS nine targeted report-layer mutants rejected by the intended semantic gate
+     (not merely the SHA gate): funnel, counts, mixed-root gap, duration,
+     restriction cost, gain formula, summary, anchor residual, row scope.
+PASS final PDF two-pass compilation; 16 pages, 13 numbered tables and 2 figures,
+     no overfull boxes, undefined references or extraction placeholders.
+PASS Ghostscript rendering and visual inspection of all 16 final pages.
+     Fontconfig reported non-writable cache directories; rendered all pages
+     and extracted text nevertheless. Two minor underfull typesetting warnings.
+PASS make qualify (verification/qualification.log).
+PASS manuscript declarations of scope and limitations retained.
+
+NOT CLAIMED: fresh execution of predecessor LP pricing or full-world replay,
+global closure of all M33 coupled probability problems or deterministic
+optima, empirical estimation, independent human peer review, or actual
+recommendations of materially inaccurate claims. The report-layer semantic
+checks are finite targeted checks, not a proof of all manuscript claims.
+Original predecessor logs retain their own execution scopes.
+Author identity/affiliation, competing interests and funding confirmation pending.
+
+Retained numerical caveats:
+M29: 35 numerically closed and 37 bounded deterministic optima; all 72
+deterministic restriction costs strictly positive at the stated margin.
+M33: 2,007 open of 7,272 anchor intervals, 1,521 open of 2,808 new posterior
+intervals, 7,956 emitted priced master LP solves closed at inherited tolerance,
+one anchor kept as NUMERIC_BOUND rather than an invented price.
+M33 corruption family upper policies restricted; general coupled optimum
+is not claimed. Open gain classifications are not no-gain classifications.

@@ -1,0 +1,41 @@
+python3 verify-evidence.py
+PASS: exact evidence inventory; 220 selected files match 33 original milestone manifests; all 253 SHA-256 digests verified.
+null device 
+          1 
+null device 
+          1 
+PASS synthesis: static funnel, strategic grid, 10 liquidity cases, horizon and duration, 324 objective queries, 72 mixed and 72 deterministic, 180 questions, 36,000 gain rows, all M33 summary counts, precision correspondence, and numerical residuals.
+PASS exact regeneration of eleven TeX tables and two vector figures.
+Rscript test-mutants.R
+PASS rejected FUNNEL
+PASS rejected EQUILIBRIUM_COUNTS
+PASS rejected MIXING_COUNTEREXAMPLE
+PASS rejected DURATION_CONTRAST
+PASS rejected M29_COST
+PASS rejected GAIN_FORMULA_33_net
+PASS rejected SUMMARY_CLASS
+PASS rejected M33_RESIDUAL
+PASS rejected GAIN_SCOPE_33
+PASS nine report-layer semantic mutation checks.
+python3 verify-paper.py paper.pdf
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.cache/fontconfig
+	/Volumes/UserData/Users/chistyakov/.fontconfig
+PASS PDF text extraction: title, thirteen tables, two figures, essential scope and numerical residuals; no unresolved reference placeholders.
