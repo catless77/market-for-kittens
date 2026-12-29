@@ -1,0 +1,6 @@
+group	people	families	events	event_families	event_family_concentration_proxy	complete_nominal_noncore
+overall	3364	2076	96	93	90.3529411764706	61
+development	2544	1557	70	68	66.2162162162162	47
+holdout	820	519	26	25	24.1428571428571	14
+temporal_early	1093	895	16	16	16	33
+temporal_late	699	559	28	27	26.1333333333333	11

@@ -1,0 +1,17 @@
+{
+  "milestone": "V-M02",
+  "date": "2026-12-29",
+  "status": "OBSERVATION_AUDIT_AND_CONDITIONAL_PROTOCOL_FROZEN",
+  "source_sha256": "3c9834bcab972edf41413ce950590c4a39a76f9f034584c1adcae38163785c27",
+  "predecessor_manifest_sha256": "c39dd52c484e1b051f7d7d1dd9b1b53ec91934f14be3b3a717aa78ae54cc9bd1",
+  "distinct_primary_observed_it_entrants": 96,
+  "distinct_primary_entrant_families": 93,
+  "heldout_observed_it_entrants": 26,
+  "event_guard_met": false,
+  "actual_entry_risk_set_admitted": false,
+  "score_outcome_association_fitted": false,
+  "H1_H2_H3_inference_admitted": false,
+  "individual_career_eligibility_decisions": 0,
+  "supplementary_raw_data_acquired": false,
+  "respondent_rows_in_deliverables": 0
+}
