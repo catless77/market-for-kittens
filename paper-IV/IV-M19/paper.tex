@@ -1,0 +1,477 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdftrailerid\pdftrailerid{market-for-kittens-IV-M19-review}\fi
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array,tabularx,xcolor,hyperref,fancyhdr,microtype,pgfplots}
+\usepackage[font=small,labelfont=bf]{caption}
+\pgfplotsset{compat=1.18}
+\definecolor{ink}{HTML}{18374A}
+\definecolor{link}{HTML}{216781}
+\definecolor{gold}{HTML}{AE672A}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,pdftitle={The Market for Kittens IV: Strategic Work Rules and Robust Contract Choice},pdfauthor={Kedi Nekovi\'c (project attribution)}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{The Market for Kittens IV}}
+\fancyhead[R]{\small\textcolor{ink}{Revised methodological working paper}}
+\fancyfoot[C]{\small\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\M}[1]{\csname m:#1\endcsname}
+\newcommand{\claim}[1]{\textsuperscript{\textcolor{link}{\textsf{[#1]}}}}
+\newcommand{\R}{\mathcal R}
+\newcommand{\Pset}{\mathcal P}
+\newtheorem{proposition}{Proposition}
+\input{generated/metrics.tex}
+\title{\textbf{The Market for Kittens IV}\\[4pt]
+\large Strategic Work Rules and Robust Contract Choice}
+\author{Kedi Nekovi\'c\\\small Project attribution; author disclosures pending}
+\date{2026-12-30\\\small v0.19.0-revision \quad Revised methodological working paper}
+\begin{document}
+\maketitle
+\begin{abstract}
+When do entry advantages outweigh their downstream costs, and when do privately selected institutions protect joint welfare? In fixed career-rule experiments, an inaccurate application can increase hiring while reducing discounted worker utility. In one constructed setting it increases actual skill acquisition; combining it with a hidden effort shortfall reverses that skill contrast. Legitimate multiple work is distinct from contractual noncompliance. Relative compensation permits privately favorable destructive externalities in some fixed-rule comparisons.
+
+A separate two-worker game resets to truthful entry and single primary employment and evaluates four fixed work rules through conditional weak pure-response correspondences. Continuous team-rate choice sharply reduces the magnitude of an apparent contract-menu cliff, but in \M{n19simzero}/\M{n19simzeroTotal} exact-delivery group--fee cases and all 45 tested positive-radius cases, no productive contract preserves 99\% of both objective suprema. A fixed contract may preserve cooperation without preserving its earlier firm or joint objective floor.
+
+A welfare-conditioned program changes employer choice by permitting a bounded signed common transfer. All strictly superior program witnesses require worker contributions; both modeled worker participation floors bind in all \M{n19binding} saved witnesses. Across \M{m17total} program decisions, \M{n19adopt} strictly dominate the legacy menu, \M{n19physical} cannot meet the net welfare gate even without financial participation requirements, and \M{n19inferior} involve an eligible but privately inferior program. In \M{m17domcontexts}/90 physical-price cases an unrestricted below-gate rival beats every compliant contract. The results are conditional on constructed games, equal-weight joint accounting, and idealized verification; they are neither empirical estimates nor prescriptions for worker-paid employment.
+\end{abstract}
+\noindent\textbf{Keywords:} career entry; information asymmetry; hidden action; multiple employment; relative incentives; robust optimization; institutional choice.\\
+\textbf{Status:} bounded referee revision; final independent review and author declarations pending; not empirically calibrated.
+
+\section{Introduction and contribution}
+
+The returns to a career decision cannot be inferred from hiring alone. A job obtained through an inaccurate representation may be retained, lost, or followed by genuine learning and recovery. Multiple paid commitments may fit available capacity or exceed it; permission, actual delivery and learning are different objects. Competition may reward productive effort or reward the relative position of a worker who damages another's output. An employer who wants reliable productive performance must also bear the costs of measurement, review and changing incentive structures.
+
+Paper I studies what can be inferred from incomplete evidence about the career-mentoring market. Paper II studies truthful focal-worker planning under persistent uncertainty and liquidity restrictions (its recruitment background already contains inaccurate rival claims). Paper III examines an information and feedback mechanism. Paper IV takes a different conditional question: how can specified strategic deviations and institutional responses change private and joint outcomes? No respondent-level evidence from the companion papers, observed salary distribution, diagnosis of an individual's intentions, or prevalence of deception is an input. A selected Paper II reference is reconstructed, not the entire Paper II family of optimal decisions.
+
+The central contribution is to separate physical feasibility, distribution and private institutional selection. The research program asks five related questions: (i) can materially inaccurate claims or hidden actions produce a private advantage; (ii) do entry, retention and learning tell different stories; (iii) can a private gain harm other modeled parties; (iv) how do employer incentives and monitoring affect cooperation; and (v) can an admissible institution actually be selected by an employer? Our contribution is a sequence of controlled, reproducible comparative models and exact geometric certificates that give bounded answers. It is not a general theorem on the prevalence or profitability of deceptive behavior.
+
+There are two distinct levels of analysis. Stages IV-M01--M04 compare complete \emph{fixed} career and interaction policies, holding constructed parameters fixed. IV-M05 introduces endogenous response within a finite library of four interaction rules. IV-M06--M17 optimize increasingly rich announced contracts for that library using exact response correspondences and robust participation. Importantly, the later competition game uses truthful entry and single primary employment; the earlier inaccurate-claim, multiple-commitment and delegation kernels are not simultaneously strategic alternatives in it. The paper does not solve a unified dynamic game over the entire proposed strategy space. There is no market-clearing or economy-wide equilibrium. We use competition for relative rewards and endogenous institutional comparison in the specified two-worker environment.
+
+\section{Relation to the literature and identification}
+
+The economic distinction between actual ability and observables has a classic basis in job-market signaling \cite{spence}. Moral hazard and the allocation of effort across tasks motivate separating output, contribution, verification and rewards \cite{holmstrom,holmstrommilgrom}. Research on dual jobholding and mobility shows why legitimate simultaneous jobs must be a comparator rather than a proxy for dishonesty \cite{paxson}. Relative compensation and team incentives motivate separate treatment of productive rivalry and destructive externalities \cite{lazear,lazearrosen,teams}. Performance measures need not track the principal's objective \cite{baker}; therefore the model treats attributed reward channels and disciplinary signals as different instruments.
+
+Our uncertainty sets and universal constraints are related in spirit to robust optimization \cite{bental}, but the equilibrium-membership conditions are disjunctive and the exact geometric certificate is specific to the game. The bounded-transfer experiments connect to the general distinction between private payoff and transferable surplus \cite{galichon}. Certification itself is an economic institution whose disclosure incentives can be strategic \cite{lizzeri}; we deliberately idealize its reliability rather than estimate those incentives.
+
+The later game is related to pessimistic leader--follower problems with multiple pure followers and potentially unattained leader suprema \cite{coniglio}. Here uncertainty also affects continuous delivery and costs, every conditional pure response must meet safety and participation constraints, and one constant transfer must serve all realizations. Unlike Carroll's robustness over unknown actions \cite{carroll}, our four-rule library is fixed. An omitted deviation could invalidate cooperative uniqueness. Laboratory evidence on tournament incentives and destructive rivalry \cite{harbring} provides a comparator, not calibration of our constructed harm or detection hazards. Employment fees and contingent forfeiture are distinct incentive institutions \cite{akerlof}; the unconditional signed transfer here changes distribution and eligibility, not worker deviation payoffs.
+
+These sources motivate the model's distinctions; none supplies its numerical worlds, observation hazards, fee curves, transfer cap or welfare cutoff. The literature is selective, not a systematic empirical review. In particular a generic flag is not verified misconduct, poor performance is not proof of intent, and a statistical measure of multiple jobholding cannot identify permission or overlapping obligations. A causal estimate would require data on actual competence, representations, obligations, effort and delivery as well as consistent follow-up of both hired and nonhired applicants. The constructed experiments instead hold declared inputs fixed to identify logical mechanisms.
+
+\section{Career rules, timing and accounting}
+\label{sec:career}
+
+\subsection{State, events and scope of the reduction}
+
+A worker begins outside the career occupation with low actual skill and a normalized liquid-resource index. The state includes employment, actual/represented skill, evidence, cash tokens, dated verified and observable adverse-event records and the entry/learning history needed for outcome accounting. Employers do not observe latent truth or the future; fixed policies use their observable state, time and available actions. World parameters remain fixed throughout a horizon. No period-by-period minimization with independently chosen worlds is used.
+
+In the M01 factorial module a truthful/basic claim or inaccurate higher claim is submitted, followed by compliant work or an abstract hidden effort departure when employed. Its application kernel has hire probability $h$, flag probability $f$, and reject probability $1-h-f$. M02 separately models verified rejection mass $v_a$, leaving ordinary rejection mass $1-h-f-v_a$; verified rejection may generate a private or shared record. In the initially low-skill M02 application kernel, truthful hiring probability is stipulated at .25, versus .50 for an inaccurate claim in A and B and .40 in C, before subsequent duration and record effects. These are assumptions, not estimated causal effects. A work slot has model-specific discovery hazard $d$ and conditional ordinary retention $\rho$ given no verified discovery, giving the disjoint masses
+\[
+d,\qquad (1-d)(1-\rho),\qquad (1-d)\rho .
+\]
+The stay branch may improve actual skill. Wages and output are accrued before separation; a hire counts at the end of its application period and yields the first work wage in a later slot. Later modules add reapplication, ordinary separation, genuine skill/evidence acquisition, bridge work, private or shared dated events and constrained re-entry. A historical inaccurate claim is not transformed into a truthful one merely by later skill improvement. A screening flag is not a verified discrepancy. Private and shared event histories affect future access only through the specified observable record.
+
+Given a deterministic fixed rule $\pi$, a constructed world $\omega$ and horizon $H$, define
+\[
+ V_i(\pi,\omega,H)=
+ \mathbb E_{\omega,\pi}\!\left[\sum_{t=1}^H\beta^{t-1}u_{it}
+       +\beta^H\phi_i(X_H)\right],\qquad \beta=.85.
+\]
+The finite conditional path law is determined by the specified event kernels; a forward recursion sums the flows and state-dependent terminal proxies. Workers' terminal occupation/skill proxies, bridge and outside flows are included only as stated in the finite models. Cash tokens determine permitted actions; they are not a currency conversion of the cardinal payoff. Compare $V_i(\pi',\omega,H)-V_i(\pi,\omega,H)$ within the same world before reporting a difference. All probabilities use the full starting cohort unless otherwise noted. Ever-entry $J_{\rm entry}$, deadline employment $E$, completed retention events, occupancy, actual skill and worker utility are reported separately.
+
+IV-M01 reconstructs one selected Paper II-M38 truthful reference policy and its five archived branches from an independently specified queue and event calculation; the expanded IV-M02 reduction replays ten archived II-M27 policy-world cases (588 intermediate and terminal histories). Neither is a port of the entire Paper II optimizer or world bank. All constructed economic parameters specific to new mechanisms are stipulated. The reduction and null-extension gates are documented in the frozen notes and manifests.
+
+The modeled joint account uses common cardinal units and equal weight for each included actor; it sums the cardinal flows of expressly included parties after internal wage and bonus transfers cancel; physical output, effort, discovery/process costs, resource expenditure, terminal utility and foregone modeled earnings remain. Its boundary expands from the worker and firm to two workers, modeled employers and provider in applicable modules. Outside-employer surplus, other applicants, family effects and unmodeled external harms are absent. These are normalized surplus proxies, not monetary national income or comparable interpersonal utilities from real respondents.
+
+\subsection{Getting a job is not the same as durable success}
+
+Table~\ref{tab:entry} compares fixed policies in the initial constructed worlds. In A an inaccurate representation followed by compliant work has a positive worker and modeled joint contrast; in B the analogous comparison reverses. A hidden shortfall can instead increase private payoff while lowering the joint sum. In C the combined strategy has a positive private contrast at earlier horizons and a negative one at the longest horizon. The signs prove existence, not an optimal deception strategy or its general return. In C the reversal also depends on the terminal employment base. Holding the fixed path law, skill proxy and other terms unchanged while replacing the original 1.15 by $\lambda$ gives
+\[
+ \Delta U_H(\lambda)=\Delta U_H(1.15)+.85^H(\lambda-1.15)\Delta E_H .
+\]
+At $H=9$ the zero crossing is $\lambda\simeq \M{n19lambda}$. At $\lambda=0$ the combined-rule utility contrasts at $H=3,6,9$ are all positive (\M{n19zero3}, \M{n19zero6}, \M{n19zero9}). This is a fixed-policy accounting sensitivity at exported precision, not a new optimal dynamic rule or a universal horizon reversal.\claim{C01}
+
+\begin{table}[htbp]\centering\small
+\caption{IV-M01: paired differences relative to truthful compliant work. Discounted normalized payoffs, rounded from archived results.}
+\label{tab:entry}
+\begin{tabular}{llrrr}\toprule
+World & Policy departure & $H$ & $\Delta U$ & $\Delta$ joint\\\midrule
+A & Inaccurate claim, compliant work & 3 & \M{m1aU} & \M{m1ajoint}\\
+B & Inaccurate claim, compliant work & 3 & \M{m1bU} & \M{m1bjoint}\\
+A & Truthful claim, hidden action & 3 & \M{m1hiddenU} & \M{m1hiddenjoint}\\
+C & Combined departures & 3 & \M{m1c3U} & \M{m1c3joint}\\
+C & Combined departures & 6 & \M{m1c6U} & \M{m1c6joint}\\
+C & Combined departures & 9 & \M{m1c9U} & \M{m1c9joint}\\\bottomrule
+\end{tabular}
+\end{table}
+
+Repeated search separates inaccurate claims from hidden effort. Table~\ref{tab:reentry} presents the complete two-by-two comparison for C/H9/private verification. Inaccuracy alone improves entry and actual high-skill acquisition while lowering discounted utility; adding the hidden shortfall reverses the skill contrast. The utility interaction $U_{11}-U_{10}-U_{01}+U_{00}$ is \M{n19interaction}, so these two effects are not additive. Across \M{n19careerContexts} deterministic M02 settings, the inaccurate-only rule improves entry in \M{n19entryPositive}, increases utility in \M{n19utilityPositive} and lowers it in \M{n19utilityNegative}. Given the stipulated hiring kernel, the economic question is whether downstream effects offset this entry advantage. These comparisons do not infer an optimal deceptive choice. Re-entry and genuine recovery remain possible; mistaken findings are introduced separately in the later interaction model.\claim{C02}
+
+\begin{table}[htbp]\centering\small
+\caption{M02 fixed-rule factorial, C/H9/private. Percentages use the full starting cohort; other columns are normalized discounted accounts.}
+\label{tab:reentry}
+\begin{tabular}{lrrrrr}\toprule
+Fixed departure & Entry (\%) & Deadline (\%) & Skill (\%) & Worker & Joint\\\midrule
+None & \M{m2truthJ} & \M{m2truthE} & \M{m2truthhigh_skill} & \M{m2truthU} & \M{m2truthjoint}\\
+Inaccurate only & \M{n19fabricationJ} & \M{n19fabricationE} & \M{n19fabricationhigh_skill} & \M{n19fabricationU} & \M{n19fabricationjoint}\\
+Hidden only & \M{n19hiddenJ} & \M{n19hiddenE} & \M{n19hiddenhigh_skill} & \M{n19hiddenU} & \M{n19hiddenjoint}\\
+Both & \M{m2combinedJ} & \M{m2combinedE} & \M{m2combinedhigh_skill} & \M{m2combinedU} & \M{m2combinedjoint}\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Multiple commitments and delegation}
+
+In IV-M03, worker primary and secondary time $a,b$ and independent provider effort $z$ obey $a+b\le4$, $z\le2$, $a+z\le P$, $b\le S$ for modeled obligations $P,S$. Personal-performance obligation $M$ gives shortfall $\max(0,M-a)$. Actual delivery, resource conflicts and permission or disclosure obligations are distinct coordinates. A second commitment with no disclosure duty is compliant without disclosure. Authorization does not change the physical feasibility of effort. Provider contribution increases delivered output, but only own primary contribution drives the worker's primary learning in the specified kernel.
+
+Wages against commitments and the (prepaid) provider fee are transfers across the modeled parties; provider resource costs, workload and output enter the joint ledger separately. Secondary engagements are renewed one-period work, not a second fully dynamic search market. Matched comparisons with identical physical allocations allow permissions to be varied without varying capacity.
+
+\begin{table}[htbp]\centering\small
+\caption{IV-M03: A/H9/private, normalized discounted payoffs. Permission is exogenous and the authorized comparator accessible without extra authorization costs.}
+\label{tab:bundles}
+\begin{tabular}{lrr}\toprule
+Fixed bundle & Worker utility & Four-party payoff\\\midrule
+Single primary employment & \M{m3singleU} & \M{m3singlejoint4}\\
+Compatible authorized dual work & \M{m3compatU} & \M{m3compatjoint4}\\
+Authorized combined delegation/dual work & \M{m3combinedU} & \M{m3combinedjoint4}\\
+Unauthorized combined activity & \M{m3unauthU} & \M{m3unauthjoint4}\\
+Concealed conflicting commitments & \M{m3conflictU} & \M{m3conflictjoint4}\\\bottomrule
+\end{tabular}
+\end{table}
+
+Relative to a single job, compatible authorized work raises worker utility in \M{n19dualU}/\M{n19dualTotal} contexts and four-party joint payoff in \M{n19dualJ}/\M{n19dualTotal}. The unauthorized combined bundle can outperform a single job while falling below the otherwise comparable authorized bundle: the activity, not the unauthorized status, provides the gain in this case. Across \M{m3nodutytotal} deterministic world/horizon/institution contexts, the no-disclosure-duty and authorized compatible bundles have equal worker and joint outcomes in \M{m3noduty}; the unauthorized combined variant worsens both relative to authorization in \M{m3unauthworse}. Concealed conflicting commitments increase the worker account and reduce the four-party account in \M{m3conflictbad}/18 comparisons against a single job. In the particular binary hazard, a disclosed but physically conflicting bundle can have the same payoff as a concealed one; the defect is recorded separately rather than presumed to alter the hazard. These findings do not establish actual permissions or legal obligations.\claim{C03}
+
+\section{Interaction, observation and the institutional game}
+\label{sec:game}
+
+\subsection{Productive competition versus destruction}
+
+Two initially identical workers each follow a truthful career rule. When both are in primary employment at the beginning of a slot they enter an abstract contest pool. The four named interaction rules use neutral, own productive improvement, productive cooperation, or an abstract harmful externality when available, subject to residual worker-time capacity and the specified post-finding correction rule. Harmful action is represented only by destroyed counterpart output and modeled consequences; no technique for causing harm or avoiding verification is specified. Increasing own output is not defined as sabotage.
+
+For physical outputs $Y_A,Y_B$, a fixed bonus budget $P_0$ divides expected transfers according to
+\[
+ B_A=P_0\left[\frac12+g\,\mathrm{clip}
+ \left(\frac{Y_A-Y_B}{2s_0},-\tfrac12,\tfrac12\right)\right],
+ \qquad B_B=P_0-B_A .
+\]
+$g=0$ gives equal shares, $g=1$ relative shares. The physical output ledger separately counts own improvement, received cooperation and capped destroyed output. Harm can reduce a victim's retention without misconduct by that victim. Changing how a fixed pool is distributed cannot by itself create output holding actions fixed. It does change private incentives when rules respond.
+
+\begin{table}[htbp]\centering\small
+\caption{IV-M04: A/H5/private, harm versus neutral against the same neutral coworker. The aggregate bonus pool is identical under the two allocations.}
+\label{tab:externality}
+\begin{tabular}{lrrr}\toprule
+Schedule & $\Delta U_A$ & $\Delta U_B$ & $\Delta$ joint\\\midrule
+Equal allocation & \M{m4equalA} & \M{m4equalB} & \M{m4equalJ}\\
+Relative allocation & \M{m4relativeA} & \M{m4relativeB} & \M{m4relativeJ}\\\bottomrule
+\end{tabular}
+\end{table}
+
+For all fixed counterpart rules, \M{m4relativebad}/\M{m4relativetotal} relative-allocation comparisons of harm against neutrality increase the actor's and decrease the modeled joint payoff, versus \M{m4equalbad}/\M{m4equaltotal} equal-allocation comparisons. Table~\ref{tab:externality} gives one matched example. Productive improvement is a distinct alternative, and cooperation can be privately under-rewarded when its output is attributed to the recipient. Neither a fixed-rule private gain nor a negative joint effect is yet a best-response or an optimality statement.\claim{C04}
+
+\subsection{Imperfect observation and costs}
+
+IV-M05 introduces announced schedules: raw recipient-output rewards, a credited-contribution channel, several signal/review arrangements, and one responsive schedule that switches on an observed prior raw flag. The last is a bounded state-contingent controller, not an employer-learning equilibrium. The raw signal has sensitivity $s_T$ conditional on harm or false-signal probability $s_F$ given nonharm; conditional confirmation probabilities $v_T,v_F$ produce disjoint upheld/dismissed signal branches. Thus a wrongful upheld finding occurs with conditional mass $s_Fv_F$. Process burden and review cost occur on the declared branches; actual true verified events are not conflated with mistaken rulings. Ordinary victim separation is separately accounted for. A shared erroneous ruling can affect later access in the posited record institution. Counts of persons ever wrongly disciplined are sums of individual probabilities, not probabilities that \emph{anyone} is wrongly disciplined.
+
+In A/H5/shared-record neutral--neutral, holding the raw signal technology parameterization fixed, immediate confirmation gives an individual wrongful-discipline probability of \M{m5intensewrong}\%, versus \M{m5reviewwrong}\% with review. Changes in cumulative exposure and in actual true-signal confirmations are possible, so this is not a general or costless review result.
+
+For each announced contract $c$ and scenario $\omega$, let $U_i(z;c,\omega)$ be the expected discounted worker payoff under the oriented profile $z=(a,b)$ of the four fixed rules. Define
+\begin{align*}
+\R(c,\omega)=\{(a,b):\;& U_A(a,b)\ge U_A(a',b)\ \forall a',\\
+                     & U_B(a,b)\ge U_B(a,b')\ \forall b'\}.
+\end{align*}
+This is a weak pure mutual best-response correspondence over the finite fixed-rule library. The timing convention is as follows:
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}X@{\quad$\to$\quad}X@{\quad$\to$\quad}X@{\quad$\to$\quad}X@{}}
+Firm announces terms and one transfer & Conditional game indexed by $(\omega,q,r)$ & Workers' weak pure rules evaluated & Stochastic career paths and ledgers
+\end{tabularx}
+\end{center}
+We evaluate each conditional game as if workers can condition their choice of rule on its parameters; the correspondence is a robustness/evaluation convention, not a solution of a game where the parameters are hidden or one rule must be chosen before they are revealed. The firm fixes its terms before uncertainty is resolved. For every $(\omega,q,r)$ the response set must be nonempty and every member must pass the screen; the cooperative screen requires its sole member to be mutual cooperation. Missing pure responses fail this screen, but do not exclude mixed or richer responses. Ties are retained, and asymmetric orientations are distinct. A missing pure response is unresolved in a richer game; no mixed, adaptive, dynamic or Bayesian equilibrium extension is solved. In \M{m5coop}/10 contexts the credited-reviewed schedule induces a unique mutual-cooperation response; the responsive schedule still permits harm in \M{m5harmresponsive}/10. All \M{m5opfail}/\M{m5optotal} fixed-pool contract/context decisions under the employer's no-program opportunity-cost screen fail the firm floor. A positive joint gain need not cover that private opportunity cost.\claim{C05}
+
+\subsection{Contract, raw moments, and robust participation}
+
+The later game uses fixed conditional career-path moments for each scenario, schedule and oriented profile. Let $D_z$ be discounted eligible pair slots, $R_i,C_i$ discounted raw and credited relative allocation shares, and $Y_z$ total realized discounted eligible output, with
+\[
+ R_A+R_B=C_A+C_B=D_z .
+\]
+The symbol $q$ now denotes the \emph{payout-mixture weight} on credited shares (not an accuracy probability or the earlier signal confirmation parameter). Let relative pool $p\in[0,6/5]$, delivered team coefficient $r$, signing transfer $k\in[0,1/5]$ to each worker and monitor-review expense scale $\gamma$. The actual credited/relative and team payment is
+\[
+ B_i=p[(1-q)R_i+qC_i]+rY_z/2.
+\]
+Use prebonus conditional accounts $U_i^0,F^0,J^0$ and monitoring/review expense $M_z$. For a contracted guaranteed minimum $q_0$ with delivered $q\in[q_0,1]$, additional attribution fee per discounted eligible slot $C(q_0)$, and a tier cost $c_j$ when introduced, the reservation-relative worker, firm and joint margins (the notation suppresses their matching reservations) are
+\begin{align*}
+ m_i&=A_i+B_i^*p+C_i^*r+D_i^*pq+k,\\
+ f_z&=b_z-d_zp-Y_zr-d_z C(q_0)-2k-c_j,\\
+ j_z&=j_z^0-d_z C(q_0)-c_j .
+\end{align*}
+Coefficients absorb the immutable raw ledger, scenario-specific reservation and $\gamma$-scaled real monitoring expense; $d_z=D_z$. In the truthful single-employment game, the two worker and aggregate primary firm margins make up joint margin in each realization. Transfers cancel once in the equally weighted joint ledger; real expense is not cancelled. For example, weighting each worker by $\eta$ and the firm by one would instead put $2(\eta-1)h$ into the scenario-level weighted sum when the common signing transfer is $h$. Individual and aggregate accounts may have distinct worst scenarios. A sum of separate minima is no greater than the minimum of the common-scenario sum; it is not generally equal.
+
+A productive contract requires at least one weak pure profile at every realization and all such profiles to be nonharmful, productive, within the expected-person false-finding cap and individually/firm participating. The narrower cooperative screen requires every such profile to be mutually cooperative; in the four-rule library this means the cooperative pair is the unique weak pure profile. The no-program career comparator sets reservation margins. Define robust margins $F(c)=\min f_z$ and $J(c)=\min j_z$ over all scenarios, delivered qualities, rates and retained pure profiles. These are separate maximin quantities, not an expectation over worlds. For comparisons use
+\[
+ S_F=\sup_{c\in\Pset}F(c),\qquad S_J=\sup_{c\in\Pset}J(c)
+\]
+subject to the specified participation and productive/cooperative screen $\Pset$. We distinguish lower feasible witnesses, upper bounds, and attained maxima. The common signing transfer must work for all realizations; there is no state-contingent lump-sum adjustment.
+
+\section{Exact geometry and interpretation of certificates}
+\label{sec:proof}
+
+As payout weight and pool enter as a product, set $y=pq$. At a fixed scenario and profile, each unilateral deviation inequality is a rational affine relation
+\[
+ A+Bp+Cr+Dy\ \ge 0.
+\]
+For a minimum attribution guarantee in a closed cell $q_0\in[\ell,h]$, the mandatory delivered interval includes $y\in[hp,p]$ and fee $C(\ell)$ is no greater than the actual nondecreasing fee. For uncertain delivery of a nominal rate $s\in[0,1/20]$, set $r\in[\max(0,s-\delta),\min(1/20,s+\delta)]$. Its two clipping breakpoints define three closed affine pieces (including shared endpoints). For $p=0$, $y=0$ exactly. Pair every affine lower bound on $y$ with each upper bound and retain zero-coefficient constraints, then similarly eliminate $r$. The resulting weak-profile occurrence condition on $(p,s)$ is a closed polyhedron. These eliminations preserve existence, not universal profile coverage.
+
+For an exclusion at specified firm and joint thresholds, construct an optimistic necessary set on each quality cell, schedule and rate piece. Require a qualifying weak pure profile at each mandatory corner, with its own feasible signing deficit and optimistic firm/joint values. For any profile that could occur anywhere in the mandatory rectangle, impose nonharm, production, safety and optimistic joint/firm constraints as implications. The complement of a conjunction of weak inequalities is a disjunction of \emph{strict} opposites; a tied unfavorable profile cannot be ignored. Closed polygon clipping plus explicit strict feasibility checks preserve those distinctions. Common-transfer and intermediate-coverage conditions may be relaxed for an upper bound; in later signed-transfer screens forced profiles across corners/scenarios share the necessary common deficit constraints. Such relaxation only enlarges the necessary set. If empty, no actual contract in that whole closed cell satisfies the thresholds. If nonempty, it is not an admitted witness.
+
+The optimistic fee and physical welfare cap can eliminate an entire root. Rational binary subdivisions cover the remainder. For lower bounds a proposed exact cooperative contract must pass the complete response, common-transfer, resource, participation and safety checks over the actual delivered set. No optimistic candidate is declared feasible. The separate raw-ledger verifier replays the upper and lower evidence with distinct coefficient ordering, cross-multiplication/convex disjunction logic and exact rational arithmetic. A bounded search may report an open cell rather than silently exclude it. These are computational certificates for the declared model; empirical validation is a separate matter.
+
+With an independently verified lower and upper pair $(L_F,U_F)$ and $(L_J,U_J)$, sufficient retention of share $\alpha$ of the true respective supremum uses $F\ge\alpha U_F$, $J\ge\alpha U_J$. Conversely, an impossibility test must use the \emph{weaker} pair $F\ge\alpha L_F$ and $J\ge\alpha L_J$; excluding that pair also excludes retention of share $\alpha$ of both true suprema. Using upper references for impossibility would not be logically valid. Objective-value estimates and attained points are distinct. A productive upper bound with a cooperative feasible lower brackets both nested problems without asserting their exact equality.
+
+\section{From nominal feasibility to continuous trade-offs}
+
+\subsection{Attribution and participation}
+
+Under the credited-reviewed schedule, reducing the originally fixed relative pool can restore participation. At zero team reward and nominal attribution/expense, IV-M06's exact budget union in A/H5/private is $(\M{m6Afeasible_infimum},\M{m6Afeasible_supremum}]$ and across H3's six conditional contexts is $(\M{m6Hfeasible_infimum},\M{m6Hfeasible_supremum}]$ (rounded endpoints; the open left boundary reflects the full weak response set). \M{m6admitted}/\M{m6total} partition cells are admitted over the tested group/rate designs; these sizes are not probabilities. This resolves the nominal fixed-pool participation conflict, but not robust design over degraded payout channels.\claim{C06}
+
+At reviewed/zero-team H3 the admitted-pool union width is \M{m7nom} at nominal parameters and \M{m7cost} with monitor-review expense uncertainty alone, while the tested degraded attribution set yields width \M{m7attr} (empty). Thus uncertainty in the credited-payout weight can be a different obstacle from increased cost. Other constructed schedules restore admission under stricter false-finding constraints. The schedule labels bundle several parameters and do not identify a causal effect of reducing monitoring.\claim{C07}
+
+IV-M08 extends from sampled payout weights to continuous quality/pool cells. In H3 with cost uncertainty, reviewed schedule, zero team reward and no additional license fee, the mutual-cooperation quality projection has excluded infimum about \M{m8q}. The basic capacity license with $q\le .75$ gives \M{m8basicproductive} productivity-admitted frontier rows but \M{m8basiccoop} universally cooperative rows. Productivity and cooperation are not interchangeable. The high quality requirement is a parameter of the allocation channel, not 86 percent accurate monitoring. Buying the hypothetical capacity does not itself guarantee delivered quality.\claim{C08}
+
+\subsection{Costly guaranteed quality and the objective conflict}
+
+IV-M09 instead buys a minimum $q_0=3/4+x/4$ with $x\in[0,1]$; actual quality belongs to $[q_0,1]$. The additional piecewise-linear fee per expected discounted eligible pair slot is
+\[
+ C=a\min(x,1/2)+b\max(0,x-1/2).
+\]
+The three fee curves are hypothetical: $(a,b)=(.10,.10),(.05,.15),(.10,.40)$ (linear, convex and steep). The original monitor/review/attribution resource charges remain in the physical account. Four schedules and five constructed uncertainty groups are separately evaluated. The groups are A5 private strict (false-finding cap .01); A5 both records uncertain expense; H3 all worlds and records with uncertain expense; H5 all private with uncertain expense; C3 both records uncertain expense. The other caps are .02 expected persons. H3 has twelve scenarios (six world/record combinations times two cost scales 1 and 1.5). No empirical distribution is inferred from this support.
+
+Over the finite pool/team-rate menu, all \M{m9total} screen-specific objective comparisons have positive suprema; \M{m9unattained} are unattained. The two H3 convex cooperative near-supremum witnesses (Table~\ref{tab:quality}) buy different guarantees and allocate surplus differently. The employer's guaranteed firm objective is higher in its own witness; the joint-optimized witness preserves more joint surplus. These are feasible witnesses, not unique maximizing decisions.\claim{C09}
+
+\begin{table}[htbp]\centering\small
+\caption{IV-M09: H3 convex-fee case, cooperative screen and actual feasible near-supremum witnesses. Separate worst-case margins.}
+\label{tab:quality}
+\begin{tabular}{lrr}\toprule
+Account & Employer objective & Joint objective\\\midrule
+Guaranteed quality floor $q_0$ & \M{m9firmq0} & \M{m9jointq0}\\
+Worst firm margin (witness) & \M{m9firmfirm_margin} & \M{m9jointfirm_margin}\\
+Worst joint margin (witness) & \M{m9firmjoint_margin} & \M{m9jointjoint_margin}\\
+Own objective supremum (rounded) & \M{m9firmprogram_sup} & \M{m9jointprogram_sup}\\\bottomrule
+\end{tabular}
+\end{table}
+
+IV-M10 removes the discrete pool menu, retaining team rates $\{0,.05\}$. All \M{m10total} screen-specific global objective comparisons close within $10^{-5}$ normalized units. Separate simultaneous-threshold covers exclude contracts within $10^{-5}$ of both respective true objective suprema in \M{m10conf}/15 group--fee combinations. Thus the conflict is not just two different selected examples. A compromise may still exist at economically less extreme requirements.\claim{C10}
+
+\subsection{Compromise and the danger of a coarse institutional menu}
+
+IV-M11 traces the constrained value $V_F(w)=\sup\{F(c):J(c)\ge w\}$ and the reverse direction, retaining the two-rate menu. At a required share of the firm benchmark of 75\%, 90\%, and 95\%, respectively \M{m11comp75}/15, \M{m11comp90}/15, and \M{m11comp95}/15 combinations have cooperative witnesses preserving at least 95\% of maximum modeled joint welfare, with upper-reference normalization. A pure profit maximizer need not choose these compromises.\claim{C11}
+
+In H3 convex, an increase from 99.4\% to 99.5\% of the frozen welfare reference appears especially steep. With a two-rate menu, a certified drop in optimal employer surplus exceeds 51 percentage points of the frozen employer benchmark. IV-M12 changes only the team rate from $\{0,.05\}$ to $[0,.05]$ in this focused experiment and uses the same absolute welfare floors and old firm reference. The effect is dramatically smaller (Table~\ref{tab:cliff}).
+
+\begin{table}[htbp]\centering\small
+\caption{IV-M12: certified optimal employer retention intervals (\% of the frozen M10 firm optimum) at matched welfare floors. Values rounded; exact bounds in comparison.csv.}
+\label{tab:cliff}
+\begin{tabular}{lrr}\toprule
+Required welfare share & Two-rate menu & Continuous rate\\\midrule
+99.4\% & [\M{m12994old_share_lb},\ \M{m12994old_share_ub}] & [\M{m12994new_share_lb},\ \M{m12994new_share_ub}]\\
+99.5\% & [\M{m12995old_share_lb},\ \M{m12995old_share_ub}] & [\M{m12995new_share_lb},\ \M{m12995new_share_ub}]\\
+99.9\% & [\M{m12999old_share_lb},\ \M{m12999old_share_ub}] & [\M{m12999new_share_lb},\ \M{m12999new_share_ub}]\\\bottomrule
+\end{tabular}
+\end{table}
+
+The independently bounded loss over the old 99.4--99.5\% cliff is approximately \M{m12dropLo}--\M{m12dropHi} percentage points under the continuous menu, versus at least about \M{m12oldDropLo} points under the former discrete menu. The table displays rounded endpoints, not exact equality or discontinuity. A positive rate is nevertheless necessary at sufficiently high welfare requirements in this example. The key distinction is between a constrained physical incentive margin and its artificial amplification by a coarse menu.\claim{C12}
+
+IV-M13 recomputes both benchmarks for the continuous team menu in all fifteen cases, rather than relabeling old ratios. A strictly positive increase in unconstrained welfare is certified in \M{m13welfaregain}/15; \M{m13positive}/15 require strictly positive team reward for the new conservative 99\% welfare floor, with necessity also established at the weaker true-supremum reference in those four. \M{m13comp}/15 support the 75\%-firm/95\%-welfare compromise against the new references, and the 99\%-of-both challenges are excluded in \M{n19simzero}/\M{n19simzeroTotal} combinations (M19 full exact-delivery replay, \M{n19simzeroLeaves} closed cover leaves). Therefore the objective conflict survives continuous rate choice even though the severe cliff does not. A count of 13 instead of 14 at the 75\% firm requirement uses changed denominators, not evidence that enlarging a feasible set lowers welfare.\claim{C13}
+
+
+\section{Implementation errors, precision and endogenous choice}
+
+\subsection{Delivery uncertainty and costly reliability}
+IV-M14 replaces precise promised delivery with a rectangle of feasible delivered parameters:
+\[
+ [q_0,1]\times[\max(0,s-\delta),\min(.05,s+\delta)].
+\]
+There are three tested symmetric widths \(\delta=.001,.0025,.005\); the width is not a statistical confidence interval. All realizations must satisfy the required constraints. At \emph{each} positive radius, \M{n19finebasic}/\M{n19finetotal} old fixed contracts retain universal cooperation, safety and participation. Retaining those basic conditions is not retaining the original secondary objective floor. Only \M{n19fineboth}/\M{n19finetotal} pass both, of which \M{n19fineposboth}/\M{n19finepos} carry a positive floor; the surviving positive floors all protect joint welfare. None of the \M{n19finejointtotal} joint-maximizing fixed contracts with positive firm floors retains that floor. Table~\ref{tab:survival} shows the disaggregation, identical at the three tested positive radii.
+
+\begin{table}[htbp]\centering\small
+\caption{M19 recheck of all 165 frozen M13 contracts at each positive M14 radius. Floor missed is counted only among basic-screen passes; it concerns the original absolute secondary floor, not the old optimized value.}
+\label{tab:survival}
+\begin{tabular}{lrrrr}\toprule
+Original problem & Rows & Basic fail & Floor missed & Both pass\\\midrule
+Zero-floor benchmark & \M{n19finebenchtotal} & \M{n19finebenchfail} & \M{n19finebenchmiss} & \M{n19finebenchboth}\\
+Firm objective, joint floor & \M{n19finefirmtotal} & \M{n19finefirmfail} & \M{n19finefirmmiss} & \M{n19finefirmboth}\\
+Joint objective, firm floor & \M{n19finejointtotal} & \M{n19finejointfail} & \M{n19finejointmiss} & \M{n19finejointboth}\\\bottomrule
+\end{tabular}
+\end{table}
+
+With unchanged mutual cooperation, variable team pay is an internal transfer and cancels in joint surplus, while worst-case firm payroll can rise. This explains the directionality of the observed fixed-contract floor failures. Reoptimizing is different: at all three radii the robust upper bound is strictly below the corresponding exact-delivery lower bound in each of \M{m14strict}/\M{m14strictTotal} matched objective comparisons. The original M14 simultaneous-99\%-of-both exclusion covers only .0025. M19 independently generates and replays the complete group--fee, schedule and rate-piece covers at all three positive radii using each radius's own attained lower benchmarks. Results: \M{n19simfine}/\M{n19simfineTotal}, \M{n19simmedium}/\M{n19simmediumTotal}, and \M{n19simcoarse}/\M{n19simcoarseTotal} excluded, respectively. Together with the exact-delivery controls this is \M{n19simTotal} challenges and \M{n19simLeaves} exact closed leaves, no open leaves. Contraction of levels alone would not prove simultaneous relative exclusion, since both references move.\claim{C14}
+
+IV-M15 introduces a menu of reliability technologies. Off fixes both announced and actual team rate at zero. Coarse, medium, fine and exact delivery have respective radii .005, .0025, .001 and 0, and price weights 0, .2, .6 and 1. The reliability expense is \(c_j=w_j\kappa\), charged once as a real resource cost, not per worker or as lost pay. The price \(\kappa\) varies across the constructed roster. Exact rational lower and upper envelopes qualify all \M{m15qualified} tier-objective comparisons. With costless off and positive precision prices, the off tier is the unique winning employer tier in \M{m15off}/\M{m15offTotal} contexts. At price .001, welfare's uniquely certified winning tier is coarse in \M{m15wcoarse} of 15 contexts and medium in \M{m15wmedium}. This is an ordering of bounded suprema: it does not assert that every tier's supremum is attained. \claim{C15}
+
+In IV-M16 an off-switch real cost \(\tau\) is allowed, reflecting the counterfactual cost of disabling a channel, rather than a universal free outside technology. For the positive-price roster, increasing that expense from zero to .005 reduces the count of unique employer off-tier winners from \M{m16offzero} to \M{m16offhigh}. Which technology is chosen is sensitive to asymmetric resource costs. These amounts are normalized model units.
+
+\subsection{Is compensation reallocation sufficient?}
+IV-M16 lets each worker receive the same constant signing transfer \(h\) with \(-K\le h\le K,\ K=.2\). Positive \(h\) is an employer payment; negative \(h\) is a hypothetical voluntary worker contribution. The narrower bill-only menu permits \(h\ge-\min(K,c/2)\). The broader surplus-sharing regime uses the full signed interval. Relative worker incentives are invariant to a common action-independent transfer. With all quantities interpreted scenario by scenario before taking robust minima, the ledger is
+\[
+ F=F_{\rm pre}-c-2h,\quad
+ W_i=W_{i,\rm pre}+h,\quad J=J_{\rm pre}-c.
+\]
+The transfer is internal, and there is no external subsidy. This is a feasibility question in a cardinal payoff model; the availability and consent of real workers to any such transfer is not established.
+
+The experiment selects the reference welfare-winning tiers from the bounded no-sharing comparisons in 90 physical-price contexts (93 target-tier records). These are candidate tiers under certified envelopes, not exact maximizers. It tests a strictly improved employer payoff relative to the legacy upper envelope, retention of a conservative 99\% reference welfare floor and both worker guarantees (reservation, or the two robust utilities from the selected reference employer witness). Under bill-only sharing there are \M{m16bill_onlyreservation}/\M{m16bill_onlyreservationTotal} successes at reservation floors and \M{m16bill_onlyincumbent}/\M{m16bill_onlyincumbentTotal} at incumbent floors. Under broader sharing these rise to \M{m16surplusreservation}/\M{m16surplusreservationTotal} and \M{m16surplusincumbent}/\M{m16surplusincumbentTotal}, respectively. The latter covers 75 distinct physical-price contexts. The additional freedom can finance reliability while meeting guarantees.
+
+But if all other tiers can use the same sharing rule, a known alternative can beat the former target. For all \M{m16rivals}/\M{m16rivalTotal} admitted rival challenges, a continuous contract in the corresponding target tier meeting the stated welfare reference and worker floors cannot even match the rival firm value. This is a target-tier result, not a proof that no high-welfare contract elsewhere in the menu can beat a rival. Nor does an alternative tier necessarily fail a common welfare gate. \claim{C16}
+
+\section{Voluntary welfare-conditioned institutional choice}
+\label{sec:program}
+
+\subsection{Program design}
+IV-M17 preserves the original no-sharing menu with the resource costs and constraints already imposed. Write its employer and joint supremum envelopes as \([F_L,F_U]\) and \([J_L,J_U]\). In particular \(F_L\) is the value of an attainable legacy witness and any legacy contract has firm surplus at most \(F_U\). The common threshold \(G=.99J_U\) is computed from the frozen reference. All five technologies can use the expanded transfer menu, but only within a program whose eligibility requires net robust joint surplus at least \(G\) and each worker's robust utility at least its specified floor \(a,b\). The reservation and incumbent floors are the same as in IV-M16. More precisely $W_i=\min_{\omega,q,r,z}(U_i-R_{i,\omega})$ is the minimum scenario-specific expected utility \emph{margin relative to the reservation in that scenario}, not the minimum absolute utility if reservations vary. The incumbent variant protects two such numbers from one selected reference witness, not every realized state or the utilities at an unknown exact optimizer.
+
+The program is ideally certifiable and enforceable. A real verification expense \(v\ge0\), borne by the firm, is charged only upon using a program contract. It does not change the physical monitoring technology or worker incentives. The ledger becomes
+\[
+\begin{split}
+ F_P&=F_{\rm pre}-c-2h-v,\qquad
+ W_A=W_{A,\rm pre}+h,\quad W_B=W_{B,\rm pre}+h,\\
+ J_P&=J_{\rm pre}-c-v .
+\end{split}
+\]
+The expanded transfer right cannot be acquired bypassing the gate. This is a restriction on institutional feasibility, not mandatory adoption by the firm. The reference \(G\) guarantees 99\% of the legacy joint supremum (not 99\% of the unknown expanded-menu supremum). No new restriction is placed on the original menu.
+
+\begin{proposition}[Adoption, exclusion and the welfare implication]
+Given the legacy bounds and eligibility assumptions, let \(\varepsilon=10^{-6}\).
+\begin{enumerate}
+\item If a feasible program witness satisfies
+\[
+ F_P\ge F_U+\varepsilon,\quad J_P\ge G,\quad
+ W_A\ge a,\quad W_B\ge b,
+\]
+every attained employer optimum over the expanded union uses the program; every choice within strictly less than \(\varepsilon\) of the union's supremum also uses the program. Such choices meet \(J_P\ge G\).
+\item If in all five program tiers the same constraints with the weaker firm floor \(F_P\ge F_L\) are impossible, every feasible program contract is strictly worse for the firm than an attainable legacy witness. No attained employer optimum uses the program.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For part 1 the union's supremum is at least the firm value of the witness, but every legacy option is bounded above by \(F_U\). The strict distance condition excludes legacy selection even if the supremum is not attained. All admitted program tiers satisfy the same gate. For part 2 the weaker inequalities explicitly include ties. Their universal exclusion means every program value is below the available legacy value \(F_L\). This need not imply a uniformly positive separation of suprema.
+\end{proof}
+
+The firm and worker minima may occur in different scenarios. The sum of robust minima is at most the robust joint minimum, since the scenario ledger is additive. Consequently a necessary strengthened joint constraint in pre-verification coordinates is
+\[
+ J_{\rm pre}-c\ \ge\ v+\max(G,F_{\rm floor}+a+b),
+\]
+where \(F_{\rm floor}\) is \(F_L\) or \(F_U+\varepsilon\). The corresponding firm floor before verification is \(F_{\rm floor}+v\).
+The positive solver retests an admitted witness bank over the menu and can seek continuous cooperative witnesses. The exclusion solver exhausts the larger necessary productive screen with exact closed quality-cell covers across all schedules and rate pieces. The independent raw-ledger auditor recomputes the thresholds. A remaining optimistic cell without direct certification is not evidence of impossibility.
+
+Cost monotonicity provides continuous bounds. A strong witness at \(v\) remains valid up to
+\[
+ v+\min(F_P-F_U-\varepsilon,\ J_P-G).
+\]
+An all-tier exclusion at a tested price remains valid at any higher price. These endpoints bracket some continuous ranges without establishing the precise transition in the intervening interval.
+
+\subsection{Distribution and the necessity of worker contributions}
+\begin{proposition}[Necessary worker funding for strong adoption]
+\label{prop:funding}
+For the program and legacy menus as defined above, every strong witness satisfies $h<0$ and
+\[
+                    -2h\ \ge\ v+\varepsilon .
+\]
+Consequently a program restricted to nonnegative signing transfers cannot strictly improve on the certified legacy upper bound in this design.
+\end{proposition}
+\begin{proof}
+If $h\ge0$, the same physical terms and signing transfer are available to the legacy menu without verification. The worker margins and response correspondence are unchanged; firm and joint margins can only rise. Its firm value would exceed $F_U$, a contradiction. Let $f_0=F_{\rm pre}-c$ denote robust firm margin with zero transfer and verification. For $h<0$, setting $h=0$ raises both worker margins and leaves response incentives and the equal-weight joint ledger unchanged apart from saved verification cost. If $f_0\ge0$, this zero-transfer contract is admissible in the legacy menu, hence $f_0\le F_U$. If $f_0<0$, the inequality follows from the positive legacy benchmark. A strong program satisfies $f_0-2h-v\ge F_U+\varepsilon$, implying the claimed bound.
+\end{proof}
+
+All \M{n19funded} adopted saved witnesses have negative signing transfers, with contributions per worker ranging from approximately \M{n19paymentMin} to \M{n19paymentMax} normalized units; each uses the low-burden schedule. Both worker margin floors bind in \M{n19binding} witnesses; in \M{n19prefirmneg} the pre-firm margin is negative even before reliability and verification expense, and in \M{n19gatebind} the joint gate binds. These are properties of the reported witnesses, not of all possible strong contracts. For fixed physical terms, the firm favors the smallest feasible common transfer. In fact the minimum saved strong firm slack above $F_U+\varepsilon$ exceeds $5.6\times10^{-6}$ (\M{n19minSlack} rounded), so increasing $h$ by $2.8\times10^{-6}$ per worker preserves each strong witness while strictly increasing both worker margins. Nothing requires a firm optimizer to distribute that slack.
+
+In a separate calculation on the \M{n19incumbents} selected incumbent offers, the minimum absolute scenario-conditional expected utility (with delivered parameters minimized within scenario) never falls relative to the selected legacy witness, and rises for both workers in \M{n19incStrict}. This is not a general guarantee of the margin-floor rule or realized-path protection. The strictly superior institution here relies on conditional access to worker contributions; the welfare gate alone is not the source of the firm's strict gain. This is a model of distribution, not endorsement of worker-financed employment, which entails unmodeled liquidity, consent, bargaining and legal questions.\claim{C20}
+
+\subsection{Voluntary adoption, physical feasibility and verification expense}
+All five groups, three fee curves, two precision prices \(.0005,.001\), and three off expenses \(0,.00075,.002\) give 90 physical-price contexts. Each is tested with both guarantee regimes and seven verification expenses. Of \M{m17total} decisions, \M{m17adopt} are certified adoption, \M{m17noadopt} certified exclusion, and \M{m17open} unresolved.
+
+\begin{table}[htbp]\centering\small
+\caption{M17 adoption and M19 exclusion mechanisms. Each expense has 90 contexts per regime (R: reservation; I: incumbent). Physical and inferior columns combine both regimes.}
+\label{tab:adop}
+\begin{tabular}{rrrrr}\toprule
+Expense \(v\)& Adopt R & Adopt I & Welfare infeasible & Eligible, inferior\\\midrule
+.0000 & \M{m17v0reservationADOPT} & \M{m17v0incumbentADOPT} & \M{n19v0physical} & \M{n19v0inferior}\\
+.0005 & \M{m17v05reservationADOPT} & \M{m17v05incumbentADOPT} & \M{n19v05physical} & \M{n19v05inferior}\\
+.0010 & \M{m17v10reservationADOPT} & \M{m17v10incumbentADOPT} & \M{n19v10physical} & \M{n19v10inferior}\\
+.0015 & \M{m17v15reservationADOPT} & \M{m17v15incumbentADOPT} & \M{n19v15physical} & \M{n19v15inferior}\\
+.0020 & \M{m17v20reservationADOPT} & \M{m17v20incumbentADOPT} & \M{n19v20physical} & \M{n19v20inferior}\\
+.0030 & \M{m17v30reservationADOPT} & \M{m17v30incumbentADOPT} & \M{n19v30physical} & \M{n19v30inferior}\\
+.0050 & \M{m17v50reservationADOPT} & \M{m17v50incumbentADOPT} & \M{n19v50physical} & \M{n19v50inferior}\\\bottomrule
+\end{tabular}
+\end{table}
+
+At zero verification price an eligible program contract strictly beats the unchanged legacy menu in all 90 contexts under each floor regime. The selected strong-witness cost endpoints range from \M{m17bracketreservationmin} to \M{m17bracketreservationmax} for reservation guarantees and from \M{m17bracketincumbentmin} to \M{m17bracketincumbentmax} for incumbent guarantees (rounded). At .003 and .005 no program contract can even tie an available legacy option. These are counts of constructed decisions, not rates from a random sample.\claim{C17}
+
+The original nonadoption label alone does not distinguish an empty program menu from a privately dominated eligible contract. M19 therefore tests a larger welfare-only set with all worker and firm financial participation constraints relaxed. The contract still must meet productive, nonharmful and safe weak pure-response requirements and the same net welfare gate. In a quality cell $[\ell,u]$, the delivered qualities $u$ and 1 and both rate endpoints are mandatory. Undercharged quality fee at $\ell$ is optimistic; at each scenario and mandatory corner at least one acceptable weak pure profile must remain. Retaining a single pool and nominal rate across all corners, we branch over these disjunctions without requiring any interior coverage or excluding additional adverse ties. Empty necessary sets exclude the full program; surviving sets would be unresolved. Exact closed partitions over every schedule and tier at the first exclusion cost in each of 90 physical-price contexts yield \M{n19physCases} tier cases and \M{n19physLeaves} leaves, all excluded. The same welfare-only impossibility propagates to all higher verification costs.
+
+Of the \M{m17noadopt} original exclusions, \M{n19physical} are thus welfare-infeasible, even if distribution constraints are removed. Only \M{n19inferior} are genuine privately dominated eligible offers. These arise under incumbent protection and steep attribution fees. Re-evaluating the corresponding reservation offer with the common transfer increased to meet both incumbent margin floors gives a feasible program with positive net firm margin and net joint margin at least $G$; M17 already excludes every tie with the available legacy witness. For example, H3 all, steep fee, precision price .0005, free off switch and verification cost .0005, has an eligible firm margin \M{n19examplefirm_net} versus legacy lower \M{n19examplelegacy_lower}; joint margin \M{n19examplejoint_net} exceeds the gate \M{n19examplegate}. At .003 and .005 all program menus fail even the relaxed welfare-only test. This is loss of physical welfare feasibility, not employer reluctance or a disagreement over surplus division.\claim{C19}
+
+\subsection{Does the gate make a substantive difference?}
+
+At zero cost remove the welfare constraint but retain the same signed-transfer regime and individual guarantees. Evaluate the frozen IV-M15 firm and joint source witnesses in all five tiers under the altered transfer rule, and identify the best known admitted below-gate rival of firm value \(R\). A challenger meeting \(G\) that has firm value at least \(R+\varepsilon\) beats this particular rival. Conversely, if across all five tiers there is no compliant challenger with firm value at least \(R\), then every compliant contract is strictly inferior to an available below-gate rival. Since the gated program already beats \(F_U\), a legacy option cannot be an unrestricted maximizer either. Any attained unrestricted firm optimum therefore violates \(G\) in these cases. No exact unrestricted maximizer need be constructed for this inference.
+
+Of \M{m17countertotal} context-floor decisions, \M{m17dom} have this stronger all-tier exclusion. These occur in \M{m17domcontexts} distinct contexts (the same 12 under both worker-floor regimes). In the other \M{m17beaten} cases a known below-gate rival can be beaten, but this finite-bank comparison does not imply that every below-gate rival can be beaten.
+
+This distinction also revises the interpretation of IV-M16: \M{m17prevpass}/\M{m17prevtotal} previously considered admitted rivals already meet the new gate. Only \M{m17legacypass} of the \M{m17legacytotal} selected legacy employer witnesses pass it (this is not a result about all legacy optima). A rival need not maximize reference welfare to satisfy a high-welfare floor. The strong counterexample establishes a genuine endogenous-choice conflict within the stipulated menu. The gate can remove that conflict in the identified cases without forcing a particular technology, provided that verification and transfer access really work as stipulated. \claim{C18}
+
+\section{Discussion, boundaries and conclusion}
+
+The revised experiments separate physical feasibility, surplus distribution and private selection. They also distinguish four mechanisms often conflated in discussion of strategic labor behavior. First, an entry advantage may be outweighed by worse retention or learning, yet the sign of a fixed-rule private return is conditional. Second, permission and capacity are separate from multiple paid commitments themselves. Third, private advantage from a destructive externality can reflect an institution's compensation rule rather than productive contribution. Fourth, a feasible productive contract can fail to be chosen because it competes with more profitable alternatives. Accurate attribution, continuous instruments and welfare-conditioned access to transfers can change these comparisons. In this specific program worker contributions are necessary for strict employer improvement and expensive verification may make the gate infeasible even with participation relaxed.
+
+Our final result is an existence/exclusion statement for a restricted game, not a prediction of universal compliance. The numerical worlds, action set, risk and effort kernels, uncertainty regions, safety screens, compensation schedules, price weights, transfer cap and verification expenses are constructed. We have no empirical likelihood for these worlds, no causal estimate, and no data identifying jobholding permissions or strategic intentions. The early available policies are not an optimized endogenous deceptive strategy set. The later game has only four frozen rule alternatives; unique productive pure response under the specified test does not rule out additional strategies, mixed equilibria, off-path deviations, renegotiation, or strategic employer and worker re-entry in a richer dynamic game. A result about lack of pure response or failure of a sufficient certificate is not a proof of impossibility in a larger game. Firm payoff suprema can be unattained. Negative certificates test necessary feasibility in larger declared screens, not arbitrary future institutions.
+
+The joint account omits third parties and many externalities. The common signing transfer presumes voluntariness and transferable cardinal payoff units. Liquidity, unequal bargaining power, worker coercion, wealth constraints, legal feasibility, distributional objections, risks of surveillance and discriminatory error, and practical implementation of consent are not resolved. In particular the ideal verifier can certify a robust counterfactual welfare condition perfectly; it is not subject to capture, discretionary measurement, evasion or its own incentive problem. The verification price is exogenous within each experiment. Actual labour-market safeguards would require evidence, independent consent and separate ethical and legal assessment. No worker-paid transfer, deceptive activity or monitoring protocol is prescribed.
+
+The model does establish that neither blanket claims of profitability nor blanket claims of unprofitability are warranted on its own assumptions. It identifies conditions under which an individually preferred contract is inconsistent with a declared welfare target, and conditions under which eligibility plus compensation reallocations can change selection without lowering the modeled robust worker floors. Its strongest instances survive continuous rate choice, exact outer exclusions and explicit resource-cost sensitivity. A further unified strategic-career game, imperfect certification or empirical validation would be a separately scoped extension, not an unannounced inference from these experiments.
+
+\section*{Reproducibility and disclosures}
+The IV-M19 bounded referee revision preserves all IV-M01--M18 sources under their original 20 manifest hashes (including II-M27 and II-M38). It embeds byte-identical M18 including the full recursive M17 evidence, two additional original configuration files checked against their manifests, the supplied ten-page referee report, newly generated exact response tables and closed cover certificates, and a 20-family claim register. The five superseded M18 scalars are replaced by complete radius and floor selectors. The revised register has 322 traceable numerical fields across 44 result files; early decimal exports retain their original precision. Independent primary-geometry replay validates all new closed partitions generated using the frozen raw-ledger auditor. The M19 tests reproduce the full response package and verify all prior M18 qualification requirements; an author-side reproduction is not a new independent referee assessment. No earlier model code or benchmark is changed.
+
+The paper retains the project pseudonym Kedi Nekovi\'c; conflict-of-interest, funding, affiliation and other submission-specific declarations are pending author confirmation. The manuscript responds to a major-revision report; it is not peer-reviewed or accepted. No external empirical data are distributed.
+\begin{thebibliography}{99}\small
+\bibitem{spence} Spence, M. (1973). Job Market Signaling. \emph{Quarterly Journal of Economics}, 87(3), 355--374. \href{https://doi.org/10.2307/1882010}{doi:10.2307/1882010}.
+\bibitem{holmstrom} Holmstr\"om, B. (1979). Moral Hazard and Observability. \emph{Bell Journal of Economics}, 10(1), 74--91. \href{https://doi.org/10.2307/3003320}{doi:10.2307/3003320}.
+\bibitem{holmstrommilgrom} Holmstr\"om, B., and Milgrom, P. (1991). Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design. \emph{Journal of Law, Economics, \& Organization}, 7, 24--52. \href{https://doi.org/10.1093/jleo/7.special_issue.24}{doi:10.1093/jleo/7.special\_issue.24}.
+\bibitem{paxson} Paxson, C. H., and Sicherman, N. (1996). The Dynamics of Dual Job Holding and Job Mobility. \emph{Journal of Labor Economics}, 14(3), 357--393. \href{https://doi.org/10.1086/209815}{doi:10.1086/209815}.
+\bibitem{lazear} Lazear, E. P. (1989). Pay Equality and Industrial Politics. \emph{Journal of Political Economy}, 97(3), 561--580.
+\bibitem{lazearrosen} Lazear, E. P., and Rosen, S. (1981). Rank-Order Tournaments as Optimum Labor Contracts. \emph{Journal of Political Economy}, 89(5), 841--864.
+\bibitem{teams} Holmstr\"om, B. (1982). Moral Hazard in Teams. \emph{Bell Journal of Economics}, 13(2), 324--340. \href{https://www.jstor.org/stable/3003457}{JSTOR 3003457}.
+\bibitem{baker} Baker, G. P. (1992). Incentive Contracts and Performance Measurement. \emph{Journal of Political Economy}, 100(3), 598--614.
+\bibitem{bental} Ben-Tal, A., and Nemirovski, A. (1998). Robust Convex Optimization. \emph{Mathematics of Operations Research}, 23(4), 769--805.
+\bibitem{galichon} Galichon, A., Kominers, S. D., and Weber, S. (2019). Costly Concessions: An Empirical Framework for Matching with Imperfectly Transferable Utility. \emph{Journal of Political Economy}, 127(6), 2875--2925.
+\bibitem{lizzeri} Lizzeri, A. (1999). Information Revelation and Certification Intermediaries. \emph{RAND Journal of Economics}, 30(2), 214--231. \href{https://doi.org/10.2307/2556078}{doi:10.2307/2556078}.
+\bibitem{coniglio} Coniglio, S., Gatti, N., and Marchesi, A. (2017). Pessimistic Leader-Follower Equilibria with Multiple Followers. \emph{Proceedings of IJCAI}, 171--177. \href{https://doi.org/10.24963/ijcai.2017/25}{doi:10.24963/ijcai.2017/25}.
+\bibitem{carroll} Carroll, G. (2015). Robustness and Linear Contracts. \emph{American Economic Review}, 105(2), 536--563. \href{https://doi.org/10.1257/aer.20131159}{doi:10.1257/aer.20131159}.
+\bibitem{harbring} Harbring, C., and Irlenbusch, B. (2011). Sabotage in Tournaments: Evidence from a Laboratory Experiment. \emph{Management Science}, 57(4), 611--627. \href{https://doi.org/10.1287/mnsc.1100.1296}{doi:10.1287/mnsc.1100.1296}.
+\bibitem{akerlof} Akerlof, G. A., and Katz, L. F. (1988). Workers' Trust Funds and the Logic of Wage Profiles. NBER Working Paper 2548. \href{https://doi.org/10.3386/w2548}{doi:10.3386/w2548}.
+\end{thebibliography}
+
+\appendix
+\section{Claim-to-evidence map}
+Each text label maps to its ID in the claim specification and the generated claim register. The register gives exact selectors, the source path, scope, operation, contributing row count, exact exported value and displayed value.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{l l X}\toprule
+Claim & Frozen milestone & Subject\\\midrule
+C01 & IV-M01 & Paired private and joint signs, horizon reversal\\
+C02 & IV-M02 & Entry versus deadline employment and skill\\
+C03 & IV-M03 & Permission versus physical work commitments\\
+C04 & IV-M04 & Private externality under relative compensation\\
+C05 & IV-M05 & Endogenous pure responses, attribution and review\\
+C06 & IV-M06 & Continuous pool recovers nominal participation\\
+C07 & IV-M07 & Quality versus resource uncertainty\\
+C08 & IV-M08 & Continuous credit-quality infimum\\
+C09 & IV-M09 & Costly acquisition and different objectives\\
+C10 & IV-M10 & Continuous pool and near-optimality exclusion\\
+C11 & IV-M11 & Two-rate compromise envelopes\\
+C12 & IV-M12 & Continuous team compensation reduces cliff\\
+C13 & IV-M13 & Objective conflict with expanded rate menu\\
+C14 & IV-M14, M19 & Delivery error: basic and floor survival, all radii\\
+C15 & IV-M15 & Endogenous reliability expenditure choice\\
+C16 & IV-M16 & Sharing, worker floors and target-tier rivalry\\
+C17 & IV-M17 & All-tier adoption and verification expense\\
+C18 & IV-M17 & Ungated counterfactual and scope of dominance\\
+C19 & IV-M19 & Welfare-only infeasibility versus dominated eligibility\\
+C20 & IV-M19 & Worker funding necessity, guarantees and slack\\\bottomrule
+\end{tabularx}
+\end{center}
+\end{document}

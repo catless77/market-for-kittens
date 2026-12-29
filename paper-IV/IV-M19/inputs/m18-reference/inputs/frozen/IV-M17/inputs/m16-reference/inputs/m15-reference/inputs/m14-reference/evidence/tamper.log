@@ -1,0 +1,11 @@
+REJECTED wrong delivered low : ('clipped delivered low', Fraction(1, 1), Fraction(0, 1))
+REJECTED wrong frozen survival status : ('frozen witness survival status', 'CC_NOT_UNIVERSAL', 'PASS')
+REJECTED wrong actual payoff : ('exact witness firm', Fraction(1, 1), Fraction(44240004104746661979256040501328714380598038472862593513367484
+REJECTED wrong retention floor : ('absolute floor provenance', Fraction(1, 1), Fraction(0, 1))
+REJECTED missing leaf : ('both closed quality halves covered', False, True)
+REJECTED corrupt threshold : ('leaf upper dominated by decision upper', False, True)
+REJECTED wrong closed quality endpoint : ('exact quality left', Fraction(0, 1), Fraction(16383, 16384))
+REJECTED wrong nominal piece : ('both closed quality halves covered', False, True)
+REJECTED inflated strict loss : ('conservative lower loss', Fraction(1, 1), Fraction(347239426860997446242881882844990376456881222840356472862
+REJECTED false survival counts : ('fixed survival counts', (165, 0, 0, 0, 0), (165, 165, 0, 0, 0))
+PASS 10 semantic certificate/result tamper cases

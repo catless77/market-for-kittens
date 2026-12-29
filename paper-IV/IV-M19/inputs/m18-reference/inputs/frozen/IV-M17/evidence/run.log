@@ -1,0 +1,15 @@
+POLICY A5_private_strict:convex
+POLICY A5_private_strict:linear
+POLICY A5_private_strict:steep
+POLICY A5_both_cost_uncertain:convex
+POLICY A5_both_cost_uncertain:linear
+POLICY H3_all_cost_uncertain:linear
+POLICY H3_all_cost_uncertain:convex
+POLICY A5_both_cost_uncertain:steep
+POLICY C3_both_cost_uncertain:linear
+POLICY H5_private_cost_uncertain:linear
+POLICY C3_both_cost_uncertain:convex
+POLICY H5_private_cost_uncertain:convex
+POLICY H3_all_cost_uncertain:steep
+POLICY C3_both_cost_uncertain:steep
+POLICY H5_private_cost_uncertain:steep

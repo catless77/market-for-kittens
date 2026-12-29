@@ -1,0 +1,32 @@
+REGENERATED A5_private_strict:convex
+REGENERATED A5_private_strict:linear
+REGENERATED A5_private_strict:steep
+REGENERATED A5_both_cost_uncertain:linear
+REGENERATED A5_both_cost_uncertain:convex
+REGENERATED A5_both_cost_uncertain:steep
+REGENERATED H3_all_cost_uncertain:linear
+REGENERATED H3_all_cost_uncertain:convex
+REGENERATED H5_private_cost_uncertain:linear
+REGENERATED C3_both_cost_uncertain:linear
+REGENERATED H5_private_cost_uncertain:convex
+REGENERATED C3_both_cost_uncertain:convex
+REGENERATED C3_both_cost_uncertain:steep
+REGENERATED H5_private_cost_uncertain:steep
+REGENERATED H3_all_cost_uncertain:steep
+PASS 171 bargaining intervals and 171 same-rule finite-bank rival diagnostics
+CHALLENGED A5_private_strict:convex
+CHALLENGED A5_private_strict:linear
+CHALLENGED A5_private_strict:steep
+CHALLENGED A5_both_cost_uncertain:convex
+CHALLENGED A5_both_cost_uncertain:linear
+CHALLENGED A5_both_cost_uncertain:steep
+CHALLENGED H3_all_cost_uncertain:convex
+CHALLENGED H5_private_cost_uncertain:linear
+CHALLENGED H3_all_cost_uncertain:steep
+CHALLENGED H5_private_cost_uncertain:convex
+CHALLENGED C3_both_cost_uncertain:convex
+CHALLENGED C3_both_cost_uncertain:linear
+CHALLENGED C3_both_cost_uncertain:steep
+CHALLENGED H3_all_cost_uncertain:linear
+CHALLENGED H5_private_cost_uncertain:steep
+PASS exact seven-CSV regeneration.

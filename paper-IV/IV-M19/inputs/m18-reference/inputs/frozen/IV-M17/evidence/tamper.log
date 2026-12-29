@@ -1,0 +1,15 @@
+REJECTED missing policy row : complete policy roster
+REJECTED invented welfare gate : policy gate
+REJECTED verification omitted in joint : net joint
+REJECTED wrong monotonic source : earlier direct actual proof
+REJECTED weak tie requirement inflated : attempt firm_weak
+REJECTED invented actual transfer : signed transfer and net participation
+REJECTED missing entire tier attempt : all five tiers tested
+REJECTED missing continuous leaf : cover cardinality
+REJECTED false empty root endpoints : empty root endpoints
+REJECTED invented ungated rival surplus : raw best low rival firm
+REJECTED misreported certification need : even a tie impossible
+REJECTED missing ungated leaf : cover cardinality
+REJECTED invented continuous cost endpoint : strong lower endpoint
+REJECTED relabel prior compliant rival : previous rivals need not all be harmful
+PASS 14 semantic evidence tamper probes

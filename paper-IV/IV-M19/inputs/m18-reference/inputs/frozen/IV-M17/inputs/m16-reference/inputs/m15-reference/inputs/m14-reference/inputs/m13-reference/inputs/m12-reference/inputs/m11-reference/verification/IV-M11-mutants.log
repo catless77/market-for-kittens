@@ -1,0 +1,32 @@
+python3 verify.py
+PASS 45 new semantic assertions
+python3 test_mutants.py
+PASS killed swap fixed and optimized objective
+PASS killed accept unknown objective
+PASS killed allow negative fixed floor
+PASS killed allow negative target
+PASS killed reverse optimized objective
+PASS killed ignore fixed-objective participation
+PASS killed allow negative signing
+PASS killed ignore signing cap
+PASS killed allow negative firm margin
+PASS killed allow negative joint margin
+PASS killed base retention floor on lower rather than upper
+PASS killed permit floor beyond proven feasible anchor
+PASS killed omit zero floor coverage
+PASS killed duplicate threshold allowed
+PASS killed allow anchor beyond global certificate
+PASS killed ignore cooperative seed screen
+PASS killed seed may fail fixed floor
+PASS killed pick worse feasible seed
+PASS killed reverse monotone band endpoints
+PASS killed ignore reversed floors
+PASS killed accept contradictory band
+PASS killed omit fixed floor in optimistic threshold
+PASS killed weaken requested proof gap
+PASS killed auditor ignores firm floor
+PASS killed auditor ignores joint floor
+PASS killed auditor accepts false threshold proof
+PASS killed auditor accepts too-small residual ceiling
+PASS killed reverse proof subset implication
+PASS 28 compiled semantic mutants

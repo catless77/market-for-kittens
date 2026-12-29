@@ -1,0 +1,63 @@
+paper-II/II-M27/SHA256SUMS: OK
+paper-II/II-M27/R/graph27.R: OK
+paper-II/II-M27/R/design27.R: OK
+paper-II/II-M27/expected/rules.csv: OK
+paper-II/II-M27/expected/support.csv: OK
+paper-II/II-M27/expected/queries.csv: OK
+paper-II/II-M27/expected/design.csv: OK
+paper-II/II-M27/baseline/m17/expected/worlds.csv: OK
+paper-II/II-M27/baseline/m17/expected/kernels.csv: OK
+paper-II/II-M27/baseline/m17/expected/demand.csv: OK
+paper-II/II-M38/SHA256SUMS: OK
+paper-II/II-M38/paper.tex: OK
+paper-II/II-M38/model-appendix.tex: OK
+paper-IV/IV-M01/SHA256SUMS: OK
+paper-IV/IV-M01/model.py: OK
+paper-IV/IV-M01/inputs/worlds.json: OK
+paper-IV/IV-M02/SHA256SUMS: OK
+paper-IV/IV-M02/model.py: OK
+paper-IV/IV-M02/m02-results/dynamic-outcomes.csv: OK
+paper-IV/IV-M03/SHA256SUMS: OK
+paper-IV/IV-M03/model.py: OK
+paper-IV/IV-M03/m03-results/dynamic-bundle-outcomes.csv: OK
+paper-IV/IV-M04/SHA256SUMS: OK
+paper-IV/IV-M04/model.py: OK
+paper-IV/IV-M04/m04-results/dynamic-pair-outcomes.csv: OK
+paper-IV/IV-M05/SHA256SUMS: OK
+paper-IV/IV-M05/model.py: OK
+paper-IV/IV-M05/decision.py: OK
+paper-IV/IV-M05/m05-results/fixed-profile-outcomes.csv: OK
+paper-IV/IV-M05/m05-results/pure-response-envelopes.csv: OK
+paper-IV/IV-M06/SHA256SUMS: OK
+paper-IV/IV-M06/model.py: OK
+paper-IV/IV-M06/regions.py: OK
+paper-IV/IV-M06/m06-results/payoff-moments.csv: OK
+paper-IV/IV-M06/m06-results/budget-regions.csv: OK
+paper-IV/IV-M06/m06-results/region-summary.csv: OK
+paper-IV/IV-M06/m06-results/selection.csv: OK
+paper-IV/IV-M07/SHA256SUMS: OK
+paper-IV/IV-M07/kernel.py: OK
+paper-IV/IV-M07/m07-results/profile-moments.csv: OK
+paper-IV/IV-M07/m07-results/budget-regions.csv: OK
+paper-IV/IV-M07/m07-results/group-summary.csv: OK
+paper-IV/IV-M07/m07-results/scenario-admission.csv: OK
+paper-IV/IV-M07/m07-results/selected-representatives.csv: OK
+paper-IV/IV-M08/SHA256SUMS: OK
+paper-IV/IV-M08/model8.py: OK
+paper-IV/IV-M08/m08-results/fixed-contract-bands.csv: OK
+paper-IV/IV-M08/m08-results/cooperation-bands.csv: OK
+paper-IV/IV-M09/SHA256SUMS: OK
+paper-IV/IV-M09/model9.py: OK
+paper-IV/IV-M09/m09-results/selection.csv: OK
+PASS frozen predecessor manifest: paper-II/II-M27
+PASS frozen predecessor manifest: paper-II/II-M38
+PASS frozen predecessor manifest: paper-IV/IV-M01
+PASS frozen predecessor manifest: paper-IV/IV-M02
+PASS frozen predecessor manifest: paper-IV/IV-M03
+PASS frozen predecessor manifest: paper-IV/IV-M04
+PASS frozen predecessor manifest: paper-IV/IV-M05
+PASS frozen predecessor manifest: paper-IV/IV-M06
+PASS frozen predecessor manifest: paper-IV/IV-M07
+PASS frozen predecessor manifest: paper-IV/IV-M08
+PASS frozen predecessor manifest: paper-IV/IV-M09
+PASS complete embedded frozen IV-M09 directory

@@ -1,0 +1,39 @@
+paper-II/II-M27/SHA256SUMS: OK
+paper-II/II-M38/SHA256SUMS: OK
+paper-IV/IV-M01/SHA256SUMS: OK
+paper-IV/IV-M02/SHA256SUMS: OK
+paper-IV/IV-M03/SHA256SUMS: OK
+paper-IV/IV-M04/SHA256SUMS: OK
+paper-IV/IV-M05/SHA256SUMS: OK
+paper-IV/IV-M06/SHA256SUMS: OK
+paper-IV/IV-M07/SHA256SUMS: OK
+paper-IV/IV-M08/SHA256SUMS: OK
+paper-IV/IV-M09/SHA256SUMS: OK
+paper-IV/IV-M10/SHA256SUMS: OK
+paper-IV/IV-M11/SHA256SUMS: OK
+paper-IV/IV-M12/SHA256SUMS: OK
+paper-IV/IV-M13/SHA256SUMS: OK
+paper-IV/IV-M14/SHA256SUMS: OK
+paper-IV/IV-M15/SHA256SUMS: OK
+paper-IV/IV-M16/SHA256SUMS: OK
+paper-IV/IV-M17/SHA256SUMS: OK
+PASS frozen predecessor manifest: paper-II/II-M27
+PASS frozen predecessor manifest: paper-II/II-M38
+PASS frozen predecessor manifest: paper-IV/IV-M01
+PASS frozen predecessor manifest: paper-IV/IV-M02
+PASS frozen predecessor manifest: paper-IV/IV-M03
+PASS frozen predecessor manifest: paper-IV/IV-M04
+PASS frozen predecessor manifest: paper-IV/IV-M05
+PASS frozen predecessor manifest: paper-IV/IV-M06
+PASS frozen predecessor manifest: paper-IV/IV-M07
+PASS frozen predecessor manifest: paper-IV/IV-M08
+PASS frozen predecessor manifest: paper-IV/IV-M09
+PASS frozen predecessor manifest: paper-IV/IV-M10
+PASS frozen predecessor manifest: paper-IV/IV-M11
+PASS frozen predecessor manifest: paper-IV/IV-M12
+PASS frozen predecessor manifest: paper-IV/IV-M13
+PASS frozen predecessor manifest: paper-IV/IV-M14
+PASS frozen predecessor manifest: paper-IV/IV-M15
+PASS frozen predecessor manifest: paper-IV/IV-M16
+PASS frozen predecessor manifest: paper-IV/IV-M17
+PASS complete embedded frozen IV-M17 directory

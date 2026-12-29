@@ -1,0 +1,15 @@
+{
+  "scope": "A finite reliability menu plus a guaranteed off switch. Enabled nominal zero remains available as in IV-M14; with nonzero radius it is not a hard off switch. Exact delivery is an additional idealized paid technology. All costs are hypothetical normalized discounted real resource costs charged once to the firm and joint account.",
+  "tiers": [
+    {"name":"off","radius":"0","weight":"0"},
+    {"name":"coarse","radius":"1/200","weight":"0"},
+    {"name":"medium","radius":"1/400","weight":"1/5"},
+    {"name":"fine","radius":"1/1000","weight":"3/5"},
+    {"name":"exact","radius":"0","weight":"1"}
+  ],
+  "prices":["0","1/20000","1/10000","1/4000","1/2000","1/1000","1/500","1/200"],
+  "absolute_gap":"1/100000",
+  "max_depth":20,
+  "max_nodes_per_piece":4096,
+  "note":"Price is the cost of the exact tier; relative weights are illustrative increasing marginal costs of reducing delivery radius. Off and free coarse are distinct. All objectives require both net F and net J nonnegative. No empirical cost calibration, no endogenous attribution-quality error change."
+}

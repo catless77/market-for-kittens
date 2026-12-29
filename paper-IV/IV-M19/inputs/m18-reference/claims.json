@@ -1,0 +1,4970 @@
+{
+  "claims": [
+    {
+      "id": "C01",
+      "title": "Matched private-return signs and horizon reversal",
+      "scope": "Fixed M01 rules, constructed A/B/C, paired same-world comparisons; printed predecessor decimals. Not a real return estimate."
+    },
+    {
+      "id": "C02",
+      "title": "Entry and career survival diverge under re-entry",
+      "scope": "M02 constructed C, private_free, H=9, two fixed rules, full starting cohort; percentages are model probabilities, not frequencies."
+    },
+    {
+      "id": "C03",
+      "title": "Activity versus contractual status",
+      "scope": "M03 constructed A, H9 private_free; matched permission comparator is available costlessly by assumption. Counts are 18 deterministic world-horizon-institution contexts."
+    },
+    {
+      "id": "C04",
+      "title": "Relative compensation shifts the fixed-rule private externality",
+      "scope": "M04 oriented fixed-rule unilateral comparisons with neutral, nonharmful productive comparison; same total pool. Does not establish dynamic optimality."
+    },
+    {
+      "id": "C05",
+      "title": "Attribution, review, and firm participation",
+      "scope": "M05 truthful single-employment 4x4 fixed-rule game; review contrast conditional on neutral rules; opportunity-cost screen relative to original no-program benchmark."
+    },
+    {
+      "id": "C06",
+      "title": "Endogenous pool recovers nominal participation",
+      "scope": "M06 credited-reviewed schedule; exact rational budget-cell union, p continuous at t=0. Left endpoint open, right closed in specified nominal cases."
+    },
+    {
+      "id": "C07",
+      "title": "Attribution uncertainty versus expense uncertainty",
+      "scope": "M07 reviewed schedule, H3 six contexts; zero team-rate feasible widths; cost scale only changes expense, not detection."
+    },
+    {
+      "id": "C08",
+      "title": "Continuous delivered-credit frontier",
+      "scope": "M08 hypothetical payout mixture q (not accuracy probability); H3 cost uncertain, free license, t=0, open infimum. Basic capacity can be productive but not universally cooperative."
+    },
+    {
+      "id": "C09",
+      "title": "Quality acquisition and objective divergence",
+      "scope": "M09 finite p,t menu and continuous guarantee floor; 60 screen-specific decisions repeat objective cases across two screens. Suprema may be unattained."
+    },
+    {
+      "id": "C10",
+      "title": "Continuous pool and incompatible near-optima",
+      "scope": "M10 absolute 1e-5 simultaneous true-supremum proximity tested using lower-bound thresholds, outer productive screen. Covers declared four schedules/two team rates."
+    },
+    {
+      "id": "C11",
+      "title": "Compromise frontier under two-rate menu",
+      "scope": "M11 conservative benchmark shares, firm_floor direction and cooperative witnesses; counts are distinct group/technology combinations."
+    },
+    {
+      "id": "C12",
+      "title": "Rare coarse-menu cliff substantially reduced",
+      "scope": "M12 H3 convex, comparison at same absolute M10-derived welfare floor and frozen firm normalization. Bounds, not exact discontinuity."
+    },
+    {
+      "id": "C13",
+      "title": "Expanded continuous team-rate menu retains objective conflict",
+      "scope": "M13 five groups and three cost curves. New upper reference for sufficiency, lower reference for 99%-of-both exclusion. Counts not frequencies."
+    },
+    {
+      "id": "C14",
+      "title": "Implementation uncertainty shrinks the feasible optimum",
+      "scope": "M14 stress radii are absolute on team coefficient, not payroll percentages; matched same absolute thresholds. Failed fixed witnesses fail cooperative screen, not proof no productive outcome."
+    },
+    {
+      "id": "C15",
+      "title": "Costless off-switch dominates private precision choice",
+      "scope": "M15 finite menu, costless hard off and positive tested kappa; unique tier via strict bound dominance. Enabled nominal zero with leakage is not hard off."
+    },
+    {
+      "id": "C16",
+      "title": "Sharing bill alone fails; target-tier acceptance does not ensure selection",
+      "scope": "M16 candidate reference-welfare tier roster (93 tier cases/90 contexts); common signed transfer, two worker floors; all-tier result not inferred from target-tier rivalry."
+    },
+    {
+      "id": "C17",
+      "title": "Voluntary adoption of welfare-conditioned program",
+      "scope": "M17 all five tiers, legacy unchanged, fixed conservative gate .99 J_U; 90 contexts per worker floor and cost, strict firm comparison and all-tier weak tie exclusions."
+    },
+    {
+      "id": "C18",
+      "title": "Unrestricted low-welfare counterfactual and limits",
+      "scope": "M17 zero verification cost, same worker floors. Known feasible sub-gate rival from frozen finite bank; continuous all-tier exclusion implies every attained unrestricted optimum violates gate in only certified cases."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "m1aU",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_compliant"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1ajoint",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_compliant"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1bU",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_B"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_compliant"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1bjoint",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_B"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_compliant"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1hiddenU",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "policy",
+          "eq",
+          "truthful_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1hiddenjoint",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "policy",
+          "eq",
+          "truthful_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1c3U",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1c3joint",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "3"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1c6U",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "6"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1c6joint",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "6"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1c9U",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "9"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m1c9joint",
+      "claim": "C01",
+      "source": "IV-M01/m01-results/conditional-comparisons.csv",
+      "op": "value",
+      "field": "delta_joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "policy",
+          "eq",
+          "inaccurate_hidden"
+        ],
+        [
+          "horizon",
+          "eq",
+          "9"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m2truthJ",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "J",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "truthful"
+        ]
+      ],
+      "format": ".2f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m2truthE",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "E",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "truthful"
+        ]
+      ],
+      "format": ".2f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m2truthhigh_skill",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "high_skill",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "truthful"
+        ]
+      ],
+      "format": ".2f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m2truthU",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "truthful"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m2truthjoint",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "truthful"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m2combinedJ",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "J",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_once"
+        ]
+      ],
+      "format": ".2f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m2combinedE",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "E",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_once"
+        ]
+      ],
+      "format": ".2f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m2combinedhigh_skill",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "high_skill",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_once"
+        ]
+      ],
+      "format": ".2f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m2combinedU",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_once"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m2combinedjoint",
+      "claim": "C02",
+      "source": "IV-M02/m02-results/dynamic-outcomes.csv",
+      "op": "value",
+      "field": "joint",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_C"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_once"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3singleU",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "single"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3singlejoint4",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "joint4",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "single"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3compatU",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "compatible_authorized"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3compatjoint4",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "joint4",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "compatible_authorized"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3combinedU",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_authorized"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3combinedjoint4",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "joint4",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_authorized"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3unauthU",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_unauthorized"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3unauthjoint4",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "joint4",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "combined_unauthorized"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3conflictU",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "conflict_concealed"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3conflictjoint4",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/dynamic-bundle-outcomes.csv",
+      "op": "value",
+      "field": "joint4",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "9"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "policy",
+          "eq",
+          "conflict_concealed"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3noduty",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/matched-bundle-comparisons.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "policy",
+          "eq",
+          "compatible_no_disclosure_required"
+        ],
+        [
+          "delta_U",
+          "eq",
+          "0.000000000000"
+        ],
+        [
+          "delta_joint4",
+          "eq",
+          "0.000000000000"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3nodutytotal",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/matched-bundle-comparisons.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "policy",
+          "eq",
+          "compatible_no_disclosure_required"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3unauthworse",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/matched-bundle-comparisons.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "policy",
+          "eq",
+          "combined_unauthorized"
+        ],
+        [
+          "delta_U",
+          "lt",
+          "0"
+        ],
+        [
+          "delta_joint4",
+          "lt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m3conflictbad",
+      "claim": "C03",
+      "source": "IV-M03/m03-results/single-comparisons.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "policy",
+          "eq",
+          "conflict_concealed"
+        ],
+        [
+          "delta_U",
+          "gt",
+          "0"
+        ],
+        [
+          "delta_joint4",
+          "lt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4equalA",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "value",
+      "field": "delta_A_actual_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "scheme",
+          "eq",
+          "equal"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4equalB",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "value",
+      "field": "delta_B_actual_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "scheme",
+          "eq",
+          "equal"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4equalJ",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "value",
+      "field": "delta_pair_joint_modeled",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "scheme",
+          "eq",
+          "equal"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4equalbad",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "scheme",
+          "eq",
+          "equal"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ],
+        [
+          "delta_A_actual_U",
+          "gt",
+          "0"
+        ],
+        [
+          "delta_pair_joint_modeled",
+          "lt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4equaltotal",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "scheme",
+          "eq",
+          "equal"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4relativeA",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "value",
+      "field": "delta_A_actual_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "scheme",
+          "eq",
+          "relative"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4relativeB",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "value",
+      "field": "delta_B_actual_U",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "scheme",
+          "eq",
+          "relative"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4relativeJ",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "value",
+      "field": "delta_pair_joint_modeled",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "private_free"
+        ],
+        [
+          "scheme",
+          "eq",
+          "relative"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".5f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4relativebad",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "scheme",
+          "eq",
+          "relative"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ],
+        [
+          "delta_A_actual_U",
+          "gt",
+          "0"
+        ],
+        [
+          "delta_pair_joint_modeled",
+          "lt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m4relativetotal",
+      "claim": "C04",
+      "source": "IV-M04/m04-results/matched-deviations.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "scheme",
+          "eq",
+          "relative"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "harm"
+        ],
+        [
+          "A_comparator",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m5coop",
+      "claim": "C05",
+      "source": "IV-M05/m05-results/pure-response-envelopes.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "contract",
+          "eq",
+          "credited_reviewed"
+        ],
+        [
+          "pure_profiles",
+          "eq",
+          "cooperate|cooperate"
+        ],
+        [
+          "pure_count",
+          "eq",
+          "1"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m5opfail",
+      "claim": "C05",
+      "source": "IV-M05/m05-results/employer-admission.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "screen",
+          "eq",
+          "opportunity_cost"
+        ],
+        [
+          "status",
+          "eq",
+          "FIRM_FLOOR"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m5optotal",
+      "claim": "C05",
+      "source": "IV-M05/m05-results/employer-admission.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "screen",
+          "eq",
+          "opportunity_cost"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m5harmresponsive",
+      "claim": "C05",
+      "source": "IV-M05/m05-results/pure-response-envelopes.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "contract",
+          "eq",
+          "responsive"
+        ],
+        [
+          "all_harm_free",
+          "eq",
+          "False"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m5intensewrong",
+      "claim": "C05",
+      "source": "IV-M05/m05-results/fixed-profile-outcomes.csv",
+      "op": "value",
+      "field": "A_ever_false_upheld",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "shared_record"
+        ],
+        [
+          "contract",
+          "eq",
+          "relative_intense"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m5reviewwrong",
+      "claim": "C05",
+      "source": "IV-M05/m05-results/fixed-profile-outcomes.csv",
+      "op": "value",
+      "field": "A_ever_false_upheld",
+      "where": [
+        [
+          "world",
+          "eq",
+          "constructed_A"
+        ],
+        [
+          "H",
+          "eq",
+          "5"
+        ],
+        [
+          "institution",
+          "eq",
+          "shared_record"
+        ],
+        [
+          "contract",
+          "eq",
+          "relative_reviewed"
+        ],
+        [
+          "A_rule",
+          "eq",
+          "neutral"
+        ],
+        [
+          "B_rule",
+          "eq",
+          "neutral"
+        ]
+      ],
+      "format": ".4f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m6Afeasible_infimum",
+      "claim": "C06",
+      "source": "IV-M06/m06-results/region-summary.csv",
+      "op": "value",
+      "field": "feasible_infimum",
+      "where": [
+        [
+          "group",
+          "eq",
+          "A5_private_nominal"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m6Afeasible_supremum",
+      "claim": "C06",
+      "source": "IV-M06/m06-results/region-summary.csv",
+      "op": "value",
+      "field": "feasible_supremum",
+      "where": [
+        [
+          "group",
+          "eq",
+          "A5_private_nominal"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m6Hfeasible_infimum",
+      "claim": "C06",
+      "source": "IV-M06/m06-results/region-summary.csv",
+      "op": "value",
+      "field": "feasible_infimum",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_nominal"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m6Hfeasible_supremum",
+      "claim": "C06",
+      "source": "IV-M06/m06-results/region-summary.csv",
+      "op": "value",
+      "field": "feasible_supremum",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_nominal"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m6admitted",
+      "claim": "C06",
+      "source": "IV-M06/m06-results/region-summary.csv",
+      "op": "sum",
+      "field": "feasible_cells",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m6total",
+      "claim": "C06",
+      "source": "IV-M06/m06-results/region-summary.csv",
+      "op": "sum",
+      "field": "cells",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m7nom",
+      "claim": "C07",
+      "source": "IV-M07/m07-results/group-summary.csv",
+      "op": "value",
+      "field": "feasible_width",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_nominal"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ],
+        [
+          "schedule",
+          "eq",
+          "reviewed"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m7attr",
+      "claim": "C07",
+      "source": "IV-M07/m07-results/group-summary.csv",
+      "op": "value",
+      "field": "feasible_width",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_attribution_only"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ],
+        [
+          "schedule",
+          "eq",
+          "reviewed"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m7cost",
+      "claim": "C07",
+      "source": "IV-M07/m07-results/group-summary.csv",
+      "op": "value",
+      "field": "feasible_width",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_only"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ],
+        [
+          "schedule",
+          "eq",
+          "reviewed"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m7admitted",
+      "claim": "C07",
+      "source": "IV-M07/m07-results/group-summary.csv",
+      "op": "sum",
+      "field": "feasible_cells",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m8q",
+      "claim": "C08",
+      "source": "IV-M08/m08-results/cooperation-frontier.csv",
+      "op": "value",
+      "field": "cooperation_q_infimum",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "schedule",
+          "eq",
+          "reviewed"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ],
+        [
+          "license",
+          "eq",
+          "free_benchmark"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m8qclosed",
+      "claim": "C08",
+      "source": "IV-M08/m08-results/cooperation-frontier.csv",
+      "op": "value",
+      "field": "cooperation_q_infimum_closed",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "schedule",
+          "eq",
+          "reviewed"
+        ],
+        [
+          "team_rate",
+          "eq",
+          "0"
+        ],
+        [
+          "license",
+          "eq",
+          "free_benchmark"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m8basiccoop",
+      "claim": "C08",
+      "source": "IV-M08/m08-results/cooperation-frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "license",
+          "eq",
+          "basic"
+        ],
+        [
+          "cooperation_cells",
+          "gt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m8basicproductive",
+      "claim": "C08",
+      "source": "IV-M08/m08-results/attribution-frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "license",
+          "eq",
+          "basic"
+        ],
+        [
+          "feasible_cells",
+          "gt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9total",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9unattained",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "program_attained",
+          "eq",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9firmprogram_sup",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "program_sup",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "firm"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9firmq0",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "q0",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "firm"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9firmfirm_margin",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "firm_margin",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "firm"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9firmjoint_margin",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "joint_margin",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "firm"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9jointprogram_sup",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "program_sup",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "joint"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9jointq0",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "q0",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "joint"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9jointfirm_margin",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "firm_margin",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "joint"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m9jointjoint_margin",
+      "claim": "C09",
+      "source": "IV-M09/m09-results/selection.csv",
+      "op": "value",
+      "field": "joint_margin",
+      "where": [
+        [
+          "group",
+          "eq",
+          "H3_all_cost_uncertain"
+        ],
+        [
+          "technology",
+          "eq",
+          "convex"
+        ],
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "objective",
+          "eq",
+          "joint"
+        ]
+      ],
+      "format": ".6f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m10conf",
+      "claim": "C10",
+      "source": "IV-M10/m10-results/conflict-summary.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "DISJOINT"
+        ],
+        [
+          "residuals",
+          "eq",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m10total",
+      "claim": "C10",
+      "source": "IV-M10/m10-results/selection.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "qualification",
+          "eq",
+          "GAP_CERTIFIED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m11comp75",
+      "claim": "C11",
+      "source": "IV-M11/m11-results/frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "direction",
+          "eq",
+          "firm_floor"
+        ],
+        [
+          "level",
+          "eq",
+          "3/4"
+        ],
+        [
+          "joint_share_lb",
+          "ge",
+          "19/20"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m11comp90",
+      "claim": "C11",
+      "source": "IV-M11/m11-results/frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "direction",
+          "eq",
+          "firm_floor"
+        ],
+        [
+          "level",
+          "eq",
+          "9/10"
+        ],
+        [
+          "joint_share_lb",
+          "ge",
+          "19/20"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m11comp95",
+      "claim": "C11",
+      "source": "IV-M11/m11-results/frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "screen",
+          "eq",
+          "cooperative"
+        ],
+        [
+          "direction",
+          "eq",
+          "firm_floor"
+        ],
+        [
+          "level",
+          "eq",
+          "19/20"
+        ],
+        [
+          "joint_share_lb",
+          "ge",
+          "19/20"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12994old_share_lb",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_share_lb",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12994old_share_ub",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_share_ub",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12994new_share_lb",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_share_lb",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12994new_share_ub",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_share_ub",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12994new_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12994new_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12994old_firm_benchmark_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_firm_benchmark_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12994old_firm_benchmark_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_firm_benchmark_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12994old_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12994old_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "497/500"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12995old_share_lb",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_share_lb",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12995old_share_ub",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_share_ub",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12995new_share_lb",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_share_lb",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12995new_share_ub",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_share_ub",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12995new_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12995new_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12995old_firm_benchmark_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_firm_benchmark_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12995old_firm_benchmark_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_firm_benchmark_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12995old_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12995old_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "199/200"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12999old_share_lb",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_share_lb",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12999old_share_ub",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_share_ub",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12999new_share_lb",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_share_lb",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12999new_share_ub",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_share_ub",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".3f",
+      "scale": 100,
+      "keys": []
+    },
+    {
+      "id": "m12999new_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12999new_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "new_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12999old_firm_benchmark_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_firm_benchmark_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12999old_firm_benchmark_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_firm_benchmark_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12999old_lower",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_lower",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12999old_upper",
+      "claim": "C12",
+      "source": "IV-M12/m12-results/comparison.csv",
+      "op": "value",
+      "field": "old_upper",
+      "where": [
+        [
+          "level",
+          "eq",
+          "999/1000"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m12dropLo",
+      "claim": "C12",
+      "op": "subdiv",
+      "terms": [
+        "m12994new_lower",
+        "m12995new_upper",
+        "m12995old_firm_benchmark_upper"
+      ],
+      "format": ".3f",
+      "scale": 100
+    },
+    {
+      "id": "m12dropHi",
+      "claim": "C12",
+      "op": "subdiv",
+      "terms": [
+        "m12994new_upper",
+        "m12995new_lower",
+        "m12995old_firm_benchmark_lower"
+      ],
+      "format": ".3f",
+      "scale": 100
+    },
+    {
+      "id": "m12oldDropLo",
+      "claim": "C12",
+      "op": "subdiv",
+      "terms": [
+        "m12994old_lower",
+        "m12995old_upper",
+        "m12995old_firm_benchmark_upper"
+      ],
+      "format": ".3f",
+      "scale": 100
+    },
+    {
+      "id": "m13welfaregain",
+      "claim": "C13",
+      "source": "IV-M13/m13-results/summary.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "joint_gain_lb",
+          "gt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m13positive",
+      "claim": "C13",
+      "source": "IV-M13/m13-results/summary.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "zero_rate_at_new_w99",
+          "eq",
+          "POSITIVE_RATE_NECESSARY"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m13comp",
+      "claim": "C13",
+      "source": "IV-M13/m13-results/summary.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "joint_retention_at_firm_3_4",
+          "ge",
+          "19/20"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m13conf",
+      "claim": "C13",
+      "source": "IV-M13/m13-results/simultaneous99.csv",
+      "op": "distinct_count",
+      "field": "",
+      "where": [
+        [
+          "kind",
+          "in",
+          [
+            "EXCLUDED",
+            "NO_WELFARE_CAP"
+          ]
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": [
+        "group",
+        "technology"
+      ]
+    },
+    {
+      "id": "m13leaves",
+      "claim": "C13",
+      "source": "IV-M13/m13-results/simultaneous99.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m14survive",
+      "claim": "C14",
+      "source": "IV-M14/m14-results/survival-summary.csv",
+      "op": "value",
+      "field": "passed",
+      "where": [
+        [
+          "radius",
+          "eq",
+          "1/1000"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m14total",
+      "claim": "C14",
+      "source": "IV-M14/m14-results/survival-summary.csv",
+      "op": "value",
+      "field": "total",
+      "where": [
+        [
+          "radius",
+          "eq",
+          "1/1000"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m14strict",
+      "claim": "C14",
+      "source": "IV-M14/m14-results/matched-loss.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "strict_loss",
+          "eq",
+          "1"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m14strictTotal",
+      "claim": "C14",
+      "source": "IV-M14/m14-results/matched-loss.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m14conf",
+      "claim": "C14",
+      "source": "IV-M14/m14-results/simultaneous99.csv",
+      "op": "distinct_count",
+      "field": "",
+      "where": [
+        [
+          "kind",
+          "in",
+          [
+            "EXCLUDED",
+            "NO_WELFARE_CAP"
+          ]
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": [
+        "group",
+        "technology"
+      ]
+    },
+    {
+      "id": "m15qualified",
+      "claim": "C15",
+      "source": "IV-M15/m15-results/tier-frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "GAP_CERTIFIED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m15off",
+      "claim": "C15",
+      "source": "IV-M15/m15-results/menu-frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "objective",
+          "eq",
+          "firm"
+        ],
+        [
+          "unique_tier",
+          "eq",
+          "off"
+        ],
+        [
+          "price",
+          "gt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m15offTotal",
+      "claim": "C15",
+      "source": "IV-M15/m15-results/menu-frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "objective",
+          "eq",
+          "firm"
+        ],
+        [
+          "price",
+          "gt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m15wcoarse",
+      "claim": "C15",
+      "source": "IV-M15/m15-results/menu-frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "objective",
+          "eq",
+          "joint"
+        ],
+        [
+          "price",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "unique_tier",
+          "eq",
+          "coarse"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m15wmedium",
+      "claim": "C15",
+      "source": "IV-M15/m15-results/menu-frontier.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "objective",
+          "eq",
+          "joint"
+        ],
+        [
+          "price",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "unique_tier",
+          "eq",
+          "medium"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16bill_onlyreservation",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "bill_only"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ACCEPTED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16bill_onlyreservationTotal",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "bill_only"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16bill_onlyincumbent",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "bill_only"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ACCEPTED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16bill_onlyincumbentTotal",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "bill_only"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16surplusreservation",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "surplus"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ACCEPTED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16surplusreservationTotal",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "surplus"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16surplusincumbent",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "surplus"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ACCEPTED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16surplusincumbentTotal",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/alignment.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "transfer_mode",
+          "eq",
+          "surplus"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16rivals",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/global-challenge.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "EXCLUDED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16rivalTotal",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/global-challenge.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16offzero",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/reference.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "switch_cost",
+          "eq",
+          "0"
+        ],
+        [
+          "firm_unique_tier",
+          "eq",
+          "off"
+        ],
+        [
+          "price",
+          "gt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m16offhigh",
+      "claim": "C16",
+      "source": "IV-M16/m16-results/reference.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "switch_cost",
+          "eq",
+          "1/200"
+        ],
+        [
+          "firm_unique_tier",
+          "eq",
+          "off"
+        ],
+        [
+          "price",
+          "gt",
+          "0"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v0reservationADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "0"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v0reservationNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "0"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v0reservationUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "0"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v0incumbentADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "0"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v0incumbentNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "0"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v0incumbentUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "0"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v05reservationADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v05reservationNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v05reservationUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v05incumbentADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v05incumbentNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v05incumbentUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v10reservationADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v10reservationNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v10reservationUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v10incumbentADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v10incumbentNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v10incumbentUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v15reservationADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v15reservationNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v15reservationUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v15incumbentADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v15incumbentNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v15incumbentUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/2000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v20reservationADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/500"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v20reservationNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/500"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v20reservationUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/500"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v20incumbentADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/500"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v20incumbentNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/500"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v20incumbentUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/500"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v30reservationADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v30reservationNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v30reservationUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v30incumbentADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v30incumbentNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v30incumbentUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "3/1000"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v50reservationADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/200"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v50reservationNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/200"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v50reservationUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/200"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v50incumbentADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/200"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v50incumbentNO_ADOPT",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/200"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17v50incumbentUNRESOLVED",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verification_cost",
+          "eq",
+          "1/200"
+        ],
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ],
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17adopt",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17noadopt",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "NO_ADOPT"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17open",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "UNRESOLVED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17total",
+      "claim": "C17",
+      "source": "IV-M17/m17-results/policy.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17dom",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/ungated.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "LOW_RIVAL_DOMINATES_ALL_GATED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17beaten",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/ungated.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "LOW_RIVAL_BEATEN"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17domcontexts",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/ungated.csv",
+      "op": "distinct_count",
+      "field": "",
+      "where": [
+        [
+          "verdict",
+          "eq",
+          "LOW_RIVAL_DOMINATES_ALL_GATED"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": [
+        "group",
+        "technology",
+        "price",
+        "switch_cost"
+      ]
+    },
+    {
+      "id": "m17countertotal",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/ungated.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17prevpass",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/previous-rivals.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "passes_gate",
+          "eq",
+          "1"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17prevtotal",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/previous-rivals.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17legacypass",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/legacy-anchor.csv",
+      "op": "count",
+      "field": "",
+      "where": [
+        [
+          "passes_gate",
+          "eq",
+          "1"
+        ]
+      ],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17legacytotal",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/legacy-anchor.csv",
+      "op": "count",
+      "field": "",
+      "where": [],
+      "format": "d",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17bracketreservationmin",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/cost-brackets.csv",
+      "op": "min",
+      "field": "adopt_through",
+      "where": [
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17bracketreservationmax",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/cost-brackets.csv",
+      "op": "max",
+      "field": "adopt_through",
+      "where": [
+        [
+          "worker_floor",
+          "eq",
+          "reservation"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17bracketincumbentmin",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/cost-brackets.csv",
+      "op": "min",
+      "field": "adopt_through",
+      "where": [
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    },
+    {
+      "id": "m17bracketincumbentmax",
+      "claim": "C18",
+      "source": "IV-M17/m17-results/cost-brackets.csv",
+      "op": "max",
+      "field": "adopt_through",
+      "where": [
+        [
+          "worker_floor",
+          "eq",
+          "incumbent"
+        ]
+      ],
+      "format": ".9f",
+      "scale": 1,
+      "keys": []
+    }
+  ]
+}
