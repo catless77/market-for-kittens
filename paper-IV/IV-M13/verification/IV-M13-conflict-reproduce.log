@@ -1,0 +1,17 @@
+PASS simultaneous 99% A5_private_strict linear 4
+PASS simultaneous 99% A5_private_strict convex 4
+PASS simultaneous 99% A5_private_strict steep 4
+PASS simultaneous 99% A5_both_cost_uncertain linear 4
+PASS simultaneous 99% A5_both_cost_uncertain convex 4
+PASS simultaneous 99% A5_both_cost_uncertain steep 4
+PASS simultaneous 99% H3_all_cost_uncertain linear 4
+PASS simultaneous 99% H3_all_cost_uncertain convex 4
+PASS simultaneous 99% H3_all_cost_uncertain steep 6
+PASS simultaneous 99% H5_private_cost_uncertain linear 4
+PASS simultaneous 99% H5_private_cost_uncertain convex 4
+PASS simultaneous 99% H5_private_cost_uncertain steep 6
+PASS simultaneous 99% C3_both_cost_uncertain linear 4
+PASS simultaneous 99% C3_both_cost_uncertain convex 5
+PASS simultaneous 99% C3_both_cost_uncertain steep 7
+PASS all 15 simultaneous-threshold exclusions; 68 exact cover leaves
+PASS exact simultaneous99.csv regeneration

@@ -1,0 +1,28 @@
+PASS 50 targeted semantic assertions
+KILLED worker team coefficient sign : affine worker reward coefficient
+KILLED quality payout coefficient sign : exact constructive candidate
+KILLED harm response omitted : reject harm
+KILLED nonproductive response admitted : reject prod
+KILLED false-discipline cap omitted : reject error
+KILLED welfare eligibility reversed : reject insufficient joint surplus
+KILLED fee inverse algebra : exact progressive fee inverse
+KILLED negative fee allowance : negative fee capacity excluded
+KILLED unsound optimistic fee endpoint : optimistic fee is at lower, not higher endpoint
+KILLED unavailable delivered quality endpoint : primary outer never excludes feasible actual contract
+KILLED omitted optional disjunction : optional scenario existence matters
+KILLED low-rate interval dropped : low continuous rate menu excluded
+KILLED fixed team rate dropped : fixed insufficient team rate rejected
+KILLED actual team transfer sign : actual exact continuous contract
+KILLED actual pool transfer sign : actual exact continuous contract
+KILLED independent progressive fee : independent actual fee
+KILLED independent fee inverse : independent fee inverse
+KILLED independent negative fee : negative independent cap
+KILLED independent optimistic fee endpoint : independent fee optimism
+KILLED independent available quality endpoint : outer never excludes feasible actual contract
+KILLED independent optional disjunction omitted : independent optional disjunction matters
+KILLED independent rate domain widened : independent low-rate exclusion
+KILLED weak singleton pure response omitted : singleton quality response retained
+KILLED independent actual false cap omitted : independent unsafe actual profile rejected
+KILLED independent actual fee sign : independent actual cash flows
+KILLED empty clipping admitted : direct empty clipping
+PASS 26 compiled semantic mutants
