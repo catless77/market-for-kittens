@@ -1,0 +1,41 @@
+{
+  "cheap": {
+    "beta": 0.97,
+    "cost": 0.1,
+    "decision": "TRY",
+    "g": 4,
+    "gross_evsi": 0.7999999999999999,
+    "immediate": 0,
+    "l": 2,
+    "net_advantage": 0.6759999999999999,
+    "p": 0.3333333333333333,
+    "q_high": 0.8,
+    "q_low": 0.2,
+    "trial_value": 0.6759999999999999
+  },
+  "expensive": {
+    "beta": 0.97,
+    "cost": 1,
+    "decision": "STOP",
+    "g": 4,
+    "gross_evsi": 0.7999999999999999,
+    "immediate": 0,
+    "l": 2,
+    "net_advantage": -0.2240000000000001,
+    "p": 0.3333333333333333,
+    "q_high": 0.8,
+    "q_low": 0.2,
+    "trial_value": -0.2240000000000001
+  },
+  "grid_counts": {
+    "STOP": 449,
+    "TIE": 23,
+    "TRY": 158
+  },
+  "p_lower": 0.11111111111111112,
+  "p_star": 0.3333333333333333,
+  "p_upper": 0.6666666666666666,
+  "peak_gross_evsi": 0.7999999999999999,
+  "q_high": 0.8,
+  "q_low": 0.2
+}

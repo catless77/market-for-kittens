@@ -1,0 +1,388 @@
+{
+  "first_strict_redirect": {
+    "B": 5,
+    "C": 12,
+    "H": 3,
+    "adaptive": 0.0,
+    "adaptive_premium": 0.0,
+    "best_action": "REDIRECT",
+    "best_immediate": 0.0,
+    "beta": 0.97,
+    "classification": "REDIRECT",
+    "cost_scale": 0.5,
+    "first_action_margin": -0.1075,
+    "gain_over_immediate": 0.0,
+    "market": -0.15,
+    "mentor_info": 1.0,
+    "no_info": 0.0,
+    "o": 0.95,
+    "one_trial_stop": -0.1075,
+    "open_loop_plan": [
+      "REDIRECT"
+    ],
+    "optimal_action_set": [
+      "REDIRECT"
+    ],
+    "option_value_mentor": 0.0,
+    "option_value_trial": 0.0,
+    "outside_absolute_utility": 9.694991901811129,
+    "p_S": 0.05,
+    "p_T": 0.05,
+    "policy_path_summary": {
+      "discounted_action_cost": 0.0,
+      "discounted_terminal_surplus": 0.0,
+      "ever_action_mass": {},
+      "mass_sum": 1.0,
+      "mean_decision_time": 0.0,
+      "terminal_mass": {
+        "REDIRECT": 1.0
+      },
+      "time_mass": {
+        "0": 1.0
+      },
+      "value": 0.0
+    },
+    "prior": [
+      0.912,
+      0.038000000000000006,
+      0.038000000000000006,
+      0.012000000000000004
+    ],
+    "reliability": 0.5,
+    "root_q": {
+      "ADJ_TRAIN": -0.27249999999999996,
+      "DIRECT_ADJ": -0.33503735217932284,
+      "DIRECT_TECH": -0.9610504912757779,
+      "MENTOR": -0.43,
+      "REDIRECT": 0.0,
+      "TRAIN": -0.31625,
+      "TRIAL": -0.1075
+    },
+    "trial_branches": {
+      "negative": {
+        "best_stop": "REDIRECT",
+        "continuation_value": 0.0,
+        "next_action": "REDIRECT",
+        "p_S": 0.046122448979591835,
+        "p_T": 0.030612244897959186,
+        "posterior": [
+          0.9306122448979592,
+          0.03877551020408163,
+          0.02326530612244898,
+          0.0073469387755102054
+        ],
+        "probability": 0.6125,
+        "remaining_tokens": 4
+      },
+      "positive": {
+        "best_stop": "REDIRECT",
+        "continuation_value": 0.0,
+        "next_action": "REDIRECT",
+        "p_S": 0.05612903225806452,
+        "p_T": 0.08064516129032259,
+        "posterior": [
+          0.8825806451612903,
+          0.0367741935483871,
+          0.06129032258064517,
+          0.019354838709677424
+        ],
+        "probability": 0.3875,
+        "remaining_tokens": 4
+      }
+    },
+    "w": 0.2
+  },
+  "first_strict_trial_info": {
+    "B": 5,
+    "C": 12,
+    "H": 3,
+    "adaptive": 0.05272384493883554,
+    "adaptive_premium": 0.05272384493883554,
+    "best_action": "TRIAL",
+    "best_immediate": 0.0,
+    "beta": 0.97,
+    "classification": "TRY",
+    "cost_scale": 0.5,
+    "first_action_margin": 0.05272384493883554,
+    "gain_over_immediate": 0.05272384493883554,
+    "market": -0.15,
+    "mentor_info": 1.0,
+    "no_info": 0.0,
+    "o": 0.95,
+    "one_trial_stop": -0.09722738380605393,
+    "open_loop_plan": [
+      "REDIRECT"
+    ],
+    "optimal_action_set": [
+      "TRIAL"
+    ],
+    "option_value_mentor": 0.008910962418102186,
+    "option_value_trial": 0.05272384493883554,
+    "outside_absolute_utility": 9.694991901811129,
+    "p_S": 0.05,
+    "p_T": 0.15,
+    "policy_path_summary": {
+      "discounted_action_cost": 0.24305749999999998,
+      "discounted_terminal_surplus": 0.29578134493883557,
+      "ever_action_mass": {
+        "MENTOR": 0.32500000000000007,
+        "TRIAL": 1.0
+      },
+      "mass_sum": 1.0,
+      "mean_decision_time": 1.3250000000000002,
+      "terminal_mass": {
+        "DIRECT_TECH": 0.13250000000000003,
+        "REDIRECT": 0.8675
+      },
+      "time_mass": {
+        "1": 0.675,
+        "2": 0.32500000000000007
+      },
+      "value": 0.052723844938835585
+    },
+    "prior": [
+      0.816,
+      0.034,
+      0.134,
+      0.016
+    ],
+    "reliability": 1.0,
+    "root_q": {
+      "ADJ_TRAIN": -0.2523439115514001,
+      "DIRECT_ADJ": -0.33503735217932284,
+      "DIRECT_TECH": -0.6977820154870596,
+      "MENTOR": -0.16445840506116444,
+      "REDIRECT": 0.0,
+      "TRAIN": -0.20217345900095868,
+      "TRIAL": 0.05272384493883554
+    },
+    "trial_branches": {
+      "negative": {
+        "best_stop": "REDIRECT",
+        "continuation_value": 0.0,
+        "next_action": "REDIRECT",
+        "p_S": 0.0437037037037037,
+        "p_T": 0.05555555555555555,
+        "posterior": [
+          0.9066666666666666,
+          0.03777777777777778,
+          0.04962962962962963,
+          0.005925925925925926
+        ],
+        "probability": 0.675,
+        "remaining_tokens": 4
+      },
+      "positive": {
+        "best_stop": "DIRECT_TECH",
+        "continuation_value": 0.508243758727472,
+        "next_action": "MENTOR",
+        "p_S": 0.06307692307692307,
+        "p_T": 0.34615384615384615,
+        "posterior": [
+          0.6276923076923077,
+          0.026153846153846156,
+          0.30923076923076925,
+          0.03692307692307692
+        ],
+        "probability": 0.325,
+        "remaining_tokens": 4
+      }
+    },
+    "w": 0.2
+  },
+  "first_strict_try_info": {
+    "B": 5,
+    "C": 12,
+    "H": 3,
+    "adaptive": 0.12234037491323496,
+    "adaptive_premium": 0.0010927552782575845,
+    "best_action": "ADJ_TRAIN",
+    "best_immediate": 0.07387726648787411,
+    "beta": 0.97,
+    "classification": "TRY",
+    "cost_scale": 0.5,
+    "first_action_margin": 0.04846310842536085,
+    "gain_over_immediate": 0.04846310842536085,
+    "market": -0.15,
+    "mentor_info": 1.0,
+    "no_info": 0.12124761963497738,
+    "o": 0.95,
+    "one_trial_stop": -0.0869752335121258,
+    "open_loop_plan": [
+      "ADJ_TRAIN",
+      "DIRECT_ADJ"
+    ],
+    "optimal_action_set": [
+      "ADJ_TRAIN"
+    ],
+    "option_value_mentor": 0.0,
+    "option_value_trial": 0.0,
+    "outside_absolute_utility": 9.694991901811129,
+    "p_S": 0.25,
+    "p_T": 0.05,
+    "policy_path_summary": {
+      "discounted_action_cost": 0.39144624999999994,
+      "discounted_terminal_surplus": 0.513786624913235,
+      "ever_action_mass": {
+        "ADJ_TRAIN": 1.0
+      },
+      "mass_sum": 1.0,
+      "mean_decision_time": 1.45,
+      "terminal_mass": {
+        "DIRECT_ADJ": 1.0
+      },
+      "time_mass": {
+        "1": 0.55,
+        "2": 0.44999999999999996
+      },
+      "value": 0.12234037491323507
+    },
+    "prior": [
+      0.72,
+      0.22999999999999998,
+      0.03,
+      0.020000000000000004
+    ],
+    "reliability": 0.5,
+    "root_q": {
+      "ADJ_TRAIN": 0.12234037491323496,
+      "DIRECT_ADJ": 0.07387726648787411,
+      "DIRECT_TECH": -0.9610504912757778,
+      "MENTOR": -0.22286380693857438,
+      "REDIRECT": 0.0,
+      "TRAIN": -0.27458085536502275,
+      "TRIAL": -0.06583085536502283
+    },
+    "trial_branches": {
+      "negative": {
+        "best_stop": "DIRECT_ADJ",
+        "continuation_value": 0.036299398120455295,
+        "next_action": "ADJ_TRAIN",
+        "p_S": 0.2469387755102041,
+        "p_T": 0.03061224489795919,
+        "posterior": [
+          0.7346938775510204,
+          0.23469387755102042,
+          0.018367346938775512,
+          0.012244897959183678
+        ],
+        "probability": 0.6124999999999999,
+        "remaining_tokens": 4
+      },
+      "positive": {
+        "best_stop": "DIRECT_ADJ",
+        "continuation_value": 0.05348257991795591,
+        "next_action": "ADJ_TRAIN",
+        "p_S": 0.25483870967741934,
+        "p_T": 0.08064516129032259,
+        "posterior": [
+          0.6967741935483871,
+          0.2225806451612903,
+          0.04838709677419355,
+          0.03225806451612904
+        ],
+        "probability": 0.3875,
+        "remaining_tokens": 4
+      }
+    },
+    "w": 0.2
+  },
+  "largest_grid_gain": {
+    "B": 5,
+    "C": 12,
+    "H": 3,
+    "adaptive": 2.970209178015339,
+    "adaptive_premium": 4.440892098500626e-16,
+    "best_action": "TRIAL",
+    "best_immediate": 1.4083657908226848,
+    "beta": 0.97,
+    "classification": "TRY",
+    "cost_scale": 0.5,
+    "first_action_margin": 1.5618433871926543,
+    "gain_over_immediate": 1.5618433871926543,
+    "market": -0.15,
+    "mentor_info": 1.0,
+    "no_info": 2.9702091780153386,
+    "o": 0.95,
+    "one_trial_stop": 1.7889430219958489,
+    "open_loop_plan": [
+      "TRIAL",
+      "MENTOR",
+      "DIRECT_TECH"
+    ],
+    "optimal_action_set": [
+      "TRIAL"
+    ],
+    "option_value_mentor": 0.09841250000000068,
+    "option_value_trial": 0.09841250000000068,
+    "outside_absolute_utility": 9.694991901811129,
+    "p_S": 0.85,
+    "p_T": 0.95,
+    "policy_path_summary": {
+      "discounted_action_cost": 0.5246,
+      "discounted_terminal_surplus": 3.494809178015339,
+      "ever_action_mass": {
+        "MENTOR": 1.0,
+        "TRIAL": 1.0
+      },
+      "mass_sum": 1.0,
+      "mean_decision_time": 2.0,
+      "terminal_mass": {
+        "DIRECT_TECH": 1.0
+      },
+      "time_mass": {
+        "2": 1.0
+      },
+      "value": 2.970209178015339
+    },
+    "prior": [
+      0.016000000000000014,
+      0.03400000000000003,
+      0.134,
+      0.816
+    ],
+    "reliability": 0.5,
+    "root_q": {
+      "ADJ_TRAIN": 1.7146810680272588,
+      "DIRECT_ADJ": 1.300621122489465,
+      "DIRECT_TECH": 1.4083657908226848,
+      "MENTOR": 2.960534178015338,
+      "REDIRECT": 0.0,
+      "TRAIN": 2.8717966780153383,
+      "TRIAL": 2.970209178015339
+    },
+    "trial_branches": {
+      "negative": {
+        "best_stop": "DIRECT_TECH",
+        "continuation_value": 3.0255818810784327,
+        "next_action": "MENTOR",
+        "p_S": 0.8445161290322581,
+        "p_T": 0.9193548387096774,
+        "posterior": [
+          0.025806451612903247,
+          0.054838709677419405,
+          0.1296774193548387,
+          0.7896774193548387
+        ],
+        "probability": 0.3875,
+        "remaining_tokens": 4
+      },
+      "positive": {
+        "best_stop": "DIRECT_TECH",
+        "continuation_value": 3.26609482594569,
+        "next_action": "MENTOR",
+        "p_S": 0.8534693877551021,
+        "p_T": 0.9693877551020408,
+        "posterior": [
+          0.009795918367346947,
+          0.020816326530612262,
+          0.13673469387755102,
+          0.8326530612244898
+        ],
+        "probability": 0.6125,
+        "remaining_tokens": 4
+      }
+    },
+    "w": 0.2
+  }
+}

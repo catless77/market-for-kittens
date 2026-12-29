@@ -1,0 +1,93 @@
+{
+  "B": 5,
+  "C": 12,
+  "H": 3,
+  "adaptive": 0.1483086294533052,
+  "adaptive_premium": 0.0,
+  "best_action": "DIRECT_ADJ",
+  "best_immediate": 0.1483086294533052,
+  "beta": 0.97,
+  "classification": "COMMIT",
+  "cost_scale": 1.0,
+  "first_action_margin": -0.020500209231493538,
+  "gain_over_immediate": 0.0,
+  "market": 0.0,
+  "mentor_info": 1.0,
+  "no_info": 0.1483086294533052,
+  "o": 1.18,
+  "one_trial_stop": 0.1122567143069157,
+  "open_loop_plan": [
+    "DIRECT_ADJ"
+  ],
+  "optimal_action_set": [
+    "DIRECT_ADJ"
+  ],
+  "option_value_mentor": 0.0,
+  "option_value_trial": 0.0,
+  "outside_absolute_utility": 12.042200467512771,
+  "p_S": 0.45,
+  "p_T": 0.35,
+  "policy_path_summary": {
+    "discounted_action_cost": 0.0,
+    "discounted_terminal_surplus": 0.1483086294533052,
+    "ever_action_mass": {},
+    "mass_sum": 1.0,
+    "mean_decision_time": 0.0,
+    "terminal_mass": {
+      "DIRECT_ADJ": 1.0
+    },
+    "time_mass": {
+      "0": 1.0
+    },
+    "value": 0.1483086294533052
+  },
+  "prior": [
+    0.396,
+    0.254,
+    0.15399999999999997,
+    0.196
+  ],
+  "reliability": 1.0,
+  "root_q": {
+    "ADJ_TRAIN": -0.23026729994053824,
+    "DIRECT_ADJ": 0.1483086294533052,
+    "DIRECT_TECH": -0.28034871965331215,
+    "MENTOR": -0.20051689059182998,
+    "REDIRECT": 0.0,
+    "TRAIN": -0.387267174479455,
+    "TRIAL": 0.12780842022181166
+  },
+  "trial_branches": {
+    "negative": {
+      "best_stop": "DIRECT_ADJ",
+      "continuation_value": 0.027361794007924253,
+      "next_action": "DIRECT_ADJ",
+      "p_S": 0.4165217391304347,
+      "p_T": 0.15217391304347822,
+      "posterior": [
+        0.5165217391304348,
+        0.3313043478260869,
+        0.06695652173913041,
+        0.08521739130434781
+      ],
+      "probability": 0.5750000000000001,
+      "remaining_tokens": 4
+    },
+    "positive": {
+      "best_stop": "DIRECT_TECH",
+      "continuation_value": 0.8503271791725697,
+      "next_action": "TRIAL",
+      "p_S": 0.4952941176470589,
+      "p_T": 0.6176470588235294,
+      "posterior": [
+        0.23294117647058826,
+        0.14941176470588236,
+        0.2717647058823529,
+        0.34588235294117653
+      ],
+      "probability": 0.425,
+      "remaining_tokens": 4
+    }
+  },
+  "w": 0.2
+}

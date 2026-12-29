@@ -1,0 +1,93 @@
+[
+  {
+    "mutant": "omit_discount_from_continuation",
+    "killed": true,
+    "failures": [
+      "FAIL: test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness)",
+      "FAIL: test_no_info_plan_executable (__main__.Decision.test_no_info_plan_executable)",
+      "FAIL: test_reference_value (__main__.Decision.test_reference_value)"
+    ]
+  },
+  {
+    "mutant": "ignore_search_token",
+    "killed": true,
+    "failures": [
+      "FAIL: test_hard_resource_constraint (__main__.Decision.test_hard_resource_constraint)"
+    ]
+  },
+  {
+    "mutant": "reverse_likelihood_fit_signal",
+    "killed": true,
+    "failures": [
+      "FAIL: test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness)",
+      "FAIL: test_signal_direction_and_bayes (__main__.Decision.test_signal_direction_and_bayes)",
+      "FAIL: test_zero_probability_branch (__main__.Decision.test_zero_probability_branch)"
+    ]
+  },
+  {
+    "mutant": "do_not_shorten_calendar_horizon",
+    "killed": true,
+    "failures": [
+      "FAIL: test_horizon_and_calendar (__main__.Decision.test_horizon_and_calendar)",
+      "FAIL: test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness)",
+      "FAIL: test_reference_value (__main__.Decision.test_reference_value)"
+    ]
+  },
+  {
+    "mutant": "omit_outside_flow_from_cost",
+    "killed": true,
+    "failures": [
+      "FAIL: test_cost_and_skill_increment (__main__.Decision.test_cost_and_skill_increment)",
+      "FAIL: test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness)",
+      "FAIL: test_reference_value (__main__.Decision.test_reference_value)"
+    ]
+  },
+  {
+    "mutant": "omit_failure_loss",
+    "killed": true,
+    "failures": [
+      "FAIL: test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness)",
+      "FAIL: test_reference_value (__main__.Decision.test_reference_value)",
+      "FAIL: test_search_payoff (__main__.Decision.test_search_payoff)"
+    ]
+  },
+  {
+    "mutant": "zero_mentor_skill_transfer",
+    "killed": true,
+    "failures": [
+      "FAIL: test_cost_and_skill_increment (__main__.Decision.test_cost_and_skill_increment)",
+      "FAIL: test_skill_cap (__main__.Decision.test_skill_cap)"
+    ]
+  },
+  {
+    "mutant": "ignore_zero_probability_condition",
+    "killed": true,
+    "failures": [
+      "ERROR: test_more_information_cannot_hurt (__main__.Decision.test_more_information_cannot_hurt)",
+      "ERROR: test_zero_probability_branch (__main__.Decision.test_zero_probability_branch)"
+    ]
+  },
+  {
+    "mutant": "omit_training_cost_in_policy_eval",
+    "killed": true,
+    "failures": [
+      "FAIL: test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness)",
+      "FAIL: test_no_info_plan_executable (__main__.Decision.test_no_info_plan_executable)"
+    ]
+  },
+  {
+    "mutant": "ignore_actual_model_belief_for_stress",
+    "killed": true,
+    "failures": [
+      "FAIL: test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness)",
+      "FAIL: test_no_info_plan_executable (__main__.Decision.test_no_info_plan_executable)"
+    ]
+  },
+  {
+    "mutant": "disable_independence_preserving_no_info",
+    "killed": true,
+    "failures": [
+      "FAIL: test_no_info_equals_zero_reliability (__main__.Decision.test_no_info_equals_zero_reliability)"
+    ]
+  }
+]

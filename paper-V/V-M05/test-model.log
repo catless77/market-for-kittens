@@ -1,0 +1,29 @@
+test_bad_parameters (__main__.Decision.test_bad_parameters) ... ok
+test_cost_and_skill_increment (__main__.Decision.test_cost_and_skill_increment) ... ok
+test_count_reconstruction_order (__main__.Decision.test_count_reconstruction_order) ... ok
+test_free_signal_nonnegative (__main__.Decision.test_free_signal_nonnegative) ... ok
+test_hard_resource_constraint (__main__.Decision.test_hard_resource_constraint) ... ok
+test_horizon_and_calendar (__main__.Decision.test_horizon_and_calendar) ... ok
+test_invalid_state (__main__.Decision.test_invalid_state) ... ok
+test_joint_marginals_and_frechet (__main__.Decision.test_joint_marginals_and_frechet) ... ok
+test_more_information_cannot_hurt (__main__.Decision.test_more_information_cannot_hurt) ... ok
+test_multistage_strict_trial_witness (__main__.Decision.test_multistage_strict_trial_witness) ... ok
+test_no_info_equals_zero_reliability (__main__.Decision.test_no_info_equals_zero_reliability) ... ok
+test_no_info_plan_executable (__main__.Decision.test_no_info_plan_executable) ... ok
+test_one_shot_at_indifference (__main__.Decision.test_one_shot_at_indifference) ... ok
+test_one_shot_uninformative (__main__.Decision.test_one_shot_uninformative) ... ok
+test_option_and_resource_monotonicity (__main__.Decision.test_option_and_resource_monotonicity) ... ok
+test_outside_and_cost_monotonicity (__main__.Decision.test_outside_and_cost_monotonicity) ... ok
+test_perfect_info_upper_bound (__main__.Decision.test_perfect_info_upper_bound) ... ok
+test_policy_infeasible_rejected (__main__.Decision.test_policy_infeasible_rejected) ... ok
+test_policy_misspecification_not_oracle (__main__.Decision.test_policy_misspecification_not_oracle) ... ok
+test_reference_value (__main__.Decision.test_reference_value) ... ok
+test_search_payoff (__main__.Decision.test_search_payoff) ... ok
+test_signal_direction_and_bayes (__main__.Decision.test_signal_direction_and_bayes) ... ok
+test_skill_cap (__main__.Decision.test_skill_cap) ... ok
+test_zero_probability_branch (__main__.Decision.test_zero_probability_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.042s
+
+OK

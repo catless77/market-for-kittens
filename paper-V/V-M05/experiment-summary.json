@@ -1,0 +1,50 @@
+{
+  "conditional_outside_cells": {
+    "0.95": {
+      "ROBUST_TRY": 27,
+      "SENSITIVE": 73
+    },
+    "1.18": {
+      "ROBUST_COMMIT": 12,
+      "ROBUST_REDIRECT": 3,
+      "SENSITIVE": 85
+    },
+    "1.4": {
+      "ROBUST_REDIRECT": 24,
+      "SENSITIVE": 76
+    }
+  },
+  "empirical_calibration": false,
+  "grid_root_action_counts": {
+    "broad": {
+      "ADJ_TRAIN": 123,
+      "DIRECT_ADJ": 500,
+      "DIRECT_TECH": 285,
+      "MENTOR": 409,
+      "REDIRECT": 570,
+      "TRIAL": 513
+    },
+    "local": {
+      "DIRECT_ADJ": 504,
+      "DIRECT_TECH": 189,
+      "MENTOR": 326,
+      "REDIRECT": 243,
+      "TRIAL": 338
+    }
+  },
+  "grid_scenarios": 4000,
+  "horizon_budget_scenarios": 35,
+  "one_at_a_time_scenarios": 32,
+  "one_shot_scenarios": 630,
+  "policy_stress_evaluations": 144,
+  "robust_prior_cells": {
+    "broad": {
+      "SENSITIVE": 100
+    },
+    "local": {
+      "ROBUST_COMMIT": 18,
+      "ROBUST_REDIRECT": 4,
+      "SENSITIVE": 78
+    }
+  }
+}

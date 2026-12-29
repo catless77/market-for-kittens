@@ -1,0 +1,10 @@
+PASS direct-state oracle boundary/reference/witness cases: 248 
+PASS direct-state oracle full scenario grid: 4000 
+PASS one-shot posterior witnesses/grid: 630 
+PASS robust grouping cells: 200 
+PASS robust grouping cells: 300 
+PASS independently evaluated misspecified policies: 144 
+PASS policy regret summary and all comparison calculations
+PASS independent supplementary contrasts: horizon-budget.csv 35 
+PASS independent supplementary contrasts: one-at-a-time.csv 32 
+PASS secondary contingent-policy stress: 144 
