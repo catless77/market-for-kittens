@@ -1,0 +1,4 @@
+group	people	households	positive	positive_households	noncore	no_current	unknown	event_concentration_proxy
+overall	6279	4862	100	98	4605	832	742	96.1538461538462
+development	4713	3647	80	78	3447	628	558	76.1904761904762
+holdout	1566	1215	20	20	1158	204	184	20

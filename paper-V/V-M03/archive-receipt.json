@@ -1,0 +1,15 @@
+{
+  "source": "NLSY97 full cohort public-use archive 1997–2023",
+  "url": "https://nlsinfo.org/cohort-data/nlsy97_all_1997-2023.zip",
+  "archive_bytes": 475462343,
+  "archive_sha256": "8c513e4804e5b07fce0e6b913258747dcf8707c73bb9ae54cce88dbff6d23c28",
+  "zip_members_crc_verified": 7,
+  "csv_uncompressed_bytes": 8146039149,
+  "sdf_csv_unique_references": 305325,
+  "full_width_respondent_records": 8984,
+  "selected_codebook_reference_concordance": 1195,
+  "pre_count_contract_sha256": "eaebd2e1e3dc681df4a24d22f29693746943c1b6887264568755c6354052e63d",
+  "census_2002_dictionary_sha256": "dabb13eac46e7b16434ded8cbd7148d8a97ae376705045fcfa77ef403bccf7f9",
+  "predecessor_m02_manifest_sha256": "d711ddc3407901c3cf867fcfb927a5f0b6670b3bbcfafc68a0a226208ae132c6",
+  "respondent_rows_bundled": false
+}

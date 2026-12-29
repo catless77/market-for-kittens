@@ -1,0 +1,8 @@
+PASS: all seven ZIP members CRC-verified
+PASS: exact CSV/SDF 305325 unique ids, 1195 selected CDB/SDF mappings, 8984 full-width records, all selected rows private
+PASS: codebook marginals, 8984 distinct IDs, linked roster slots, anchor and eligibility conservation; no score/outcome fit
+PASS: independent R raw-reference primary/secondary cohort, state and person-wave equality; fixed household split no leakage
+PASS: supplementary age-by-age coverage and label bounds; synthetic-only precision scenarios executed
+PASS: 20 synthetic roster rule tests
+FAIL (prespecified inference admission only): holdout observed-current IT-core positive anchors 20 < 25
+NO FIT: primary aptitude association; no broadening outcome or changing split

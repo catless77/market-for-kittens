@@ -1,0 +1,11 @@
+metric	count
+eligible	7059
+any_current_positive	223
+any_current_positive_households	219
+complete_eight_actual_ages	2105
+complete_eight_and_detected	96
+complete_eight_no_detection	2009
+unresolved_surveillance_no_detection	4827
+anchored_any_current_positive	213
+anchored_holdout_any_current_positive	45
+anchored_development_any_current_positive	168

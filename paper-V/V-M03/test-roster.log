@@ -1,0 +1,25 @@
+test_duplicate_elsewhere_positive_still_evidence (__main__.Tests.test_duplicate_elsewhere_positive_still_evidence) ... ok
+test_duplicate_uid (__main__.Tests.test_duplicate_uid) ... ok
+test_empty (__main__.Tests.test_empty) ... ok
+test_main_conflicts_with_current (__main__.Tests.test_main_conflicts_with_current) ... ok
+test_main_missing_slot (__main__.Tests.test_main_missing_slot) ... ok
+test_main_noncore_secondary_other_core (__main__.Tests.test_main_noncore_secondary_other_core) ... ok
+test_main_recent_not_current (__main__.Tests.test_main_recent_not_current) ... ok
+test_missing_current (__main__.Tests.test_missing_current) ... ok
+test_missing_current_occupation (__main__.Tests.test_missing_current_occupation) ... ok
+test_noncore (__main__.Tests.test_noncore) ... ok
+test_noninterview (__main__.Tests.test_noninterview) ... ok
+test_orphan_blocks_negative (__main__.Tests.test_orphan_blocks_negative) ... ok
+test_past_core_current_other (__main__.Tests.test_past_core_current_other) ... ok
+test_past_core_not_current (__main__.Tests.test_past_core_not_current) ... ok
+test_positive (__main__.Tests.test_positive) ... ok
+test_positive_with_other_unresolved (__main__.Tests.test_positive_with_other_unresolved) ... ok
+test_uid_missing_with_core (__main__.Tests.test_uid_missing_with_core) ... ok
+test_unknown_flag_blocks_no_current (__main__.Tests.test_unknown_flag_blocks_no_current) ... ok
+test_unknown_noncurrent_code_not_required (__main__.Tests.test_unknown_noncurrent_code_not_required) ... ok
+test_unlisted_current (__main__.Tests.test_unlisted_current) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK
