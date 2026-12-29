@@ -1,0 +1,11 @@
+{
+  "milestone": "V-M07",
+  "terminal": "ACQUISITION_GATE_CLOSED_NO_ADMISSION",
+  "source_rows": 8,
+  "admitted": 0,
+  "real_joint_data": false,
+  "individual_calibration": false,
+  "H1_H4": "NOT_ADMITTED",
+  "H5": "CONDITIONAL_ONLY",
+  "next": "V-M08_METHODOLOGICAL_MANUSCRIPT"
+}

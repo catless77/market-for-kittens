@@ -1,0 +1,12 @@
+
+URL https://www.icpsr.umich.edu/web/ICPSR/studies/37289/datadocumentation
+curl: (6) Could not resolve host: www.icpsr.umich.edu
+
+URL https://www.journals.uchicago.edu/doi/suppl/10.1086/717932
+curl: (6) Could not resolve host: www.journals.uchicago.edu
+
+URL https://www.socialscienceregistry.org/trials/3850
+curl: (6) Could not resolve host: www.socialscienceregistry.org
+
+URL https://www.socialscienceregistry.org/trials/11362
+curl: (6) Could not resolve host: www.socialscienceregistry.org

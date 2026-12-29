@@ -1,0 +1,85 @@
+[
+  {
+    "mutant": "gate_any",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_gate_requires_all (test_synthetic.Tests.test_gate_requires_all) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "weaken_min_assigned",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_reject_bad_cells (test_synthetic.Tests.test_reject_bad_cells) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "fake_missing_as_zero",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_missing_not_zero_or_deleted (test_synthetic.Tests.test_missing_not_zero_or_deleted) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "respondent_denominator",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_missing_not_zero_or_deleted (test_synthetic.Tests.test_missing_not_zero_or_deleted) ... FAIL",
+      "test_strata (test_synthetic.Tests.test_strata) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "unweighted_strata",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_strata (test_synthetic.Tests.test_strata) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "omit_diagnostic_fee",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_costs (test_synthetic.Tests.test_costs) ... FAIL",
+      "test_same_marginals (test_synthetic.Tests.test_same_marginals) ... FAIL",
+      "test_strict_boundary (test_synthetic.Tests.test_strict_boundary) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "non_strict_plus",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_strict_boundary (test_synthetic.Tests.test_strict_boundary) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "wrong_regret",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_unknown_mutually_dependent_delta_x (test_synthetic.Tests.test_unknown_mutually_dependent_delta_x) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "ignore_retention",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_planning (test_synthetic.Tests.test_planning) ... FAIL"
+    ]
+  },
+  {
+    "mutant": "marginal_n",
+    "compiles": true,
+    "killed": true,
+    "failed_tests": [
+      "test_planning (test_synthetic.Tests.test_planning) ... FAIL"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+test_arm_and_signal_symmetry (test_synthetic.Tests.test_arm_and_signal_symmetry) ... ok
+test_costs (test_synthetic.Tests.test_costs) ... ok
+test_gate_requires_all (test_synthetic.Tests.test_gate_requires_all) ... ok
+test_missing_not_zero_or_deleted (test_synthetic.Tests.test_missing_not_zero_or_deleted) ... ok
+test_planning (test_synthetic.Tests.test_planning) ... ok
+test_reject_bad_cells (test_synthetic.Tests.test_reject_bad_cells) ... ok
+test_same_marginals (test_synthetic.Tests.test_same_marginals) ... ok
+test_strata (test_synthetic.Tests.test_strata) ... ok
+test_strict_boundary (test_synthetic.Tests.test_strict_boundary) ... ok
+test_unknown_mutually_dependent_delta_x (test_synthetic.Tests.test_unknown_mutually_dependent_delta_x) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

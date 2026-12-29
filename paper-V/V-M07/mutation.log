@@ -1,0 +1,11 @@
+gate_any KILLED
+weaken_min_assigned KILLED
+fake_missing_as_zero KILLED
+respondent_denominator KILLED
+unweighted_strata KILLED
+omit_diagnostic_fee KILLED
+non_strict_plus KILLED
+wrong_regret KILLED
+ignore_retention KILLED
+marginal_n KILLED
+PASS: 10/10 compiling source mutants killed.
