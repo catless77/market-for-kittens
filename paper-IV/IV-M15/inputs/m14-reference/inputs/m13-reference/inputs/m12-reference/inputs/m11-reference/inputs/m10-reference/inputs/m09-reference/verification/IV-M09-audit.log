@@ -1,0 +1,4 @@
+python3 audit.py
+PASS IV-M08 strict fixed-p closed-band regression: 0.019579218 0.022379502 0.061537939 0.003201142
+PASS 418 nonblank predecessor fixed-contract bands, blank rows recorded: 302
+PASS 259017 independent exact/ledger/roster/decision assertions

@@ -1,0 +1,22 @@
+PASS 15 accounting assertions and independently checked synthetic crossing/tie fixture
+KILLED ignores mode-specific price weight : exact price weight
+KILLED charges reliability twice : exact price weight
+KILLED turns resource cost into subsidy : one resource deduction
+KILLED double net cost : one resource deduction
+KILLED checks gross firm participation : firm participation after expense
+KILLED checks gross welfare participation : joint participation after expense
+KILLED rejects valid weak participation equality : weak participation boundary
+KILLED drops welfare net floor : firm objective floor
+KILLED drops firm net floor : welfare objective floor
+KILLED hard off allows positive rate : hard off exact zero
+KILLED enabled radius silently removed : positive radius enabled
+KILLED negative cost weight accepted : negative cost or weight admitted
+KILLED wrong menu upper aggregation : ('max of mode upper bounds', Fraction(1, 10), Fraction(10031, 100000))
+KILLED excludes exact-tied tier : ('no false unique mode', '', 'off|coarse')
+KILLED overstates guaranteed paid gain : ('paid_gain_lower', Fraction(33, 200000), Fraction(31, 200000))
+KILLED understates possible paid gain : ('paid_gain_upper', Fraction(33, 200000), Fraction(7, 40000))
+KILLED uses cheaper-price witness throughout band : ('uniform price-band candidates', 'exact', 'fine|exact')
+KILLED uses expensive-price upper throughout band : ('uniform price-band candidates', 'fine', 'fine|exact')
+KILLED one endpoint substituted for uniform dominance : ('uniform strict dominance provenance', 'off:medium|coarse:medium|medium:fine|exact:off', 
+KILLED weak inequality wrongly excludes ties : 
+PASS 20 compiled semantic mutants

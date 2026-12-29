@@ -1,0 +1,17 @@
+PASS independent per-case fresh regeneration, all 15 group/technology cases
+A5_private_strict linear 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.03677965 UB 0.03678965 t 0.00934138 leaves 22 wide 0
+A5_private_strict convex 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.05579974 UB 0.05580974 t 0.0 leaves 25 wide 0
+A5_private_strict steep 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.03677965 UB 0.03678965 t 0.00934138 leaves 22 wide 0
+A5_both_cost_uncertain linear 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.03085822 UB 0.03086822 t 3.2e-07 leaves 25 wide 0
+A5_both_cost_uncertain convex 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.04060392 UB 0.04061392 t 4.1e-07 leaves 25 wide 0
+A5_both_cost_uncertain steep 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.03085822 UB 0.03086822 t 3.2e-07 leaves 25 wide 0
+H3_all_cost_uncertain linear 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.02974008 UB 0.02975008 t 0.00448701 leaves 22 wide 0
+H3_all_cost_uncertain convex 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.03730793 UB 0.03731793 t 1e-08 leaves 24 wide 0
+H3_all_cost_uncertain steep 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.02974008 UB 0.02975008 t 0.00448701 leaves 22 wide 0
+H5_private_cost_uncertain linear 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.04083721 UB 0.04084721 t 1.8e-07 leaves 27 wide 0
+H5_private_cost_uncertain convex 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.05131858 UB 0.05132858 t 1.2e-07 leaves 25 wide 0
+H5_private_cost_uncertain steep 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.0408372 UB 0.0408472 t 1.9e-07 leaves 27 wide 0
+C3_both_cost_uncertain linear 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.06121685 UB 0.06122685 t 0.0 leaves 26 wide 0
+C3_both_cost_uncertain convex 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.0666525 UB 0.0666625 t 0.0 leaves 25 wide 0
+C3_both_cost_uncertain steep 1/1000 firm pointwise99 GAP_CERTIFIED LB 0.06121685 UB 0.06122685 t 0.0 leaves 26 wide 0
+PASS byte-for-byte six CSV files: frontier, quality-cover, survival, matched-loss, survival-summary, simultaneous99
