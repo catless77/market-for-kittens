@@ -1,0 +1,11 @@
+C3_both_cost_uncertain convex firm benchmark GAP_CERTIFIED LB 0.07095561 UB 0.07096561 t 0.0 leaves 250 wide 0
+C3_both_cost_uncertain convex joint benchmark GAP_CERTIFIED LB 0.09312935 UB 0.09313935 t 0.05 leaves 14 wide 0
+C3_both_cost_uncertain convex joint 3/4 GAP_CERTIFIED LB 0.09285334 UB 0.09286334 t 0.02010636 leaves 13 wide 0
+C3_both_cost_uncertain convex joint 9/10 GAP_CERTIFIED LB 0.09269622 UB 0.09270622 t 0.0016298 leaves 15 wide 0
+C3_both_cost_uncertain convex joint 19/20 GAP_CERTIFIED LB 0.09220018 UB 0.09221018 t 0.0 leaves 14 wide 0
+C3_both_cost_uncertain convex joint 99/100 GAP_CERTIFIED LB 0.08653966 UB 0.08654966 t 0.0 leaves 46 wide 0
+C3_both_cost_uncertain convex firm 9/10 GAP_CERTIFIED LB 0.07079455 UB 0.07080455 t 0.0 leaves 65 wide 0
+C3_both_cost_uncertain convex firm 19/20 GAP_CERTIFIED LB 0.06957319 UB 0.06958319 t 0.0 leaves 32 wide 0
+C3_both_cost_uncertain convex firm 99/100 GAP_CERTIFIED LB 0.06738101 UB 0.06739101 t 0.0 leaves 14 wide 0
+C3_both_cost_uncertain convex firm old99 GAP_CERTIFIED LB 0.06738101 UB 0.06739101 t 0.0 leaves 14 wide 0
+C3_both_cost_uncertain convex joint zero_benchmark GAP_CERTIFIED LB 0.09268622 UB 0.09269622 t 0.0 leaves 12 wide 0

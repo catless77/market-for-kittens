@@ -1,0 +1,12 @@
+{
+  "worlds": {
+    "constructed_A": {"H_basic":[".46",".02"],"L_evidence":[".38",".02"],"H_evidence":[".58",".01"],"preverify":".03","rho":".85","train":".65"},
+    "constructed_B": {"H_basic":[".46",".02"],"L_evidence":[".38",".02"],"H_evidence":[".58",".01"],"preverify":".15","rho":".85","train":".65"},
+    "constructed_C": {"H_basic":[".46",".02"],"L_evidence":[".38",".02"],"H_evidence":[".58",".01"],"preverify":".09","rho":".85","train":".65"}
+  },
+  "institutions": {
+    "private_free": {"share":"0","memory":0,"cooldown":0,"reputation":"1"},
+    "shared_record": {"share":"1","memory":3,"cooldown":0,"reputation":".5"},
+    "shared_cooldown": {"share":"1","memory":3,"cooldown":2,"reputation":".5"}
+  }
+}

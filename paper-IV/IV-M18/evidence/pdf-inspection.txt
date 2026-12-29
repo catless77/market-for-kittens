@@ -1,0 +1,9 @@
+Date: 2026-12-29.
+15 pages, portrait A4. Three-pass PDF build; no overfull boxes or unresolved
+cross-references. Rendered all 15 pages at 100 dpi and visually inspected
+four composite sheets covering pages 1–15. Following the final prose
+correction, re-rendered all pages; 13 rendered PNGs identical and pages
+11,13 changed. Inspected both changed pages at full render size.
+No unintended clipping, overlap, broken tables or missing pages.
+A separate output-directory build regenerated the exact PDF bytes.
+No claim of accessibility tagging or publisher typesetting compliance.

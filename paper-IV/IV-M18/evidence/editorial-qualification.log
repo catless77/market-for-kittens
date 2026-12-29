@@ -1,0 +1,18 @@
+PASS 427 frozen files; 19 source pins (17 local original manifests); 18 claim families, 199 scalars, 165 manuscript metrics, 33 result files; exact independent selector, rounding, invariants and roster correspondence
+KILLED altered exact number : register raw_value m1aU
+KILLED altered displayed number : register display m1aU
+KILLED altered source selector : register selector m1aU
+KILLED altered scope : register scope m1aU
+KILLED missing scalar : register roster/order
+KILLED duplicate scalar : register roster/order
+KILLED altered contributing row count : register matched_rows m1aU
+KILLED manuscript macro overwritten : macro value m1aU
+KILLED invented manuscript number : unknown manuscript metric
+KILLED missing claim reference : manuscript claim roster
+KILLED wrong selector in claim specification : register selector m1aU
+KILLED extra source pin : source pin roster
+PASS 12 editorial semantic mutations rejected for intended predicates; predecessor solver/admission mutations separately replayed
+PASS 18 claim families, 199 traceable scalar metrics, 33 result files
+PASS exact claim register and macro regeneration
+PASS three-pass LaTeX build; no overfull boxes or unresolved references
+PASS byte-identical PDF regeneration

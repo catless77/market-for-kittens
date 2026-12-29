@@ -1,0 +1,32 @@
+POLICY A5_private_strict:convex
+POLICY A5_private_strict:linear
+POLICY A5_private_strict:steep
+POLICY A5_both_cost_uncertain:convex
+POLICY A5_both_cost_uncertain:linear
+POLICY H3_all_cost_uncertain:linear
+POLICY H3_all_cost_uncertain:convex
+POLICY A5_both_cost_uncertain:steep
+POLICY C3_both_cost_uncertain:linear
+POLICY H5_private_cost_uncertain:linear
+POLICY C3_both_cost_uncertain:convex
+POLICY H5_private_cost_uncertain:convex
+POLICY H3_all_cost_uncertain:steep
+POLICY C3_both_cost_uncertain:steep
+POLICY H5_private_cost_uncertain:steep
+COUNTERFACTUAL A5_private_strict:linear
+COUNTERFACTUAL A5_private_strict:convex
+COUNTERFACTUAL A5_private_strict:steep
+COUNTERFACTUAL A5_both_cost_uncertain:convex
+COUNTERFACTUAL A5_both_cost_uncertain:linear
+COUNTERFACTUAL A5_both_cost_uncertain:steep
+COUNTERFACTUAL H5_private_cost_uncertain:convex
+COUNTERFACTUAL H3_all_cost_uncertain:convex
+COUNTERFACTUAL H3_all_cost_uncertain:linear
+COUNTERFACTUAL C3_both_cost_uncertain:linear
+COUNTERFACTUAL H3_all_cost_uncertain:steep
+COUNTERFACTUAL C3_both_cost_uncertain:convex
+COUNTERFACTUAL C3_both_cost_uncertain:steep
+COUNTERFACTUAL H5_private_cost_uncertain:linear
+COUNTERFACTUAL H5_private_cost_uncertain:steep
+PASS 180 cost brackets, 90 legacy anchor diagnostics, 171 previous rivals
+PASS exact nine-CSV regeneration.

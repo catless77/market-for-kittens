@@ -1,0 +1,83 @@
+shasum -a 256 -c SHA256SUMS >/dev/null
+python3 verify17.py
+python3 audit17.py
+PASS 34 targeted exact policy assertions
+python3 test_certificates17.py
+REJECTED missing policy row : complete policy roster
+REJECTED invented welfare gate : policy gate
+REJECTED verification omitted in joint : net joint
+REJECTED wrong monotonic source : earlier direct actual proof
+POLICY A5_private_strict:convex
+POLICY A5_private_strict:linear
+POLICY A5_private_strict:steep
+REJECTED weak tie requirement inflated : attempt firm_weak
+REJECTED invented actual transfer : signed transfer and net participation
+REJECTED missing entire tier attempt : all five tiers tested
+REJECTED missing continuous leaf : cover cardinality
+REJECTED false empty root endpoints : empty root endpoints
+REJECTED invented ungated rival surplus : raw best low rival firm
+POLICY A5_both_cost_uncertain:convex
+POLICY A5_both_cost_uncertain:linear
+POLICY H3_all_cost_uncertain:linear
+POLICY H3_all_cost_uncertain:convex
+POLICY A5_both_cost_uncertain:steep
+POLICY C3_both_cost_uncertain:linear
+POLICY H5_private_cost_uncertain:linear
+POLICY C3_both_cost_uncertain:convex
+POLICY H5_private_cost_uncertain:convex
+POLICY H3_all_cost_uncertain:steep
+POLICY C3_both_cost_uncertain:steep
+REJECTED misreported certification need : even a tie impossible
+REJECTED missing ungated leaf : cover cardinality
+REJECTED invented continuous cost endpoint : strong lower endpoint
+REJECTED relabel prior compliant rival : previous rivals need not all be harmful
+PASS 14 semantic evidence tamper probes
+python3 test_mutants17.py
+KILLED welfare threshold loosened
+KILLED strict improvement omitted
+KILLED incumbent actor swapped
+KILLED reservation inherits worker deficits
+KILLED weak uses upper not lower
+KILLED weak ties excluded
+KILLED firm cost omitted
+KILLED joint cost omitted
+KILLED strong cost omitted
+KILLED strong joint expense omitted
+KILLED weak aggregate guarantee omitted
+KILLED strong aggregate guarantee omitted
+KILLED gate uses uncertified lower
+KILLED adapter weak tie offset omitted
+KILLED adapter verification mis-scaled
+KILLED adapter strong verification omitted
+KILLED net double counts expense
+KILLED net welfare ignores expense
+KILLED slack uses maximum instead of minimum
+KILLED partial tier roster treated as exclusion
+KILLED open tier counted as exclusion
+KILLED requires every tier to support adoption
+PASS 22 compiled semantic mutants
+POLICY H5_private_cost_uncertain:steep
+COUNTERFACTUAL A5_private_strict:linear
+COUNTERFACTUAL A5_private_strict:steep
+COUNTERFACTUAL A5_private_strict:convex
+COUNTERFACTUAL A5_both_cost_uncertain:convex
+COUNTERFACTUAL A5_both_cost_uncertain:linear
+COUNTERFACTUAL A5_both_cost_uncertain:steep
+PASS 1260 policy decisions; 594 adopt, 666 no-adopt, 0 unresolved; 1506 tier attempts; 8108 exact leaves; 180 direct global exclusions; 103477 independent assertions
+python3 audit_counter17.py
+COUNTERFACTUAL H5_private_cost_uncertain:convex
+COUNTERFACTUAL H3_all_cost_uncertain:convex
+COUNTERFACTUAL H3_all_cost_uncertain:linear
+COUNTERFACTUAL C3_both_cost_uncertain:linear
+COUNTERFACTUAL H3_all_cost_uncertain:steep
+COUNTERFACTUAL C3_both_cost_uncertain:convex
+COUNTERFACTUAL C3_both_cost_uncertain:steep
+COUNTERFACTUAL H5_private_cost_uncertain:linear
+COUNTERFACTUAL H5_private_cost_uncertain:steep
+PASS 180 cost brackets, 90 legacy anchor diagnostics, 171 previous rivals
+PASS exact nine-CSV regeneration.
+PASS 180 unrestricted rival diagnostics; {'LOW_RIVAL_BEATEN': 156, 'LOW_RIVAL_DOMINATES_ALL_GATED': 24}; 425 direct tier attempts; 3975 exact leaves; 106740 independent assertions
+python3 audit_derived17.py
+PASS 180 cost brackets, 90 legacy anchors, 171 prior rival gates; 22891 independent assertions
+python3 report17.py --check
+PASS research-note computed findings correspondence

@@ -1,0 +1,187 @@
+{
+  "II_M38_anchor": {
+    "application": {
+      "truthful": {
+        "paper_ii_anchor": true,
+        "worker_cost": ".02",
+        "firm_cost": "0"
+      }
+    },
+    "work": {
+      "compliant": {
+        "stay_low": ".70",
+        "stay_high": ".94",
+        "learn": "0",
+        "output_low": "1.15",
+        "output_high": "2.45",
+        "effort_cost": "0"
+      }
+    },
+    "sanction": {
+      "truthful": {
+        "compliant": "0"
+      }
+    },
+    "wage": "1",
+    "flag_loss": ".45",
+    "separation_loss": ".18",
+    "firm_separation_cost": ".30",
+    "detected_worker_loss": ".70",
+    "detected_firm_cost": ".20",
+    "monitor_cost": "0",
+    "anchor_only": true
+  },
+  "constructed_A": {
+    "application": {
+      "truthful": {
+        "hire": ".25",
+        "flag": ".02",
+        "worker_cost": ".02",
+        "firm_cost": ".04"
+      },
+      "inaccurate": {
+        "hire": ".50",
+        "flag": ".05",
+        "worker_cost": ".08",
+        "firm_cost": ".04"
+      }
+    },
+    "work": {
+      "compliant": {
+        "stay_low": ".85",
+        "stay_high": ".94",
+        "learn": ".20",
+        "output_low": "1.50",
+        "output_high": "2.45",
+        "effort_cost": ".25"
+      },
+      "hidden": {
+        "stay_low": ".83",
+        "stay_high": ".84",
+        "learn": ".05",
+        "output_low": ".65",
+        "output_high": "1.00",
+        "effort_cost": ".02"
+      }
+    },
+    "sanction": {
+      "truthful": {
+        "compliant": "0",
+        "hidden": ".01"
+      },
+      "inaccurate": {
+        "compliant": ".01",
+        "hidden": ".02"
+      }
+    },
+    "wage": "1",
+    "flag_loss": ".45",
+    "separation_loss": ".18",
+    "firm_separation_cost": ".30",
+    "detected_worker_loss": ".70",
+    "detected_firm_cost": ".20",
+    "monitor_cost": ".04"
+  },
+  "constructed_B": {
+    "application": {
+      "truthful": {
+        "hire": ".25",
+        "flag": ".02",
+        "worker_cost": ".02",
+        "firm_cost": ".04"
+      },
+      "inaccurate": {
+        "hire": ".50",
+        "flag": ".05",
+        "worker_cost": ".08",
+        "firm_cost": ".04"
+      }
+    },
+    "work": {
+      "compliant": {
+        "stay_low": ".85",
+        "stay_high": ".94",
+        "learn": ".20",
+        "output_low": "1.50",
+        "output_high": "2.45",
+        "effort_cost": ".25"
+      },
+      "hidden": {
+        "stay_low": ".65",
+        "stay_high": ".84",
+        "learn": ".05",
+        "output_low": ".65",
+        "output_high": "1.00",
+        "effort_cost": ".02"
+      }
+    },
+    "sanction": {
+      "truthful": {
+        "compliant": "0",
+        "hidden": ".40"
+      },
+      "inaccurate": {
+        "compliant": ".45",
+        "hidden": ".55"
+      }
+    },
+    "wage": "1",
+    "flag_loss": ".45",
+    "separation_loss": ".18",
+    "firm_separation_cost": ".30",
+    "detected_worker_loss": "1.20",
+    "detected_firm_cost": ".20",
+    "monitor_cost": ".04"
+  },
+  "constructed_C": {
+    "application": {
+      "truthful": {
+        "hire": ".25",
+        "flag": ".02",
+        "worker_cost": ".02",
+        "firm_cost": ".04"
+      },
+      "inaccurate": {
+        "hire": ".40",
+        "flag": ".05",
+        "worker_cost": ".08",
+        "firm_cost": ".04"
+      }
+    },
+    "work": {
+      "compliant": {
+        "stay_low": ".85",
+        "stay_high": ".94",
+        "learn": ".20",
+        "output_low": "1.80",
+        "output_high": "2.45",
+        "effort_cost": ".38"
+      },
+      "hidden": {
+        "stay_low": ".75",
+        "stay_high": ".84",
+        "learn": ".05",
+        "output_low": ".45",
+        "output_high": "1.00",
+        "effort_cost": ".04"
+      }
+    },
+    "sanction": {
+      "truthful": {
+        "compliant": "0",
+        "hidden": ".08"
+      },
+      "inaccurate": {
+        "compliant": ".12",
+        "hidden": ".20"
+      }
+    },
+    "wage": "1",
+    "flag_loss": ".45",
+    "separation_loss": ".18",
+    "firm_separation_cost": ".30",
+    "detected_worker_loss": ".65",
+    "detected_firm_cost": ".20",
+    "monitor_cost": ".04"
+  }
+}
