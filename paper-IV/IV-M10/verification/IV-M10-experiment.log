@@ -1,0 +1,86 @@
+arrangement A5_private_strict 552 passing 222
+decision A5_private_strict linear productive firm lower 0.08813037 upper 0.08814037 nodes 232 residuals 0
+decision A5_private_strict linear productive joint lower 0.15680877 upper 0.15681877 nodes 224 residuals 0
+decision A5_private_strict linear cooperative firm lower 0.08813037 upper 0.08814037 nodes 184 residuals 0
+decision A5_private_strict linear cooperative joint lower 0.15680877 upper 0.15681877 nodes 176 residuals 0
+decision A5_private_strict convex productive firm lower 0.08813037 upper 0.08814037 nodes 232 residuals 0
+decision A5_private_strict convex productive joint lower 0.16091568 upper 0.16092568 nodes 222 residuals 0
+decision A5_private_strict convex cooperative firm lower 0.08813037 upper 0.08814037 nodes 184 residuals 0
+decision A5_private_strict convex cooperative joint lower 0.16091568 upper 0.16092568 nodes 174 residuals 0
+decision A5_private_strict steep productive firm lower 0.06447743 upper 0.06448743 nodes 230 residuals 0
+decision A5_private_strict steep productive joint lower 0.15680877 upper 0.15681877 nodes 224 residuals 0
+decision A5_private_strict steep cooperative firm lower 0.06447743 upper 0.06448743 nodes 182 residuals 0
+decision A5_private_strict steep cooperative joint lower 0.15680877 upper 0.15681877 nodes 176 residuals 0
+simultaneous A5_private_strict linear DISJOINT nodes 222
+simultaneous A5_private_strict convex DISJOINT nodes 222
+simultaneous A5_private_strict steep DISJOINT nodes 222
+arrangement A5_both_cost_uncertain 1552 passing 670
+decision A5_both_cost_uncertain linear productive firm lower 0.07196691 upper 0.07197691 nodes 680 residuals 0
+decision A5_both_cost_uncertain linear productive joint lower 0.13860098 upper 0.13861097 nodes 670 residuals 0
+decision A5_both_cost_uncertain linear cooperative firm lower 0.07196691 upper 0.07197691 nodes 526 residuals 0
+decision A5_both_cost_uncertain linear cooperative joint lower 0.13860098 upper 0.13861097 nodes 516 residuals 0
+decision A5_both_cost_uncertain convex productive firm lower 0.07196691 upper 0.07197691 nodes 680 residuals 0
+decision A5_both_cost_uncertain convex productive joint lower 0.14317920 upper 0.14318920 nodes 670 residuals 0
+decision A5_both_cost_uncertain convex cooperative firm lower 0.07196691 upper 0.07197691 nodes 526 residuals 0
+decision A5_both_cost_uncertain convex cooperative joint lower 0.14317920 upper 0.14318920 nodes 516 residuals 0
+decision A5_both_cost_uncertain steep productive firm lower 0.04833076 upper 0.04834076 nodes 678 residuals 0
+decision A5_both_cost_uncertain steep productive joint lower 0.13860098 upper 0.13861097 nodes 670 residuals 0
+decision A5_both_cost_uncertain steep cooperative firm lower 0.04833076 upper 0.04834076 nodes 524 residuals 0
+decision A5_both_cost_uncertain steep cooperative joint lower 0.13860098 upper 0.13861097 nodes 516 residuals 0
+simultaneous A5_both_cost_uncertain linear DISJOINT nodes 670
+simultaneous A5_both_cost_uncertain convex DISJOINT nodes 670
+simultaneous A5_both_cost_uncertain steep DISJOINT nodes 670
+arrangement H3_all_cost_uncertain 1400 passing 552
+decision H3_all_cost_uncertain linear productive firm lower 0.04475900 upper 0.04476900 nodes 558 residuals 0
+decision H3_all_cost_uncertain linear productive joint lower 0.07090737 upper 0.07091737 nodes 552 residuals 0
+decision H3_all_cost_uncertain linear cooperative firm lower 0.04475900 upper 0.04476900 nodes 390 residuals 0
+decision H3_all_cost_uncertain linear cooperative joint lower 0.07090737 upper 0.07091737 nodes 384 residuals 0
+decision H3_all_cost_uncertain convex productive firm lower 0.04475900 upper 0.04476900 nodes 558 residuals 0
+decision H3_all_cost_uncertain convex productive joint lower 0.07384867 upper 0.07385867 nodes 552 residuals 0
+decision H3_all_cost_uncertain convex cooperative firm lower 0.04475900 upper 0.04476900 nodes 390 residuals 0
+decision H3_all_cost_uncertain convex cooperative joint lower 0.07384867 upper 0.07385867 nodes 384 residuals 0
+decision H3_all_cost_uncertain steep productive firm lower 0.03486518 upper 0.03487518 nodes 556 residuals 0
+decision H3_all_cost_uncertain steep productive joint lower 0.07090737 upper 0.07091737 nodes 552 residuals 0
+decision H3_all_cost_uncertain steep cooperative firm lower 0.03486518 upper 0.03487518 nodes 388 residuals 0
+decision H3_all_cost_uncertain steep cooperative joint lower 0.07090737 upper 0.07091737 nodes 384 residuals 0
+simultaneous H3_all_cost_uncertain linear DISJOINT nodes 552
+simultaneous H3_all_cost_uncertain convex DISJOINT nodes 552
+simultaneous H3_all_cost_uncertain steep DISJOINT nodes 552
+arrangement H5_private_cost_uncertain 1400 passing 552
+decision H5_private_cost_uncertain linear productive firm lower 0.07159791 upper 0.07160791 nodes 562 residuals 0
+decision H5_private_cost_uncertain linear productive joint lower 0.13411884 upper 0.13412884 nodes 552 residuals 0
+decision H5_private_cost_uncertain linear cooperative firm lower 0.07159791 upper 0.07160791 nodes 394 residuals 0
+decision H5_private_cost_uncertain linear cooperative joint lower 0.13411884 upper 0.13412884 nodes 384 residuals 0
+decision H5_private_cost_uncertain convex productive firm lower 0.07159791 upper 0.07160791 nodes 564 residuals 0
+decision H5_private_cost_uncertain convex productive joint lower 0.14085555 upper 0.14086555 nodes 552 residuals 0
+decision H5_private_cost_uncertain convex cooperative firm lower 0.07159791 upper 0.07160791 nodes 396 residuals 0
+decision H5_private_cost_uncertain convex cooperative joint lower 0.14085555 upper 0.14086555 nodes 384 residuals 0
+decision H5_private_cost_uncertain steep productive firm lower 0.04794497 upper 0.04795497 nodes 556 residuals 0
+decision H5_private_cost_uncertain steep productive joint lower 0.13411884 upper 0.13412884 nodes 552 residuals 0
+decision H5_private_cost_uncertain steep cooperative firm lower 0.04794497 upper 0.04795497 nodes 388 residuals 0
+decision H5_private_cost_uncertain steep cooperative joint lower 0.13411884 upper 0.13412884 nodes 384 residuals 0
+simultaneous H5_private_cost_uncertain linear DISJOINT nodes 552
+simultaneous H5_private_cost_uncertain convex DISJOINT nodes 552
+simultaneous H5_private_cost_uncertain steep DISJOINT nodes 552
+arrangement C3_both_cost_uncertain 584 passing 288
+decision C3_both_cost_uncertain linear productive firm lower 0.07095197 upper 0.07096197 nodes 296 residuals 0
+decision C3_both_cost_uncertain linear productive joint lower 0.09025773 upper 0.09026773 nodes 288 residuals 0
+decision C3_both_cost_uncertain linear cooperative firm lower 0.07095197 upper 0.07096197 nodes 224 residuals 0
+decision C3_both_cost_uncertain linear cooperative joint lower 0.09025773 upper 0.09026773 nodes 216 residuals 0
+decision C3_both_cost_uncertain convex productive firm lower 0.07095560 upper 0.07096560 nodes 302 residuals 0
+decision C3_both_cost_uncertain convex productive joint lower 0.09312935 upper 0.09313935 nodes 288 residuals 0
+decision C3_both_cost_uncertain convex cooperative firm lower 0.07095560 upper 0.07096560 nodes 230 residuals 0
+decision C3_both_cost_uncertain convex cooperative joint lower 0.09312935 upper 0.09313935 nodes 216 residuals 0
+decision C3_both_cost_uncertain steep productive firm lower 0.06365611 upper 0.06366611 nodes 296 residuals 0
+decision C3_both_cost_uncertain steep productive joint lower 0.09025773 upper 0.09026773 nodes 288 residuals 0
+decision C3_both_cost_uncertain steep cooperative firm lower 0.06365611 upper 0.06366611 nodes 224 residuals 0
+decision C3_both_cost_uncertain steep cooperative joint lower 0.09025773 upper 0.09026773 nodes 216 residuals 0
+simultaneous C3_both_cost_uncertain linear DISJOINT nodes 288
+simultaneous C3_both_cost_uncertain convex DISJOINT nodes 288
+simultaneous C3_both_cost_uncertain steep DISJOINT nodes 288
+response-cells.csv 5488
+proof-leaves.csv 23880
+selection.csv 60
+proof-summary.csv 60
+conflict-summary.csv 15
+conflict-proof.csv 6852
