@@ -1,0 +1,12 @@
+{
+  "note":"Symmetric absolute nominal-rate error clipped to the existing physical [0,1/20] support; independent Cartesian quality and rate uncertainty. These are hypothetical stress radii, not calibrated payroll percentages.",
+  "team_max":"1/20",
+  "radii":["1/1000","1/400","1/200"],
+  "main_radius":"1/400",
+  "absolute_gap":"1/100000",
+  "max_depth":20,
+  "max_nodes_per_piece":4096,
+  "retention_firm":["3/4","9/10"],
+  "retention_welfare":["19/20","99/100"],
+  "matched_pointwise_welfare":"99/100"
+}

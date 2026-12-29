@@ -1,0 +1,12 @@
+{
+  "note": "All quantities are hypothetical normalized economic primitives, not calibrated forecasts.",
+  "schemes": {
+    "equal": {"pool":"1.20","relative_weight":"0","score_scale":"0.75"},
+    "relative": {"pool":"1.20","relative_weight":"1","score_scale":"0.75"}
+  },
+  "worlds": {
+    "constructed_A": {"improvement":".30","cooperation":".48","harm":".65","interaction_cost":".10","harm_verify":".04","discovery_loss":".45","discovery_cost":".10","retention_sensitivity":".25"},
+    "constructed_B": {"improvement":".30","cooperation":".48","harm":".65","interaction_cost":".10","harm_verify":".45","discovery_loss":".75","discovery_cost":".20","retention_sensitivity":".25"},
+    "constructed_C": {"improvement":".42","cooperation":".54","harm":".30","interaction_cost":".10","harm_verify":".09","discovery_loss":".45","discovery_cost":".10","retention_sensitivity":".40"}
+  }
+}

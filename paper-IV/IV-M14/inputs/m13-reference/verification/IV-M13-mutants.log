@@ -1,0 +1,25 @@
+PASS 44 targeted semantic assertions
+KILLED projection lower quality dropped : lower quality bound retained
+KILLED projection upper quality widened : upper delivered quality retained
+KILLED vertical deviation omitted : vertical constraint retained
+KILLED elimination comparison reversed : lower quality bound retained
+KILLED strict complement admits ties : weak tie forbidden at boundary
+KILLED weak complement instead of strict : weak tie forbidden at boundary
+KILLED harm response flag removed : interior bad pure profile rejected
+KILLED productive response flag removed : interior bad pure profile rejected
+KILLED error cap removed : interior bad pure profile rejected
+KILLED welfare fee added : true optimistic fee welfare check
+KILLED signing only deducted once : own signing deducted twice
+KILLED all-band implications omitted : interior bad pure profile rejected
+KILLED missing endpoint accepted : mandatory lower endpoint response
+KILLED rate restriction dropped : zero rate exactly restricted
+KILLED independent quality floor dropped : independent lower bound
+KILLED independent quality upper widened : independent upper bound
+KILLED independent vertical comparison omitted : independent vertical retained
+KILLED independent crossed sign : 
+KILLED independent strict tie admitted : independent strict feasibility
+KILLED independent signing amount : independent signing deducted twice
+KILLED independent projected implications omitted : independent interior bad pure rejected
+KILLED independent endpoint omission : mandatory lower endpoint response
+KILLED independent zero menu widened : zero rate exactly restricted
+PASS 23 compiled semantic mutants

@@ -1,0 +1,28 @@
+python3 verify.py
+PASS 60 new semantic assertions
+python3 test_mutants.py
+PASS killed omit unilateral response constraints
+PASS killed omit response polygon endpoint
+PASS killed omit interior edge intersections
+PASS killed omit singleton tie slices
+PASS killed drop weak boundary responses
+PASS killed ignore future unsafe quality
+PASS killed drop later-cell participation
+PASS killed reverse optimistic/pessimistic fee
+PASS killed charge origin investment unnecessarily
+PASS killed ignore per-slot cost incidence
+PASS killed charge one signing transfer
+PASS killed omit signing cap
+PASS killed ignore firm participation for joint objective
+PASS killed accept excluded response boundary
+PASS killed undercharge exact signing
+PASS killed incorrect exact fee incidence
+PASS killed duplicate split child
+PASS killed return excluded witness
+PASS killed round threshold upward
+PASS killed ignore dual firm threshold
+PASS killed ignore dual joint threshold
+PASS killed auditor accepts false upper bound
+PASS killed auditor accepts missing proof subtree
+PASS killed auditor accepts false dual exclusion
+PASS 24 compiled semantic mutants

@@ -1,0 +1,7 @@
+REJECTED missing leaf : ('both exact quality halves covered', False, True)
+REJECTED increased objective threshold : ('leaf upper dominated by reported upper', False, True)
+REJECTED wrong quality partition : ('exact left endpoint', Fraction(0, 1), Fraction(536006710986053592697, 624723314950400000000))
+REJECTED wrong actual team reward : ('all weak pure responses safe', False, True)
+REJECTED reversed continuum bound : ('monotone continuum band', {'level_lo': '99/100', 'level_hi': '991/1000', 'floor_lo': '1828002033/2
+REJECTED inflated relative objective share : ('matched benchmark with conservative ratios', {'level': '99/100', 'welfare_floor': '1828002033/2500
+PASS 6 certificate/data tamper cases

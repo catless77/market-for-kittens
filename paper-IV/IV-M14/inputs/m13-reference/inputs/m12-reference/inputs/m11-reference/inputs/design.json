@@ -1,0 +1,55 @@
+{
+  "note": "M11 epsilon-constraint frontier conditional on unchanged M10 model. All ratio floors applied to maximum M10 upper bound across screens; terminal anchor is the minimum certified M10 objective lower bound across screens, feasible for both.",
+  "absolute_objective_gap": "1/100000",
+  "max_depth": 44,
+  "max_nodes_per_root": 10000,
+  "firm_retention_ratios": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "9/10",
+    "19/20",
+    "99/100"
+  ],
+  "welfare_retention_ratios": [
+    "0",
+    "9/10",
+    "19/20",
+    "99/100"
+  ],
+  "include_anchor": true,
+  "restricted_team_case": {
+    "group": "H3_all_cost_uncertain",
+    "technology": "convex",
+    "ratio": "99/100",
+    "team_rate": "0",
+    "additional_welfare_tests": [
+      {
+        "test": "W995_FEASIBILITY",
+        "ratio": "199/200"
+      },
+      {
+        "test": "W999_FEASIBILITY",
+        "ratio": "999/1000"
+      }
+    ]
+  },
+  "exploratory_focus": {
+    "group": "H3_all_cost_uncertain",
+    "technology": "convex",
+    "welfare_ratios": [
+      "991/1000",
+      "124/125",
+      "993/1000",
+      "497/500",
+      "199/200",
+      "249/250",
+      "997/1000",
+      "499/500",
+      "999/1000",
+      "1999/2000"
+    ],
+    "note": "Deterministic follow-up after first 13-point frontier pass revealed large change between 99% welfare and M10 welfare anchor. Descriptive focused refinement, not statistical inference."
+  }
+}

@@ -1,0 +1,26 @@
+python3 verify.py
+PASS 40 new semantic assertions
+python3 test_mutants.py
+PASS killed close excluded singleton
+PASS killed ignore open lower endpoint
+PASS killed ignore constant infeasibility
+PASS killed close inherited lower boundary
+PASS killed reverse equal-slope envelope
+PASS killed skip objective kink
+PASS killed false supremum attainment
+PASS killed ignore unilateral deviations
+PASS killed omit singleton tie cell
+PASS killed ignore missing pure responses
+PASS killed ignore harm
+PASS killed ignore nonproductive responses
+PASS killed reject exact false-victim cap
+PASS killed ignore future quality failure
+PASS killed drop upper endpoint bound
+PASS killed drop variable lower endpoint bound
+PASS killed fee not per eligible slot
+PASS killed reverse pool expense
+PASS killed charge only one transfer
+PASS killed ignore signing cap
+PASS killed incorrect net employer surplus
+PASS killed discontinuous fee curve
+PASS 22 compiled semantic mutants
