@@ -1,0 +1,11 @@
+test_complete_branch_and_fail_closed_guards (__main__.Archive.test_complete_branch_and_fail_closed_guards) ... ok
+test_cross_semester_overlap_excluded (__main__.Archive.test_cross_semester_overlap_excluded) ... ok
+test_duplicate_member_refused (__main__.Archive.test_duplicate_member_refused) ... ok
+test_grade_block_count_mismatch_not_zero (__main__.Archive.test_grade_block_count_mismatch_not_zero) ... ok
+test_path_traversal_refused (__main__.Archive.test_path_traversal_refused) ... ok
+test_unlinked_target_is_unresolved_despite_linked_attempt (__main__.Archive.test_unlinked_target_is_unresolved_despite_linked_attempt) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.574s
+
+OK

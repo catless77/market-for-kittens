@@ -1,0 +1,7 @@
+PASS: downloaded two official archives, full gzip streams read through trailer, safe logical file inventory and digest sealed
+PASS: catalog distinct recorded student ID counts and nine classes per semester reproduced; documented schema amendments
+PASS: independent raw tar metadata, row membership, grade, features and outcome comparisons for 235 + 128 complete cases; SHA256 and numeric guards independently verified
+PASS: recorded model-ready ID overlap zero; natural-person overlap not independently verifiable
+PASS: 24 parser rules and 6 synthetic tar cases, fixed R synthetic model checks
+FAIL (prespecified inference admission only): holdout distinct target scores 3 < 5
+NO FIT: empirical model association, no threshold change, no changed target or split

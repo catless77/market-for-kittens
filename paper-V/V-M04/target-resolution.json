@@ -1,0 +1,21 @@
+{
+  "2018-1": {
+    "target_exam_question_blocks_class_counts": {
+      "2": 5,
+      "3": 4
+    },
+    "min_whole_days_landmark_to_exam": 7,
+    "max_whole_days_landmark_to_exam": 23,
+    "classes_with_earlier_exam": 0,
+    "irrelevant_incomplete_assessment_rosters": 2
+  },
+  "2019-1": {
+    "target_exam_question_blocks_class_counts": {
+      "2": 9
+    },
+    "min_whole_days_landmark_to_exam": 7,
+    "max_whole_days_landmark_to_exam": 21,
+    "classes_with_earlier_exam": 0,
+    "irrelevant_incomplete_assessment_rosters": 0
+  }
+}

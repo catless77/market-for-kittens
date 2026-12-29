@@ -1,0 +1,29 @@
+test_actual_grade_header (__main__.Rules.test_actual_grade_header) ... ok
+test_alternate_exercises (__main__.Rules.test_alternate_exercises) ... ok
+test_bad_grade_counts (__main__.Rules.test_bad_grade_counts) ... ok
+test_bad_header (__main__.Rules.test_bad_header) ... ok
+test_bad_roster (__main__.Rules.test_bad_roster) ... ok
+test_blank_exam (__main__.Rules.test_blank_exam) ... ok
+test_competing_grade_headers_refused (__main__.Rules.test_competing_grade_headers_refused) ... ok
+test_exam_before_gap (__main__.Rules.test_exam_before_gap) ... ok
+test_future_and_before_release_ignored (__main__.Rules.test_future_and_before_release_ignored) ... ok
+test_future_missing_cannot_change (__main__.Rules.test_future_missing_cannot_change) ... ok
+test_identical_ties (__main__.Rules.test_identical_ties) ... ok
+test_ignore_tests (__main__.Rules.test_ignore_tests) ... ok
+test_incomplete_metadata_preserves_schedule_only (__main__.Rules.test_incomplete_metadata_preserves_schedule_only) ... ok
+test_invalid_assessment (__main__.Rules.test_invalid_assessment) ... ok
+test_invalid_grade (__main__.Rules.test_invalid_grade) ... ok
+test_missing_early_score (__main__.Rules.test_missing_early_score) ... ok
+test_missing_grade (__main__.Rules.test_missing_grade) ... ok
+test_not_final_exam_cherry_pick (__main__.Rules.test_not_final_exam_cherry_pick) ... ok
+test_out_of_range (__main__.Rules.test_out_of_range) ... ok
+test_same_time_conflict (__main__.Rules.test_same_time_conflict) ... ok
+test_schedule (__main__.Rules.test_schedule) ... ok
+test_three_tasks (__main__.Rules.test_three_tasks) ... ok
+test_tied_exam (__main__.Rules.test_tied_exam) ... ok
+test_zero_exam_grade_valid (__main__.Rules.test_zero_exam_grade_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.013s
+
+OK

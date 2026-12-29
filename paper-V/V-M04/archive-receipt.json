@@ -1,0 +1,10 @@
+{
+  "release":"UFAM CodeBench 1.81 (2024-10-24)",
+  "development":{"url":"https://codebench.icomp.ufam.edu.br/dataset/files/cb_dataset_2018_1_v1.81.tar.gz","bytes":270473928,"sha256":"6141ecad9e93b58c981a0e47397811aae946f00b0b3dd9d2173d861280506790"},
+  "holdout":{"url":"https://codebench.icomp.ufam.edu.br/dataset/files/cb_dataset_2019_1_v1.81.tar.gz","bytes":258414153,"sha256":"380ddb6c6efde0c329eed1ac6b2867fddee4a148883ce8e096673a2f4608ab2e"},
+  "whole_gzip_stream_integrity_checked":true,
+  "independent_digest_verification":"PASS",
+  "catalog_recorded_id_counts_reproduced":true,
+  "predecessor_V_M03_manifest_sha256":"c77dc434f7bddc7973f7d450431e72a5ae4c9eb76a26bcf1ba35d801a1fb8870",
+  "respondent_rows_bundled":false
+}

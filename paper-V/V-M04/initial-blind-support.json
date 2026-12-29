@@ -1,0 +1,83 @@
+{
+  "2018-1": {
+    "bytes": 270473928,
+    "counts": {
+      "any_early_submission": 280,
+      "any_target_submission": 270,
+      "assessment_files": 204,
+      "catalog_classes_expected": 9,
+      "catalog_people_expected": 465,
+      "classes_with_target": 8,
+      "distinct_target_scores": 0,
+      "early_below_three_valid_tasks": 124,
+      "early_qualified": 268,
+      "early_qualified_exam_grade_unresolved": 195,
+      "early_qualified_exam_submitted": 195,
+      "early_qualified_exam_unobserved": 73,
+      "invalid_early_tasks": 737,
+      "logical_members": 154549,
+      "model_ready_classes": 0,
+      "model_ready_max_class_size": 0,
+      "multiclass_ids": 14,
+      "raw_cross_semester_id_overlap": 53,
+      "record_excluded_ambiguous_or_overlap": 35,
+      "record_no_target": 59,
+      "source_classes": 9,
+      "source_recorded_ids": 465,
+      "source_records": 486,
+      "target_grade_invalid_or_blank": 322,
+      "target_records": 392
+    },
+    "issues": {
+      "assessment_schema_invalid": 2,
+      "catalog_count_mismatch": 1,
+      "class_metadata_unresolved": 1,
+      "class_support_guard_failed": 1,
+      "execution_exercise_unlinked": 16,
+      "model_ready_guard_failed": 1,
+      "score_support_guard_failed": 1
+    },
+    "sha256": "6141ecad9e93b58c981a0e47397811aae946f00b0b3dd9d2173d861280506790"
+  },
+  "2019-1": {
+    "bytes": 258414153,
+    "counts": {
+      "any_early_submission": 363,
+      "any_target_submission": 155,
+      "assessment_files": 212,
+      "catalog_classes_expected": 9,
+      "catalog_people_expected": 489,
+      "classes_with_target": 9,
+      "distinct_target_scores": 0,
+      "early_below_three_valid_tasks": 84,
+      "early_qualified": 346,
+      "early_qualified_exam_grade_unresolved": 135,
+      "early_qualified_exam_submitted": 135,
+      "early_qualified_exam_unobserved": 211,
+      "invalid_early_tasks": 1258,
+      "logical_members": 124793,
+      "model_ready_classes": 0,
+      "model_ready_max_class_size": 0,
+      "multiclass_ids": 8,
+      "raw_cross_semester_id_overlap": 53,
+      "record_excluded_ambiguous_or_overlap": 77,
+      "source_classes": 9,
+      "source_recorded_ids": 489,
+      "source_records": 507,
+      "target_grade_invalid_or_blank": 340,
+      "target_records": 430
+    },
+    "issues": {
+      "catalog_count_mismatch": 1,
+      "class_support_guard_failed": 1,
+      "execution_exercise_unlinked": 43,
+      "model_ready_guard_failed": 1,
+      "score_support_guard_failed": 1
+    },
+    "sha256": "380ddb6c6efde0c329eed1ac6b2867fddee4a148883ce8e096673a2f4608ab2e"
+  },
+  "empirical_fit_admitted": false,
+  "score_outcome_association_fitted": false,
+  "source_independent_reconstruction": "PENDING",
+  "support_guard_pass": false
+}

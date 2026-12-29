@@ -1,0 +1,30 @@
+{
+  "2018-1": {
+    "independently_reconstructed_complete_rows": 235,
+    "count_fields_compared": 19,
+    "exact_keys_classes_and_numeric_fields_match": true
+  },
+  "2019-1": {
+    "independently_reconstructed_complete_rows": 128,
+    "count_fields_compared": 20,
+    "exact_keys_classes_and_numeric_fields_match": true
+  },
+  "result": "PASS",
+  "recorded_id_overlap_in_model_rows": 0,
+  "independent_raw_tar_reconstruction": true,
+  "independent_numeric_guards": {
+    "2018-1": {
+      "n_ready": true,
+      "classes": true,
+      "concentration": true,
+      "score_levels": true
+    },
+    "2019-1": {
+      "n_ready": true,
+      "classes": true,
+      "concentration": true,
+      "score_levels": false
+    }
+  },
+  "numeric_guard_pass": false
+}

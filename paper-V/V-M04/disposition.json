@@ -1,0 +1,21 @@
+{
+  "milestone": "V-M04",
+  "status": "V-M04_CODEBENCH_SOURCE_AND_BLIND_TEMPORAL_FEASIBILITY_QUALIFIED",
+  "hypothesis_H4": "NOT_TESTED",
+  "empirical_fit_admitted": false,
+  "empirical_fit_performed": false,
+  "pre_acquisition_contract_sha256": "78d70454ef2eb8d4518ebcb5a264fbb00e0728dfa5cdb83079ec4eddeab51f42",
+  "source_format_amendment_sha256": "328289da4f15e0971839d687c287ce23aa66713a4ac888d481053e9df5545b2d",
+  "development": {"semester":"2018-1","source_recorded_ids":465,"model_ready":235,"classes":9,"distinct_scores":5},
+  "holdout": {"semester":"2019-1","source_recorded_ids":489,"model_ready":128,"classes":9,"distinct_scores":3},
+  "required_distinct_scores_per_semester":5,
+  "support_guard_pass":false,
+  "failed_guard":"holdout score resolution",
+  "recorded_id_overlap_in_model_rows":0,
+  "natural_person_identity_scope":"not independently established",
+  "independent_raw_tar_reconstruction":"PASS",
+  "synthetic_python_tests_passed":30,
+  "synthetic_R_tests":"PASS",
+  "raw_records_bundled":false,
+  "next":"H5 finite-horizon decision model and fresh preregistered H4 outcome/source"
+}
