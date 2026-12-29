@@ -1,0 +1,15 @@
+CHALLENGED A5_private_strict:convex
+CHALLENGED A5_private_strict:linear
+CHALLENGED A5_private_strict:steep
+CHALLENGED A5_both_cost_uncertain:convex
+CHALLENGED A5_both_cost_uncertain:linear
+CHALLENGED A5_both_cost_uncertain:steep
+CHALLENGED H3_all_cost_uncertain:convex
+CHALLENGED H5_private_cost_uncertain:linear
+CHALLENGED H3_all_cost_uncertain:steep
+CHALLENGED H5_private_cost_uncertain:convex
+CHALLENGED C3_both_cost_uncertain:convex
+CHALLENGED C3_both_cost_uncertain:linear
+CHALLENGED C3_both_cost_uncertain:steep
+CHALLENGED H3_all_cost_uncertain:linear
+CHALLENGED H5_private_cost_uncertain:steep

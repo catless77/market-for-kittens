@@ -1,0 +1,2 @@
+PASS 600 sensitivity references; 372 alignment decisions (171 accepted, 201 excluded, 0 unresolved); 259 exact covers; 138098 independent assertions
+PASS 171 exact bargaining intervals and 171 finite-bank diagnostics; 188480 independent assertions

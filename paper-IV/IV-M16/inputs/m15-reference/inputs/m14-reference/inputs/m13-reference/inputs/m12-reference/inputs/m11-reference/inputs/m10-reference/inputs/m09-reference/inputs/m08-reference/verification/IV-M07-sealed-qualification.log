@@ -1,0 +1,141 @@
+shasum -a 256 -c SHA256SUMS >/dev/null
+python3 test_mutants.py
+PASS killed collapse monitor catalogue
+PASS killed ignore alternate monitor
+PASS killed ignore A attribution
+PASS killed ignore B attribution
+PASS killed drop team reward
+PASS killed double A team reward
+PASS killed double B team reward
+PASS killed omit cost uncertainty
+PASS killed omit team payroll
+PASS killed wrong firm pool slope
+PASS killed ignore joint cost
+PASS killed ignore harmful response flag
+PASS killed ignore productive response flag
+PASS killed ignore false discipline
+PASS killed drop raw conservation
+PASS killed fill missing endpoint
+PASS killed omit connected union
+PASS killed fill gap
+PASS killed erase group-only failure distinction
+PASS killed erase common success
+PASS killed incorrect union length
+PASS 21 compiled semantic mutants
+PASS 70 M07 semantic assertions
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 3 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 3 shared_record
+PASS IV-M06 reference asymmetric moments and reservation constructed_B 3 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_B 3 shared_record
+PASS IV-M06 reference asymmetric moments and reservation constructed_C 3 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_C 3 shared_record
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 5 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_B 5 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_C 5 private_free
+PASS IV-M06 reference asymmetric moments and reservation constructed_A 5 shared_record
+PASS careful_review constructed_A 3 private_free
+PASS careful_review constructed_A 3 shared_record
+PASS careful_review constructed_B 3 private_free
+PASS careful_review constructed_B 3 shared_record
+PASS careful_review constructed_C 3 private_free
+PASS careful_review constructed_C 3 shared_record
+PASS careful_review constructed_A 5 private_free
+PASS careful_review constructed_B 5 private_free
+PASS careful_review constructed_C 5 private_free
+PASS careful_review constructed_A 5 shared_record
+PASS precision_review constructed_A 3 private_free
+PASS precision_review constructed_A 3 shared_record
+PASS precision_review constructed_B 3 private_free
+PASS precision_review constructed_B 3 shared_record
+PASS precision_review constructed_C 3 private_free
+PASS precision_review constructed_C 3 shared_record
+PASS precision_review constructed_A 5 private_free
+PASS precision_review constructed_B 5 private_free
+PASS precision_review constructed_C 5 private_free
+PASS precision_review constructed_A 5 shared_record
+PASS low_burden constructed_A 3 private_free
+PASS low_burden constructed_A 3 shared_record
+PASS low_burden constructed_B 3 private_free
+PASS low_burden constructed_B 3 shared_record
+PASS low_burden constructed_C 3 private_free
+PASS low_burden constructed_C 3 shared_record
+PASS low_burden constructed_A 5 private_free
+PASS low_burden constructed_B 5 private_free
+PASS low_burden constructed_C 5 private_free
+PASS low_burden constructed_A 5 shared_record
+PASS 640 oriented rows (160 frozen + 480 alternate); 30 alternate direct asymmetric exact comparisons
+PASS A5_private_nominal reviewed cells 75 feasible 17
+PASS A5_private_nominal careful_review cells 75 feasible 17
+PASS A5_private_nominal precision_review cells 75 feasible 15
+PASS A5_private_nominal low_burden cells 75 feasible 26
+PASS A5_private_strict_errors reviewed cells 75 feasible 0
+PASS A5_private_strict_errors careful_review cells 75 feasible 17
+PASS A5_private_strict_errors precision_review cells 75 feasible 15
+PASS A5_private_strict_errors low_burden cells 75 feasible 26
+PASS A5_records_uncertain reviewed cells 267 feasible 0
+PASS A5_records_uncertain careful_review cells 267 feasible 0
+PASS A5_records_uncertain precision_review cells 267 feasible 0
+PASS A5_records_uncertain low_burden cells 267 feasible 0
+PASS H3_all_nominal reviewed cells 135 feasible 42
+PASS H3_all_nominal careful_review cells 135 feasible 42
+PASS H3_all_nominal precision_review cells 135 feasible 39
+PASS H3_all_nominal low_burden cells 135 feasible 54
+PASS H3_all_uncertain reviewed cells 377 feasible 0
+PASS H3_all_uncertain careful_review cells 377 feasible 0
+PASS H3_all_uncertain precision_review cells 377 feasible 0
+PASS H3_all_uncertain low_burden cells 377 feasible 0
+PASS H5_private_uncertain reviewed cells 275 feasible 0
+PASS H5_private_uncertain careful_review cells 275 feasible 0
+PASS H5_private_uncertain precision_review cells 275 feasible 0
+PASS H5_private_uncertain low_burden cells 275 feasible 0
+PASS H3_all_attribution_only reviewed cells 377 feasible 0
+PASS H3_all_cost_only reviewed cells 135 feasible 33
+PASS H3_all_strict_errors reviewed cells 135 feasible 42
+PASS H3_all_strict_errors careful_review cells 135 feasible 42
+PASS H3_all_strict_errors precision_review cells 135 feasible 39
+PASS H3_all_strict_errors low_burden cells 135 feasible 54
+PASS H3_all_joint_strict reviewed cells 377 feasible 0
+PASS H3_private_nominal reviewed cells 135 feasible 42
+PASS H3_private_uncertain reviewed cells 377 feasible 0
+PASS A5_private_attribution_only reviewed cells 141 feasible 0
+PASS A5_private_cost_only reviewed cells 75 feasible 7
+PASS A5_private_uncertain reviewed cells 141 feasible 0
+PASS A5_both_nominal reviewed cells 135 feasible 31
+PASS A5_both_attribution_only reviewed cells 267 feasible 0
+PASS A5_both_cost_only reviewed cells 135 feasible 11
+PASS H5_private_nominal reviewed cells 135 feasible 33
+PASS H5_private_nominal careful_review cells 135 feasible 35
+PASS H5_private_nominal precision_review cells 135 feasible 33
+PASS H5_private_nominal low_burden cells 135 feasible 50
+PASS H5_private_attribution_only reviewed cells 275 feasible 0
+PASS H5_private_cost_only reviewed cells 135 feasible 21
+PASS H5_private_strict_errors reviewed cells 135 feasible 0
+PASS 1204 exact IV-M06 arrangement cells and original summaries/selections; 8736 total cells; 230 group/rate rows; 1340 scenario/rate/cap rows
+PASS independent reviewed A5_private_nominal
+PASS independent careful_review A5_private_nominal
+PASS independent precision_review A5_private_nominal
+PASS independent low_burden A5_private_nominal
+PASS independent careful_review A5_private_strict_errors
+PASS independent precision_review A5_private_strict_errors
+PASS independent low_burden A5_private_strict_errors
+PASS independent reviewed H3_all_nominal
+PASS independent careful_review H3_all_nominal
+PASS independent precision_review H3_all_nominal
+PASS independent low_burden H3_all_nominal
+PASS independent reviewed H3_all_cost_only
+PASS independent reviewed H3_all_strict_errors
+PASS independent careful_review H3_all_strict_errors
+PASS independent precision_review H3_all_strict_errors
+PASS independent low_burden H3_all_strict_errors
+PASS independent reviewed H3_private_nominal
+PASS independent reviewed A5_private_cost_only
+PASS independent reviewed A5_both_nominal
+PASS independent reviewed A5_both_cost_only
+PASS independent reviewed H5_private_nominal
+PASS independent careful_review H5_private_nominal
+PASS independent precision_review H5_private_nominal
+PASS independent low_burden H5_private_nominal
+PASS independent reviewed H5_private_cost_only
+PASS 161799 independent assertions; 8736 common cells; 1340 single-scenario regions; 46 selection rows
+PASS claim witnesses: attribution-only non-admission, cost-only feasibility, stricter error-cap restoration, scenario-level failure and nominal width comparison
+PASS exact five-CSV regeneration.

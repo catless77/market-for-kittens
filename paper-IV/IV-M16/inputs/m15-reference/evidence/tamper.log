@@ -1,0 +1,12 @@
+REJECTED wrong reliability cost : ('resource cost provenance', Fraction(1, 1), Fraction(0, 1))
+REJECTED hard off nominal changed : ('hard off nominal', Fraction(1, 100), Fraction(0, 1))
+REJECTED invented source upper : ('frozen gross bound', Fraction(1, 1), Fraction(88140373, 1000000000))
+REJECTED net deduction omitted : ('net lower single charge', Fraction(1, 1), Fraction(45973493860467993651350367457682807394220846659
+REJECTED wrong actual firm surplus : ('actual raw firm', Fraction(1, 1), Fraction(4771781253041212768147973605692575913303208021526907261
+REJECTED missing leaf : ('cover count', 43, 44)
+REJECTED wrong closed quality endpoint : ('exact left endpoint', Fraction(0, 1), Fraction(3, 4))
+REJECTED false inherited bound : ('valid inherited bound leaf', Fraction(1, 1), Fraction(39242421, 250000000))
+REJECTED invented unique tier : ('unique tier', 'off', '')
+REJECTED unverified interval dominance : ('uniform strict dominance provenance', 'coarse:exact', 'coarse:off|medium:off|fine:off')
+REJECTED false break-even threshold : ('smallest certified negative gain', '0', '1/20000')
+PASS 11 semantic evidence tamper cases

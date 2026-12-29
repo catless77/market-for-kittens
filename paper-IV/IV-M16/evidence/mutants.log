@@ -1,0 +1,26 @@
+PASS 41 targeted IV-M16 semantic assertions
+KILLED charges total bill to each worker : half total bill per worker
+KILLED drops individual transfer bound : contribution capacity
+KILLED surplus contribution removed : unrestricted signed transfer cap
+KILLED actor A guarantee ignored : actor A constrains signed transfer
+KILLED actor B guarantee ignored : actor B constrains signed transfer
+KILLED minimum transfer bound omitted : bill cap constrains signed transfer
+KILLED one worker contribution missing : budget-balanced single cost and two workers
+KILLED resource cost sign wrong : budget-balanced single cost and two workers
+KILLED joint cost deducted twice : budget-balanced single cost and two workers
+KILLED fixed contribution cap bypassed : actual fixed contribution cap
+KILLED worker guarantee bypassed : actual actor floor checked
+KILLED actual weak alternative admitted : actual weak tie rejected
+KILLED ignores cost on welfare floor : primary resource cost must be charged to joint
+KILLED ignores firm resource cost at corner : primary optional corner resource cost with positive required transfer
+KILLED cross-scenario common transfer relaxed : primary one transfer across forced corners and scenarios
+KILLED missing mandatory corner admitted : primary mandatory corner 0
+KILLED interior response implications dropped : primary interior harmful weak pure profile excluded
+KILLED raw contribution counted once : independent exact actor margins
+KILLED raw resource cost sign wrong : independent exact actor margins
+KILLED raw welfare expense omitted : raw resource cost must be charged to joint
+KILLED raw firm corner expense omitted : raw optional corner resource cost with positive required transfer
+KILLED raw common transfer constraints omitted : raw one transfer across forced corners and scenarios
+KILLED raw missing corner admitted : raw mandatory corner 0
+KILLED raw interior weak profile implication dropped : raw interior harmful weak pure profile excluded
+PASS 24 compiled semantic mutants

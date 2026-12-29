@@ -1,0 +1,15 @@
+A5_private_strict linear conflict 12 unresolved 0
+A5_private_strict convex conflict 12 unresolved 0
+A5_private_strict steep conflict 12 unresolved 0
+A5_both_cost_uncertain linear conflict 12 unresolved 0
+A5_both_cost_uncertain convex conflict 12 unresolved 0
+A5_both_cost_uncertain steep conflict 12 unresolved 0
+H3_all_cost_uncertain linear conflict 12 unresolved 0
+H3_all_cost_uncertain convex conflict 12 unresolved 0
+H3_all_cost_uncertain steep conflict 15 unresolved 0
+H5_private_cost_uncertain linear conflict 12 unresolved 0
+H5_private_cost_uncertain convex conflict 12 unresolved 0
+H5_private_cost_uncertain steep conflict 15 unresolved 0
+C3_both_cost_uncertain linear conflict 12 unresolved 0
+C3_both_cost_uncertain convex conflict 13 unresolved 0
+C3_both_cost_uncertain steep conflict 17 unresolved 0
