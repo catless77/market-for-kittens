@@ -1,0 +1,27 @@
+{
+  "note":"Hypothetical attribution-capacity licenses. q is the inherited payout mixture, not a measured accuracy probability. Fee per eligible discounted pair-slot is additive to existing M05 credit expense. Capacity is a bound q<=cap, not a guarantee of actual q. Zero-fee cap 1 is frozen benchmark. Licenses overlap, can be compared without claiming actual prices.",
+  "pool_max":"6/5",
+  "signing_cap":"1/5",
+  "team_rates":["0","1/40","1/20","1/10","3/20"],
+  "schedules":["reviewed","careful_review","precision_review","low_burden"],
+  "licenses":[
+    {"name":"free_benchmark","capacity":"1","fee":"0"},
+    {"name":"basic","capacity":"3/4","fee":"0"},
+    {"name":"enhanced","capacity":"9/10","fee":"1/20"},
+    {"name":"complete","capacity":"1","fee":"1/10"},
+    {"name":"expensive_complete","capacity":"1","fee":"1/5"}
+  ],
+  "groups":[
+    {"name":"A5_private_nominal","contexts":[["constructed_A",5,"private_free"]],"cost_scale":["1"],"false_cap":"1/50"},
+    {"name":"A5_private_strict","contexts":[["constructed_A",5,"private_free"]],"cost_scale":["1"],"false_cap":"1/100"},
+    {"name":"A5_both_cost_uncertain","contexts":[["constructed_A",5,"private_free"],["constructed_A",5,"shared_record"]],"cost_scale":["1","3/2"],"false_cap":"1/50"},
+    {"name":"H3_all_nominal","contexts":"H3_all","cost_scale":["1"],"false_cap":"1/50"},
+    {"name":"H3_all_cost_uncertain","contexts":"H3_all","cost_scale":["1","3/2"],"false_cap":"1/50"},
+    {"name":"H5_private_nominal","contexts":"H5_private","cost_scale":["1"],"false_cap":"1/50"},
+    {"name":"H5_private_cost_uncertain","contexts":"H5_private","cost_scale":["1","3/2"],"false_cap":"1/50"},
+    {"name":"C3_both_cost_uncertain","contexts":[["constructed_C",3,"private_free"],["constructed_C",3,"shared_record"]],"cost_scale":["1","3/2"],"false_cap":"1/50"},
+    {"name":"C5_private_cost_uncertain","contexts":[["constructed_C",5,"private_free"]],"cost_scale":["1","3/2"],"false_cap":"1/50"}
+  ],
+  "band_licenses":["free_benchmark","complete"],
+  "fee_headroom_cap":"2"
+}
