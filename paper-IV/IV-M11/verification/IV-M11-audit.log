@@ -1,0 +1,230 @@
+PASS frozen independent geometry A5_private_strict
+PASS replay M10 benchmark proof A5_private_strict linear
+PASS frontier A5_private_strict linear firm_floor 0 scope productive
+PASS frontier A5_private_strict linear firm_floor 1/4 scope productive
+PASS frontier A5_private_strict linear firm_floor 1/2 scope productive
+PASS frontier A5_private_strict linear firm_floor 3/4 scope productive
+PASS frontier A5_private_strict linear firm_floor 9/10 scope productive
+PASS frontier A5_private_strict linear firm_floor 19/20 scope productive
+PASS frontier A5_private_strict linear firm_floor 99/100 scope productive
+PASS frontier A5_private_strict linear firm_floor anchor scope productive
+PASS frontier A5_private_strict linear welfare_floor 0 scope productive
+PASS frontier A5_private_strict linear welfare_floor 9/10 scope productive
+PASS frontier A5_private_strict linear welfare_floor 19/20 scope productive
+PASS frontier A5_private_strict linear welfare_floor 99/100 scope productive
+PASS frontier A5_private_strict linear welfare_floor anchor scope productive
+PASS replay M10 benchmark proof A5_private_strict convex
+PASS frontier A5_private_strict convex firm_floor 0 scope productive
+PASS frontier A5_private_strict convex firm_floor 1/4 scope productive
+PASS frontier A5_private_strict convex firm_floor 1/2 scope productive
+PASS frontier A5_private_strict convex firm_floor 3/4 scope productive
+PASS frontier A5_private_strict convex firm_floor 9/10 scope productive
+PASS frontier A5_private_strict convex firm_floor 19/20 scope productive
+PASS frontier A5_private_strict convex firm_floor 99/100 scope productive
+PASS frontier A5_private_strict convex firm_floor anchor scope productive
+PASS frontier A5_private_strict convex welfare_floor 0 scope productive
+PASS frontier A5_private_strict convex welfare_floor 9/10 scope productive
+PASS frontier A5_private_strict convex welfare_floor 19/20 scope productive
+PASS frontier A5_private_strict convex welfare_floor 99/100 scope productive
+PASS frontier A5_private_strict convex welfare_floor anchor scope productive
+PASS replay M10 benchmark proof A5_private_strict steep
+PASS frontier A5_private_strict steep firm_floor 0 scope productive
+PASS frontier A5_private_strict steep firm_floor 1/4 scope productive
+PASS frontier A5_private_strict steep firm_floor 1/2 scope productive
+PASS frontier A5_private_strict steep firm_floor 3/4 scope productive
+PASS frontier A5_private_strict steep firm_floor 9/10 scope productive
+PASS frontier A5_private_strict steep firm_floor 19/20 scope productive
+PASS frontier A5_private_strict steep firm_floor 99/100 scope productive
+PASS frontier A5_private_strict steep firm_floor anchor scope productive
+PASS frontier A5_private_strict steep welfare_floor 0 scope productive
+PASS frontier A5_private_strict steep welfare_floor 9/10 scope productive
+PASS frontier A5_private_strict steep welfare_floor 19/20 scope productive
+PASS frontier A5_private_strict steep welfare_floor 99/100 scope productive
+PASS frontier A5_private_strict steep welfare_floor anchor scope productive
+PASS frozen independent geometry A5_both_cost_uncertain
+PASS replay M10 benchmark proof A5_both_cost_uncertain linear
+PASS frontier A5_both_cost_uncertain linear firm_floor 0 scope productive
+PASS frontier A5_both_cost_uncertain linear firm_floor 1/4 scope productive
+PASS frontier A5_both_cost_uncertain linear firm_floor 1/2 scope productive
+PASS frontier A5_both_cost_uncertain linear firm_floor 3/4 scope productive
+PASS frontier A5_both_cost_uncertain linear firm_floor 9/10 scope productive
+PASS frontier A5_both_cost_uncertain linear firm_floor 19/20 scope productive
+PASS frontier A5_both_cost_uncertain linear firm_floor 99/100 scope productive
+PASS frontier A5_both_cost_uncertain linear firm_floor anchor scope productive
+PASS frontier A5_both_cost_uncertain linear welfare_floor 0 scope productive
+PASS frontier A5_both_cost_uncertain linear welfare_floor 9/10 scope productive
+PASS frontier A5_both_cost_uncertain linear welfare_floor 19/20 scope productive
+PASS frontier A5_both_cost_uncertain linear welfare_floor 99/100 scope productive
+PASS frontier A5_both_cost_uncertain linear welfare_floor anchor scope productive
+PASS replay M10 benchmark proof A5_both_cost_uncertain convex
+PASS frontier A5_both_cost_uncertain convex firm_floor 0 scope productive
+PASS frontier A5_both_cost_uncertain convex firm_floor 1/4 scope productive
+PASS frontier A5_both_cost_uncertain convex firm_floor 1/2 scope productive
+PASS frontier A5_both_cost_uncertain convex firm_floor 3/4 scope productive
+PASS frontier A5_both_cost_uncertain convex firm_floor 9/10 scope productive
+PASS frontier A5_both_cost_uncertain convex firm_floor 19/20 scope productive
+PASS frontier A5_both_cost_uncertain convex firm_floor 99/100 scope productive
+PASS frontier A5_both_cost_uncertain convex firm_floor anchor scope productive
+PASS frontier A5_both_cost_uncertain convex welfare_floor 0 scope productive
+PASS frontier A5_both_cost_uncertain convex welfare_floor 9/10 scope productive
+PASS frontier A5_both_cost_uncertain convex welfare_floor 19/20 scope productive
+PASS frontier A5_both_cost_uncertain convex welfare_floor 99/100 scope productive
+PASS frontier A5_both_cost_uncertain convex welfare_floor anchor scope productive
+PASS replay M10 benchmark proof A5_both_cost_uncertain steep
+PASS frontier A5_both_cost_uncertain steep firm_floor 0 scope productive
+PASS frontier A5_both_cost_uncertain steep firm_floor 1/4 scope productive
+PASS frontier A5_both_cost_uncertain steep firm_floor 1/2 scope productive
+PASS frontier A5_both_cost_uncertain steep firm_floor 3/4 scope productive
+PASS frontier A5_both_cost_uncertain steep firm_floor 9/10 scope productive
+PASS frontier A5_both_cost_uncertain steep firm_floor 19/20 scope productive
+PASS frontier A5_both_cost_uncertain steep firm_floor 99/100 scope productive
+PASS frontier A5_both_cost_uncertain steep firm_floor anchor scope productive
+PASS frontier A5_both_cost_uncertain steep welfare_floor 0 scope productive
+PASS frontier A5_both_cost_uncertain steep welfare_floor 9/10 scope productive
+PASS frontier A5_both_cost_uncertain steep welfare_floor 19/20 scope productive
+PASS frontier A5_both_cost_uncertain steep welfare_floor 99/100 scope productive
+PASS frontier A5_both_cost_uncertain steep welfare_floor anchor scope productive
+PASS frozen independent geometry H3_all_cost_uncertain
+PASS replay M10 benchmark proof H3_all_cost_uncertain linear
+PASS frontier H3_all_cost_uncertain linear firm_floor 0 scope productive
+PASS frontier H3_all_cost_uncertain linear firm_floor 1/4 scope productive
+PASS frontier H3_all_cost_uncertain linear firm_floor 1/2 scope productive
+PASS frontier H3_all_cost_uncertain linear firm_floor 3/4 scope productive
+PASS frontier H3_all_cost_uncertain linear firm_floor 9/10 scope productive
+PASS frontier H3_all_cost_uncertain linear firm_floor 19/20 scope productive
+PASS frontier H3_all_cost_uncertain linear firm_floor 99/100 scope productive
+PASS frontier H3_all_cost_uncertain linear firm_floor anchor scope productive
+PASS frontier H3_all_cost_uncertain linear welfare_floor 0 scope productive
+PASS frontier H3_all_cost_uncertain linear welfare_floor 9/10 scope productive
+PASS frontier H3_all_cost_uncertain linear welfare_floor 19/20 scope productive
+PASS frontier H3_all_cost_uncertain linear welfare_floor 99/100 scope productive
+PASS frontier H3_all_cost_uncertain linear welfare_floor anchor scope productive
+PASS replay M10 benchmark proof H3_all_cost_uncertain convex
+PASS frontier H3_all_cost_uncertain convex firm_floor 0 scope productive
+PASS frontier H3_all_cost_uncertain convex firm_floor 1/4 scope productive
+PASS frontier H3_all_cost_uncertain convex firm_floor 1/2 scope productive
+PASS frontier H3_all_cost_uncertain convex firm_floor 3/4 scope productive
+PASS frontier H3_all_cost_uncertain convex firm_floor 9/10 scope productive
+PASS frontier H3_all_cost_uncertain convex firm_floor 19/20 scope productive
+PASS frontier H3_all_cost_uncertain convex firm_floor 99/100 scope productive
+PASS frontier H3_all_cost_uncertain convex firm_floor anchor scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 0 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 9/10 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 19/20 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 99/100 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 991/1000 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 124/125 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 993/1000 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 497/500 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 199/200 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 249/250 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 997/1000 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 499/500 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 999/1000 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor 1999/2000 scope productive
+PASS frontier H3_all_cost_uncertain convex welfare_floor anchor scope productive
+PASS restricted team proof W99_FEASIBILITY COMMON_WITNESS cooperative witnesses 7
+PASS restricted team proof W99_NEAR_BEST_FIRM COMMON_WITNESS cooperative witnesses 1
+PASS restricted team proof W995_FEASIBILITY EXCLUDED cooperative witnesses 0
+PASS restricted team proof W999_FEASIBILITY EXCLUDED cooperative witnesses 0
+PASS replay M10 benchmark proof H3_all_cost_uncertain steep
+PASS frontier H3_all_cost_uncertain steep firm_floor 0 scope productive
+PASS frontier H3_all_cost_uncertain steep firm_floor 1/4 scope productive
+PASS frontier H3_all_cost_uncertain steep firm_floor 1/2 scope productive
+PASS frontier H3_all_cost_uncertain steep firm_floor 3/4 scope productive
+PASS frontier H3_all_cost_uncertain steep firm_floor 9/10 scope productive
+PASS frontier H3_all_cost_uncertain steep firm_floor 19/20 scope productive
+PASS frontier H3_all_cost_uncertain steep firm_floor 99/100 scope productive
+PASS frontier H3_all_cost_uncertain steep firm_floor anchor scope productive
+PASS frontier H3_all_cost_uncertain steep welfare_floor 0 scope productive
+PASS frontier H3_all_cost_uncertain steep welfare_floor 9/10 scope productive
+PASS frontier H3_all_cost_uncertain steep welfare_floor 19/20 scope productive
+PASS frontier H3_all_cost_uncertain steep welfare_floor 99/100 scope productive
+PASS frontier H3_all_cost_uncertain steep welfare_floor anchor scope productive
+PASS frozen independent geometry H5_private_cost_uncertain
+PASS replay M10 benchmark proof H5_private_cost_uncertain linear
+PASS frontier H5_private_cost_uncertain linear firm_floor 0 scope productive
+PASS frontier H5_private_cost_uncertain linear firm_floor 1/4 scope productive
+PASS frontier H5_private_cost_uncertain linear firm_floor 1/2 scope productive
+PASS frontier H5_private_cost_uncertain linear firm_floor 3/4 scope productive
+PASS frontier H5_private_cost_uncertain linear firm_floor 9/10 scope productive
+PASS frontier H5_private_cost_uncertain linear firm_floor 19/20 scope productive
+PASS frontier H5_private_cost_uncertain linear firm_floor 99/100 scope productive
+PASS frontier H5_private_cost_uncertain linear firm_floor anchor scope productive
+PASS frontier H5_private_cost_uncertain linear welfare_floor 0 scope productive
+PASS frontier H5_private_cost_uncertain linear welfare_floor 9/10 scope productive
+PASS frontier H5_private_cost_uncertain linear welfare_floor 19/20 scope productive
+PASS frontier H5_private_cost_uncertain linear welfare_floor 99/100 scope productive
+PASS frontier H5_private_cost_uncertain linear welfare_floor anchor scope productive
+PASS replay M10 benchmark proof H5_private_cost_uncertain convex
+PASS frontier H5_private_cost_uncertain convex firm_floor 0 scope productive
+PASS frontier H5_private_cost_uncertain convex firm_floor 1/4 scope productive
+PASS frontier H5_private_cost_uncertain convex firm_floor 1/2 scope productive
+PASS frontier H5_private_cost_uncertain convex firm_floor 3/4 scope productive
+PASS frontier H5_private_cost_uncertain convex firm_floor 9/10 scope productive
+PASS frontier H5_private_cost_uncertain convex firm_floor 19/20 scope productive
+PASS frontier H5_private_cost_uncertain convex firm_floor 99/100 scope productive
+PASS frontier H5_private_cost_uncertain convex firm_floor anchor scope productive
+PASS frontier H5_private_cost_uncertain convex welfare_floor 0 scope productive
+PASS frontier H5_private_cost_uncertain convex welfare_floor 9/10 scope productive
+PASS frontier H5_private_cost_uncertain convex welfare_floor 19/20 scope productive
+PASS frontier H5_private_cost_uncertain convex welfare_floor 99/100 scope productive
+PASS frontier H5_private_cost_uncertain convex welfare_floor anchor scope productive
+PASS replay M10 benchmark proof H5_private_cost_uncertain steep
+PASS frontier H5_private_cost_uncertain steep firm_floor 0 scope productive
+PASS frontier H5_private_cost_uncertain steep firm_floor 1/4 scope productive
+PASS frontier H5_private_cost_uncertain steep firm_floor 1/2 scope productive
+PASS frontier H5_private_cost_uncertain steep firm_floor 3/4 scope productive
+PASS frontier H5_private_cost_uncertain steep firm_floor 9/10 scope productive
+PASS frontier H5_private_cost_uncertain steep firm_floor 19/20 scope productive
+PASS frontier H5_private_cost_uncertain steep firm_floor 99/100 scope productive
+PASS frontier H5_private_cost_uncertain steep firm_floor anchor scope productive
+PASS frontier H5_private_cost_uncertain steep welfare_floor 0 scope productive
+PASS frontier H5_private_cost_uncertain steep welfare_floor 9/10 scope productive
+PASS frontier H5_private_cost_uncertain steep welfare_floor 19/20 scope productive
+PASS frontier H5_private_cost_uncertain steep welfare_floor 99/100 scope productive
+PASS frontier H5_private_cost_uncertain steep welfare_floor anchor scope productive
+PASS frozen independent geometry C3_both_cost_uncertain
+PASS replay M10 benchmark proof C3_both_cost_uncertain linear
+PASS frontier C3_both_cost_uncertain linear firm_floor 0 scope productive
+PASS frontier C3_both_cost_uncertain linear firm_floor 1/4 scope productive
+PASS frontier C3_both_cost_uncertain linear firm_floor 1/2 scope productive
+PASS frontier C3_both_cost_uncertain linear firm_floor 3/4 scope productive
+PASS frontier C3_both_cost_uncertain linear firm_floor 9/10 scope productive
+PASS frontier C3_both_cost_uncertain linear firm_floor 19/20 scope productive
+PASS frontier C3_both_cost_uncertain linear firm_floor 99/100 scope productive
+PASS frontier C3_both_cost_uncertain linear firm_floor anchor scope productive
+PASS frontier C3_both_cost_uncertain linear welfare_floor 0 scope productive
+PASS frontier C3_both_cost_uncertain linear welfare_floor 9/10 scope productive
+PASS frontier C3_both_cost_uncertain linear welfare_floor 19/20 scope productive
+PASS frontier C3_both_cost_uncertain linear welfare_floor 99/100 scope productive
+PASS frontier C3_both_cost_uncertain linear welfare_floor anchor scope productive
+PASS replay M10 benchmark proof C3_both_cost_uncertain convex
+PASS frontier C3_both_cost_uncertain convex firm_floor 0 scope productive
+PASS frontier C3_both_cost_uncertain convex firm_floor 1/4 scope productive
+PASS frontier C3_both_cost_uncertain convex firm_floor 1/2 scope productive
+PASS frontier C3_both_cost_uncertain convex firm_floor 3/4 scope productive
+PASS frontier C3_both_cost_uncertain convex firm_floor 9/10 scope productive
+PASS frontier C3_both_cost_uncertain convex firm_floor 19/20 scope productive
+PASS frontier C3_both_cost_uncertain convex firm_floor 99/100 scope productive
+PASS frontier C3_both_cost_uncertain convex firm_floor anchor scope productive
+PASS frontier C3_both_cost_uncertain convex welfare_floor 0 scope productive
+PASS frontier C3_both_cost_uncertain convex welfare_floor 9/10 scope productive
+PASS frontier C3_both_cost_uncertain convex welfare_floor 19/20 scope productive
+PASS frontier C3_both_cost_uncertain convex welfare_floor 99/100 scope productive
+PASS frontier C3_both_cost_uncertain convex welfare_floor anchor scope productive
+PASS replay M10 benchmark proof C3_both_cost_uncertain steep
+PASS frontier C3_both_cost_uncertain steep firm_floor 0 scope productive
+PASS frontier C3_both_cost_uncertain steep firm_floor 1/4 scope productive
+PASS frontier C3_both_cost_uncertain steep firm_floor 1/2 scope productive
+PASS frontier C3_both_cost_uncertain steep firm_floor 3/4 scope productive
+PASS frontier C3_both_cost_uncertain steep firm_floor 9/10 scope productive
+PASS frontier C3_both_cost_uncertain steep firm_floor 19/20 scope productive
+PASS frontier C3_both_cost_uncertain steep firm_floor 99/100 scope productive
+PASS frontier C3_both_cost_uncertain steep firm_floor anchor scope productive
+PASS frontier C3_both_cost_uncertain steep welfare_floor 0 scope productive
+PASS frontier C3_both_cost_uncertain steep welfare_floor 9/10 scope productive
+PASS frontier C3_both_cost_uncertain steep welfare_floor 19/20 scope productive
+PASS frontier C3_both_cost_uncertain steep welfare_floor 99/100 scope productive
+PASS frontier C3_both_cost_uncertain steep welfare_floor anchor scope productive
+PASS 1161537 independent exact topology/ledger/leaf/witness/frontier assertions; new clips 78996 monotone proof implications 16208

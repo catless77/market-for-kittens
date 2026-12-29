@@ -1,0 +1,22 @@
+PASS killed omit line intersection
+PASS killed admit excluded face boundary
+PASS killed admit excluded edge endpoint
+PASS killed omit singleton cells
+PASS killed omit edge cells
+PASS killed omit interior faces
+PASS killed close projected boundaries
+PASS killed fill missing singleton
+PASS killed fill positive gap
+PASS killed wrong A attribution slope
+PASS killed wrong B attribution slope
+PASS killed reverse payroll
+PASS killed drop quality expense
+PASS killed charge one instead of two signing transfers
+PASS killed ignore license capacity
+PASS killed ignore fixed signing transfer
+PASS killed ignore harmful tied response
+PASS killed ignore nonproductive tied response
+PASS killed exclude exact error cap
+PASS killed false attainment of open fee supremum
+PASS killed hide fee censoring
+PASS 21 compiled semantic mutants

@@ -1,0 +1,5 @@
+test,group,technology,restricted_team_rate,firm_threshold,joint_threshold,roots,nodes,leaves,residuals,common_witnesses,verdict
+W99_FEASIBILITY,H3_all_cost_uncertain,convex,0,0,1828002033/25000000000,276,276,276,0,7,COMMON_WITNESS
+W99_NEAR_BEST_FIRM,H3_all_cost_uncertain,convex,0,7583983/200000000,1828002033/25000000000,276,278,277,0,1,COMMON_WITNESS
+W995_FEASIBILITY,H3_all_cost_uncertain,convex,0,0,3674468733/50000000000,276,276,276,0,0,EXCLUDED
+W999_FEASIBILITY,H3_all_cost_uncertain,convex,0,0,18446202333/250000000000,276,276,276,0,0,EXCLUDED
