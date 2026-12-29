@@ -1,0 +1,21 @@
+PASS 01 archive structure and CRC synthetic receipt
+PASS 02 no respondent row values in metadata artifacts
+PASS 03 reference headers and candidate qnames preserved
+PASS 04 existing output directory refused without overwrite
+PASS 05 ZIP traversal rejected before output
+PASS 06 case-colliding ZIP members rejected
+PASS 07 unrecognized first record not exported as header
+PASS 08 missing codebook reported as incomplete structure
+PASS 09 eligible age window, birth restriction, fallback separate
+PASS 10 distinct observed IT entrants, pre-18 exclusion, repeated employer dedup
+PASS 11 unknown code/incomplete roster not treated as non-IT
+PASS 12 persistence eligibility counted from next interviewed wave
+PASS 13 same-wave forward score coverage
+PASS 14 earliest valid baseline rather than max raw score
+PASS 15 no regression or empirical claims
+PASS 16 aggregate-only audit output
+PASS 17 existing audit output refused without overwrite
+PASS 18 duplicate canonical job row refused
+PASS 19 job attached to noninterview refused
+PASS 20 unmapped raw missing code refused
+QUALIFIED 20 SYNTHETIC CHECKS; no empirical data admitted
