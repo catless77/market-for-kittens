@@ -1,0 +1,23 @@
+KILLED welfare threshold loosened
+KILLED strict improvement omitted
+KILLED incumbent actor swapped
+KILLED reservation inherits worker deficits
+KILLED weak uses upper not lower
+KILLED weak ties excluded
+KILLED firm cost omitted
+KILLED joint cost omitted
+KILLED strong cost omitted
+KILLED strong joint expense omitted
+KILLED weak aggregate guarantee omitted
+KILLED strong aggregate guarantee omitted
+KILLED gate uses uncertified lower
+KILLED adapter weak tie offset omitted
+KILLED adapter verification mis-scaled
+KILLED adapter strong verification omitted
+KILLED net double counts expense
+KILLED net welfare ignores expense
+KILLED slack uses maximum instead of minimum
+KILLED partial tier roster treated as exclusion
+KILLED open tier counted as exclusion
+KILLED requires every tier to support adoption
+PASS 22 compiled semantic mutants

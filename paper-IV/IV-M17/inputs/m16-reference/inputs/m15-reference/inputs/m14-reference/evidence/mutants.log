@@ -1,0 +1,27 @@
+PASS 66 targeted IV-M14 semantic assertions
+KILLED no lower clipping : physical clipping
+KILLED no upper clipping : physical clipping
+KILLED middle lower nominal instead of delivered : primary and independent piece endpoints
+KILLED right upper unclipped : primary and independent piece endpoints
+KILLED vertical constraint dropped : primary vertical constraint retained
+KILLED crossed projection inequality : primary upper endpoint equality
+KILLED missing delivered lower : primary lower hull excludes deficit
+KILLED missing delivered upper : primary upper hull excludes excess
+KILLED missing corner accepted : primary mandatory corner 0
+KILLED all-band implications omitted : primary interior bad response
+KILLED signing only once : signing twice
+KILLED ignores worst upper rate : actual worst high rate
+KILLED weak pure tie discarded : weak ties rejected
+KILLED fixed transfer silently reoptimized : fixed signing not reoptimized
+KILLED nominal rate domain widened : nominal physical cap
+KILLED independent missing lower : independent lower hull excludes deficit
+KILLED independent missing upper : independent upper hull excludes excess
+KILLED independent vertical omitted : independent vertical constraint retained
+KILLED independent projection sign : 
+KILLED independent missing mandatory corner accepted : independent mandatory corner 0
+KILLED independent single signing : signing twice
+KILLED independent all-band implications omitted : independent interior bad response
+KILLED independent ignores worst rate : independent worst high rate
+KILLED independent weak tie discarded : independent weak ties rejected
+KILLED independent nominal domain widened : independent nominal cap
+PASS 25 compiled semantic mutants

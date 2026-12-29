@@ -1,0 +1,15 @@
+{
+  "note": "Constructed, not calibrated: technology buys a guaranteed lower credited payout weight q0, not accuracy. Delivered q anywhere in [q0,1]. Fee is paid per eligible discounted pair-slot, on top of existing attribution and monitoring expenses.",
+  "base_floor":"3/4",
+  "knot":"7/8",
+  "signing_cap":"1/5",
+  "pools":["3/10","7/20","2/5","9/20","2754390950371063796467758379/5605900272771866390030000000","1/2","11/20","3/5","13/20","7/10"],
+  "team_rates":["0","1/20"],
+  "schedules":["reviewed","careful_review","precision_review","low_burden"],
+  "groups":["A5_private_strict","A5_both_cost_uncertain","H3_all_cost_uncertain","H5_private_cost_uncertain","C3_both_cost_uncertain"],
+  "technologies":[
+    {"name":"linear","slopes_in_x":["1/10","1/10"]},
+    {"name":"convex","slopes_in_x":["1/20","3/20"]},
+    {"name":"steep","slopes_in_x":["1/10","2/5"]}
+  ]
+}

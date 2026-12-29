@@ -1,0 +1,86 @@
+python3 audit.py
+PASS independent response cover A5_private_strict
+PASS A5_private_strict linear productive firm leaves 227 residuals 0
+PASS A5_private_strict linear productive joint leaves 223 residuals 0
+PASS A5_private_strict linear cooperative firm leaves 179 residuals 0
+PASS A5_private_strict linear cooperative joint leaves 175 residuals 0
+PASS A5_private_strict convex productive firm leaves 227 residuals 0
+PASS A5_private_strict convex productive joint leaves 222 residuals 0
+PASS A5_private_strict convex cooperative firm leaves 179 residuals 0
+PASS A5_private_strict convex cooperative joint leaves 174 residuals 0
+PASS A5_private_strict steep productive firm leaves 226 residuals 0
+PASS A5_private_strict steep productive joint leaves 223 residuals 0
+PASS A5_private_strict steep cooperative firm leaves 178 residuals 0
+PASS A5_private_strict steep cooperative joint leaves 175 residuals 0
+PASS dual proof A5_private_strict linear DISJOINT leaves 222
+PASS dual proof A5_private_strict convex DISJOINT leaves 222
+PASS dual proof A5_private_strict steep DISJOINT leaves 222
+PASS independent response cover A5_both_cost_uncertain
+PASS A5_both_cost_uncertain linear productive firm leaves 675 residuals 0
+PASS A5_both_cost_uncertain linear productive joint leaves 670 residuals 0
+PASS A5_both_cost_uncertain linear cooperative firm leaves 521 residuals 0
+PASS A5_both_cost_uncertain linear cooperative joint leaves 516 residuals 0
+PASS A5_both_cost_uncertain convex productive firm leaves 675 residuals 0
+PASS A5_both_cost_uncertain convex productive joint leaves 670 residuals 0
+PASS A5_both_cost_uncertain convex cooperative firm leaves 521 residuals 0
+PASS A5_both_cost_uncertain convex cooperative joint leaves 516 residuals 0
+PASS A5_both_cost_uncertain steep productive firm leaves 674 residuals 0
+PASS A5_both_cost_uncertain steep productive joint leaves 670 residuals 0
+PASS A5_both_cost_uncertain steep cooperative firm leaves 520 residuals 0
+PASS A5_both_cost_uncertain steep cooperative joint leaves 516 residuals 0
+PASS dual proof A5_both_cost_uncertain linear DISJOINT leaves 670
+PASS dual proof A5_both_cost_uncertain convex DISJOINT leaves 670
+PASS dual proof A5_both_cost_uncertain steep DISJOINT leaves 670
+PASS independent response cover H3_all_cost_uncertain
+PASS H3_all_cost_uncertain linear productive firm leaves 555 residuals 0
+PASS H3_all_cost_uncertain linear productive joint leaves 552 residuals 0
+PASS H3_all_cost_uncertain linear cooperative firm leaves 387 residuals 0
+PASS H3_all_cost_uncertain linear cooperative joint leaves 384 residuals 0
+PASS H3_all_cost_uncertain convex productive firm leaves 555 residuals 0
+PASS H3_all_cost_uncertain convex productive joint leaves 552 residuals 0
+PASS H3_all_cost_uncertain convex cooperative firm leaves 387 residuals 0
+PASS H3_all_cost_uncertain convex cooperative joint leaves 384 residuals 0
+PASS H3_all_cost_uncertain steep productive firm leaves 554 residuals 0
+PASS H3_all_cost_uncertain steep productive joint leaves 552 residuals 0
+PASS H3_all_cost_uncertain steep cooperative firm leaves 386 residuals 0
+PASS H3_all_cost_uncertain steep cooperative joint leaves 384 residuals 0
+PASS dual proof H3_all_cost_uncertain linear DISJOINT leaves 552
+PASS dual proof H3_all_cost_uncertain convex DISJOINT leaves 552
+PASS dual proof H3_all_cost_uncertain steep DISJOINT leaves 552
+PASS independent response cover H5_private_cost_uncertain
+PASS H5_private_cost_uncertain linear productive firm leaves 557 residuals 0
+PASS H5_private_cost_uncertain linear productive joint leaves 552 residuals 0
+PASS H5_private_cost_uncertain linear cooperative firm leaves 389 residuals 0
+PASS H5_private_cost_uncertain linear cooperative joint leaves 384 residuals 0
+PASS H5_private_cost_uncertain convex productive firm leaves 558 residuals 0
+PASS H5_private_cost_uncertain convex productive joint leaves 552 residuals 0
+PASS H5_private_cost_uncertain convex cooperative firm leaves 390 residuals 0
+PASS H5_private_cost_uncertain convex cooperative joint leaves 384 residuals 0
+PASS H5_private_cost_uncertain steep productive firm leaves 554 residuals 0
+PASS H5_private_cost_uncertain steep productive joint leaves 552 residuals 0
+PASS H5_private_cost_uncertain steep cooperative firm leaves 386 residuals 0
+PASS H5_private_cost_uncertain steep cooperative joint leaves 384 residuals 0
+PASS dual proof H5_private_cost_uncertain linear DISJOINT leaves 552
+PASS dual proof H5_private_cost_uncertain convex DISJOINT leaves 552
+PASS dual proof H5_private_cost_uncertain steep DISJOINT leaves 552
+PASS independent response cover C3_both_cost_uncertain
+PASS C3_both_cost_uncertain linear productive firm leaves 292 residuals 0
+PASS C3_both_cost_uncertain linear productive joint leaves 288 residuals 0
+PASS C3_both_cost_uncertain linear cooperative firm leaves 220 residuals 0
+PASS C3_both_cost_uncertain linear cooperative joint leaves 216 residuals 0
+PASS C3_both_cost_uncertain convex productive firm leaves 295 residuals 0
+PASS C3_both_cost_uncertain convex productive joint leaves 288 residuals 0
+PASS C3_both_cost_uncertain convex cooperative firm leaves 223 residuals 0
+PASS C3_both_cost_uncertain convex cooperative joint leaves 216 residuals 0
+PASS C3_both_cost_uncertain steep productive firm leaves 292 residuals 0
+PASS C3_both_cost_uncertain steep productive joint leaves 288 residuals 0
+PASS C3_both_cost_uncertain steep cooperative firm leaves 220 residuals 0
+PASS C3_both_cost_uncertain steep cooperative joint leaves 216 residuals 0
+PASS dual proof C3_both_cost_uncertain linear DISJOINT leaves 288
+PASS dual proof C3_both_cost_uncertain convex DISJOINT leaves 288
+PASS dual proof C3_both_cost_uncertain steep DISJOINT leaves 288
+PASS 371582 independent exact topology/ledger/leaf/witness assertions
+python3 claims.py
+H3 convex firm p/q0/fee/W/F/J: 0.344606602 0.999999971 0.099999982 0.008389469 0.044759004 0.061537941 certified interval 0.044759004 0.044769004
+H3 convex joint p/q0/fee/W/F/J: 0.437697940 0.846423345 0.019284669 0.031125602 0.011597465 0.073848668 certified interval 0.073848668 0.073858668
+PASS research-note aggregate and H3 directional claims; 15 dual exclusions

@@ -1,0 +1,13 @@
+REJECTED wrong sensitivity employer upper : ('reference upper envelope', Fraction(1, 1), Fraction(88140373, 1000000000))
+REJECTED wrong actor-specific anchor guarantee : ('incumbent actor B guarantee', Fraction(1, 1), Fraction(2639386703564383183613180444228906963116974
+REJECTED wrong weak outside threshold : ('provenance firm_weak', Fraction(0, 1), Fraction(47718353976123267799381488139070202069291501483718
+REJECTED invented bill-only bound : ('provenance source_upper', Fraction(0, 1), Fraction(42464389, 500000000))
+REJECTED wrong actual signed payment : ('strong witness firm', Fraction(4813647849257375062988611890220291436398589, 3200000000000000000000
+REJECTED missing weak exclusion leaf : ('cover count', 16, 17)
+REJECTED wrong closed quality endpoint : ('exact left endpoint', Fraction(0, 1), Fraction(3, 4))
+REJECTED invented least-charge transfer : ('interval h_max', Fraction(0, 1), Fraction(-9545172826724364150376057822949610921861721620482354991
+REJECTED invented rival surplus : ('raw rival firm', Fraction(1, 1), Fraction(156704873, 1000000000))
+REJECTED wrong known rival floor : ('challenge firm_weak', Fraction(0, 1), Fraction(156704873, 1000000000))
+REJECTED missing uniform-rule exclusion leaf : ('cover count', 14, 15)
+REJECTED incorrect uniform-rule branch endpoint : ('exact right endpoint', Fraction(0, 1), Fraction(48463810148703851527476429938688678486101, 5946930
+PASS 12 semantic evidence tamper cases

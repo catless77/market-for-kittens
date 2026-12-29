@@ -1,0 +1,8 @@
+{
+  "capacity": {"worker":4,"provider":2,"primary_work":3,"provider_prepay_tokens":2},
+  "worlds": {
+    "constructed_A": {"secondary_wage_per_required":".40","secondary_output_L":".55","secondary_output_H":".70","secondary_effort_per_unit":".08","secondary_monitor":".03","extra_load_cost":".03","extra_load_retention":".97","provider_fee_per_unit":".24","provider_cost_per_unit":".14","provider_output_per_unit":".72","primary_bundle_verify":".03","secondary_bundle_verify":".04","secondary_discovery_loss":".30","secondary_discovery_cost":".10"},
+    "constructed_B": {"secondary_wage_per_required":".40","secondary_output_L":".40","secondary_output_H":".55","secondary_effort_per_unit":".12","secondary_monitor":".05","extra_load_cost":".12","extra_load_retention":".80","provider_fee_per_unit":".46","provider_cost_per_unit":".30","provider_output_per_unit":".60","primary_bundle_verify":".45","secondary_bundle_verify":".40","secondary_discovery_loss":".65","secondary_discovery_cost":".20"},
+    "constructed_C": {"secondary_wage_per_required":".40","secondary_output_L":".20","secondary_output_H":".32","secondary_effort_per_unit":".10","secondary_monitor":".04","extra_load_cost":".08","extra_load_retention":".90","provider_fee_per_unit":".12","provider_cost_per_unit":".07","provider_output_per_unit":".38","primary_bundle_verify":".15","secondary_bundle_verify":".18","secondary_discovery_loss":".45","secondary_discovery_cost":".15"}
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "note":"Budget-balanced equal signed commitment transfer h to each worker. Negative h is a hypothetical voluntary worker contribution; no external subsidy. Test contract acceptance against the no-sharing employer outside optimum, not full equilibrium selection among simultaneously available bargained menus. Both workers may have separate guarantee floors.",
+ "switch_costs":["0","1/4000","3/4000","1/500","1/200"],
+ "alignment_switch_costs":["0","3/4000","1/500"],
+ "alignment_prices":["1/2000","1/1000"],
+ "welfare_retention":"99/100",
+ "strict_employer_improvement":"1/1000000",
+ "transfer_modes":["bill_only","surplus"],
+ "worker_floors":["reservation","incumbent"],
+ "max_depth":12,
+ "max_nodes_per_piece":256,
+ "max_abs_worker_commitment":"1/5"
+}

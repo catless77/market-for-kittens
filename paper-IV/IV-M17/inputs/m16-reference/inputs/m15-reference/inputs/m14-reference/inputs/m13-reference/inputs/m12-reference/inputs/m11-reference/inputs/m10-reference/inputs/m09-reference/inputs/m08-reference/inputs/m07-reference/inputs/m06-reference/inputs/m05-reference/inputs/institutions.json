@@ -1,0 +1,17 @@
+{
+  "note":"Hypothetical normalized parameters only. Monitoring occurs in eligible pair slots; the bonus pool remains fixed.",
+  "monitoring":{
+    "light":{"sensitivity":".12","false_signal":".025","confirm_true":".75","confirm_false":".35","monitor_cost":".025","review_cost":".015","process_cost":".01"},
+    "intense":{"sensitivity":".70","false_signal":".18","confirm_true":"1","confirm_false":"1","monitor_cost":".09","review_cost":"0","process_cost":".03"},
+    "reviewed":{"sensitivity":".70","false_signal":".18","confirm_true":".85","confirm_false":".10","monitor_cost":".09","review_cost":".05","process_cost":".03"}
+  },
+  "contracts":{
+    "legacy_equal":{"relative":"0","credit":"0","credit_cost":"0","monitor":"legacy"},
+    "legacy_relative":{"relative":"1","credit":"0","credit_cost":"0","monitor":"legacy"},
+    "relative_light":{"relative":"1","credit":"0","credit_cost":"0","monitor":"light"},
+    "relative_intense":{"relative":"1","credit":"0","credit_cost":"0","monitor":"intense"},
+    "relative_reviewed":{"relative":"1","credit":"0","credit_cost":"0","monitor":"reviewed"},
+    "credited_reviewed":{"relative":"1","credit":"1","credit_cost":".025","monitor":"reviewed"},
+    "responsive":{"relative":"1","credit":"0","credit_cost":"0","monitor":"light","escalate":"credited_reviewed"}
+  }
+}

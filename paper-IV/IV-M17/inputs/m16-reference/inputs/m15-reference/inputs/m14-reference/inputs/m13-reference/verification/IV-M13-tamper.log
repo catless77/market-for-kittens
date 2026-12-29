@@ -1,0 +1,8 @@
+REJECTED missing leaf : ('both closed quality halves covered', False, True)
+REJECTED inflated firm threshold : ('leaf upper dominated by decision upper', False, True)
+REJECTED wrong closed quality interval : ('exact quality left', Fraction(0, 1), Fraction(16383, 16384))
+REJECTED wrong actual payoff : ('actual firm', Fraction(1, 1), Fraction(47717812530412127681479736056925759133032080215269072617056
+REJECTED inflated welfare gain : 
+REJECTED wrong monotone bound : 
+REJECTED false matched comparison : 
+PASS 7 proof/result tamper cases
