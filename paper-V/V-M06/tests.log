@@ -1,0 +1,16 @@
+test_absolute_fee_and_threshold (test_bounds.Tests.test_absolute_fee_and_threshold) ... ok
+test_boundary_tie (test_bounds.Tests.test_boundary_tie) ... ok
+test_invalid (test_bounds.Tests.test_invalid) ... ok
+test_itt (test_bounds.Tests.test_itt) ... ok
+test_monotonicity_infeasible (test_bounds.Tests.test_monotonicity_infeasible) ... ok
+test_no_information (test_bounds.Tests.test_no_information) ... ok
+test_payoff_values (test_bounds.Tests.test_payoff_values) ... ok
+test_response (test_bounds.Tests.test_response) ... ok
+test_symmetry (test_bounds.Tests.test_symmetry) ... ok
+test_witness_grid (test_bounds.Tests.test_witness_grid) ... ok
+test_x_bounds (test_bounds.Tests.test_x_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.089s
+
+OK

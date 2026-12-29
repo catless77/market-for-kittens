@@ -1,0 +1,4 @@
+PASS direct 8-cell LP vertex oracle: 10976 policy rows; 336 unique feasible LPs
+PASS 192 explicit joint signal witness cells in 24 distributions
+PASS 16 explicit potential-outcome witness cells in 4 distributions
+PASS source contrast identity, independent LP, policy values, regret and thresholds

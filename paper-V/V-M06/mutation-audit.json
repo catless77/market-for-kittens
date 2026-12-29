@@ -1,0 +1,92 @@
+[
+  {
+    "mutant": "force_no_individual_harm",
+    "anchor": "lo,hi=max(ZERO,delta),min(p1,ONE-p0)",
+    "replacement": "lo,hi=max(ZERO,delta),max(ZERO,delta)",
+    "test": "test_response",
+    "killed": true,
+    "exit": 1,
+    "output": "test_response (test_bounds.Tests.test_response) ... FAIL\n\n======================================================================\nFAIL: test_response (test_bounds.Tests.test_response)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmp0f1txen5/test_bounds.py\", line 5, in test_response\n    self.assertEqual(response_bounds(F(\".204\"),F(\".611\")),tuple(map(F,(\".407\",\".611\",\"0\",\".204\"))))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(407, 1000), Fraction(407, 1000), Fraction(0, 1), Fraction(0, 1)) != (Fraction(407, 1000), Fraction(611, 1000), Fraction(0, 1), Fraction(51, 250))\n\nFirst differing element 1:\nFraction(407, 1000)\nFraction(611, 1000)\n\n- (Fraction(407, 1000), Fraction(407, 1000), Fraction(0, 1), Fraction(0, 1))\n?                                ^^^                                   ---\n\n+ (Fraction(407, 1000), Fraction(611, 1000), Fraction(0, 1), Fraction(51, 250))\n?                                ^^^                                  ++++++\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "wrong_frechet_lower",
+    "anchor": "lo=max(ZERO,p1+s-ONE)-min(p0,s)",
+    "replacement": "lo=max(ZERO,p1+s-ONE)-max(ZERO,p0+s-ONE)",
+    "test": "test_x_bounds",
+    "killed": true,
+    "exit": 1,
+    "output": "test_x_bounds (test_bounds.Tests.test_x_bounds) ... FAIL\n\n======================================================================\nFAIL: test_x_bounds (test_bounds.Tests.test_x_bounds)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmpda53oqy1/test_bounds.py\", line 8, in test_x_bounds\n    self.assertEqual(xbounds(F(\".204\"),F(\".611\"),F(\".5\"),\"unrestricted\"),tuple(map(F,(\"-.093\",\".5\"))))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(111, 1000), Fraction(1, 2)) != (Fraction(-93, 1000), Fraction(1, 2))\n\nFirst differing element 0:\nFraction(111, 1000)\nFraction(-93, 1000)\n\n- (Fraction(111, 1000), Fraction(1, 2))\n?           ^^^\n\n+ (Fraction(-93, 1000), Fraction(1, 2))\n?           ^^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "assume_orientation",
+    "anchor": "if mode.endswith(\"oriented\"):",
+    "replacement": "if True:",
+    "test": "test_x_bounds",
+    "killed": true,
+    "exit": 1,
+    "output": "test_x_bounds (test_bounds.Tests.test_x_bounds) ... FAIL\n\n======================================================================\nFAIL: test_x_bounds (test_bounds.Tests.test_x_bounds)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmpgvvlzs53/test_bounds.py\", line 8, in test_x_bounds\n    self.assertEqual(xbounds(F(\".204\"),F(\".611\"),F(\".5\"),\"unrestricted\"),tuple(map(F,(\"-.093\",\".5\"))))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(407, 2000), Fraction(1, 2)) != (Fraction(-93, 1000), Fraction(1, 2))\n\nFirst differing element 0:\nFraction(407, 2000)\nFraction(-93, 1000)\n\n- (Fraction(407, 2000), Fraction(1, 2))\n?           ^^^  ^\n\n+ (Fraction(-93, 1000), Fraction(1, 2))\n?           ^^^  ^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "drop_measurement_cost",
+    "anchor": "x-c*s-d,delta-x-c*(ONE-s)-d",
+    "replacement": "x-c*s,delta-x-c*(ONE-s)",
+    "test": "test_payoff_values",
+    "killed": true,
+    "exit": 1,
+    "output": "test_payoff_values (test_bounds.Tests.test_payoff_values) ... FAIL\n\n======================================================================\nFAIL: test_payoff_values (test_bounds.Tests.test_payoff_values)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmpgsyb09bc/test_bounds.py\", line 62, in test_payoff_values\n    self.assertEqual(values(F(\".4\"),F(\".5\"),F(\".2\"),F(\".03\"),F(\".5\")),tuple(map(F,(\"0\",\".2\",\".37\",\"-.23\"))))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(0, 1), Fraction(1, 5), Fraction(2, 5), Fraction(-1, 5)) != (Fraction(0, 1), Fraction(1, 5), Fraction(37, 100), Fraction(-23, 100))\n\nFirst differing element 2:\nFraction(2, 5)\nFraction(37, 100)\n\n- (Fraction(0, 1), Fraction(1, 5), Fraction(2, 5), Fraction(-1, 5))\n?                                           ^  ^              ^^^\n\n+ (Fraction(0, 1), Fraction(1, 5), Fraction(37, 100), Fraction(-23, 100))\n?                                           ^^  ^^^             ++++ ^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "non_strict_gain",
+    "anchor": "int(emax>d)",
+    "replacement": "int(emax>=d)",
+    "test": "test_boundary_tie",
+    "killed": true,
+    "exit": 1,
+    "output": "test_boundary_tie (test_bounds.Tests.test_boundary_tie) ... FAIL\n\n======================================================================\nFAIL: test_boundary_tie (test_bounds.Tests.test_boundary_tie)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmprrhkix47/test_bounds.py\", line 33, in test_boundary_tie\n    self.assertEqual(a[\"possible_strict_gain\"],0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "wrong_regret_comparator",
+    "anchor": "max(max(v)-v[i] for v in endpoints)",
+    "replacement": "min(max(v)-v[i] for v in endpoints)",
+    "test": "test_absolute_fee_and_threshold",
+    "killed": true,
+    "exit": 1,
+    "output": "test_absolute_fee_and_threshold (test_bounds.Tests.test_absolute_fee_and_threshold) ... FAIL\n\n======================================================================\nFAIL: test_absolute_fee_and_threshold (test_bounds.Tests.test_absolute_fee_and_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmp5ry26g42/test_bounds.py\", line 22, in test_absolute_fee_and_threshold\n    self.assertEqual(a[\"PLUS_max_regret\"],F(\".593\"))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Fraction(0, 1) != Fraction(593, 1000)\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "late_as_offer_effect",
+    "anchor": "w0,w0+itt)]",
+    "replacement": "w0,w0+F(wb[\"late\"]))]",
+    "test": "test_itt",
+    "killed": true,
+    "exit": 1,
+    "output": "test_itt (test_bounds.Tests.test_itt) ... FAIL\n\n======================================================================\nFAIL: test_itt (test_bounds.Tests.test_itt)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmp5x5lrrgi/test_bounds.py\", line 54, in test_itt\n    self.assertEqual(rows[1][-2:],(F(\".240\"),F(\".307\")))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(6, 25), Fraction(83, 250)) != (Fraction(6, 25), Fraction(307, 1000))\n\nFirst differing element 1:\nFraction(83, 250)\nFraction(307, 1000)\n\n- (Fraction(6, 25), Fraction(83, 250))\n?                            -   ^^\n\n+ (Fraction(6, 25), Fraction(307, 1000))\n?                             ++  ^^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "drop_offer_burden",
+    "anchor": "(ZERO,delta-c,x-c*s-d",
+    "replacement": "(ZERO,delta,x-c*s-d",
+    "test": "test_payoff_values",
+    "killed": true,
+    "exit": 1,
+    "output": "test_payoff_values (test_bounds.Tests.test_payoff_values) ... FAIL\n\n======================================================================\nFAIL: test_payoff_values (test_bounds.Tests.test_payoff_values)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmpkq4519ds/test_bounds.py\", line 62, in test_payoff_values\n    self.assertEqual(values(F(\".4\"),F(\".5\"),F(\".2\"),F(\".03\"),F(\".5\")),tuple(map(F,(\"0\",\".2\",\".37\",\"-.23\"))))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(0, 1), Fraction(2, 5), Fraction(37, 100), Fraction(-23, 100)) != (Fraction(0, 1), Fraction(1, 5), Fraction(37, 100), Fraction(-23, 100))\n\nFirst differing element 1:\nFraction(2, 5)\nFraction(1, 5)\n\n- (Fraction(0, 1), Fraction(2, 5), Fraction(37, 100), Fraction(-23, 100))\n?                           ^\n\n+ (Fraction(0, 1), Fraction(1, 5), Fraction(37, 100), Fraction(-23, 100))\n?                           ^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "wrong_monotone_bound",
+    "anchor": "min(delta,s)",
+    "replacement": "min(p1,s)",
+    "test": "test_x_bounds",
+    "killed": true,
+    "exit": 1,
+    "output": "test_x_bounds (test_bounds.Tests.test_x_bounds) ... FAIL\n\n======================================================================\nFAIL: test_x_bounds (test_bounds.Tests.test_x_bounds)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmpk8da3zse/test_bounds.py\", line 10, in test_x_bounds\n    self.assertEqual(xbounds(F(\".204\"),F(\".611\"),F(\".5\"),\"monotone\"),tuple(map(F,(\"0\",\".407\"))))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(0, 1), Fraction(1, 2)) != (Fraction(0, 1), Fraction(407, 1000))\n\nFirst differing element 1:\nFraction(1, 2)\nFraction(407, 1000)\n\n- (Fraction(0, 1), Fraction(1, 2))\n?                            ^^^\n\n+ (Fraction(0, 1), Fraction(407, 1000))\n?                           +++++ ^^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutant": "omit_fee_from_certificate",
+    "anchor": "c*s+d+immediate",
+    "replacement": "c*s+immediate",
+    "test": "test_absolute_fee_and_threshold",
+    "killed": true,
+    "exit": 1,
+    "output": "test_absolute_fee_and_threshold (test_bounds.Tests.test_absolute_fee_and_threshold) ... FAIL\n\n======================================================================\nFAIL: test_absolute_fee_and_threshold (test_bounds.Tests.test_absolute_fee_and_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/0g/mpt_55f524ndzxymkp20wjfc0000gn/T/tmp5hn93zeh/test_bounds.py\", line 16, in test_absolute_fee_and_threshold\n    self.assertEqual(a[\"plus_threshold\"],F(\".337\"))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Fraction(307, 1000) != Fraction(337, 1000)\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n"
+  }
+]

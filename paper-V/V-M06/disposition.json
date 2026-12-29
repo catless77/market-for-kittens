@@ -1,0 +1,22 @@
+{
+  "milestone": "V-M06",
+  "status": "V-M06_AGGREGATE_EVIDENCE_AND_SHARP_POLICY_BOUNDS_CLOSED",
+  "individual_dynamic_calibration_admitted": false,
+  "H1_H2_H3_H4_inference_admitted": false,
+  "empirical_sources": ["PS WorkAdvance published survey contrast", "WB published adjusted ITT and control mean (constructed sensitivity pair)"],
+  "participant_records_processed": false,
+  "model_contract_sha256": "e2d08aa35755d0186e2ed7cde67cc156d25d4e4cd60d618d1e2bc50266db147d",
+  "policy_rows": 10976,
+  "unique_lp_oracle_cases": 336,
+  "possible_strict_gain_rows": 4016,
+  "uniform_strict_gain_rows": 0,
+  "minimax_screen_only_rows": 1232,
+  "maximin_screen_only_rows": 0,
+  "verified_signal_witness_distributions": 24,
+  "verified_response_witness_distributions": 4,
+  "python_tests_passed": 11,
+  "semantic_mutants_killed": 10,
+  "semantic_mutants_total": 10,
+  "independent_R_LP_oracle": "PASS",
+  "next": "V-M07 bounded feasibility/acquisition of joint pre-offer signal x assignment x outcome, or close methodological paper without empirical calibration"
+}

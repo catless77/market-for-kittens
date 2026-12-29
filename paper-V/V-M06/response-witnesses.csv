@@ -1,0 +1,17 @@
+case,target,y0,y1,mass
+PS_point,low,0,0,0.389
+PS_point,low,0,1,0.407
+PS_point,low,1,0,0
+PS_point,low,1,1,0.204
+PS_point,high,0,0,0.185
+PS_point,high,0,1,0.611
+PS_point,high,1,0,0.204
+PS_point,high,1,1,0
+WB_point,low,0,0,0.693
+WB_point,low,0,1,0.067
+WB_point,low,1,0,0
+WB_point,low,1,1,0.24
+WB_point,high,0,0,0.453
+WB_point,high,0,1,0.307
+WB_point,high,1,0,0.24
+WB_point,high,1,1,0

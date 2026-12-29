@@ -1,0 +1,6 @@
+source_id,publication,endpoint,statistic,value,unit,admission,locator,url
+UK,2023-24,Digital Technology Skills Bootcamps,starts,24200,course starts,descriptive only,England sector table,https://explore-education-statistics.service.gov.uk/find-statistics/skills-bootcamps-starts-completions-and-outcomes/2023-24
+UK,2023-24,Digital Technology Skills Bootcamps,completion/start,65,percent,descriptive only,England sector table,https://explore-education-statistics.service.gov.uk/find-statistics/skills-bootcamps-starts-completions-and-outcomes/2023-24
+UK,2023-24,Digital Technology Skills Bootcamps,positive outcome/start,31,percent,descriptive only,England sector table,https://explore-education-statistics.service.gov.uk/find-statistics/skills-bootcamps-starts-completions-and-outcomes/2023-24
+UK,2023-24,Digital Technology Skills Bootcamps,positive outcome/completion,47,percent,descriptive only,England sector table,https://explore-education-statistics.service.gov.uk/find-statistics/skills-bootcamps-starts-completions-and-outcomes/2023-24
+WB,2021,Short-term post-treatment coding exam,ITT exam-pass effect,0.147,probability difference,not a baseline signal,Table 5 Panel A col 2,https://documents1.worldbank.org/curated/en/670761624977598623/pdf/Coding-Bootcamps-for-Female-Digital-Employment-Evidence-from-an-RCT-in-Argentina-and-Colombia.pdf

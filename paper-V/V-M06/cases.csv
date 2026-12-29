@@ -1,0 +1,15 @@
+case,source,basis,p0,p1,delta,benefit_lo,benefit_hi,harm_lo,harm_hi
+PS_point,PS,reported_pair,0.204,0.611,0.407,0.407,0.611,0,0.204
+WB_point,WB,constructed_ITT_pair,0.24,0.307,0.067,0.067,0.307,0,0.24
+PS_stress_-1_-1,PS,hypothetical_marginal_shifts,0.154,0.561,0.407,0.407,0.561,0,0.154
+PS_stress_-1_+0,PS,hypothetical_marginal_shifts,0.154,0.611,0.457,0.457,0.611,0,0.154
+PS_stress_-1_+1,PS,hypothetical_marginal_shifts,0.154,0.661,0.507,0.507,0.661,0,0.154
+PS_stress_+0_-1,PS,hypothetical_marginal_shifts,0.204,0.561,0.357,0.357,0.561,0,0.204
+PS_stress_+0_+0,PS,hypothetical_marginal_shifts,0.204,0.611,0.407,0.407,0.611,0,0.204
+PS_stress_+0_+1,PS,hypothetical_marginal_shifts,0.204,0.661,0.457,0.457,0.661,0,0.204
+PS_stress_+1_-1,PS,hypothetical_marginal_shifts,0.254,0.561,0.307,0.307,0.561,0,0.254
+PS_stress_+1_+0,PS,hypothetical_marginal_shifts,0.254,0.611,0.357,0.357,0.611,0,0.254
+PS_stress_+1_+1,PS,hypothetical_marginal_shifts,0.254,0.661,0.407,0.407,0.661,0,0.254
+WB_stress_-1,WB,fixed_control_scalar_ITT_stress,0.24,0.24624,0.00624,0.00624,0.24624,0,0.24
+WB_stress_+0,WB,fixed_control_scalar_ITT_stress,0.24,0.307,0.067,0.067,0.307,0,0.24
+WB_stress_+1,WB,fixed_control_scalar_ITT_stress,0.24,0.36776,0.12776,0.12776,0.36776,0,0.24

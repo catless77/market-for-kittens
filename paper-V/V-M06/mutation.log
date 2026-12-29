@@ -1,0 +1,10 @@
+KILLED force_no_individual_harm test_response
+KILLED wrong_frechet_lower test_x_bounds
+KILLED assume_orientation test_x_bounds
+KILLED drop_measurement_cost test_payoff_values
+KILLED non_strict_gain test_boundary_tie
+KILLED wrong_regret_comparator test_absolute_fee_and_threshold
+KILLED late_as_offer_effect test_itt
+KILLED drop_offer_burden test_payoff_values
+KILLED wrong_monotone_bound test_x_bounds
+KILLED omit_fee_from_certificate test_absolute_fee_and_threshold
