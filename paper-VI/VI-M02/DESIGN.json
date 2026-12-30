@@ -1,0 +1,15 @@
+{
+  "id": "VI-M02-design-v1",
+  "scope": "synthetic symmetric two-incumbent continuous discretionary-effort game; no referrals, auction, reviews or exit; M01 no-referral market allocation retained",
+  "axis_order": ["rho","beta","lambda","eta","D","e","k","mix"],
+  "axes": {"rho":["0","1/2","1"],"beta":[0,4],"lambda":[0,1],"eta":[0,1,4],"D":[12,24],"e":[8,24],"k":[0,2],"mix":["delivery","currency"]},
+  "mixes": {"delivery":["1/2","1/4","1/4"],"currency":["1/4","1/2","1/4"]},
+  "constants": {"alpha":3,"base_quality":"1/4","base_capacity":4,"base_cost":2,"base_conversion":"1/2","conversion_slope":"1/4","quality_weights":["1/2","3/4","3/4"],"outside_weight":1,"unit_contribution":1},
+  "decision": "x in [0,1] discretionary acquisition share, p=(1-rho)*x, i=rho*x, t/u/g=mix*(1-x); rho and mix exogenous per context, not optimized",
+  "formulas": {"q":"1/4+t/2+3*u/4+3*g/4+lambda*i*(1-x)","a":"1+3*p+(eta+beta*i)*q","c":"1/2+p/4","C":"4+e*t","K":"2+k*x","G":"D*a(x)/(1+a(x)+a(y))","N":"min(C,c*G)","U":"N-K","Z":"q*N"},
+  "grid_denominators":[16,32],
+  "continuous_certificate":{"interval_start":"32 intervals [j/32,(j+1)/32]","tolerance":"1/100","epsilon_equilibrium":"1/10","max_depth":18,"targets":"both endpoint rivals and each rival action present in any exact fine-grid pure NE; all targets across all contexts","upper":"q_hi=max quadratic on interval, a_hi=1+3*(1-rho)*r+(eta+beta*rho*r)*q_hi, c_hi=1/2+(1-rho)*r/4, C_hi=C(l), K_lo=K(l); min(C_hi,D*c_hi*a_hi/(1+a_hi+a(y)))-K_lo","report_unresolved":true},
+  "comparisons":["H7 fixed rival: exact fine and coarse grids best responses, strict gain above both endpoints, ties, any interiority; selected continuous certificates","H7 competitive: full pure equilibrium correspondence for endpoints/coarse/fine; continuous regret bounds for each fine-grid NE","H1 matched eta 0->1,1->4,0->4: endpoint P-minus-M payoff advantages by rival; fine-grid equilibrium min/max mean x and total Z; ambiguous/no-equilibrium flagged","paired complementarity lambda 0->1, information beta 0->4, demand D 12->24, cost k 0->2, rho 0->1/2 and 1/2->1 and 0->1: equilibrium range shifts and fixed rival endpoint effects"],
+  "counts":"576 contexts; no statistical weights; exact arbitrary-precision rational arithmetic. No claims of actual prevalence.",
+  "challenge_cases":["budget and q bounds","symmetry","mass and cap","cost shift","zero promotion and no signal: P weakly dominates","rho=0: beta and lambda irrelevant","informative complementarity positive at interior only","M01 r=0 mapped primitive equivalence","continuum interval bound, exact tie, cap kink, missed between-grid gain"]
+}
