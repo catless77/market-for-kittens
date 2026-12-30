@@ -1,0 +1,18 @@
+{
+  "milestone": "VII-M02",
+  "revision": "1.0-public-metadata-before-respondent-access",
+  "status": "DOCUMENTATION_QUALIFIED_EMPIRICAL_NOT_ADMITTED",
+  "parents_sha256_of_SHA256SUMS": {
+    "VII-M00": "cf07615a0b73e5fbf4017c5567dc8dbd86f459f38ba4cd9ba0f782b1fb3594ad",
+    "VII-M01": "0f252227b284b2b622eee95e2e93c32d20fd6c261419b630cf943c2f4fc8a525"
+  },
+  "primary": {"hypothesis": "D4", "study": 3723, "file": "bcs_80_msc", "field": "M97", "anchor_age": 10, "year": 1980, "valid": [1, 2, 3], "explicit_missing": [-3, -7]},
+  "candidate_adult": {"year": 2000, "age": 30, "study": 7023, "activity_study": 5558, "field": "B6SSOCC", "core_units": ["2131", "2132", "3131", "3132"], "pure_core_minor_groups": ["213", "313"], "no_anchor_replacement": true},
+  "secondary_fields": ["M86", "M93", "M95", "M96"],
+  "split": {"salt": "MfK-VII-M02-D4-cluster-v1:", "algorithm": "SHA256 UTF-8; first 8 hex digits < 0x40000000", "validation_fraction": 0.25, "cluster": "authorized family/household cluster if available; otherwise require design review of independent units before counts"},
+  "guard": {"min_core_total": 100, "min_core_development": 75, "min_core_validation": 25, "min_comparator_total": 100, "min_comparator_development": 75, "min_comparator_validation": 25, "min_dev_positive_clusters": 50, "min_dev_comparator_clusters": 50, "min_validation_positive_clusters": 93, "min_validation_comparator_clusters": 93, "max_unresolved_fraction_each_partition": 0.20},
+  "required_witnesses": ["authorized_access_and_linkage", "pinned_release_and_headers", "compatible_provider_identifier", "unique_linkage_and_cluster_design", "current_main_job_semantics", "full_code_frame_and_missing_codes", "baseline_context_and_denominator", "precount_review_and_private_execution"],
+  "witnesses_observed": [],
+  "respondent_records_accessed": 0,
+  "joint_counts_computed": 0
+}

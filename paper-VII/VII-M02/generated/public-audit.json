@@ -1,0 +1,181 @@
+{
+  "childhood_margins": [
+    {
+      "blank": 190,
+      "file_rows": 14870,
+      "invalid": 1278,
+      "never": 3573,
+      "never_pct_of_valid": 26.29,
+      "not_stated": 87,
+      "often": 4566,
+      "often_pct_of_valid": 33.59,
+      "sometimes": 5453,
+      "sometimes_pct_of_valid": 40.12,
+      "unlisted_residual": 1001,
+      "valid": 13592,
+      "valid_pct": 91.41,
+      "variable": "M97"
+    },
+    {
+      "blank": 190,
+      "file_rows": 14870,
+      "invalid": 1277,
+      "never": 947,
+      "never_pct_of_valid": 6.97,
+      "not_stated": 86,
+      "often": 7552,
+      "often_pct_of_valid": 55.56,
+      "sometimes": 5094,
+      "sometimes_pct_of_valid": 37.48,
+      "unlisted_residual": 1001,
+      "valid": 13593,
+      "valid_pct": 91.41,
+      "variable": "M86"
+    },
+    {
+      "blank": 190,
+      "file_rows": 14870,
+      "invalid": 1342,
+      "never": 5861,
+      "never_pct_of_valid": 43.32,
+      "not_stated": 151,
+      "often": 542,
+      "often_pct_of_valid": 4.01,
+      "sometimes": 7125,
+      "sometimes_pct_of_valid": 52.67,
+      "unlisted_residual": 1001,
+      "valid": 13528,
+      "valid_pct": 90.98,
+      "variable": "M93"
+    },
+    {
+      "blank": 190,
+      "file_rows": 14870,
+      "invalid": 1326,
+      "never": 3281,
+      "never_pct_of_valid": 24.22,
+      "not_stated": 135,
+      "often": 4704,
+      "often_pct_of_valid": 34.73,
+      "sometimes": 5559,
+      "sometimes_pct_of_valid": 41.04,
+      "unlisted_residual": 1001,
+      "valid": 13544,
+      "valid_pct": 91.08,
+      "variable": "M95"
+    },
+    {
+      "blank": 190,
+      "file_rows": 14870,
+      "invalid": 1323,
+      "never": 7305,
+      "never_pct_of_valid": 53.92,
+      "not_stated": 132,
+      "often": 3533,
+      "often_pct_of_valid": 26.08,
+      "sometimes": 2709,
+      "sometimes_pct_of_valid": 20.0,
+      "unlisted_residual": 1001,
+      "valid": 13547,
+      "valid_pct": 91.1,
+      "variable": "M96"
+    }
+  ],
+  "joint_counts_computed": 0,
+  "milestone": "VII-M02",
+  "occupational_text_input": [
+    {
+      "age": 30,
+      "missing_text_lines": 9943,
+      "nonmissing_pct": 47.9,
+      "nonmissing_text_lines": 9141,
+      "text_lines": 19084,
+      "wave": 6,
+      "year": 2000
+    },
+    {
+      "age": 34,
+      "missing_text_lines": 4203,
+      "nonmissing_pct": 65.58,
+      "nonmissing_text_lines": 8008,
+      "text_lines": 12211,
+      "wave": 7,
+      "year": 2004
+    },
+    {
+      "age": 38,
+      "missing_text_lines": 4714,
+      "nonmissing_pct": 61.4,
+      "nonmissing_text_lines": 7497,
+      "text_lines": 12211,
+      "wave": 8,
+      "year": 2008
+    }
+  ],
+  "planning": {
+    "expected_core_clusters_for_93_validation": 372,
+    "hypothetical_rate_pct_if_one_usable_person_per_age30_text_line": 4.07,
+    "scenarios": [
+      {
+        "assumed_rate_pct": 1.0,
+        "expected_core": 91.41,
+        "expected_validation_core": 22.85,
+        "hypothetical_base": 9141
+      },
+      {
+        "assumed_rate_pct": 2.0,
+        "expected_core": 182.82,
+        "expected_validation_core": 45.7,
+        "hypothetical_base": 9141
+      },
+      {
+        "assumed_rate_pct": 3.0,
+        "expected_core": 274.23,
+        "expected_validation_core": 68.56,
+        "hypothetical_base": 9141
+      },
+      {
+        "assumed_rate_pct": 4.0,
+        "expected_core": 365.64,
+        "expected_validation_core": 91.41,
+        "hypothetical_base": 9141
+      },
+      {
+        "assumed_rate_pct": 5.0,
+        "expected_core": 457.05,
+        "expected_validation_core": 114.26,
+        "hypothetical_base": 9141
+      }
+    ]
+  },
+  "primary_core_units": [
+    "2131",
+    "2132",
+    "3131",
+    "3132"
+  ],
+  "pure_core_minor_groups": [
+    "213",
+    "313"
+  ],
+  "qualification_scope": "public metadata transcription and arithmetic; no person records",
+  "readiness": {
+    "disposition": "EMPIRICAL_NOT_ADMITTED_WITNESSES_PENDING",
+    "missing_witnesses": [
+      "authorized_access_and_linkage",
+      "pinned_release_and_headers",
+      "compatible_provider_identifier",
+      "unique_linkage_and_cluster_design",
+      "current_main_job_semantics",
+      "full_code_frame_and_missing_codes",
+      "baseline_context_and_denominator",
+      "precount_review_and_private_execution"
+    ]
+  },
+  "respondent_records_accessed": 0,
+  "sweep_marginals": {
+    "age10": 14870,
+    "age30": 11261,
+    "not_a_linked_sample": true
+  }
+}

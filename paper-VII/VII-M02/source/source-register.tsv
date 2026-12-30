@@ -1,0 +1,12 @@
+id	url	evidence	scope_limit
+S01	https://discovery.closer.ac.uk/item/uk.cls.bcs70/ef6d80b2-a79c-4530-a21c-16d7bb56b846/1	1980 maternal instrument B1 a-n	Not person data
+S02	https://www.discovery.closer.ac.uk/item/uk.cls.bcs70/fe8438c4-1342-4f4a-a1a0-cf85a0d1731f	bcs_80_msc data-file metadata 14870 rows	Not joined records
+S03	https://datacatalogue.ukdataservice.ac.uk/studies/study/3723	Age-10 sweep catalogue	No binary acquired
+S04	https://datacatalogue.ukdataservice.ac.uk/studies/study/7023	Occupational Coding for NCDS and BCS70; safeguarded catalogue	SN 7023 DOI 10.5255/UKDA-SN-7023-1; actual release and linkage unverified
+S05	https://doc.ukdataservice.ac.uk/doc/7023/mrdoc/pdf/ncds_bcs_occupation_coding.pdf	Method report pp.5-8,20-22	Text-line counts and candidate fields only; current-main-job identity not established
+S06	https://datacatalogue.ukdataservice.ac.uk/studies/study/5558	Age-30 sweep catalogue	Current activity and job linkage to qualify after access
+S07	https://www.ons.gov.uk/file?uri=%2Fmethodology%2Fclassificationsandstandards%2Fstandardoccupationalclassificationsoc%2Fsocarchive%2Fsoc2000tcm771813161.pdf	SOC2000 official hierarchy; 213 and 313	Full delivered classification and residuals not verified
+S08	https://cls.ucl.ac.uk/cls-studies/1970-british-cohort-study/bcs70-response-and-missingness/	Response by sweep; 14870 age 10 and 11261 age 30	Separate sweep counts, not intersection
+S09	https://datacatalogue.ukdataservice.ac.uk/studies/study/6943	Activity histories safeguarded	Coding and timing limitations; not substitute
+S10	https://datacatalogue.ukdataservice.ac.uk/studies/study/9115	Controlled activity histories with detailed codes	Requires authorization and compliant environment; no access
+S11	https://cls.ucl.ac.uk/wp-content/uploads/2026/01/BCS70-Activity-Histories-user-guide-v5.pdf	Activity histories v5 code mappings and BCSID	Does not attest compatibility of archival SN7023

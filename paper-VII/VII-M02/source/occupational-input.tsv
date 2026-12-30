@@ -1,0 +1,4 @@
+wave	year	age	text_lines	missing_text_lines	file	semi_code	semi_score	verification_code	verification_score	auto_code	auto_score	emp_status
+6	2000	30	19084	9943	bcs6_occupation_coding_cm	B6SSOCC	B6SSOCS	B6VSOCC	B6VSOCS	B6ASOCC	B6ASOCS	B6EMPSTA
+7	2004	34	12211	4203	bcs7_occupation_coding_cm	B7SSOCC	B7SSOCS	B7VSOCC	B7VSOCS	B7ASOCC	B7ASOCS	B7EMPSTA
+8	2008	38	12211	4714	bcs8_occupation_coding_cm	B8SSOCC	B8SSOCS	B8VSOCC	B8VSOCS	B8ASOCC	B8ASOCS	B8EMPSTA

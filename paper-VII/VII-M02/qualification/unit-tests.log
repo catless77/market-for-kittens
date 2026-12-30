@@ -1,0 +1,27 @@
+test_25_not_enough (__main__.Audit.test_25_not_enough) ... ok
+test_bad_age (__main__.Audit.test_bad_age) ... ok
+test_bad_roster (__main__.Audit.test_bad_roster) ... ok
+test_boundary (__main__.Audit.test_boundary) ... ok
+test_invalid_clusters (__main__.Audit.test_invalid_clusters) ... ok
+test_marginal_mutant (__main__.Audit.test_marginal_mutant) ... ok
+test_minor_roster (__main__.Audit.test_minor_roster) ... ok
+test_missing_counts (__main__.Audit.test_missing_counts) ... ok
+test_missing_each_witness (__main__.Audit.test_missing_each_witness) ... ok
+test_missing_not_negative (__main__.Audit.test_missing_not_negative) ... ok
+test_negative_counts (__main__.Audit.test_negative_counts) ... ok
+test_no_joint (__main__.Audit.test_no_joint) ... ok
+test_no_response (__main__.Audit.test_no_response) ... ok
+test_public_primary (__main__.Audit.test_public_primary) ... ok
+test_real_gate_closed (__main__.Audit.test_real_gate_closed) ... ok
+test_source_rows (__main__.Audit.test_source_rows) ... ok
+test_string_attestation_not_accepted (__main__.Audit.test_string_attestation_not_accepted) ... ok
+test_synthetic_pass_only_design_pending (__main__.Audit.test_synthetic_pass_only_design_pending) ... ok
+test_text_count (__main__.Audit.test_text_count) ... ok
+test_text_mutant (__main__.Audit.test_text_mutant) ... ok
+test_wrong_semiauto (__main__.Audit.test_wrong_semiauto) ... ok
+test_zero_denominator (__main__.Audit.test_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.002s
+
+OK

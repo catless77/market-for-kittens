@@ -1,0 +1,10 @@
+variable	valid	invalid	residual	valid_pct	never_pct	sometimes_pct	often_pct
+M97	13592	1278	1001	91.41	26.29	40.12	33.59
+M86	13593	1277	1001	91.41	6.97	37.48	55.56
+M93	13528	1342	1001	90.98	43.32	52.67	4.01
+M95	13544	1326	1001	91.08	24.22	41.04	34.73
+M96	13547	1323	1001	91.1	53.92	20	26.08
+age30,34,38 nonmissing text inputs: 9141 8008 7497 
+ideal planning core clusters: 372 
+ideal scenario percentage: 4.07 
+INDEPENDENT_R_ARITHMETIC_PASS (same transcribed public inputs, not independent source acquisition)
