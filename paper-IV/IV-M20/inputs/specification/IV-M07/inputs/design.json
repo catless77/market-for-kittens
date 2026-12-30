@@ -1,0 +1,501 @@
+{
+  "note": "Inherited finite uncertainty sets and one-factor contrasts. All four schedules evaluated on inherited groups and two additional common groups. All added diagnostics with reviewed baseline only unless explicit. Pool continuous; team rate grid identical to M06. One schedule, rate, pool and signing transfer must work in all scenarios.",
+  "budget_range": [
+    "0",
+    "6/5"
+  ],
+  "team_rates": [
+    "0",
+    "1/40",
+    "1/20",
+    "1/10",
+    "3/20"
+  ],
+  "transfer_cap_per_worker": "1/5",
+  "groups": [
+    {
+      "name": "A5_private_nominal",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ]
+      ],
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": true
+    },
+    {
+      "name": "A5_private_strict_errors",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ]
+      ],
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/100",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": true
+    },
+    {
+      "name": "A5_records_uncertain",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ],
+        [
+          "constructed_A",
+          5,
+          "shared_record"
+        ]
+      ],
+      "accuracy": [
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": true
+    },
+    {
+      "name": "H3_all_nominal",
+      "contexts": "H3_all",
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": true
+    },
+    {
+      "name": "H3_all_uncertain",
+      "contexts": "H3_all",
+      "accuracy": [
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": true
+    },
+    {
+      "name": "H5_private_uncertain",
+      "contexts": "H5_private",
+      "accuracy": [
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": true
+    },
+    {
+      "name": "H3_all_attribution_only",
+      "contexts": "H3_all",
+      "accuracy": [
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H3_all_cost_only",
+      "contexts": "H3_all",
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H3_all_strict_errors",
+      "contexts": "H3_all",
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/100",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H3_all_joint_strict",
+      "contexts": "H3_all",
+      "accuracy": [
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/100",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H3_private_nominal",
+      "contexts": [
+        [
+          "constructed_A",
+          3,
+          "private_free"
+        ],
+        [
+          "constructed_B",
+          3,
+          "private_free"
+        ],
+        [
+          "constructed_C",
+          3,
+          "private_free"
+        ]
+      ],
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H3_private_uncertain",
+      "contexts": [
+        [
+          "constructed_A",
+          3,
+          "private_free"
+        ],
+        [
+          "constructed_B",
+          3,
+          "private_free"
+        ],
+        [
+          "constructed_C",
+          3,
+          "private_free"
+        ]
+      ],
+      "accuracy": [
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "A5_private_attribution_only",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ]
+      ],
+      "accuracy": [
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "A5_private_cost_only",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ]
+      ],
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "A5_private_uncertain",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ]
+      ],
+      "accuracy": [
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "A5_both_nominal",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ],
+        [
+          "constructed_A",
+          5,
+          "shared_record"
+        ]
+      ],
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "A5_both_attribution_only",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ],
+        [
+          "constructed_A",
+          5,
+          "shared_record"
+        ]
+      ],
+      "accuracy": [
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "A5_both_cost_only",
+      "contexts": [
+        [
+          "constructed_A",
+          5,
+          "private_free"
+        ],
+        [
+          "constructed_A",
+          5,
+          "shared_record"
+        ]
+      ],
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H5_private_nominal",
+      "contexts": "H5_private",
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed",
+        "careful_review",
+        "precision_review",
+        "low_burden"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H5_private_attribution_only",
+      "contexts": "H5_private",
+      "accuracy": [
+        "3/4",
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H5_private_cost_only",
+      "contexts": "H5_private",
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1",
+        "3/2"
+      ],
+      "false_cap": "1/50",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    },
+    {
+      "name": "H5_private_strict_errors",
+      "contexts": "H5_private",
+      "accuracy": [
+        "1"
+      ],
+      "cost_scale": [
+        "1"
+      ],
+      "false_cap": "1/100",
+      "schedules": [
+        "reviewed"
+      ],
+      "replicate_m06": false
+    }
+  ]
+}

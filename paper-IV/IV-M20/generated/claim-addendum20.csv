@@ -1,0 +1,97 @@
+metric,source,selector,exact,display
+nominalFirmBinding,delivery-survival.csv,radius=0; objective=joint; floor>0; firm=floor,0,0
+minGap,M19/adoption-diagnostics.csv,minGap firm_net - legacy_upper,136146454934580279426366027999975111706153286380760370821975162324228050325387920868828874141620347558513642062298918269938865742707794757006645980113096014073373929617269867283475006763861214712038161249296094898754323675653451792576180802355907718225064870929788841688151803240630093109726555009043585575826962536807934382053458535648912762221203350744741486812609949478324006884490197436139924576213573414095078172478287142690081591629338112416520826337990481615904281090593475005852889239012478793258931465238468060638775751446326728336479/20526027851732437426616991477644503148732609290484454506200031570278367334356492245152584340396149080914237213929505155422751359039146321227387863441882142047052608660643486514426471949611317953984618871840011920135157210598059343158134159392351516882508283812551622019197923602715781371639042439454713792579511080767028570556013048070648032800475685863551716563836215348091217729788871517166703227742050442660737081530711987524874519561370573436641765499907403125352134869041823262257609340790311708425208000000000000000000000000000000000000000000,0.00000663
+medianGap,M19/adoption-diagnostics.csv,medianGap firm_net - legacy_upper,7399074851062112202912756849089728355364720438410211227662324230245871983101933159371328101330797379355039956489779757507481150682605463338571181218416669752109978809537235223012233665323624773175968499601114540264253671646772580407186860112384648596510474162746689297543567681958294060354175271120927046352164518875507577957119741119741531028483441124589742892989/387796316125899685381813484452609797197518086650250391729994175609239607355508526354733533734130480953912191075269441452852928243140385107276886676054979884248331194934979099037555443016999729770061585509423929855025551879919473561765120808392190248985636913508636196871580346163118975565700185003403076887987719572226728903680000000000000000000000000000000000000000,0.01907980
+maxGap,M19/adoption-diagnostics.csv,maxGap firm_net - legacy_upper,17369812492963199458422607659143505231/200000000000000000000000000000000000000,0.08684906
+maxEnvelopeGap,cost-bounds.csv,baseline max upper minus lower,57971988798134639926206077934796943303092669680208107951707996071116265771800834096741338426807437743768270606675336776290469388533224649677574751088707057062678876004024076283333943473676463197888433/5797208272612616258085745584950298208077599496588848855326107316446819092558136370680382727653092128338781435115807537043488935736700200904173354866388001192063705596604077934626464263372800000000000000000,0.0000100000
+reservationcertifiedlowercostmin,cost-bounds.csv,baseline reservation min certified_lower_cost,6983299/10000000000,0.0006983
+reservationcertifiedlowercostmax,cost-bounds.csv,baseline reservation max certified_lower_cost,1/500,0.0020000
+reservationcertifieduppercostmin,cost-bounds.csv,baseline reservation min certified_upper_cost,1/1000,0.0010000
+reservationcertifieduppercostmax,cost-bounds.csv,baseline reservation max certified_upper_cost,3/1000,0.0030000
+reservationmaxWidth,cost-bounds.csv,baseline reservation max interval width,1/1000,0.001000
+incumbentcertifiedlowercostmin,cost-bounds.csv,baseline incumbent min certified_lower_cost,1574859/10000000000,0.0001575
+incumbentcertifiedlowercostmax,cost-bounds.csv,baseline incumbent max certified_lower_cost,1/500,0.0020000
+incumbentcertifieduppercostmin,cost-bounds.csv,baseline incumbent min certified_upper_cost,1/2000,0.0005000
+incumbentcertifieduppercostmax,cost-bounds.csv,baseline incumbent max certified_upper_cost,3/1000,0.0030000
+incumbentmaxWidth,cost-bounds.csv,baseline incumbent max interval width,1/1000,0.001000
+referenceDiffPairs,gate-margin-summary.csv,count pairs lower_comparator_witnessed != CERTIFIED_ADOPT,2,2
+referenceDiffMax,gate-margin-summary.csv,max lower_comparator_witnessed minus CERTIFIED_ADOPT,1,1
+gate0CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=19/20; epsilon=1/1000000; CERTIFIED_ADOPT,1116,1116
+gate0WELFARE_EXCLUDED,gate-margin-summary.csv,alpha=19/20; epsilon=1/1000000; WELFARE_EXCLUDED,72,72
+gate0EMPLOYER_EXCLUDED,gate-margin-summary.csv,alpha=19/20; epsilon=1/1000000; EMPLOYER_EXCLUDED,0,0
+gate0OPEN,gate-margin-summary.csv,alpha=19/20; epsilon=1/1000000; OPEN,72,72
+gate0employer_excluded_with_eligible_offer,gate-margin-summary.csv,alpha=19/20; epsilon=1/1000000; employer_excluded_with_eligible_offer,0,0
+gate1CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=39/40; epsilon=1/1000000; CERTIFIED_ADOPT,934,934
+gate1WELFARE_EXCLUDED,gate-margin-summary.csv,alpha=39/40; epsilon=1/1000000; WELFARE_EXCLUDED,228,228
+gate1EMPLOYER_EXCLUDED,gate-margin-summary.csv,alpha=39/40; epsilon=1/1000000; EMPLOYER_EXCLUDED,3,3
+gate1OPEN,gate-margin-summary.csv,alpha=39/40; epsilon=1/1000000; OPEN,95,95
+gate1employer_excluded_with_eligible_offer,gate-margin-summary.csv,alpha=39/40; epsilon=1/1000000; employer_excluded_with_eligible_offer,1,1
+gate2CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=99/100; epsilon=1/1000000; CERTIFIED_ADOPT,594,594
+gate2WELFARE_EXCLUDED,gate-margin-summary.csv,alpha=99/100; epsilon=1/1000000; WELFARE_EXCLUDED,660,660
+gate2EMPLOYER_EXCLUDED,gate-margin-summary.csv,alpha=99/100; epsilon=1/1000000; EMPLOYER_EXCLUDED,6,6
+gate2OPEN,gate-margin-summary.csv,alpha=99/100; epsilon=1/1000000; OPEN,0,0
+gate2employer_excluded_with_eligible_offer,gate-margin-summary.csv,alpha=99/100; epsilon=1/1000000; employer_excluded_with_eligible_offer,6,6
+gate3CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=199/200; epsilon=1/1000000; CERTIFIED_ADOPT,307,307
+gate3WELFARE_EXCLUDED,gate-margin-summary.csv,alpha=199/200; epsilon=1/1000000; WELFARE_EXCLUDED,744,744
+gate3EMPLOYER_EXCLUDED,gate-margin-summary.csv,alpha=199/200; epsilon=1/1000000; EMPLOYER_EXCLUDED,3,3
+gate3OPEN,gate-margin-summary.csv,alpha=199/200; epsilon=1/1000000; OPEN,206,206
+gate3employer_excluded_with_eligible_offer,gate-margin-summary.csv,alpha=199/200; epsilon=1/1000000; employer_excluded_with_eligible_offer,0,0
+gate4CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=1; epsilon=1/1000000; CERTIFIED_ADOPT,102,102
+gate4WELFARE_EXCLUDED,gate-margin-summary.csv,alpha=1; epsilon=1/1000000; WELFARE_EXCLUDED,960,960
+gate4EMPLOYER_EXCLUDED,gate-margin-summary.csv,alpha=1; epsilon=1/1000000; EMPLOYER_EXCLUDED,0,0
+gate4OPEN,gate-margin-summary.csv,alpha=1; epsilon=1/1000000; OPEN,198,198
+gate4employer_excluded_with_eligible_offer,gate-margin-summary.csv,alpha=1; epsilon=1/1000000; employer_excluded_with_eligible_offer,0,0
+eps0fixed,same-witness-margin.csv,epsilon=1/1000000,594,594
+eps0CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=.99; epsilon=1/1000000; CERTIFIED_ADOPT,594,594
+eps0OPEN,gate-margin-summary.csv,alpha=.99; epsilon=1/1000000; OPEN,0,0
+eps0strong_certificate_excluded,gate-margin-summary.csv,alpha=.99; epsilon=1/1000000; strong_certificate_excluded,666,666
+eps0lower_comparator_witnessed,gate-margin-summary.csv,alpha=.99; epsilon=1/1000000; lower_comparator_witnessed,594,594
+eps1fixed,same-witness-margin.csv,epsilon=1/100000,593,593
+eps1CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=.99; epsilon=1/100000; CERTIFIED_ADOPT,594,594
+eps1OPEN,gate-margin-summary.csv,alpha=.99; epsilon=1/100000; OPEN,0,0
+eps1strong_certificate_excluded,gate-margin-summary.csv,alpha=.99; epsilon=1/100000; strong_certificate_excluded,666,666
+eps1lower_comparator_witnessed,gate-margin-summary.csv,alpha=.99; epsilon=1/100000; lower_comparator_witnessed,594,594
+eps2fixed,same-witness-margin.csv,epsilon=1/10000,589,589
+eps2CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=.99; epsilon=1/10000; CERTIFIED_ADOPT,590,590
+eps2OPEN,gate-margin-summary.csv,alpha=.99; epsilon=1/10000; OPEN,4,4
+eps2strong_certificate_excluded,gate-margin-summary.csv,alpha=.99; epsilon=1/10000; strong_certificate_excluded,666,666
+eps2lower_comparator_witnessed,gate-margin-summary.csv,alpha=.99; epsilon=1/10000; lower_comparator_witnessed,590,590
+eps3fixed,same-witness-margin.csv,epsilon=1/1000,557,557
+eps3CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=.99; epsilon=1/1000; CERTIFIED_ADOPT,565,565
+eps3OPEN,gate-margin-summary.csv,alpha=.99; epsilon=1/1000; OPEN,29,29
+eps3strong_certificate_excluded,gate-margin-summary.csv,alpha=.99; epsilon=1/1000; strong_certificate_excluded,666,666
+eps3lower_comparator_witnessed,gate-margin-summary.csv,alpha=.99; epsilon=1/1000; lower_comparator_witnessed,565,565
+eps4fixed,same-witness-margin.csv,epsilon=1/200,494,494
+eps4CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=.99; epsilon=1/200; CERTIFIED_ADOPT,495,495
+eps4OPEN,gate-margin-summary.csv,alpha=.99; epsilon=1/200; OPEN,99,99
+eps4strong_certificate_excluded,gate-margin-summary.csv,alpha=.99; epsilon=1/200; strong_certificate_excluded,666,666
+eps4lower_comparator_witnessed,gate-margin-summary.csv,alpha=.99; epsilon=1/200; lower_comparator_witnessed,495,495
+eps5fixed,same-witness-margin.csv,epsilon=1/100,438,438
+eps5CERTIFIED_ADOPT,gate-margin-summary.csv,alpha=.99; epsilon=1/100; CERTIFIED_ADOPT,438,438
+eps5OPEN,gate-margin-summary.csv,alpha=.99; epsilon=1/100; OPEN,156,156
+eps5strong_certificate_excluded,gate-margin-summary.csv,alpha=.99; epsilon=1/100; strong_certificate_excluded,687,687
+eps5lower_comparator_witnessed,gate-margin-summary.csv,alpha=.99; epsilon=1/100; lower_comparator_witnessed,438,438
+delivery0basic_pass,delivery-summary.csv,radius=0; basic_pass,165,165
+delivery0floor_pass,delivery-summary.csv,radius=0; floor_pass,165,165
+delivery0positive_floor_pass,delivery-summary.csv,radius=0; positive_floor_pass,120,120
+delivery0joint_with_firm_floor_pass,delivery-summary.csv,radius=0; joint_with_firm_floor_pass,60,60
+delivery1basic_pass,delivery-summary.csv,radius=1/100000; basic_pass,150,150
+delivery1floor_pass,delivery-summary.csv,radius=1/100000; floor_pass,102,102
+delivery1positive_floor_pass,delivery-summary.csv,radius=1/100000; positive_floor_pass,66,66
+delivery1joint_with_firm_floor_pass,delivery-summary.csv,radius=1/100000; joint_with_firm_floor_pass,12,12
+delivery2basic_pass,delivery-summary.csv,radius=1/10000; basic_pass,139,139
+delivery2floor_pass,delivery-summary.csv,radius=1/10000; floor_pass,89,89
+delivery2positive_floor_pass,delivery-summary.csv,radius=1/10000; positive_floor_pass,59,59
+delivery2joint_with_firm_floor_pass,delivery-summary.csv,radius=1/10000; joint_with_firm_floor_pass,5,5
+delivery3basic_pass,delivery-summary.csv,radius=1/1000; basic_pass,134,134
+delivery3floor_pass,delivery-summary.csv,radius=1/1000; floor_pass,84,84
+delivery3positive_floor_pass,delivery-summary.csv,radius=1/1000; positive_floor_pass,54,54
+delivery3joint_with_firm_floor_pass,delivery-summary.csv,radius=1/1000; joint_with_firm_floor_pass,0,0
+delivery4basic_pass,delivery-summary.csv,radius=1/400; basic_pass,134,134
+delivery4floor_pass,delivery-summary.csv,radius=1/400; floor_pass,84,84
+delivery4positive_floor_pass,delivery-summary.csv,radius=1/400; positive_floor_pass,54,54
+delivery4joint_with_firm_floor_pass,delivery-summary.csv,radius=1/400; joint_with_firm_floor_pass,0,0
+delivery5basic_pass,delivery-summary.csv,radius=1/200; basic_pass,134,134
+delivery5floor_pass,delivery-summary.csv,radius=1/200; floor_pass,84,84
+delivery5positive_floor_pass,delivery-summary.csv,radius=1/200; positive_floor_pass,54,54
+delivery5joint_with_firm_floor_pass,delivery-summary.csv,radius=1/200; joint_with_firm_floor_pass,0,0

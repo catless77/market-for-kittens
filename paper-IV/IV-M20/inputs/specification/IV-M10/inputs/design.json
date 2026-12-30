@@ -1,0 +1,7 @@
+{
+  "note":"Relax only the IV-M09 pool restriction to the inherited IV-M08 continuous [0,6/5] domain. All other primitives, five groups, three technologies, two team rates and schedules frozen.",
+  "pool_max":"6/5",
+  "absolute_objective_gap":"1/100000",
+  "max_depth":40,
+  "max_nodes_per_root":10000
+}

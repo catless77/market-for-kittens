@@ -1,0 +1,11 @@
+{
+  "scope": "Bounded ex-post referee-response sensitivities on frozen contracts and certified relaxations, not a new game or empirical calibration.",
+  "epsilons": ["1/1000000", "1/100000", "1/10000", "1/1000", "1/200", "1/100"],
+  "welfare_fractions": ["19/20", "39/40", "99/100", "199/200", "1"],
+  "verification_costs": ["0", "1/2000", "1/1000", "3/2000", "1/500", "3/1000", "1/200"],
+  "delivery_radii": ["0", "1/100000", "1/10000", "1/1000", "1/400", "1/200"],
+  "baseline_epsilon": "1/1000000",
+  "baseline_welfare_fraction": "99/100",
+  "source_m19_manifest_sha256": "5e51ca5e99a35be52abb1af77dea838eb3819c54a3e735899af791efa1b9d6f8",
+  "source_m191_manifest_sha256": "333f2998d43cca5c3f3c0f9753f9c16fbc75cbd875c742e8be7bb5680feac083"
+}

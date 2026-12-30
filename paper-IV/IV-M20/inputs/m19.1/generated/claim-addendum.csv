@@ -1,0 +1,22 @@
+metric,source,selector,operation,exact,display
+pubContexts,schedule-ceilings.csv,distinct physical-price context,count,90,90
+pubReviewedEmpty,schedule-ceilings.csv,reviewed; ceiling empty,count,18,18
+pubReviewedMiss,schedule-ceilings.csv,reviewed; weaker_minus_ceiling>0,count,72,72
+pubReviewedDeficit,schedule-ceilings.csv,reviewed; weaker_minus_ceiling>0,min,3438060719552928287/160000000000000000000,0.021488
+pubCarefulEmpty,schedule-ceilings.csv,careful_review; ceiling empty,count,0,0
+pubCarefulMiss,schedule-ceilings.csv,careful_review; weaker_minus_ceiling>0,count,90,90
+pubCarefulDeficit,schedule-ceilings.csv,careful_review; weaker_minus_ceiling>0,min,162648041164174470773/10000000000000000000000,0.016265
+pubPrecisionEmpty,schedule-ceilings.csv,precision_review; ceiling empty,count,0,0
+pubPrecisionMiss,schedule-ceilings.csv,precision_review; weaker_minus_ceiling>0,count,90,90
+pubPrecisionDeficit,schedule-ceilings.csv,precision_review; weaker_minus_ceiling>0,min,210413523056241425399/10000000000000000000000,0.021041
+pubLowEmpty,schedule-ceilings.csv,low_burden; ceiling empty,count,0,0
+pubLowMiss,schedule-ceilings.csv,low_burden; weaker_minus_ceiling>0,count,0,0
+pubScheduleExcluded,schedule-ceilings.csv,excludes_at_zero=1,count,270,270
+pubDirectViolations,firm-floor-examples.csv,all strict response violations,count,180,180
+pubScreenedViolations,firm-floor-examples.csv,basic_pass=0,count,30,30
+pubAGain,career-worlds.csv,A; utility_gain=1,count,9,9
+pubALoss,career-worlds.csv,A; utility_loss=1,count,0,0
+pubBGain,career-worlds.csv,B; utility_gain=1,count,0,0
+pubBLoss,career-worlds.csv,B; utility_loss=1,count,9,9
+pubCGain,career-worlds.csv,C; utility_gain=1,count,0,0
+pubCLoss,career-worlds.csv,C; utility_loss=1,count,9,9
