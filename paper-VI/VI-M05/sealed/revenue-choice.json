@@ -1,0 +1,1762 @@
+[
+  {
+    "physical": "001",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "001",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0011",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0001",
+        "up"
+      ],
+      [
+        "0002",
+        "equal_singleton"
+      ],
+      [
+        "0004",
+        "equal_singleton"
+      ],
+      [
+        "0007",
+        "equal_singleton"
+      ],
+      [
+        "0015",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "001",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "001",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0013",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0001",
+        "up"
+      ],
+      [
+        "0003",
+        "overlap_or_touch"
+      ],
+      [
+        "0005",
+        "overlap_or_touch"
+      ],
+      [
+        "0009",
+        "overlap_or_touch"
+      ],
+      [
+        "0017",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "002",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "002",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "002",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "002",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "003",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "003",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0045",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0035",
+        "up"
+      ],
+      [
+        "0036",
+        "equal_singleton"
+      ],
+      [
+        "0038",
+        "equal_singleton"
+      ],
+      [
+        "0041",
+        "equal_singleton"
+      ],
+      [
+        "0049",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "003",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "003",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0047",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0035",
+        "up"
+      ],
+      [
+        "0037",
+        "equal_singleton"
+      ],
+      [
+        "0039",
+        "equal_singleton"
+      ],
+      [
+        "0043",
+        "equal_singleton"
+      ],
+      [
+        "0051",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "004",
+    "rank": "blind",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0055",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0052",
+        "overlap_or_touch"
+      ],
+      [
+        "0053",
+        "overlap_or_touch"
+      ],
+      [
+        "0057",
+        "overlap_or_touch"
+      ],
+      [
+        "0061",
+        "overlap_or_touch"
+      ],
+      [
+        "0065",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "004",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0055",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0052",
+        "overlap_or_touch"
+      ],
+      [
+        "0053",
+        "overlap_or_touch"
+      ],
+      [
+        "0058",
+        "overlap_or_touch"
+      ],
+      [
+        "0062",
+        "overlap_or_touch"
+      ],
+      [
+        "0066",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "004",
+    "rank": "quality",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0056",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0052",
+        "up"
+      ],
+      [
+        "0054",
+        "equal_singleton"
+      ],
+      [
+        "0059",
+        "equal_singleton"
+      ],
+      [
+        "0063",
+        "equal_singleton"
+      ],
+      [
+        "0067",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "004",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0056",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0052",
+        "up"
+      ],
+      [
+        "0054",
+        "equal_singleton"
+      ],
+      [
+        "0060",
+        "equal_singleton"
+      ],
+      [
+        "0064",
+        "equal_singleton"
+      ],
+      [
+        "0068",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "005",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "005",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0079",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0069",
+        "up"
+      ],
+      [
+        "0070",
+        "equal_singleton"
+      ],
+      [
+        "0072",
+        "equal_singleton"
+      ],
+      [
+        "0075",
+        "equal_singleton"
+      ],
+      [
+        "0083",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "005",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "005",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0081",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0069",
+        "up"
+      ],
+      [
+        "0071",
+        "overlap_or_touch"
+      ],
+      [
+        "0073",
+        "overlap_or_touch"
+      ],
+      [
+        "0077",
+        "overlap_or_touch"
+      ],
+      [
+        "0085",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "006",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "006",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "006",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "006",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "007",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "007",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0113",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0103",
+        "up"
+      ],
+      [
+        "0104",
+        "equal_singleton"
+      ],
+      [
+        "0106",
+        "equal_singleton"
+      ],
+      [
+        "0109",
+        "equal_singleton"
+      ],
+      [
+        "0117",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "007",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "007",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0115",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0103",
+        "up"
+      ],
+      [
+        "0105",
+        "equal_singleton"
+      ],
+      [
+        "0107",
+        "equal_singleton"
+      ],
+      [
+        "0111",
+        "equal_singleton"
+      ],
+      [
+        "0119",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "008",
+    "rank": "blind",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0123",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0120",
+        "overlap_or_touch"
+      ],
+      [
+        "0121",
+        "overlap_or_touch"
+      ],
+      [
+        "0125",
+        "overlap_or_touch"
+      ],
+      [
+        "0129",
+        "overlap_or_touch"
+      ],
+      [
+        "0133",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "008",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0123",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0120",
+        "overlap_or_touch"
+      ],
+      [
+        "0121",
+        "overlap_or_touch"
+      ],
+      [
+        "0126",
+        "overlap_or_touch"
+      ],
+      [
+        "0130",
+        "overlap_or_touch"
+      ],
+      [
+        "0134",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "008",
+    "rank": "quality",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0124",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0120",
+        "up"
+      ],
+      [
+        "0122",
+        "equal_singleton"
+      ],
+      [
+        "0127",
+        "equal_singleton"
+      ],
+      [
+        "0131",
+        "equal_singleton"
+      ],
+      [
+        "0135",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "008",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0124",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0120",
+        "up"
+      ],
+      [
+        "0122",
+        "equal_singleton"
+      ],
+      [
+        "0128",
+        "equal_singleton"
+      ],
+      [
+        "0132",
+        "equal_singleton"
+      ],
+      [
+        "0136",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "009",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "009",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0147",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0137",
+        "up"
+      ],
+      [
+        "0138",
+        "equal_singleton"
+      ],
+      [
+        "0140",
+        "equal_singleton"
+      ],
+      [
+        "0143",
+        "equal_singleton"
+      ],
+      [
+        "0151",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "009",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "009",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0149",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0137",
+        "up"
+      ],
+      [
+        "0139",
+        "up"
+      ],
+      [
+        "0141",
+        "up"
+      ],
+      [
+        "0145",
+        "up"
+      ],
+      [
+        "0153",
+        "up"
+      ]
+    ]
+  },
+  {
+    "physical": "010",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "010",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "010",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "010",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "011",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "011",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0181",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0171",
+        "up"
+      ],
+      [
+        "0172",
+        "equal_singleton"
+      ],
+      [
+        "0174",
+        "equal_singleton"
+      ],
+      [
+        "0177",
+        "equal_singleton"
+      ],
+      [
+        "0185",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "011",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "011",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0183",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0171",
+        "up"
+      ],
+      [
+        "0173",
+        "up"
+      ],
+      [
+        "0175",
+        "up"
+      ],
+      [
+        "0179",
+        "up"
+      ],
+      [
+        "0187",
+        "up"
+      ]
+    ]
+  },
+  {
+    "physical": "012",
+    "rank": "blind",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0191",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0188",
+        "overlap_or_touch"
+      ],
+      [
+        "0189",
+        "overlap_or_touch"
+      ],
+      [
+        "0193",
+        "overlap_or_touch"
+      ],
+      [
+        "0197",
+        "overlap_or_touch"
+      ],
+      [
+        "0201",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "012",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0191",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0188",
+        "overlap_or_touch"
+      ],
+      [
+        "0189",
+        "overlap_or_touch"
+      ],
+      [
+        "0194",
+        "overlap_or_touch"
+      ],
+      [
+        "0198",
+        "overlap_or_touch"
+      ],
+      [
+        "0202",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "012",
+    "rank": "quality",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0192",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0188",
+        "up"
+      ],
+      [
+        "0190",
+        "equal_singleton"
+      ],
+      [
+        "0195",
+        "equal_singleton"
+      ],
+      [
+        "0199",
+        "equal_singleton"
+      ],
+      [
+        "0203",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "012",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0192",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0188",
+        "up"
+      ],
+      [
+        "0190",
+        "equal_singleton"
+      ],
+      [
+        "0196",
+        "equal_singleton"
+      ],
+      [
+        "0200",
+        "equal_singleton"
+      ],
+      [
+        "0204",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "013",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "013",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0215",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0205",
+        "up"
+      ],
+      [
+        "0206",
+        "equal_singleton"
+      ],
+      [
+        "0208",
+        "equal_singleton"
+      ],
+      [
+        "0211",
+        "equal_singleton"
+      ],
+      [
+        "0219",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "013",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "013",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0217",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0205",
+        "up"
+      ],
+      [
+        "0207",
+        "up"
+      ],
+      [
+        "0209",
+        "up"
+      ],
+      [
+        "0213",
+        "up"
+      ],
+      [
+        "0221",
+        "up"
+      ]
+    ]
+  },
+  {
+    "physical": "014",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "014",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "014",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "014",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "015",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "015",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0249",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0239",
+        "up"
+      ],
+      [
+        "0240",
+        "equal_singleton"
+      ],
+      [
+        "0242",
+        "equal_singleton"
+      ],
+      [
+        "0245",
+        "equal_singleton"
+      ],
+      [
+        "0253",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "015",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "015",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0251",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0239",
+        "up"
+      ],
+      [
+        "0241",
+        "up"
+      ],
+      [
+        "0243",
+        "up"
+      ],
+      [
+        "0247",
+        "up"
+      ],
+      [
+        "0255",
+        "up"
+      ]
+    ]
+  },
+  {
+    "physical": "016",
+    "rank": "blind",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0259",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0256",
+        "overlap_or_touch"
+      ],
+      [
+        "0257",
+        "overlap_or_touch"
+      ],
+      [
+        "0261",
+        "overlap_or_touch"
+      ],
+      [
+        "0265",
+        "overlap_or_touch"
+      ],
+      [
+        "0269",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "016",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0259",
+    "mechanism": "flat",
+    "Z_vs_neutral": "overlap_or_touch",
+    "Z_vs_other": [
+      [
+        "0256",
+        "overlap_or_touch"
+      ],
+      [
+        "0257",
+        "overlap_or_touch"
+      ],
+      [
+        "0262",
+        "overlap_or_touch"
+      ],
+      [
+        "0266",
+        "overlap_or_touch"
+      ],
+      [
+        "0270",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "016",
+    "rank": "quality",
+    "budget": "1",
+    "status": "strict_winner",
+    "winner": "0260",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0256",
+        "up"
+      ],
+      [
+        "0258",
+        "equal_singleton"
+      ],
+      [
+        "0263",
+        "equal_singleton"
+      ],
+      [
+        "0267",
+        "equal_singleton"
+      ],
+      [
+        "0271",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "016",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0260",
+    "mechanism": "flat",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0256",
+        "up"
+      ],
+      [
+        "0258",
+        "equal_singleton"
+      ],
+      [
+        "0264",
+        "equal_singleton"
+      ],
+      [
+        "0268",
+        "equal_singleton"
+      ],
+      [
+        "0272",
+        "overlap_or_touch"
+      ]
+    ]
+  },
+  {
+    "physical": "017",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "017",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "017",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "017",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "018",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "018",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "018",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "018",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "019",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "019",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "019",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "019",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "020",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "020",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "020",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "020",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "021",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "021",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "021",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "021",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "022",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "022",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "022",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "022",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "023",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "023",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "023",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "023",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "024",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "024",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "024",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "024",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "025",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "025",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0419",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0409",
+        "up"
+      ],
+      [
+        "0410",
+        "equal_singleton"
+      ],
+      [
+        "0412",
+        "equal_singleton"
+      ],
+      [
+        "0415",
+        "equal_singleton"
+      ],
+      [
+        "0423",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "025",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "025",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0421",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0409",
+        "up"
+      ],
+      [
+        "0411",
+        "equal_singleton"
+      ],
+      [
+        "0413",
+        "equal_singleton"
+      ],
+      [
+        "0417",
+        "equal_singleton"
+      ],
+      [
+        "0425",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "026",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "026",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "026",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "026",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "027",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "027",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "027",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "027",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "028",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "028",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "028",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "028",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "029",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "029",
+    "rank": "blind",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0487",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0477",
+        "up"
+      ],
+      [
+        "0478",
+        "equal_singleton"
+      ],
+      [
+        "0480",
+        "equal_singleton"
+      ],
+      [
+        "0483",
+        "equal_singleton"
+      ],
+      [
+        "0491",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "029",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "029",
+    "rank": "quality",
+    "budget": "3",
+    "status": "strict_winner",
+    "winner": "0489",
+    "mechanism": "first",
+    "Z_vs_neutral": "up",
+    "Z_vs_other": [
+      [
+        "0477",
+        "up"
+      ],
+      [
+        "0479",
+        "equal_singleton"
+      ],
+      [
+        "0481",
+        "equal_singleton"
+      ],
+      [
+        "0485",
+        "equal_singleton"
+      ],
+      [
+        "0493",
+        "equal_singleton"
+      ]
+    ]
+  },
+  {
+    "physical": "030",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "030",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "030",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "030",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "031",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "031",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "031",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "031",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "032",
+    "rank": "blind",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "032",
+    "rank": "blind",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "032",
+    "rank": "quality",
+    "budget": "1",
+    "status": "unresolved",
+    "winner": null
+  },
+  {
+    "physical": "032",
+    "rank": "quality",
+    "budget": "3",
+    "status": "unresolved",
+    "winner": null
+  }
+]
