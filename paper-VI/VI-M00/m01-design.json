@@ -1,0 +1,43 @@
+{
+  "id": "VI-M01-DESIGN-v0.1",
+  "disposition": "PROSPECTIVE_SYNTHETIC_ONLY",
+  "periods": 2,
+  "players": ["i", "j"],
+  "actions": ["P", "M"],
+  "profiles": [["P", "P"], ["P", "M"], ["M", "P"], ["M", "M"]],
+  "fixed": {
+    "outside_weight": 1,
+    "visibility_weight_P": 1,
+    "fixed_cost_P_per_period": 2,
+    "net_contribution_per_enrollee": 1,
+    "referral_conversion": "3/4",
+    "period1_referral_requests": 0
+  },
+  "grid": {
+    "visibility_weight_M": [1, 2, 4],
+    "generic_conversion_PM": [["1/2", "1/2"], ["1/2", "3/4"], ["3/4", "1/2"]],
+    "quality_PM": [["3/4", "1/4"], ["1/2", "1/2"], ["1/4", "3/4"]],
+    "fixed_cost_M_per_period": [2, 4, 8],
+    "capacity_PM": [[8, 8], [8, 16], [16, 8]],
+    "referral_requests_per_enrollee_PM": [["0", "0"], ["1/2", "1/2"], ["1", "1/4"], ["1/4", "1"]],
+    "generic_demand_period1": [12, 24],
+    "period2_base_demand_ratio": ["1/2", "1"],
+    "quality_signal_strength": [0, 1, 4],
+    "discount": ["1/2", "1"],
+    "demand_regime": ["FIXED_TOTAL", "ADDITIONAL_REFERRAL"]
+  },
+  "interpretation": {
+    "PM_order": ["P", "M"],
+    "numeric_domain": "nonnegative rational fluid masses; no observed counts or fitted probabilities",
+    "package_commitment": "simultaneous initial commitment, repeated in both periods; no within-period strategic bidding or adaptive choice",
+    "market": "one comparable specialty and customer need; two incumbents and outside option; no initial network, no entry, no exit in M01",
+    "capacity": "one cohort per period; hard cap on pooled converted demand; proportional channel rationing; no reallocations; zero-capacity challenge outside central grid",
+    "referrals": "unique new requests generated from first-period enrolled mass, capped proportionally in fixed-total regime; otherwise separate additional pool; no recurrence beyond period 2",
+    "ranking": "reduced-form attention weight, not an auction rule; quality signal is stipulated, not fitted reviews",
+    "quality": "probability-like normalized share attaining a predefined durable skill threshold in the toy model; not a job offer or satisfaction measure",
+    "accounting": "cost per period includes all modeled fixed acquisition and opportunity costs; common contribution net of variable costs, no separate platform-revenue or welfare claim",
+    "grid_weights": "no probabilities; enumerate all Cartesian cells; support counts are not frequencies of real strategies"
+  },
+  "required_outputs": ["all_cells_and_profiles", "per_period_channel_ledger", "payoff_matrix", "unilateral_differences", "pure_nash_correspondence", "no_pure_or_tie_flags", "quality_totals_and_denominators", "paired_signal_and_referral_contrasts", "boundary_counterexamples", "independent_oracle_and_mutant_results"],
+  "challenge_cases": ["zero_demand", "zero_capacity", "all_referrals_zero", "referral_pool_oversubscribed", "identical_packages", "label_permutation", "cost_only_shift", "quality_signal_zero", "fixed_vs_additional_demand", "exact_payoff_tie", "no_pure_equilibrium_if_attainable"]
+}
