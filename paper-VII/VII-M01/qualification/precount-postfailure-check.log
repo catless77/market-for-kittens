@@ -1,0 +1,10 @@
+source/freeze.json: OK
+source/ANALYSIS-CONTRACT.md: OK
+source/m00-metadata-contract.json: OK
+source/census2002_codes.tsv: OK
+source/field-map.tsv: OK
+source/build_map.py: OK
+source/census.py: OK
+qualification/test_census.py: OK
+qualification/verify_census.R: OK
+qualification/precount-receipt.txt: OK

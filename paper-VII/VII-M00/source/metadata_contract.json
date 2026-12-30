@@ -1,0 +1,339 @@
+{
+  "milestone": "VII-M00",
+  "archive": {
+    "basename": "nlscya_all_1979-2020.zip",
+    "sha256": "3c9834bcab972edf41413ce950590c4a39a76f9f034584c1adcae38163785c27",
+    "size_bytes": 168185033,
+    "source": "https://nlsinfo.org/cohort-data/nlscya_all_1979-2020.zip",
+    "expected_metadata_columns": 86938,
+    "custody": "user-held historical public-use snapshot previously used in Paper V; current distributor lists a newer release; hash establishes artifact identity not provenance alone"
+  },
+  "scopes": [
+    {
+      "family": "summer_read_fun_binary",
+      "role": "candidate_primary_behavior",
+      "refs": [
+        "C11351.00",
+        "C13642.00",
+        "C15862.00",
+        "C19246.00",
+        "C24629.00"
+      ],
+      "years": [
+        1992,
+        1994,
+        1996,
+        1998,
+        2000
+      ],
+      "description_regex": "READS BOOKS OR MAGAZINES FOR FUN",
+      "codes": {
+        "0": "NO",
+        "1": "YES"
+      }
+    },
+    {
+      "family": "summer_read_fun_frequency",
+      "role": "quarantined_format_change",
+      "refs": [
+        "C27642.00",
+        "C30438.00"
+      ],
+      "years": [
+        2002,
+        2004
+      ],
+      "description_regex": "READS BOOKS OR MAGAZINES FOR FUN",
+      "codes": {
+        "0": "NEVER",
+        "1": "LESS THAN ONCE A WEEK",
+        "2": "ABOUT ONCE A WEEK",
+        "3": "SEVERAL TIMES A WEEK",
+        "4": "EVERY DAY OR ALMOST EVERY DAY"
+      }
+    },
+    {
+      "family": "summer_organized_activity",
+      "role": "specificity_comparator",
+      "refs": [
+        "C11355.00",
+        "C13646.00",
+        "C15866.00",
+        "C19250.00",
+        "C24633.00"
+      ],
+      "years": [
+        1992,
+        1994,
+        1996,
+        1998,
+        2000
+      ],
+      "description_regex": "GOES TO AN ORGANIZED ACTIVITY",
+      "codes": {
+        "0": "NO",
+        "1": "YES"
+      }
+    },
+    {
+      "family": "after_school_reading_binary",
+      "role": "separate_contextual_behavior",
+      "refs": [
+        "C11329.00",
+        "C13611.00",
+        "C15833.00"
+      ],
+      "years": [
+        1992,
+        1994,
+        1996
+      ],
+      "description_regex": "READS A BOOK OR MAGAZINE AFTER SCHOOL",
+      "codes": {
+        "0": "NO",
+        "1": "YES"
+      }
+    },
+    {
+      "family": "after_school_reading_frequency",
+      "role": "quarantined_format_change",
+      "refs": [
+        "C19216.00",
+        "C24597.00"
+      ],
+      "years": [
+        1998,
+        2000
+      ],
+      "description_regex": "READS A BOOK OR MAGAZINE AFTER SCHOOL",
+      "codes": {
+        "1": "OFTEN",
+        "2": "SOMETIMES",
+        "3": "ALMOST NEVER"
+      }
+    },
+    {
+      "family": "family_hobby_support",
+      "role": "opportunity_context_not_child_interest",
+      "refs": [
+        "C11612.00",
+        "C14132.00",
+        "C16148.00",
+        "C19556.00",
+        "C24277.00"
+      ],
+      "years": [
+        1992,
+        1994,
+        1996,
+        1998,
+        2000
+      ],
+      "description_regex": "DOES FAMILY ENCOURAGE HOBBIES",
+      "codes": {
+        "0": "NO",
+        "1": "YES"
+      }
+    },
+    {
+      "family": "computer_programming_1994",
+      "role": "quarantined_wording_and_scale",
+      "refs": [
+        "C13759.00"
+      ],
+      "years": [
+        1994
+      ],
+      "description_regex": "CREATE/WRITE COMPUTER PROBLEMS",
+      "codes": {
+        "1": "ALMOST EVERY DAY",
+        "2": "SEVERAL TIMES A WEEK",
+        "3": "ABOUT ONCE A WEEK",
+        "4": "LESS THAN ONCE A WEEK",
+        "5": "NEVER"
+      }
+    },
+    {
+      "family": "computer_programming_1996",
+      "role": "quarantined_wording_and_scale",
+      "refs": [
+        "C15982.00"
+      ],
+      "years": [
+        1996
+      ],
+      "description_regex": "CREATE/WRITE COMPUTER PROBLEMS",
+      "codes": {
+        "0": "NEVER",
+        "1": "LESS THAN ONCE A WEEK",
+        "2": "ABOUT ONCE A WEEK",
+        "3": "SEVERAL TIMES A WEEK",
+        "4": "ALMOST EVERY DAY"
+      }
+    },
+    {
+      "family": "computer_programming",
+      "role": "candidate_secondary_technical_exposure",
+      "refs": [
+        "C19402.00",
+        "C24804.00"
+      ],
+      "years": [
+        1998,
+        2000
+      ],
+      "description_regex": "CREATE/WRITE COMPUTER PROGRAMS",
+      "codes": {
+        "0": "NEVER",
+        "1": "LESS THAN ONCE A WEEK",
+        "2": "ABOUT ONCE A WEEK",
+        "3": "SEVERAL TIMES A WEEK",
+        "4": "ALMOST EVERY DAY"
+      }
+    },
+    {
+      "family": "computer_games",
+      "role": "specificity_comparator_technical_use",
+      "refs": [
+        "C19401.00",
+        "C24803.00"
+      ],
+      "years": [
+        1998,
+        2000
+      ],
+      "description_regex": "USES A COMPUTER TO PLAY GAMES",
+      "codes": {
+        "0": "NEVER",
+        "1": "LESS THAN ONCE A WEEK",
+        "2": "ABOUT ONCE A WEEK",
+        "3": "SEVERAL TIMES A WEEK",
+        "4": "ALMOST EVERY DAY"
+      }
+    },
+    {
+      "family": "computer_at_home",
+      "role": "opportunity_context_not_interest",
+      "refs": [
+        "C19385.00",
+        "C24784.00"
+      ],
+      "years": [
+        1998,
+        2000
+      ],
+      "description_regex": "HAVE A COMPUTER AT HOME",
+      "codes": {
+        "0": "NO",
+        "1": "YES"
+      }
+    },
+    {
+      "family": "programming_class",
+      "role": "technical_training_context_not_interest",
+      "refs": [
+        "C19391.00",
+        "C24793.00"
+      ],
+      "years": [
+        1998,
+        2000
+      ],
+      "description_regex": "CLASS/TRAINING PROGRAM ON HOW COMPUTER PROGRAMMING",
+      "codes": {
+        "0": "NO",
+        "1": "YES"
+      }
+    },
+    {
+      "family": "computer_learn_helper",
+      "role": "secondary_reported_learning_source_needs_routing_review",
+      "refs": [
+        "C19388.00",
+        "C24788.00"
+      ],
+      "years": [
+        1998,
+        2000
+      ],
+      "description_regex": "WHO HELPED CHILD THE MOST TO LEARN HOW TO USE A COMPUTER",
+      "codes": {
+        "0": "NEVER USE A COMPUTER",
+        "1": "TEACHER",
+        "2": "FRIEND",
+        "3": "FATHER OR MOTHER",
+        "4": "BROTHER OR SISTER",
+        "5": "I TAUGHT MYSELF",
+        "6": "SOMEONE ELSE (VERBATIM)"
+      }
+    }
+  ],
+  "explicit_invalid_nonnegative": {
+    "computer_programming": {
+      "2000": {
+        "6": "MULTIPLE SELECTIONS"
+      }
+    },
+    "computer_games": {
+      "2000": {
+        "6": "MULTIPLE SELECTIONS"
+      }
+    },
+    "after_school_reading_frequency": {
+      "2000": {
+        "6": "MULTIPLE SELECTIONS"
+      }
+    },
+    "computer_learn_helper": {
+      "2000": {
+        "9": "MULTIPLE SELECTIONS"
+      }
+    }
+  },
+  "baseline_years": [
+    1992,
+    1994,
+    1996,
+    1998,
+    2000
+  ],
+  "required_baseline_question_families": [
+    "CSAGE",
+    "HGCDOI",
+    "HGCREV",
+    "CSAMWT"
+  ],
+  "identifier_questions": [
+    "CPUBID",
+    "MPUBID",
+    "CYRB",
+    "CSEX",
+    "CRACE"
+  ],
+  "later_years": [
+    2004,
+    2006,
+    2008,
+    2010,
+    2012,
+    2014,
+    2016,
+    2018,
+    2020
+  ],
+  "outcome_families": [
+    "OCC2000",
+    "JOB-HISTORY_UID",
+    "JOB-HISTORY_CURRFLAG"
+  ],
+  "strict_core_codes": [
+    1000,
+    1010,
+    1020,
+    1040,
+    1060,
+    1100,
+    1110
+  ],
+  "qualification_boundary": "metadata only: codebook header, descriptions, value-label structure for listed childhood items and roster field counts; no respondent rows, outcome marginal frequencies, linked support, models, prediction, or eligibility decisions"
+}

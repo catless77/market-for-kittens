@@ -1,0 +1,25 @@
+test_age_proof (__main__.Rules.test_age_proof) ... ok
+test_ambiguous_dates (__main__.Rules.test_ambiguous_dates) ... ok
+test_count_conflict (__main__.Rules.test_count_conflict) ... ok
+test_direct_or_end_required (__main__.Rules.test_direct_or_end_required) ... ok
+test_end_corroborates (__main__.Rules.test_end_corroborates) ... ok
+test_extra_roster_slot (__main__.Rules.test_extra_roster_slot) ... ok
+test_family_partition_stable (__main__.Rules.test_family_partition_stable) ... ok
+test_first_anchor_unknown_not_replaced (__main__.Rules.test_first_anchor_unknown_not_replaced) ... ok
+test_guard_fail_closed (__main__.Rules.test_guard_fail_closed) ... ok
+test_guard_threshold_pass_and_mutants (__main__.Rules.test_guard_threshold_pass_and_mutants) ... ok
+test_linked_noncore (__main__.Rules.test_linked_noncore) ... ok
+test_military_not_negative (__main__.Rules.test_military_not_negative) ... ok
+test_missing_occupation_not_negative (__main__.Rules.test_missing_occupation_not_negative) ... ok
+test_no_later_pair_replacement (__main__.Rules.test_no_later_pair_replacement) ... ok
+test_no_paid_requires_explicit (__main__.Rules.test_no_paid_requires_explicit) ... ok
+test_orphan_roster (__main__.Rules.test_orphan_roster) ... ok
+test_positive_without_link (__main__.Rules.test_positive_without_link) ... ok
+test_profile (__main__.Rules.test_profile) ... ok
+test_uninterviewed_core_not_anchor (__main__.Rules.test_uninterviewed_core_not_anchor) ... ok
+test_unrecognized_not_negative (__main__.Rules.test_unrecognized_not_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.003s
+
+OK

@@ -1,0 +1,16 @@
+{
+  "admitted_hypotheses": 0,
+  "archive_bytes": 168185033,
+  "archive_sha256": "3c9834bcab972edf41413ce950590c4a39a76f9f034584c1adcae38163785c27",
+  "childhood_refs_checked": 34,
+  "childhood_review_only_value_labels": 0,
+  "childhood_value_labels_checked": 108,
+  "csv_sdf_metadata_concordance": 86938,
+  "models_fit": 0,
+  "note": "Historical archive identity check; no new whole-archive CRC (previous Paper V custody did CRC); header and selected metadata only.",
+  "outcome_frequencies_exported": 0,
+  "outcome_waves_with_metadata": 9,
+  "respondent_records_read": 0,
+  "status": "METADATA_QUALIFIED_ONLY",
+  "support_fields_located": 52
+}

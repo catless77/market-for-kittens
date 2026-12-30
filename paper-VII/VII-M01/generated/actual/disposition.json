@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "comparator_development": true,
+    "comparator_total": true,
+    "comparator_validation": true,
+    "core_development": false,
+    "core_total": false,
+    "core_validation": false,
+    "dev_comparator_families": true,
+    "dev_positive_families": false,
+    "development_resolution": false,
+    "validation_comparator_families_precision": true,
+    "validation_positive_families_precision": false,
+    "validation_resolution": false
+  },
+  "disposition": "D1_NOT_ADMITTED",
+  "models_fitted": 0,
+  "person_records_exported": 0,
+  "predictor_value_outcome_tables": 0,
+  "qualification_scope": "historical reported channel, not IT career success or post-AGI; no prediction/causal claim",
+  "unresolved_fraction_development": 0.7610677083333334,
+  "unresolved_fraction_validation": 0.7565392354124748,
+  "wilson_planning_half_width_at_93": 0.09958526826338508
+}

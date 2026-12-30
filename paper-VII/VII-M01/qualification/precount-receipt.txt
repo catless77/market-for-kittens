@@ -1,0 +1,3 @@
+PRECOUNT FREEZE — local executable contract, no M01 respondent rows yet
+2026-12-30T08:21:04Z
+Paper V aggregates known from earlier work; no D1 counts inspected.

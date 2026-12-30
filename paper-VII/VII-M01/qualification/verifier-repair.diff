@@ -1,0 +1,9 @@
+--- qualification/verify_census.R	2026-12-30 11:17:24
++++ qualification/verify_census_v1_1.R	2026-12-30 11:23:03
+@@ -65,5 +65,5 @@
+ }
+ inc('cohort','archive_rows',nrow(x));for(g in c('d3_1998','d3_2000'))for(k in c('program','games'))for(v in c(0:4,'unresolved'))inc(g,paste0(k,'_user_',v),0)
+ for(g in groups)for(k in c('families','positive_families','comparator_families')){id<-paste(g,k,sep='|');inc(g,k,if(exists(id,fam,inherits=FALSE))length(unique(get(id,fam))) else 0)}
+-ids<-paste(ref$scope,ref$metric,sep='|');observed<-ls(counts,all.names=TRUE);stopifnot(setequal(ids,observed));vals<-vapply(ids,function(id)as.integer(get(id,counts)),integer(1));if(!identical(vals,ref$count)){bad<-which(vals!=ref$count);stop(paste('aggregate mismatch',paste(ids[bad],collapse=', ')))}
++ids<-paste(ref$scope,ref$metric,sep='|');observed<-ls(counts,all.names=TRUE);stopifnot(setequal(ids,observed));vals<-vapply(ids,function(id)as.integer(get(id,counts)),integer(1));if(!identical(unname(vals),unname(ref$count))){bad<-which(vals!=ref$count);stop(paste('aggregate mismatch',paste(ids[bad],collapse=', ')))}
+ cat(sprintf('Independent R replay: all %d aggregate cells matched; %d source projection rows; family split independently recomputed; no predictor/outcome joint tables.\n',nrow(ref),nrow(x)))

@@ -1,0 +1,94 @@
+VII-M01 — EXECUTABLE FEASIBILITY QUALIFICATION
+PRECOUNT FREEZE — local executable contract, no M01 respondent rows yet
+2026-12-30T08:21:04Z
+Paper V aggregates known from earlier work; no D1 counts inspected.
+
+source/freeze.json: OK
+source/ANALYSIS-CONTRACT.md: OK
+source/m00-metadata-contract.json: OK
+source/census2002_codes.tsv: OK
+source/field-map.tsv: OK
+source/build_map.py: OK
+source/census.py: OK
+qualification/test_census.py: OK
+qualification/verify_census.R: OK
+qualification/precount-receipt.txt: OK
+
+METADATA PASS: 86938 header references; 868 selected fields; 390 exact response labels; no respondent rows
+Projection complete: 11551 rows, 868 fixed fields, private transient path; no rows emitted
+test_age_proof (__main__.Rules.test_age_proof) ... ok
+test_ambiguous_dates (__main__.Rules.test_ambiguous_dates) ... ok
+test_count_conflict (__main__.Rules.test_count_conflict) ... ok
+test_direct_or_end_required (__main__.Rules.test_direct_or_end_required) ... ok
+test_end_corroborates (__main__.Rules.test_end_corroborates) ... ok
+test_extra_roster_slot (__main__.Rules.test_extra_roster_slot) ... ok
+test_family_partition_stable (__main__.Rules.test_family_partition_stable) ... ok
+test_first_anchor_unknown_not_replaced (__main__.Rules.test_first_anchor_unknown_not_replaced) ... ok
+test_guard_fail_closed (__main__.Rules.test_guard_fail_closed) ... ok
+test_guard_threshold_pass_and_mutants (__main__.Rules.test_guard_threshold_pass_and_mutants) ... ok
+test_linked_noncore (__main__.Rules.test_linked_noncore) ... ok
+test_military_not_negative (__main__.Rules.test_military_not_negative) ... ok
+test_missing_occupation_not_negative (__main__.Rules.test_missing_occupation_not_negative) ... ok
+test_no_later_pair_replacement (__main__.Rules.test_no_later_pair_replacement) ... ok
+test_no_paid_requires_explicit (__main__.Rules.test_no_paid_requires_explicit) ... ok
+test_orphan_roster (__main__.Rules.test_orphan_roster) ... ok
+test_positive_without_link (__main__.Rules.test_positive_without_link) ... ok
+test_profile (__main__.Rules.test_profile) ... ok
+test_uninterviewed_core_not_anchor (__main__.Rules.test_uninterviewed_core_not_anchor) ... ok
+test_unrecognized_not_negative (__main__.Rules.test_unrecognized_not_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.003s
+
+OK
+
+D1_NOT_ADMITTED
+D1_NOT_ADMITTED
+Byte-identical repeat aggregate margins and disposition
+
+Original R verification failure (preserved):
+Error: aggregate mismatch 
+Execution halted
+Post-count qualification-only correction: original frozen R verifier failed at `identical(vals,ref$count)` and its mismatch report had an empty list of cells, because vapply assigns names from string input and the read.delim integer column is unnamed. The original source and original failure are retained. v1.1 uses unname on both vectors at precisely that final comparison, leaving every eligibility, classification, field, split, threshold and aggregation rule unchanged. No outcome-guided parameter change; no primary Python output changed. Require fresh replay and exact equality of all aggregate keys/counts; fresh replay subsequently passed all 135 keys/counts; original frozen manifest verified unchanged.
+
+Projection complete: 11551 rows, 868 fixed fields, private transient path; no rows emitted
+D1_NOT_ADMITTED
+Fresh extraction and census byte-identical to frozen original.
+Independent R replay: all 135 aggregate cells matched; 11551 source projection rows; family split independently recomputed; no predictor/outcome joint tables.
+source/freeze.json: OK
+source/ANALYSIS-CONTRACT.md: OK
+source/m00-metadata-contract.json: OK
+source/census2002_codes.tsv: OK
+source/field-map.tsv: OK
+source/build_map.py: OK
+source/census.py: OK
+qualification/test_census.py: OK
+qualification/verify_census.R: OK
+qualification/precount-receipt.txt: OK
+PASS: no VII-M01 temporary projection directories remain; no row-level data in the bundle.
+
+{
+  "checks": {
+    "comparator_development": true,
+    "comparator_total": true,
+    "comparator_validation": true,
+    "core_development": false,
+    "core_total": false,
+    "core_validation": false,
+    "dev_comparator_families": true,
+    "dev_positive_families": false,
+    "development_resolution": false,
+    "validation_comparator_families_precision": true,
+    "validation_positive_families_precision": false,
+    "validation_resolution": false
+  },
+  "disposition": "D1_NOT_ADMITTED",
+  "models_fitted": 0,
+  "person_records_exported": 0,
+  "predictor_value_outcome_tables": 0,
+  "qualification_scope": "historical reported channel, not IT career success or post-AGI; no prediction/causal claim",
+  "unresolved_fraction_development": 0.7610677083333334,
+  "unresolved_fraction_validation": 0.7565392354124748,
+  "wilson_planning_half_width_at_93": 0.09958526826338508
+}
+QUALIFICATION=PASS; SCIENTIFIC_DISPOSITION=D1_NOT_ADMITTED

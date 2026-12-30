@@ -1,0 +1,13 @@
+{
+  "milestone":"VII-M01", "revision":"1.0-precount",
+  "archive_sha256":"3c9834bcab972edf41413ce950590c4a39a76f9f034584c1adcae38163785c27",
+  "archive_bytes":168185033, "archive_basename":"nlscya_all_1979-2020.zip", "metadata_columns":86938, "expected_rows":11551,
+  "baseline_years":[1992,1994,1996,1998,2000], "child_age_months":[120,179], "nominal_dec31_age_years":[10,14],
+  "adult_years":[2004,2006,2008,2010,2012,2014,2016,2018,2020], "adult_age_years":[28,32],
+  "core_codes":[1000,1010,1020,1040,1060,1100,1110],
+  "split":{"salt":"MfK-VII-M01-D1-family-v1:","prefix_hex_digits":6,"validation_below":4194304},
+  "guard":{"min_core_total":100,"min_core_development":75,"min_core_validation":25,"min_comparator_total":100,"min_comparator_development":75,"min_comparator_validation":25,"min_dev_positive_families":50,"min_dev_comparator_families":50,"min_validation_positive_families":93,"min_validation_comparator_families":93,"max_unresolved_fraction_each_partition":0.20,"precision_proxy_max_wilson_half_width":0.10},
+  "baseline_ready":"family ID valid; predetermined pair; actual child age 120–179 months both waves; both leisure reading binary responses; baseline HGCDOI 0–20 and family hobby support binary; no weights used",
+  "guard_denominator":"all baseline-ready children with valid family ID (including no adult interview and unknown occupation), partitioned by mother ID; only availability, not exposure magnitude, enters filtering",
+  "allowed_emissions":"aggregate counts of coverage, standalone exposure marginals, and endpoint marginals overall/availability-only/family partition; no person records or predictor-value by outcome joint tables"
+}

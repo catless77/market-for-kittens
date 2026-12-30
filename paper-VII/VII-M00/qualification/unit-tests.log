@@ -1,0 +1,29 @@
+test_duplicate_ref_rejected (__main__.MetadataTests.test_duplicate_ref_rejected) ... ok
+test_missing_cdb_ref_rejected (__main__.MetadataTests.test_missing_cdb_ref_rejected) ... ok
+test_pin_mismatch_rejected (__main__.MetadataTests.test_pin_mismatch_rejected) ... ok
+test_reversed_mapping_rejected (__main__.MetadataTests.test_reversed_mapping_rejected) ... ok
+test_selected_labels_never_include_outcome_or_frequency (__main__.MetadataTests.test_selected_labels_never_include_outcome_or_frequency) ... ok
+test_traversal_rejected (__main__.MetadataTests.test_traversal_rejected) ... ok
+test_unknown_nonnegative_rejected (__main__.MetadataTests.test_unknown_nonnegative_rejected) ... ok
+test_valid_fixture_header_only (__main__.MetadataTests.test_valid_fixture_header_only) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.038s
+
+OK
+{
+  "admitted_hypotheses": 0,
+  "archive_bytes": 667,
+  "archive_sha256": "3a8619ef1914d4cbf29dfc620a6cd1d4dddbce4e4b65aa5d807c5b3d3248ef11",
+  "childhood_refs_checked": 1,
+  "childhood_review_only_value_labels": 0,
+  "childhood_value_labels_checked": 2,
+  "csv_sdf_metadata_concordance": 1,
+  "models_fit": 0,
+  "note": "Historical archive identity check; no new whole-archive CRC (previous Paper V custody did CRC); header and selected metadata only.",
+  "outcome_frequencies_exported": 0,
+  "outcome_waves_with_metadata": 0,
+  "respondent_records_read": 0,
+  "status": "METADATA_QUALIFIED_ONLY",
+  "support_fields_located": 0
+}
