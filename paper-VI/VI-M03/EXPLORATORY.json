@@ -1,0 +1,8 @@
+{
+ "id":"VI-M03-cost-only-exploratory-v1",
+ "timing":"Specified after observing corrected main enrollment/catch-up outputs and before computing cost0 outcomes; not preregistered primary evidence.",
+ "motivation":"Main k=2 implies endpoint M cap=4, K=4 and nonpositive profit, potentially trivializing profitability ranking.",
+ "intervention":"Set M02 cost slope k=0 rather than 2 for every main cell, each action and both players. Other mechanisms, trajectories, capacity, demand, shocks, menu, horizons, technology and discount unchanged. Costs affect payoffs only; no cash constraint or exit.",
+ "exact_transform":"U0_i=U_i+2*(own action index/4)*sum_{t=0}^{H-1}(9/10)^t. Recompute every main payoff and all restricted pure equilibria and endpoint deltas; canonical PM cumulative profit and margin; report unsupported or reversing cases.",
+ "scope":"All 1024 main contexts, all 25 policies and horizons 1,4,8, both endpoint/full menu. No extension or isolated bank inference; independent exact recheck."
+}
